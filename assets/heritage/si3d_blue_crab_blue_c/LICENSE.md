@@ -1,7 +1,7 @@
 # License & Provenance Record
 
 - **Asset ID**: `si3d_blue_crab_blue_c`
-- **Asset Name**: Blue Crab (Blue Crab (스미소니언 3D CC0))
+- **Asset Name**: Blue Crab (Blue Crab (스미소니언 갑옷·무구))
 - **Original Author / Creator**: Smithsonian Institution Digitization Program Office
 - **Provider / Institution**: Smithsonian Institution 3D Digitization
 - **Original Source URL**: https://3d.si.edu/
@@ -9,8 +9,8 @@
 - **License**: CC0 1.0 Universal (`GREEN` / `cc0`)
 - **License URL**: https://creativecommons.org/publicdomain/zero/1.0/
 - **Copyright Notice**: 'Blue Crab' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.
-- **Verified Date**: 2026-12-21T13:04:13Z
-- **Downloaded Date**: 2026-12-21T13:04:13Z
+- **Verified Date**: 2026-12-21T14:07:57Z
+- **Downloaded Date**: 2026-12-21T14:07:57Z
 - **Original SHA-256 Checksum**: `d28070f08c95397c165f60ac0c4dee334f6ee190d39b4fbe9fc81c3964334d62`
 
 ## Usage Rights Matrix

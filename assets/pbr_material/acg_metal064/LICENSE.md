@@ -9,8 +9,8 @@
 - **License**: CC0 1.0 Universal (`GREEN` / `cc0`)
 - **License URL**: https://creativecommons.org/publicdomain/zero/1.0/
 - **Copyright Notice**: 'Metal064 PBR Material' by Lennart Demes (ambientCG) via ambientCG (https://ambientcg.com/view?id=Metal064) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.
-- **Verified Date**: 2026-12-21T12:53:50Z
-- **Downloaded Date**: 2026-12-21T12:53:50Z
+- **Verified Date**: 2026-12-21T14:00:08Z
+- **Downloaded Date**: 2026-12-21T14:00:08Z
 - **Original SHA-256 Checksum**: `f15fdf4fc0e2c99f0c0f009b3e017928f7a9707d533419f967a8654a8c38ed57`
 
 ## Usage Rights Matrix

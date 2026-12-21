@@ -9,8 +9,8 @@
 - **License**: CC0 1.0 Universal (`GREEN` / `cc0`)
 - **License URL**: https://creativecommons.org/publicdomain/zero/1.0/
 - **Copyright Notice**: 'Wood099 PBR Material' by Lennart Demes (ambientCG) via ambientCG (https://ambientcg.com/view?id=Wood099) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.
-- **Verified Date**: 2026-12-21T12:54:45Z
-- **Downloaded Date**: 2026-12-21T12:54:45Z
+- **Verified Date**: 2026-12-21T14:01:35Z
+- **Downloaded Date**: 2026-12-21T14:01:35Z
 - **Original SHA-256 Checksum**: `40c086a0d7e6a4aef366bb1c8146cac72dd8cc196a945099f935b509c8434d95`
 
 ## Usage Rights Matrix

@@ -1,0 +1,150 @@
+{
+  "asset_id": "khronos_iridescencesuzanne",
+  "name": "Iridescence Suzanne",
+  "name_ko": "무지개빛 금속 원숭이 흉상",
+  "description": "Official Khronos Group glTF 2.0 PBR reference model (IridescenceSuzanne).",
+  "description_ko": "Khronos Group 공식 glTF 2.0 PBR 표준 모델 (무지개빛 금속 원숭이 흉상).",
+  "category": "prop",
+  "subcategory": "pbr_reference",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Khronos Group glTF Sample Assets",
+  "author": "Khronos Group Contributors",
+  "source_url": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/IridescenceSuzanne",
+  "original_download_url": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/IridescenceSuzanne/glTF-Binary/IridescenceSuzanne.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Iridescence Suzanne' by Khronos Group Contributors via Khronos Group glTF Sample Assets (https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/IridescenceSuzanne) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Iridescence Suzanne' by Khronos Group Contributors via Khronos Group glTF Sample Assets (https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/IridescenceSuzanne) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 9963,
+    "triangles": 11808,
+    "materials": 3,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -4.3259,
+        0,
+        -0.8003
+      ],
+      "max": [
+        4.3259,
+        1.9097,
+        0.8003
+      ],
+      "size": [
+        8.6519,
+        1.9097,
+        1.6006
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 97.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 507,608 B (11,808 tris) -> WEB 80,884 B (11,808 tris, meshopt) / VR 51,988 B (4,995 tris, 3 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "866762602d60a0942b7608bfabf4e8686a29033636224f4b55c5e56abe8abf8f",
+  "downloaded_at": "2026-12-21T14:42:49Z",
+  "verified_at": "2026-12-21T14:42:49Z",
+  "tags": [
+    "khronos",
+    "extension",
+    "prop",
+    "iridescencesuzanne",
+    "testing",
+    "pbr",
+    "gltf"
+  ],
+  "preview_image": "assets/prop/khronos_iridescencesuzanne/preview.png",
+  "turntable_image": "assets/prop/khronos_iridescencesuzanne/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 24248,
+      "vertices": 648,
+      "triangles": 1197,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c4c8b19ec8ccf9ec053b06172482cb66f74a37ab331eccb1ca0fadbb37f7a64f",
+      "repo_file": "assets/prop/khronos_iridescencesuzanne/khronos_iridescencesuzanne_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/khronos_iridescencesuzanne/khronos_iridescencesuzanne_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 164648,
+      "vertices": 9963,
+      "triangles": 11808,
+      "draw_calls": 3,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "5d7fd51feeffa7152e9ebd95ef889fc08873dc278e47068e51f996f4d1425f2c"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 507328,
+      "vertices": 9963,
+      "triangles": 11808,
+      "draw_calls": 3,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "1beaebfc81e07c9372eea7e685eb2851273864bf93e7e85600ace839a2cd50ca"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 507608,
+      "vertices": 9963,
+      "triangles": 11808,
+      "draw_calls": 3,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "866762602d60a0942b7608bfabf4e8686a29033636224f4b55c5e56abe8abf8f"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 51988,
+      "vertices": 3152,
+      "triangles": 4995,
+      "draw_calls": 3,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "c31047decd7f73c768426cd2dd5e6257a0c278461f0d015e98e770c7ac6c19e7",
+      "repo_file": "assets/prop/khronos_iridescencesuzanne/khronos_iridescencesuzanne_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/khronos_iridescencesuzanne/khronos_iridescencesuzanne_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 80884,
+      "vertices": 9963,
+      "triangles": 11808,
+      "draw_calls": 3,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "59ef1f43c721b392cdaeaa74efc3d57ed677d541f0cb306f9ddb3a26be0459d3",
+      "repo_file": "assets/prop/khronos_iridescencesuzanne/khronos_iridescencesuzanne_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/khronos_iridescencesuzanne/khronos_iridescencesuzanne_web.glb"
+    }
+  }
+}

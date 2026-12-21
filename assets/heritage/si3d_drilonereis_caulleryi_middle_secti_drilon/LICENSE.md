@@ -1,7 +1,7 @@
 # License & Provenance Record
 
 - **Asset ID**: `si3d_drilonereis_caulleryi_middle_secti_drilon`
-- **Asset Name**: Drilonereis caulleryi: Middle Section 1 (Drilonereis caulleryi: Middle Section 1 (스미소니언 3D CC0))
+- **Asset Name**: Drilonereis caulleryi: Middle Section 1 (Drilonereis caulleryi: Middle Section 1 (스미소니언 갑옷·무구))
 - **Original Author / Creator**: Smithsonian Institution Digitization Program Office
 - **Provider / Institution**: Smithsonian Institution 3D Digitization
 - **Original Source URL**: https://3d.si.edu/
@@ -9,8 +9,8 @@
 - **License**: CC0 1.0 Universal (`GREEN` / `cc0`)
 - **License URL**: https://creativecommons.org/publicdomain/zero/1.0/
 - **Copyright Notice**: 'Drilonereis caulleryi: Middle Section 1' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.
-- **Verified Date**: 2026-12-21T13:04:21Z
-- **Downloaded Date**: 2026-12-21T13:04:21Z
+- **Verified Date**: 2026-12-21T14:08:09Z
+- **Downloaded Date**: 2026-12-21T14:08:09Z
 - **Original SHA-256 Checksum**: `72ee1534645a39eccb07ebd4ade7a8311e2c8334347091da70714969e1b7b9d5`
 
 ## Usage Rights Matrix

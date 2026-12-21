@@ -9,8 +9,8 @@
 - **License**: CC0 1.0 Universal (`GREEN` / `cc0`)
 - **License URL**: https://creativecommons.org/publicdomain/zero/1.0/
 - **Copyright Notice**: 'Asphalt031 PBR Material' by Lennart Demes (ambientCG) via ambientCG (https://ambientcg.com/view?id=Asphalt031) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.
-- **Verified Date**: 2026-12-21T12:54:28Z
-- **Downloaded Date**: 2026-12-21T12:54:28Z
+- **Verified Date**: 2026-12-21T14:01:16Z
+- **Downloaded Date**: 2026-12-21T14:01:16Z
 - **Original SHA-256 Checksum**: `f2a02ea9ea1fd97d2a6d27f46ebac069a5851e3ae7c73fa991abf563b97786c7`
 
 ## Usage Rights Matrix

@@ -9,8 +9,8 @@
 - **License**: CC0 1.0 Universal (`GREEN` / `cc0`)
 - **License URL**: https://creativecommons.org/publicdomain/zero/1.0/
 - **Copyright Notice**: 'Rock064 PBR Material' by Lennart Demes (ambientCG) via ambientCG (https://ambientcg.com/view?id=Rock064) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.
-- **Verified Date**: 2026-12-21T12:54:10Z
-- **Downloaded Date**: 2026-12-21T12:54:10Z
+- **Verified Date**: 2026-12-21T14:00:57Z
+- **Downloaded Date**: 2026-12-21T14:00:57Z
 - **Original SHA-256 Checksum**: `225f88f2e8bfdac834027c497115f1f7bb82653a53e904987fa6b071fda94d9c`
 
 ## Usage Rights Matrix

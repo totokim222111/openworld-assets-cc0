@@ -9,8 +9,8 @@
 - **License**: CC0 1.0 Universal (`GREEN` / `cc0`)
 - **License URL**: https://creativecommons.org/publicdomain/zero/1.0/
 - **Copyright Notice**: 'Bricks113A PBR Material' by Lennart Demes (ambientCG) via ambientCG (https://ambientcg.com/view?id=Bricks113A) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.
-- **Verified Date**: 2026-12-21T12:53:57Z
-- **Downloaded Date**: 2026-12-21T12:53:57Z
+- **Verified Date**: 2026-12-21T14:00:23Z
+- **Downloaded Date**: 2026-12-21T14:00:23Z
 - **Original SHA-256 Checksum**: `70400f039bbc58aa7b65a6f4bf921b3c75d2174a6e7b27dca167b373f9d369d5`
 
 ## Usage Rights Matrix

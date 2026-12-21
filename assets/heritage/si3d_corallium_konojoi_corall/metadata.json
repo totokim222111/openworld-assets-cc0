@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_corallium_konojoi_corall",
+  "name": "Corallium konojoi",
+  "name_ko": "Corallium konojoi (스미소니언 조각상·유물)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Corallium konojoi).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Corallium konojoi).",
+  "category": "heritage",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "S",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:76491916-bd81-412b-9df8-3e8735eb4cbc/Corallium_konojoi-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Corallium konojoi' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Corallium konojoi' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 14052,
+    "triangles": 20000,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0381,
+        0,
+        -0.0261
+      ],
+      "max": [
+        0.0381,
+        0.1159,
+        0.0261
+      ],
+      "size": [
+        0.0762,
+        0.1159,
+        0.0522
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 189,020 B (20,000 tris) -> WEB 465,212 B (20,000 tris, meshopt) / VR 445,652 B (20,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "13cef68542abe6e122f5ee46cb2a0c49907b284d8b5f423a346543021202b52c",
+  "downloaded_at": "2026-12-21T14:03:30Z",
+  "verified_at": "2026-12-21T14:03:30Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "heritage",
+    "조각상·유물"
+  ],
+  "preview_image": "assets/heritage/si3d_corallium_konojoi_corall/preview.png",
+  "turntable_image": "assets/heritage/si3d_corallium_konojoi_corall/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 6884,
+      "vertices": 749,
+      "triangles": 1496,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "8dc6ed31ce2655d8b9464735355e8bd9fd912db17a4cec56f798f1d3143787f1",
+      "repo_file": "assets/heritage/si3d_corallium_konojoi_corall/si3d_corallium_konojoi_corall_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_corallium_konojoi_corall/si3d_corallium_konojoi_corall_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 222816,
+      "vertices": 14052,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "75899a7e433658b5ce0e1f17a9257f3cb6aa23dd6bbe7d6013c03fbea3f3c02e"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 183620,
+      "vertices": 14052,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "72b42cfb174839296eb53f26a2f0c0006cd17d307787291c9af45842d9514d82"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 189020,
+      "vertices": 14052,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "13cef68542abe6e122f5ee46cb2a0c49907b284d8b5f423a346543021202b52c"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 445652,
+      "vertices": 14052,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "6e7742b0d66b58e9e66c18550138069937a2589a4c8ede97dffa3334f2b87f98",
+      "repo_file": "assets/heritage/si3d_corallium_konojoi_corall/si3d_corallium_konojoi_corall_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_corallium_konojoi_corall/si3d_corallium_konojoi_corall_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 465212,
+      "vertices": 14052,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "944609273e10cf2be94d027252c773cf8988cbcdf84f65750f1ee31a4097cdc4",
+      "repo_file": "assets/heritage/si3d_corallium_konojoi_corall/si3d_corallium_konojoi_corall_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_corallium_konojoi_corall/si3d_corallium_konojoi_corall_web.glb"
+    }
+  }
+}

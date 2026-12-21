@@ -1,0 +1,148 @@
+{
+  "asset_id": "threejs_flower",
+  "name": "Botanical Flower Specimen",
+  "name_ko": "식물 꽃 3D 모델",
+  "description": "Official Three.js curated 3D GLB asset (Botanical Flower Specimen).",
+  "description_ko": "Three.js 공식 큐레이션 PBR 3D 에셋 (식물 꽃 3D 모델).",
+  "category": "nature",
+  "subcategory": "threejs_curated",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Three.js Official Model Library",
+  "author": "Three.js Contributors",
+  "source_url": "https://github.com/mrdoob/three.js/blob/dev/examples/models/gltf/Flower/Flower.glb",
+  "original_download_url": "https://raw.githubusercontent.com/mrdoob/three.js/dev/examples/models/gltf/Flower/Flower.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Botanical Flower Specimen' by Three.js Contributors via Three.js Official Model Library (https://github.com/mrdoob/three.js/blob/dev/examples/models/gltf/Flower/Flower.glb) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Botanical Flower Specimen' by Three.js Contributors via Three.js Official Model Library (https://github.com/mrdoob/three.js/blob/dev/examples/models/gltf/Flower/Flower.glb) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 218,
+    "triangles": 80,
+    "materials": 2,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": false,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0757,
+        0,
+        -0.0655
+      ],
+      "max": [
+        0.0757,
+        0.2032,
+        0.0655
+      ],
+      "size": [
+        0.1513,
+        0.2032,
+        0.131
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 50.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 4,848 B (80 tris) -> WEB 4,588 B (80 tris, meshopt) / VR 5,068 B (80 tris, 2 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "ae6dccf9c7af26ccbd5fdddac9e7209239e67663f4bba6a5aa0339abd19fc163",
+  "downloaded_at": "2026-12-21T14:43:15Z",
+  "verified_at": "2026-12-21T14:43:15Z",
+  "tags": [
+    "threejs",
+    "glb",
+    "pbr",
+    "nature",
+    "botanical_flower_specimen"
+  ],
+  "preview_image": "assets/nature/threejs_flower/preview.png",
+  "turntable_image": "assets/nature/threejs_flower/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 4132,
+      "vertices": 218,
+      "triangles": 80,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "2d4d9c91998c8f12d015ead9acf27ba67cbd3d4f14eafea915e56fc4f0653ca9",
+      "repo_file": "assets/nature/threejs_flower/threejs_flower_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/threejs_flower/threejs_flower_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 7468,
+      "vertices": 240,
+      "triangles": 80,
+      "draw_calls": 2,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "ed366d2c3d3e7f4ee7d6d6568a935f005b04f8009d05504d80826f58f97b3828"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 7468,
+      "vertices": 240,
+      "triangles": 80,
+      "draw_calls": 2,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "ed366d2c3d3e7f4ee7d6d6568a935f005b04f8009d05504d80826f58f97b3828"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 4848,
+      "vertices": 218,
+      "triangles": 80,
+      "draw_calls": 2,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "ae6dccf9c7af26ccbd5fdddac9e7209239e67663f4bba6a5aa0339abd19fc163"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 5068,
+      "vertices": 240,
+      "triangles": 80,
+      "draw_calls": 2,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "8867281e3178fe440636ab871ee72c318f0452001ea3b32202db24acded2470d",
+      "repo_file": "assets/nature/threejs_flower/threejs_flower_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/threejs_flower/threejs_flower_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 4588,
+      "vertices": 240,
+      "triangles": 80,
+      "draw_calls": 2,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "494a439b41c1c42275a51c44313a88e9abeee297ae18d890b63ddff9cfc9fd34",
+      "repo_file": "assets/nature/threejs_flower/threejs_flower_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/threejs_flower/threejs_flower_web.glb"
+    }
+  }
+}

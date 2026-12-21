@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_mammuthus_primigenius_blumbach_mammut",
+  "name": "Mammuthus primigenius (Blumbach)",
+  "name_ko": "Mammuthus primigenius (Blumbach) (스미소니언 자연사 화석)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Mammuthus primigenius (Blumbach)).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Mammuthus primigenius (Blumbach)).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "S",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:341c96cd-f967-4540-8ed1-d3fc56d31f12/woolly-mammoth-20k-512-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Mammuthus primigenius (Blumbach)' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Mammuthus primigenius (Blumbach)' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 20788,
+    "triangles": 20000,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -961.867,
+        0,
+        -1721.4397
+      ],
+      "max": [
+        961.867,
+        5079.2158,
+        1721.4397
+      ],
+      "size": [
+        1923.734,
+        5079.2158,
+        3442.8794
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 214,776 B (20,000 tris) -> WEB 523,872 B (19,954 tris, meshopt) / VR 409,220 B (11,990 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "235f06a68273772b500faa8748c13eafb1be17989fe602e8ae7abd8eefd57117",
+  "downloaded_at": "2026-12-21T14:03:37Z",
+  "verified_at": "2026-12-21T14:03:37Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사 화석"
+  ],
+  "preview_image": "assets/nature/si3d_mammuthus_primigenius_blumbach_mammut/preview.png",
+  "turntable_image": "assets/nature/si3d_mammuthus_primigenius_blumbach_mammut/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 4984,
+      "vertices": 304,
+      "triangles": 598,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c7b8aa6dfad54543764d3a54f8524d17f42b046c4c6869ee662da78bdc65b0ff",
+      "repo_file": "assets/nature/si3d_mammuthus_primigenius_blumbach_mammut/si3d_mammuthus_primigenius_blumbach_mammut_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_mammuthus_primigenius_blumbach_mammut/si3d_mammuthus_primigenius_blumbach_mammut_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 194816,
+      "vertices": 20862,
+      "triangles": 19954,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "79468699b7bf61972ca747a6f024e843a88cf65daf287341a71816034063fb73"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 168640,
+      "vertices": 20862,
+      "triangles": 19954,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "70844b33d75dbcdfcac55e989a7428f7ce13b9f15fc9becb52b97f15661ededb"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 214776,
+      "vertices": 20788,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "235f06a68273772b500faa8748c13eafb1be17989fe602e8ae7abd8eefd57117"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 409220,
+      "vertices": 14981,
+      "triangles": 11990,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "d0a6e96a39b06fd44e1e06d92a13837725c839b218ca50677d3f24237a9d37d4",
+      "repo_file": "assets/nature/si3d_mammuthus_primigenius_blumbach_mammut/si3d_mammuthus_primigenius_blumbach_mammut_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_mammuthus_primigenius_blumbach_mammut/si3d_mammuthus_primigenius_blumbach_mammut_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 523872,
+      "vertices": 20862,
+      "triangles": 19954,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "39db75af308d27ec7f887db6211d2c067a423a4bc4ecfbd3bd77669055f9ea0f",
+      "repo_file": "assets/nature/si3d_mammuthus_primigenius_blumbach_mammut/si3d_mammuthus_primigenius_blumbach_mammut_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_mammuthus_primigenius_blumbach_mammut/si3d_mammuthus_primigenius_blumbach_mammut_web.glb"
+    }
+  }
+}

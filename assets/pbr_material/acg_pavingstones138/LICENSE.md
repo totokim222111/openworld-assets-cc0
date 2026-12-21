@@ -9,8 +9,8 @@
 - **License**: CC0 1.0 Universal (`GREEN` / `cc0`)
 - **License URL**: https://creativecommons.org/publicdomain/zero/1.0/
 - **Copyright Notice**: 'PavingStones138 PBR Material' by Lennart Demes (ambientCG) via ambientCG (https://ambientcg.com/view?id=PavingStones138) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.
-- **Verified Date**: 2026-12-21T12:53:43Z
-- **Downloaded Date**: 2026-12-21T12:53:43Z
+- **Verified Date**: 2026-12-21T14:00:00Z
+- **Downloaded Date**: 2026-12-21T14:00:00Z
 - **Original SHA-256 Checksum**: `fe4eba57099a904f120a23041ef0caa3d20cf2a48191594ca1bb3479493561ee`
 
 ## Usage Rights Matrix

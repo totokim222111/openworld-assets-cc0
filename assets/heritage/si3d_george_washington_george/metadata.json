@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_george_washington_george",
+  "name": "George Washington",
+  "name_ko": "George Washington (스미소니언 조각상·유물)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (George Washington).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (George Washington).",
+  "category": "heritage",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "S",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:789cf90a-4387-4ac1-9e96-c7d6a7b9d26f/resources/george-washington-greenough-statue-(1840)-150k-4096.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'George Washington' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'George Washington' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 96402,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 4096,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1081.1855,
+        0,
+        -1319.7355
+      ],
+      "max": [
+        1081.1855,
+        3675.6949,
+        1319.7355
+      ],
+      "size": [
+        2162.371,
+        3675.6949,
+        2639.4711
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 9,695,280 B (150,000 tris) -> WEB 2,270,120 B (90,000 tris, meshopt) / VR 852,516 B (35,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "818f69aa466c6524420b0a130fdf2daaf637acd965bc8147c2afe983ace2874f",
+  "downloaded_at": "2026-12-21T14:03:20Z",
+  "verified_at": "2026-12-21T14:03:20Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "heritage",
+    "조각상·유물"
+  ],
+  "preview_image": "assets/heritage/si3d_george_washington_george/preview.png",
+  "turntable_image": "assets/heritage/si3d_george_washington_george/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 51540,
+      "vertices": 1362,
+      "triangles": 2972,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "0a4d62fa3e5927862b9496cf02a877a3f4c28ca92eb254894845366aae5e4da9",
+      "repo_file": "assets/heritage/si3d_george_washington_george/si3d_george_washington_george_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_george_washington_george/si3d_george_washington_george_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 8119372,
+      "vertices": 96402,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "0eac41d489b2a2265656dc18d6c22b1009e032f139db631c23fe9b7123629c85"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 9695440,
+      "vertices": 96402,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "a5379535ba552f9512e64c6e1c275b00ef45d148dca9df724a9b4e2c5ab9280f"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 9695280,
+      "vertices": 96402,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "original",
+      "checksum": "818f69aa466c6524420b0a130fdf2daaf637acd965bc8147c2afe983ace2874f"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 852516,
+      "vertices": 30604,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "ef5e1d3d4b8c9cc5310e5cb733f16ae34ce7997c5e24f94734cefe3eca48c415",
+      "repo_file": "assets/heritage/si3d_george_washington_george/si3d_george_washington_george_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_george_washington_george/si3d_george_washington_george_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 2270120,
+      "vertices": 64313,
+      "triangles": 90000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "8ef4cf3dc4ce94dea3efd5057e610cbfe3dd398b59ec37576d7cbe989e9acd8a",
+      "repo_file": "assets/heritage/si3d_george_washington_george/si3d_george_washington_george_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_george_washington_george/si3d_george_washington_george_web.glb"
+    }
+  }
+}

@@ -9,8 +9,8 @@
 - **License**: CC0 1.0 Universal (`GREEN` / `cc0`)
 - **License URL**: https://creativecommons.org/publicdomain/zero/1.0/
 - **Copyright Notice**: 'Tiles141 PBR Material' by Lennart Demes (ambientCG) via ambientCG (https://ambientcg.com/view?id=Tiles141) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.
-- **Verified Date**: 2026-12-21T12:54:03Z
-- **Downloaded Date**: 2026-12-21T12:54:03Z
+- **Verified Date**: 2026-12-21T14:00:37Z
+- **Downloaded Date**: 2026-12-21T14:00:37Z
 - **Original SHA-256 Checksum**: `aa746dab97b16147d29e39113ed4d8788f165b659c79ee6a585afc721d64c068`
 
 ## Usage Rights Matrix

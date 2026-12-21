@@ -9,8 +9,8 @@
 - **License**: CC0 1.0 Universal (`GREEN` / `cc0`)
 - **License URL**: https://creativecommons.org/publicdomain/zero/1.0/
 - **Copyright Notice**: 'Concrete048 PBR Material' by Lennart Demes (ambientCG) via ambientCG (https://ambientcg.com/view?id=Concrete048) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.
-- **Verified Date**: 2026-12-21T12:54:20Z
-- **Downloaded Date**: 2026-12-21T12:54:20Z
+- **Verified Date**: 2026-12-21T14:01:04Z
+- **Downloaded Date**: 2026-12-21T14:01:04Z
 - **Original SHA-256 Checksum**: `c61a3e7f03c625889c7fd71351a928217a15e81ea26e6f7dda16865b2882e483`
 
 ## Usage Rights Matrix

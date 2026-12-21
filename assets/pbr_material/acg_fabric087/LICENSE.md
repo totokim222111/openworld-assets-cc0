@@ -9,8 +9,8 @@
 - **License**: CC0 1.0 Universal (`GREEN` / `cc0`)
 - **License URL**: https://creativecommons.org/publicdomain/zero/1.0/
 - **Copyright Notice**: 'Fabric087 PBR Material' by Lennart Demes (ambientCG) via ambientCG (https://ambientcg.com/view?id=Fabric087) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.
-- **Verified Date**: 2026-12-21T12:54:41Z
-- **Downloaded Date**: 2026-12-21T12:54:41Z
+- **Verified Date**: 2026-12-21T14:01:32Z
+- **Downloaded Date**: 2026-12-21T14:01:32Z
 - **Original SHA-256 Checksum**: `4d4018117d421bd5c3e6f375ebe913f944120f11f7cf046c14bfe34fb1dda6e3`
 
 ## Usage Rights Matrix

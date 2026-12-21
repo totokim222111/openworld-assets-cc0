@@ -1,0 +1,150 @@
+{
+  "asset_id": "khronos_avocado",
+  "name": "Avocado",
+  "name_ko": "아보카도 스캔 모델",
+  "description": "Official Khronos Group glTF 2.0 PBR reference model (Avocado).",
+  "description_ko": "Khronos Group 공식 glTF 2.0 PBR 표준 모델 (아보카도 스캔 모델).",
+  "category": "nature",
+  "subcategory": "pbr_reference",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Khronos Group glTF Sample Assets",
+  "author": "Khronos Group Contributors",
+  "source_url": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/Avocado",
+  "original_download_url": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/Avocado/glTF-Binary/Avocado.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Avocado' by Khronos Group Contributors via Khronos Group glTF Sample Assets (https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/Avocado) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Avocado' by Khronos Group Contributors via Khronos Group glTF Sample Assets (https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/Avocado) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 406,
+    "triangles": 682,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0213,
+        0,
+        -0.0138
+      ],
+      "max": [
+        0.0213,
+        0.0629,
+        0.0138
+      ],
+      "size": [
+        0.0426,
+        0.0629,
+        0.0276
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 8,110,040 B (682 tris) -> WEB 62,820 B (682 tris, meshopt) / VR 29,628 B (682 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "ccc9c3ce56423720b09399c2351537207cd5a65f859f9e6e2f30922762f3abd4",
+  "downloaded_at": "2026-12-21T14:42:32Z",
+  "verified_at": "2026-12-21T14:42:32Z",
+  "tags": [
+    "khronos",
+    "avocado",
+    "core",
+    "testing",
+    "pbr",
+    "nature",
+    "gltf"
+  ],
+  "preview_image": "assets/nature/khronos_avocado/preview.png",
+  "turntable_image": "assets/nature/khronos_avocado/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 12284,
+      "vertices": 317,
+      "triangles": 599,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "80c974a088c7582096882ab6af6e9f85916ce37623d38f099adbfd6e4c740550",
+      "repo_file": "assets/nature/khronos_avocado/khronos_avocado_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/khronos_avocado/khronos_avocado_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 243528,
+      "vertices": 406,
+      "triangles": 682,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "d693714858f8bfb3cb8daf574951256f184b372f12b7d9032185217457f4763c"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 8110280,
+      "vertices": 406,
+      "triangles": 682,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "42e4f0feb38982fe41d3cc82c6ebbf09e379d5d8873d4a5279bbb612041ee2ae"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 8110040,
+      "vertices": 406,
+      "triangles": 682,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "ccc9c3ce56423720b09399c2351537207cd5a65f859f9e6e2f30922762f3abd4"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 29628,
+      "vertices": 406,
+      "triangles": 682,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "e0208a11192fd526a646c9e371de12c9d6fa66e7ab17729794a46240abc45004",
+      "repo_file": "assets/nature/khronos_avocado/khronos_avocado_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/khronos_avocado/khronos_avocado_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 62820,
+      "vertices": 406,
+      "triangles": 682,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "f49bdd976f5fce6a2e05966d30d36c27180bf8910aeae19c3d8539b8a5a19605",
+      "repo_file": "assets/nature/khronos_avocado/khronos_avocado_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/khronos_avocado/khronos_avocado_web.glb"
+    }
+  }
+}
