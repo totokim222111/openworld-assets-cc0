@@ -1,0 +1,160 @@
+{
+  "asset_id": "ph_model_fire_hydrant",
+  "name": "Fire Hydrant",
+  "name_ko": "Fire Hydrant (산업시설)",
+  "description": "Production-ready CC0 3D asset from Poly Haven (industrial, structures, collection: hidden_alley).",
+  "description_ko": "Poly Haven 공개 CC0 PBR 3D 에셋 (industrial, structures, collection: hidden_alley).",
+  "category": "industrial",
+  "subcategory": "industrial",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Gonçalo Felício",
+  "source_url": "https://polyhaven.com/a/fire_hydrant",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/fire_hydrant/fire_hydrant_2k.gltf",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Fire Hydrant' by Gonçalo Felício via Poly Haven (https://polyhaven.com/a/fire_hydrant) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Fire Hydrant' by Gonçalo Felício via Poly Haven (https://polyhaven.com/a/fire_hydrant) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLTF",
+    "vertices": 52182,
+    "triangles": 86316,
+    "materials": 2,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.4373,
+        0,
+        -0.1589
+      ],
+      "max": [
+        0.4373,
+        0.7995,
+        0.1589
+      ],
+      "size": [
+        0.8746,
+        0.7995,
+        0.3177
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 20,926 B (86,316 tris) -> WEB 2,230,992 B (49,988 tris, meshopt) / VR 614,212 B (20,032 tris, 2 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "f0155cab93de9dd289a75d7fe3624008c344d69b99d1e18ed3212ad682556c42",
+  "downloaded_at": "2026-12-21T12:50:40Z",
+  "verified_at": "2026-12-21T12:50:40Z",
+  "tags": [
+    "emergency",
+    "street",
+    "urban",
+    "valve",
+    "utility",
+    "polyhaven",
+    "cc0",
+    "industrial",
+    "structures",
+    "pbr",
+    "city",
+    "extinguisher",
+    "municipal",
+    "collection: hidden_alley",
+    "3d-model",
+    "road",
+    "infrastructure"
+  ],
+  "preview_image": "assets/industrial/ph_model_fire_hydrant/preview.png",
+  "turntable_image": "assets/industrial/ph_model_fire_hydrant/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 36236,
+      "vertices": 1014,
+      "triangles": 1804,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "76163b81e58e3c0abc76c06e5a4ae5c9a7e27537e602a5019334ba7de7371244",
+      "repo_file": "assets/industrial/ph_model_fire_hydrant/ph_model_fire_hydrant_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/industrial/ph_model_fire_hydrant/ph_model_fire_hydrant_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 3242312,
+      "vertices": 52182,
+      "triangles": 86316,
+      "draw_calls": 14,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "df6bb9ecf51d7e3fd1b0c0552d685c827dd5d1d0bdc530a6a38a186457b325c6"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 14009968,
+      "vertices": 52182,
+      "triangles": 86316,
+      "draw_calls": 14,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "02c9be8a676caf1a899c01b9c29a56718e01c952402aa3e2b715537717b481c2"
+    },
+    "SOURCE": {
+      "format": "GLTF",
+      "file_size": 20926,
+      "vertices": 52182,
+      "triangles": 86316,
+      "draw_calls": 14,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "f0155cab93de9dd289a75d7fe3624008c344d69b99d1e18ed3212ad682556c42"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 614212,
+      "vertices": 14568,
+      "triangles": 20032,
+      "draw_calls": 2,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "8e5ca3cfce08787baa6c73b1650e93aaa08180342461c0ad833e8e4549a7aa93",
+      "repo_file": "assets/industrial/ph_model_fire_hydrant/ph_model_fire_hydrant_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/industrial/ph_model_fire_hydrant/ph_model_fire_hydrant_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 2230992,
+      "vertices": 31970,
+      "triangles": 49988,
+      "draw_calls": 14,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "6fb3e140f09ad838b7a6b666b4e91be0c0116fdd6fc6394ac0fee212b0513c2b",
+      "repo_file": "assets/industrial/ph_model_fire_hydrant/ph_model_fire_hydrant_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/industrial/ph_model_fire_hydrant/ph_model_fire_hydrant_web.glb"
+    }
+  }
+}

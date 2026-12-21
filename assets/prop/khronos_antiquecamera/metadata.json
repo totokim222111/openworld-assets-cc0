@@ -1,0 +1,151 @@
+{
+  "asset_id": "khronos_antiquecamera",
+  "name": "Antique Camera",
+  "name_ko": "앤티크 카메라",
+  "description": "Official Khronos Group glTF 2.0 PBR reference model (AntiqueCamera).",
+  "description_ko": "Khronos Group 공식 glTF 2.0 PBR 표준 3D 모델 (앤티크 카메라).",
+  "category": "prop",
+  "subcategory": "pbr_reference",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Khronos Group glTF Sample Assets",
+  "author": "Khronos Group Contributors",
+  "source_url": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/AntiqueCamera",
+  "original_download_url": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/AntiqueCamera/glTF-Binary/AntiqueCamera.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Antique Camera' by Khronos Group Contributors via Khronos Group glTF Sample Assets (https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/AntiqueCamera) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Antique Camera' by Khronos Group Contributors via Khronos Group glTF Sample Assets (https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/AntiqueCamera) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 21178,
+    "triangles": 20066,
+    "materials": 2,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.2987,
+        0,
+        -1.6973
+      ],
+      "max": [
+        1.2987,
+        7.2089,
+        1.6973
+      ],
+      "size": [
+        2.5974,
+        7.2089,
+        3.3946
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 17,540,348 B (20,066 tris) -> WEB 695,904 B (14,999 tris, meshopt) / VR 238,648 B (5,826 tris, 2 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "ae89695479ad997f09ebea8060a5ad01312ad8fe7ffb92f73b4e895109feecd2",
+  "downloaded_at": "2026-12-21T12:55:23Z",
+  "verified_at": "2026-12-21T12:55:23Z",
+  "tags": [
+    "khronos",
+    "testing",
+    "gltf",
+    "core",
+    "issues",
+    "pbr",
+    "prop",
+    "antiquecamera"
+  ],
+  "preview_image": "assets/prop/khronos_antiquecamera/preview.png",
+  "turntable_image": "assets/prop/khronos_antiquecamera/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 181124,
+      "vertices": 6340,
+      "triangles": 4626,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "7e83682532f34d8374b2409c6ab788eec131ccb24fc22e8e3d1a610f8b52d778",
+      "repo_file": "assets/prop/khronos_antiquecamera/khronos_antiquecamera_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/khronos_antiquecamera/khronos_antiquecamera_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 3400584,
+      "vertices": 21178,
+      "triangles": 20066,
+      "draw_calls": 2,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "166d0cbdb8ccc41aaffc9a58e85e96da2c37f8f84163703ddb730a00833b33a2"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 17540012,
+      "vertices": 21178,
+      "triangles": 20066,
+      "draw_calls": 2,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "b36cc947611473cbc36f487e27ae9e4aa67a1084eeaad9d062f9378a70928c21"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 17540348,
+      "vertices": 21178,
+      "triangles": 20066,
+      "draw_calls": 2,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "ae89695479ad997f09ebea8060a5ad01312ad8fe7ffb92f73b4e895109feecd2"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 238648,
+      "vertices": 8488,
+      "triangles": 5826,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "a9e0047a1ec1f66122ea5f32d994957b5cea9c66bd1c213afdfccd25e5b746a7",
+      "repo_file": "assets/prop/khronos_antiquecamera/khronos_antiquecamera_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/khronos_antiquecamera/khronos_antiquecamera_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 695904,
+      "vertices": 17170,
+      "triangles": 14999,
+      "draw_calls": 2,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "43067fff1074b31855510844fa11d1746032f7948a2f090b0dd7bdd012839309",
+      "repo_file": "assets/prop/khronos_antiquecamera/khronos_antiquecamera_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/khronos_antiquecamera/khronos_antiquecamera_web.glb"
+    }
+  }
+}

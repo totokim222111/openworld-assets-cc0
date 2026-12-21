@@ -1,0 +1,151 @@
+{
+  "asset_id": "khronos_sheenchair",
+  "name": "Sheen Chair",
+  "name_ko": "패브릭 의자 (Sheen PBR)",
+  "description": "Official Khronos Group glTF 2.0 PBR reference model (SheenChair).",
+  "description_ko": "Khronos Group 공식 glTF 2.0 PBR 표준 3D 모델 (패브릭 의자 (Sheen PBR)).",
+  "category": "furniture",
+  "subcategory": "pbr_reference",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Khronos Group glTF Sample Assets",
+  "author": "Khronos Group Contributors",
+  "source_url": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/SheenChair",
+  "original_download_url": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/SheenChair/glTF-Binary/SheenChair.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Sheen Chair' by Khronos Group Contributors via Khronos Group glTF Sample Assets (https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/SheenChair) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Sheen Chair' by Khronos Group Contributors via Khronos Group glTF Sample Assets (https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/SheenChair) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 22459,
+    "triangles": 39936,
+    "materials": 6,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.4133,
+        0,
+        -0.2851
+      ],
+      "max": [
+        0.4133,
+        0.6862,
+        0.2851
+      ],
+      "size": [
+        0.8266,
+        0.6862,
+        0.5703
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 97.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 4,125,648 B (39,936 tris) -> WEB 672,764 B (19,996 tris, meshopt) / VR 308,976 B (5,995 tris, 4 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "f0af2a2b102d28d540236306ae19f8fb36842df76bd38cf76f063f9bd2853399",
+  "downloaded_at": "2026-12-21T12:55:41Z",
+  "verified_at": "2026-12-21T12:55:41Z",
+  "tags": [
+    "furniture",
+    "video",
+    "khronos",
+    "gltf",
+    "sheenchair",
+    "showcase",
+    "extension",
+    "pbr"
+  ],
+  "preview_image": "assets/furniture/khronos_sheenchair/preview.png",
+  "turntable_image": "assets/furniture/khronos_sheenchair/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 20716,
+      "vertices": 583,
+      "triangles": 783,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "88e00bf1b689ecb37b5042ac8357ea3a7d5851dda1836f9eecd23b6f65fe6ee5",
+      "repo_file": "assets/furniture/khronos_sheenchair/khronos_sheenchair_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/furniture/khronos_sheenchair/khronos_sheenchair_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1659760,
+      "vertices": 22459,
+      "triangles": 39936,
+      "draw_calls": 4,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "72626a6ec556e6a9f3031224b1ec91e536a026f97547d1774029d3c3e9d62a08"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 4105500,
+      "vertices": 22459,
+      "triangles": 39936,
+      "draw_calls": 4,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "45be5668a0c346a48c575d4ec43f94680668803276d5e94ebaf0b5afba01a834"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 4125648,
+      "vertices": 22459,
+      "triangles": 39936,
+      "draw_calls": 4,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "f0af2a2b102d28d540236306ae19f8fb36842df76bd38cf76f063f9bd2853399"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 308976,
+      "vertices": 4229,
+      "triangles": 5995,
+      "draw_calls": 4,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "78e2f1d8a337259f6b613f17d003f1ec493bad172703bf6c119dd464eee91f1c",
+      "repo_file": "assets/furniture/khronos_sheenchair/khronos_sheenchair_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/furniture/khronos_sheenchair/khronos_sheenchair_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 672764,
+      "vertices": 11987,
+      "triangles": 19996,
+      "draw_calls": 4,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "37b51bc66cd3539a14888436042f20c00be421fceebf4f7e7c5106ac241e161c",
+      "repo_file": "assets/furniture/khronos_sheenchair/khronos_sheenchair_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/furniture/khronos_sheenchair/khronos_sheenchair_web.glb"
+    }
+  }
+}

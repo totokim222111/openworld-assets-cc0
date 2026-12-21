@@ -1,0 +1,150 @@
+{
+  "asset_id": "khronos_boombox",
+  "name": "Boom Box",
+  "name_ko": "빈티지 붐박스 오디오",
+  "description": "Official Khronos Group glTF 2.0 PBR reference model (BoomBox).",
+  "description_ko": "Khronos Group 공식 glTF 2.0 PBR 표준 3D 모델 (빈티지 붐박스 오디오).",
+  "category": "prop",
+  "subcategory": "pbr_reference",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Khronos Group glTF Sample Assets",
+  "author": "Khronos Group Contributors",
+  "source_url": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/BoomBox",
+  "original_download_url": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/BoomBox/glTF-Binary/BoomBox.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Boom Box' by Khronos Group Contributors via Khronos Group glTF Sample Assets (https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/BoomBox) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Boom Box' by Khronos Group Contributors via Khronos Group glTF Sample Assets (https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/BoomBox) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 3575,
+    "triangles": 6036,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0099,
+        0,
+        -0.0101
+      ],
+      "max": [
+        0.0099,
+        0.0195,
+        0.0101
+      ],
+      "size": [
+        0.0198,
+        0.0195,
+        0.0202
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 10,614,184 B (6,036 tris) -> WEB 218,856 B (6,036 tris, meshopt) / VR 111,608 B (5,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "f8b918445ebdd006768232205a62f5182d2208ca57f84c6ccc084943c0bc8f15",
+  "downloaded_at": "2026-12-21T12:55:33Z",
+  "verified_at": "2026-12-21T12:55:33Z",
+  "tags": [
+    "khronos",
+    "testing",
+    "gltf",
+    "core",
+    "pbr",
+    "boombox",
+    "prop"
+  ],
+  "preview_image": "assets/prop/khronos_boombox/preview.png",
+  "turntable_image": "assets/prop/khronos_boombox/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 9292,
+      "vertices": 245,
+      "triangles": 393,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "6564c037e01cd7fdb1eef1b30614e4c868485d35b122ab54054efaffa3396ed6",
+      "repo_file": "assets/prop/khronos_boombox/khronos_boombox_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/khronos_boombox/khronos_boombox_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 778612,
+      "vertices": 3575,
+      "triangles": 6036,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "a6f7897632c6ed412f85aae2d9aa92bc48e426e90d5153d459ae9b68a3da6909"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 10614404,
+      "vertices": 3575,
+      "triangles": 6036,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "633bbf0747f926285c62685781c62eb262fa06af8efe3f7084727d0f900a5a4c"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 10614184,
+      "vertices": 3575,
+      "triangles": 6036,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "f8b918445ebdd006768232205a62f5182d2208ca57f84c6ccc084943c0bc8f15"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 111608,
+      "vertices": 3042,
+      "triangles": 5000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "b2ab2381fa725d56382981c71fbc7ebe310353e5b7a38538dfc3ed1fd5df64c2",
+      "repo_file": "assets/prop/khronos_boombox/khronos_boombox_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/khronos_boombox/khronos_boombox_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 218856,
+      "vertices": 3575,
+      "triangles": 6036,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "96ba2ea540bbb0898d34e5756ec53e55fe9f389979c4d7860b8be8cbbfe2d396",
+      "repo_file": "assets/prop/khronos_boombox/khronos_boombox_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/khronos_boombox/khronos_boombox_web.glb"
+    }
+  }
+}

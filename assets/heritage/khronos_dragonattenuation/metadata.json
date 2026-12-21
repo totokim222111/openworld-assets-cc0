@@ -1,0 +1,149 @@
+{
+  "asset_id": "khronos_dragonattenuation",
+  "name": "Dragon Attenuation",
+  "name_ko": "유리 용 조각상",
+  "description": "Official Khronos Group glTF 2.0 PBR reference model (DragonAttenuation).",
+  "description_ko": "Khronos Group 공식 glTF 2.0 PBR 표준 3D 모델 (유리 용 조각상).",
+  "category": "heritage",
+  "subcategory": "pbr_reference",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Khronos Group glTF Sample Assets",
+  "author": "and related or neighboring rights to this asset [the cloth backdrop].",
+  "source_url": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/DragonAttenuation",
+  "original_download_url": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/DragonAttenuation/glTF-Binary/DragonAttenuation.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Dragon Attenuation' by and related or neighboring rights to this asset [the cloth backdrop]. via Khronos Group glTF Sample Assets (https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/DragonAttenuation) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Dragon Attenuation' by and related or neighboring rights to this asset [the cloth backdrop]. via Khronos Group glTF Sample Assets (https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/DragonAttenuation) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 139379,
+    "triangles": 134995,
+    "materials": 3,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -3.1546,
+        0,
+        -3.3058
+      ],
+      "max": [
+        3.1546,
+        3.5719,
+        3.3058
+      ],
+      "size": [
+        6.3091,
+        3.5719,
+        6.6115
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 100.0,
+    "game_ready_score": 85.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 6,401,616 B (134,995 tris) -> WEB 1,615,088 B (89,998 tris, meshopt) / VR 844,924 B (42,086 tris, 2 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "ec97df715d4207c0e39b60c329db43032872794df60e1279b7652314cf0a999e",
+  "downloaded_at": "2026-12-21T12:56:36Z",
+  "verified_at": "2026-12-21T12:56:36Z",
+  "tags": [
+    "khronos",
+    "gltf",
+    "extension",
+    "pbr",
+    "heritage",
+    "dragonattenuation"
+  ],
+  "preview_image": "assets/heritage/khronos_dragonattenuation/preview.png",
+  "turntable_image": "assets/heritage/khronos_dragonattenuation/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 2049396,
+      "vertices": 69165,
+      "triangles": 32288,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d2afdc975447f3ffd98dbbe58f943a8d8dc808bd308106bbaa846ea17bc55279",
+      "repo_file": "assets/heritage/khronos_dragonattenuation/khronos_dragonattenuation_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/khronos_dragonattenuation/khronos_dragonattenuation_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 6141768,
+      "vertices": 139379,
+      "triangles": 134995,
+      "draw_calls": 2,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "b29447cdcb4a5aefd72c27a8ec19ec4094cad164b3afe8ae9dafe5fc549bf4dd"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 6401616,
+      "vertices": 139379,
+      "triangles": 134995,
+      "draw_calls": 2,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "29af41392d4fb3a025415ffc47b1c68ad97567c38609fcde21bd97164c522a45"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 6401616,
+      "vertices": 139379,
+      "triangles": 134995,
+      "draw_calls": 2,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "ec97df715d4207c0e39b60c329db43032872794df60e1279b7652314cf0a999e"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 844924,
+      "vertices": 77860,
+      "triangles": 42086,
+      "draw_calls": 2,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "e184feed77bd7c8fa1f49279c2e4e06ca865fead62608d7d94a2971fbb96f5e9",
+      "repo_file": "assets/heritage/khronos_dragonattenuation/khronos_dragonattenuation_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/khronos_dragonattenuation/khronos_dragonattenuation_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1615088,
+      "vertices": 113178,
+      "triangles": 89998,
+      "draw_calls": 2,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "64877ef416387022ac26e51699a937b5cf92a3ec065bf4a5588c171553f8ee43",
+      "repo_file": "assets/heritage/khronos_dragonattenuation/khronos_dragonattenuation_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/khronos_dragonattenuation/khronos_dragonattenuation_web.glb"
+    }
+  }
+}

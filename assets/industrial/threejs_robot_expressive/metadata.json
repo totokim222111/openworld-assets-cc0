@@ -1,0 +1,150 @@
+{
+  "asset_id": "threejs_robot_expressive",
+  "name": "Expressive Industrial Robot",
+  "name_ko": "산업용 로봇 캐릭터 모델",
+  "description": "Rigged and animated mechanical robot model under CC0 1.0 by Tomás Laulhé via Three.js.",
+  "description_ko": "애니메이션 리깅이 포함된 CC0 기계 로봇 3D 모델.",
+  "category": "industrial",
+  "subcategory": "robotics",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Three.js Official Model Library",
+  "author": "Tomás Laulhé (Quaternius)",
+  "source_url": "https://github.com/mrdoob/three.js/tree/dev/examples/models/gltf/RobotExpressive",
+  "original_download_url": "https://raw.githubusercontent.com/mrdoob/three.js/dev/examples/models/gltf/RobotExpressive/RobotExpressive.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Expressive Industrial Robot' by Tomás Laulhé (Quaternius) via Three.js Official Model Library (https://github.com/mrdoob/three.js/tree/dev/examples/models/gltf/RobotExpressive) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Expressive Industrial Robot' by Tomás Laulhé (Quaternius) via Three.js Official Model Library (https://github.com/mrdoob/three.js/tree/dev/examples/models/gltf/RobotExpressive) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 7214,
+    "triangles": 3237,
+    "materials": 3,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": true,
+    "bounding_box": {
+      "min": [
+        -3.3093,
+        0,
+        -1.5609
+      ],
+      "max": [
+        3.3093,
+        4.5988,
+        1.5609
+      ],
+      "size": [
+        6.6185,
+        4.5988,
+        3.1217
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 69.0,
+    "game_ready_score": 80.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 463,988 B (3,237 tris) -> WEB 217,616 B (3,237 tris, meshopt) / VR 217,616 B (3,237 tris, 19 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "047f5e5fb3bb6d378bd1df16ca6137f2a596c99b3a1b5690b4020c05aaf6f319",
+  "downloaded_at": "2026-12-21T12:57:00Z",
+  "verified_at": "2026-12-21T12:57:00Z",
+  "tags": [
+    "robot",
+    "industrial",
+    "machinery",
+    "animated",
+    "cc0",
+    "기계",
+    "로봇"
+  ],
+  "preview_image": "assets/industrial/threejs_robot_expressive/preview.png",
+  "turntable_image": "assets/industrial/threejs_robot_expressive/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 407212,
+      "vertices": 7202,
+      "triangles": 3225,
+      "draw_calls": 19,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "1a8c26c0858f5ce8c7a4e060205dedc3c29fb42f0fa19be9e3ecd8b4742b6e23",
+      "repo_file": "assets/industrial/threejs_robot_expressive/threejs_robot_expressive_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/industrial/threejs_robot_expressive/threejs_robot_expressive_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 435772,
+      "vertices": 7214,
+      "triangles": 3237,
+      "draw_calls": 19,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "49bb4e70a012bf8f1973b2e40c39286c3b79c73d4f78ba9c97c036f0cc9b6665"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 435772,
+      "vertices": 7214,
+      "triangles": 3237,
+      "draw_calls": 19,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "49bb4e70a012bf8f1973b2e40c39286c3b79c73d4f78ba9c97c036f0cc9b6665"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 463988,
+      "vertices": 7214,
+      "triangles": 3237,
+      "draw_calls": 19,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "047f5e5fb3bb6d378bd1df16ca6137f2a596c99b3a1b5690b4020c05aaf6f319"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 217616,
+      "vertices": 7214,
+      "triangles": 3237,
+      "draw_calls": 19,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "f7052bf2c02ebb295ea11df7ee378cbf84eaf7b9e29bc0e5c4334dd46b21b172",
+      "repo_file": "assets/industrial/threejs_robot_expressive/threejs_robot_expressive_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/industrial/threejs_robot_expressive/threejs_robot_expressive_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 217616,
+      "vertices": 7214,
+      "triangles": 3237,
+      "draw_calls": 19,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "f7052bf2c02ebb295ea11df7ee378cbf84eaf7b9e29bc0e5c4334dd46b21b172",
+      "repo_file": "assets/industrial/threejs_robot_expressive/threejs_robot_expressive_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/industrial/threejs_robot_expressive/threejs_robot_expressive_web.glb"
+    }
+  }
+}

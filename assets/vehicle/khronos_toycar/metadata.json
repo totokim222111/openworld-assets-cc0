@@ -1,0 +1,151 @@
+{
+  "asset_id": "khronos_toycar",
+  "name": "Toy Car",
+  "name_ko": "클래식 모형 자동차",
+  "description": "Official Khronos Group glTF 2.0 PBR reference model (ToyCar).",
+  "description_ko": "Khronos Group 공식 glTF 2.0 PBR 표준 3D 모델 (클래식 모형 자동차).",
+  "category": "vehicle",
+  "subcategory": "pbr_reference",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Khronos Group glTF Sample Assets",
+  "author": "Khronos Group Contributors",
+  "source_url": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/ToyCar",
+  "original_download_url": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/ToyCar/glTF-Binary/ToyCar.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Toy Car' by Khronos Group Contributors via Khronos Group glTF Sample Assets (https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/ToyCar) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Toy Car' by Khronos Group Contributors via Khronos Group glTF Sample Assets (https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/ToyCar) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 77429,
+    "triangles": 108936,
+    "materials": 3,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0367,
+        0,
+        -0.037
+      ],
+      "max": [
+        0.0367,
+        0.0288,
+        0.037
+      ],
+      "size": [
+        0.0734,
+        0.0288,
+        0.074
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 97.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 5,422,412 B (108,936 tris) -> WEB 849,952 B (44,998 tris, meshopt) / VR 526,892 B (17,997 tris, 3 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "01a60862de55cd4b9f3acfab0b0def86451800f9c42467fcd61052c16cb9838c",
+  "downloaded_at": "2026-12-21T12:55:38Z",
+  "verified_at": "2026-12-21T12:55:38Z",
+  "tags": [
+    "video",
+    "khronos",
+    "gltf",
+    "showcase",
+    "extension",
+    "pbr",
+    "toycar",
+    "vehicle"
+  ],
+  "preview_image": "assets/vehicle/khronos_toycar/preview.png",
+  "turntable_image": "assets/vehicle/khronos_toycar/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 98100,
+      "vertices": 3057,
+      "triangles": 3478,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "f2603f3c98d1353f77f1c30ab82d4315d6f3b7f7a7b3cc0df483b81596ebd2e2",
+      "repo_file": "assets/vehicle/khronos_toycar/khronos_toycar_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/vehicle/khronos_toycar/khronos_toycar_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 3954872,
+      "vertices": 77429,
+      "triangles": 108936,
+      "draw_calls": 3,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "e117fe35391026988cf481f0bdc26fa6c1c4cfc2260e238ff92cf0e75fb9a88b"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5409816,
+      "vertices": 77429,
+      "triangles": 108936,
+      "draw_calls": 3,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "a055b3207670e1fbaa1be591e33b25c571bd213d29e3132029ffbec699f689a2"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 5422412,
+      "vertices": 77429,
+      "triangles": 108936,
+      "draw_calls": 3,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "01a60862de55cd4b9f3acfab0b0def86451800f9c42467fcd61052c16cb9838c"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 526892,
+      "vertices": 19135,
+      "triangles": 17997,
+      "draw_calls": 3,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "ff1f7497fe828810740d7fa615e38ac55ce8830c03067b502760528ac79f60d9",
+      "repo_file": "assets/vehicle/khronos_toycar/khronos_toycar_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/vehicle/khronos_toycar/khronos_toycar_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 849952,
+      "vertices": 38440,
+      "triangles": 44998,
+      "draw_calls": 3,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "2e358c2b447bd341bae2e9639e1c861f3692a0d3ea4775f9f0e41567bdbf12f2",
+      "repo_file": "assets/vehicle/khronos_toycar/khronos_toycar_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/vehicle/khronos_toycar/khronos_toycar_web.glb"
+    }
+  }
+}

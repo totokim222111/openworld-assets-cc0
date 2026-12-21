@@ -1,0 +1,150 @@
+{
+  "asset_id": "khronos_corset",
+  "name": "Corset",
+  "name_ko": "역사 의복 코르셋",
+  "description": "Official Khronos Group glTF 2.0 PBR reference model (Corset).",
+  "description_ko": "Khronos Group 공식 glTF 2.0 PBR 표준 3D 모델 (역사 의복 코르셋).",
+  "category": "prop",
+  "subcategory": "pbr_reference",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Khronos Group glTF Sample Assets",
+  "author": "Khronos Group Contributors",
+  "source_url": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/Corset",
+  "original_download_url": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/Corset/glTF-Binary/Corset.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Corset' by Khronos Group Contributors via Khronos Group glTF Sample Assets (https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/Corset) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Corset' by Khronos Group Contributors via Khronos Group glTF Sample Assets (https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/Corset) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 11505,
+    "triangles": 18324,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0195,
+        0,
+        -0.0195
+      ],
+      "max": [
+        0.0195,
+        0.0578,
+        0.0195
+      ],
+      "size": [
+        0.0389,
+        0.0578,
+        0.0389
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 13,491,364 B (18,324 tris) -> WEB 449,580 B (14,999 tris, meshopt) / VR 165,800 B (5,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "9582c0dc0dee813be77f60e6ddf7213987c7e11497bf3cc66fd7b18957ae0d26",
+  "downloaded_at": "2026-12-21T12:56:22Z",
+  "verified_at": "2026-12-21T12:56:22Z",
+  "tags": [
+    "khronos",
+    "testing",
+    "gltf",
+    "core",
+    "pbr",
+    "corset",
+    "prop"
+  ],
+  "preview_image": "assets/prop/khronos_corset/preview.png",
+  "turntable_image": "assets/prop/khronos_corset/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 11136,
+      "vertices": 322,
+      "triangles": 399,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d371374210358dd3eb8dd51620fae4bb7e616dfa5a0ac75b3d4dcae5facc3389",
+      "repo_file": "assets/prop/khronos_corset/khronos_corset_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/khronos_corset/khronos_corset_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1612996,
+      "vertices": 11505,
+      "triangles": 18324,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "05d1fcee1f95665c2ed5433ced6ee2d93630af4e33eec9547db857f8a205c121"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 13491512,
+      "vertices": 11505,
+      "triangles": 18324,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "53b53a65f3d74e0eea93d3cf8298cd107c0df78ccd493d559663b95d74d6306d"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 13491364,
+      "vertices": 11505,
+      "triangles": 18324,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "9582c0dc0dee813be77f60e6ddf7213987c7e11497bf3cc66fd7b18957ae0d26"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 165800,
+      "vertices": 3498,
+      "triangles": 5000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "78898b4c51ddad992de2c01b76961e2c3ca677a54597c0c9749663491f092448",
+      "repo_file": "assets/prop/khronos_corset/khronos_corset_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/khronos_corset/khronos_corset_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 449580,
+      "vertices": 9486,
+      "triangles": 14999,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "020301a0845b4e97249fb43f1dae3993fe305d0bc1175cf24718b082f6a84346",
+      "repo_file": "assets/prop/khronos_corset/khronos_corset_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/khronos_corset/khronos_corset_web.glb"
+    }
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "asset_id": "khronos_lantern",
+  "name": "Lantern",
+  "name_ko": "빈티지 가로등 랜턴",
+  "description": "Official Khronos Group glTF 2.0 PBR reference model (Lantern).",
+  "description_ko": "Khronos Group 공식 glTF 2.0 PBR 표준 3D 모델 (빈티지 가로등 랜턴).",
+  "category": "prop",
+  "subcategory": "pbr_reference",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Khronos Group glTF Sample Assets",
+  "author": "Khronos Group Contributors",
+  "source_url": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/Lantern",
+  "original_download_url": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/Lantern/glTF-Binary/Lantern.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Lantern' by Khronos Group Contributors via Khronos Group glTF Sample Assets (https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/Lantern) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Lantern' by Khronos Group Contributors via Khronos Group glTF Sample Assets (https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/Lantern) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 4145,
+    "triangles": 5394,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0775,
+        0,
+        -0.0232
+      ],
+      "max": [
+        0.0775,
+        0.2566,
+        0.0232
+      ],
+      "size": [
+        0.1549,
+        0.2566,
+        0.0463
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (auto-scaled cm->m (x0.01)); SOURCE 9,564,264 B (5,394 tris) -> WEB 321,088 B (5,394 tris, meshopt) / VR 147,336 B (4,998 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "a79458c4b02d695187a952f23a63b8bf278e7bc3d316a3c2a314f2d6974181f1",
+  "downloaded_at": "2026-12-21T12:55:28Z",
+  "verified_at": "2026-12-21T12:55:28Z",
+  "tags": [
+    "khronos",
+    "testing",
+    "gltf",
+    "core",
+    "pbr",
+    "lantern",
+    "prop"
+  ],
+  "preview_image": "assets/prop/khronos_lantern/preview.png",
+  "turntable_image": "assets/prop/khronos_lantern/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 20728,
+      "vertices": 667,
+      "triangles": 605,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "fd6fa9706d660742ff4efb1ffff5f225d08f895c22fef2214685452ee6bc0a22",
+      "repo_file": "assets/prop/khronos_lantern/khronos_lantern_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/khronos_lantern/khronos_lantern_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1380828,
+      "vertices": 4145,
+      "triangles": 5394,
+      "draw_calls": 3,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "ea468139fdaeeacd0ab21f10e0a45438a89b1546ba15fa717c90358635a84b32"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 9564432,
+      "vertices": 4145,
+      "triangles": 5394,
+      "draw_calls": 3,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "9edef1e04295e2844cdbe5426596c29ecb4c2188e0f992eff2e81076ae93eebe"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 9564264,
+      "vertices": 4145,
+      "triangles": 5394,
+      "draw_calls": 3,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "a79458c4b02d695187a952f23a63b8bf278e7bc3d316a3c2a314f2d6974181f1"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 147336,
+      "vertices": 3929,
+      "triangles": 4998,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "a211465dd6fd1fb111f6d7e37acbac8d84bab5d20f075893492c4ef446e68cec",
+      "repo_file": "assets/prop/khronos_lantern/khronos_lantern_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/khronos_lantern/khronos_lantern_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 321088,
+      "vertices": 4145,
+      "triangles": 5394,
+      "draw_calls": 3,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "a62ef19ccac94f81cbee505af1b1d77488e3827cc30c35711bf200ae1fde4619",
+      "repo_file": "assets/prop/khronos_lantern/khronos_lantern_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/khronos_lantern/khronos_lantern_web.glb"
+    }
+  }
+}
