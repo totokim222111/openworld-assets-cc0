@@ -1,0 +1,158 @@
+{
+  "asset_id": "ph_model_small_lpg_tank",
+  "name": "Small Lpg Tank",
+  "name_ko": "Small Lpg Tank (산업시설)",
+  "description": "Production-ready CC0 3D asset from Poly Haven (collection: project_lighthouse, props, industrial).",
+  "description_ko": "Poly Haven 공개 CC0 PBR 3D 에셋 (collection: project_lighthouse, props, industrial).",
+  "category": "industrial",
+  "subcategory": "collection: project_lighthouse",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Ulan Cabanilla",
+  "source_url": "https://polyhaven.com/a/small_lpg_tank",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/small_lpg_tank/small_lpg_tank_2k.gltf",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Small Lpg Tank' by Ulan Cabanilla via Poly Haven (https://polyhaven.com/a/small_lpg_tank) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Small Lpg Tank' by Ulan Cabanilla via Poly Haven (https://polyhaven.com/a/small_lpg_tank) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLTF",
+    "vertices": 9327,
+    "triangles": 15042,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.205,
+        0,
+        -0.2046
+      ],
+      "max": [
+        0.205,
+        0.642,
+        0.2046
+      ],
+      "size": [
+        0.41,
+        0.642,
+        0.4092
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,792 B (15,042 tris) -> WEB 2,203,144 B (15,042 tris, meshopt) / VR 557,944 B (15,042 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "3d8b99dde2d93756b21a1b9f0990ced24097cfe9c6b0d2803e697b9b793e8e95",
+  "downloaded_at": "2026-12-21T16:07:05Z",
+  "verified_at": "2026-12-21T16:07:05Z",
+  "tags": [
+    "props",
+    "cc0",
+    "scratched",
+    "polyhaven",
+    "cylinder",
+    "propane",
+    "collection: project_lighthouse",
+    "fuel",
+    "industrial",
+    "pbr",
+    "lpg",
+    "red barrel",
+    "worn",
+    "3d-model",
+    "metal"
+  ],
+  "preview_image": "assets/industrial/ph_model_small_lpg_tank/preview.png",
+  "turntable_image": "assets/industrial/ph_model_small_lpg_tank/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 22116,
+      "vertices": 626,
+      "triangles": 998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "3636119f690767408f8e349c0e0e9e53cb4430aefdc269c3d52e54b1447faf28",
+      "repo_file": "assets/industrial/ph_model_small_lpg_tank/ph_model_small_lpg_tank_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/industrial/ph_model_small_lpg_tank/ph_model_small_lpg_tank_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2453100,
+      "vertices": 9327,
+      "triangles": 15042,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "fa0a8ab527bed6571a7c95470169cd4b2b0a78e797e9f0a23e3af1f335b40204"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 9664724,
+      "vertices": 9327,
+      "triangles": 15042,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "2cbeba74f84e67d59de4a26cb4d81417b9c1f8959a25fed2172babe074bbe689"
+    },
+    "SOURCE": {
+      "format": "GLTF",
+      "file_size": 2792,
+      "vertices": 9327,
+      "triangles": 15042,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "3d8b99dde2d93756b21a1b9f0990ced24097cfe9c6b0d2803e697b9b793e8e95"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 557944,
+      "vertices": 9327,
+      "triangles": 15042,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "b09e22070d71b13dad912a20b434e1403ef8036fc4d8be52f10928eb800dbc76",
+      "repo_file": "assets/industrial/ph_model_small_lpg_tank/ph_model_small_lpg_tank_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/industrial/ph_model_small_lpg_tank/ph_model_small_lpg_tank_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 2203144,
+      "vertices": 9327,
+      "triangles": 15042,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "243a1f9b28f4e1b44f69049f0b4013bc9ca9894eb6d70753c30ea6fdf4b6d2ea",
+      "repo_file": "assets/industrial/ph_model_small_lpg_tank/ph_model_small_lpg_tank_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/industrial/ph_model_small_lpg_tank/ph_model_small_lpg_tank_web.glb"
+    }
+  }
+}

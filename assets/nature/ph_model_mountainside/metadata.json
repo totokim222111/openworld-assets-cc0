@@ -1,0 +1,162 @@
+{
+  "asset_id": "ph_model_mountainside",
+  "name": "Mountainside",
+  "name_ko": "Mountainside (자연환경)",
+  "description": "Production-ready CC0 3D asset from Poly Haven (nature, rocks, collection: verdant_trail).",
+  "description_ko": "Poly Haven 공개 CC0 PBR 3D 에셋 (nature, rocks, collection: verdant_trail).",
+  "category": "nature",
+  "subcategory": "nature",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Dario Barresi, Rico Cilliers",
+  "source_url": "https://polyhaven.com/a/mountainside",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/mountainside/mountainside_2k.gltf",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Mountainside' by Dario Barresi, Rico Cilliers via Poly Haven (https://polyhaven.com/a/mountainside) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Mountainside' by Dario Barresi, Rico Cilliers via Poly Haven (https://polyhaven.com/a/mountainside) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLTF",
+    "vertices": 80238,
+    "triangles": 153472,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -5.1046,
+        0,
+        -2.6234
+      ],
+      "max": [
+        5.1046,
+        10.5221,
+        2.6234
+      ],
+      "size": [
+        10.2093,
+        10.5221,
+        5.2469
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,776 B (153,472 tris) -> WEB 1,010,700 B (34,999 tris, meshopt) / VR 316,584 B (11,999 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "ccdbbb75744b764b19c8868e5f47b6a85e62961fa2f7fe3dc9b73b219c89834d",
+  "downloaded_at": "2026-12-21T16:13:52Z",
+  "verified_at": "2026-12-21T16:13:52Z",
+  "tags": [
+    "geology",
+    "rocky surface",
+    "polyhaven",
+    "cc0",
+    "rock",
+    "nature",
+    "mountain",
+    "collection: verdant_trail",
+    "rock face",
+    "terrain",
+    "pbr",
+    "lichen",
+    "boulder",
+    "cliff",
+    "3d-model",
+    "formation",
+    "landscape",
+    "rocks",
+    "weathered"
+  ],
+  "preview_image": "assets/nature/ph_model_mountainside/preview.png",
+  "turntable_image": "assets/nature/ph_model_mountainside/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 57840,
+      "vertices": 1598,
+      "triangles": 3068,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c93e0f3283c52046734c169775953e547b67fd5fede48df7bc70972bdbd08194",
+      "repo_file": "assets/nature/ph_model_mountainside/ph_model_mountainside_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/ph_model_mountainside/ph_model_mountainside_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 5141160,
+      "vertices": 53042,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "908a77f2c269a26ca4ad229ea5590145a6b2ccdb2c9af3c580d664eafaddf744"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 15366352,
+      "vertices": 80238,
+      "triangles": 153472,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "2d9b5f4a382f7a6026dc336a5300607dc6fd7040d035ae7b60893d8c8e4c1394"
+    },
+    "SOURCE": {
+      "format": "GLTF",
+      "file_size": 2776,
+      "vertices": 80238,
+      "triangles": 153472,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "ccdbbb75744b764b19c8868e5f47b6a85e62961fa2f7fe3dc9b73b219c89834d"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 316584,
+      "vertices": 7021,
+      "triangles": 11999,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "9f02288eacf98bd76bf7af40baad7072c6de2563d84643c58a9dcdb116453487",
+      "repo_file": "assets/nature/ph_model_mountainside/ph_model_mountainside_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/ph_model_mountainside/ph_model_mountainside_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1010700,
+      "vertices": 19359,
+      "triangles": 34999,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "5b6296b4af0c910b4a4dc893657ecc88c949ccb22d4ad167de2f59fec3ba016d",
+      "repo_file": "assets/nature/ph_model_mountainside/ph_model_mountainside_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/ph_model_mountainside/ph_model_mountainside_web.glb"
+    }
+  }
+}

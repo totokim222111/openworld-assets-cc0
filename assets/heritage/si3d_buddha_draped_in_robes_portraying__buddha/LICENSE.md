@@ -9,8 +9,8 @@
 - **License**: CC0 1.0 Universal (`GREEN` / `cc0`)
 - **License URL**: https://creativecommons.org/publicdomain/zero/1.0/
 - **Copyright Notice**: 'Buddha draped in robes portraying the Realms of Desire' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.
-- **Verified Date**: 2026-12-21T14:02:49Z
-- **Downloaded Date**: 2026-12-21T14:02:49Z
+- **Verified Date**: 2026-12-21T16:16:45Z
+- **Downloaded Date**: 2026-12-21T16:16:45Z
 - **Original SHA-256 Checksum**: `ff317c2f5f472ee7f52da0072ea0b5029cca2b8f127326677b12d24f034e73dc`
 
 ## Usage Rights Matrix

@@ -9,8 +9,8 @@
 - **License**: CC0 1.0 Universal (`GREEN` / `cc0`)
 - **License URL**: https://creativecommons.org/publicdomain/zero/1.0/
 - **Copyright Notice**: 'Corallium konojoi' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.
-- **Verified Date**: 2026-12-21T14:03:30Z
-- **Downloaded Date**: 2026-12-21T14:03:30Z
+- **Verified Date**: 2026-12-21T16:17:35Z
+- **Downloaded Date**: 2026-12-21T16:17:35Z
 - **Original SHA-256 Checksum**: `13cef68542abe6e122f5ee46cb2a0c49907b284d8b5f423a346543021202b52c`
 
 ## Usage Rights Matrix

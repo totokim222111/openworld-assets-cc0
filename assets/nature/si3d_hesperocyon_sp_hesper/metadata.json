@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_hesperocyon_sp_hesper",
+  "name": "Hesperocyon sp",
+  "name_ko": "Hesperocyon sp (스미소니언 두개골 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Hesperocyon sp).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Hesperocyon sp).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:0b46b532-888e-419b-bb18-c6b8dd1cec6c/Hesperocyon_sp-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Hesperocyon sp' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Hesperocyon sp' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 12979,
+    "triangles": 20000,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0491,
+        0,
+        -0.0185
+      ],
+      "max": [
+        0.0491,
+        0.0396,
+        0.0185
+      ],
+      "size": [
+        0.0982,
+        0.0396,
+        0.0371
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 148,864 B (20,000 tris) -> WEB 375,924 B (20,000 tris, meshopt) / VR 277,892 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "bd2ec8daf9e1a67b265996e6170c02fbaa64b19fd8f3afa7f19b75e1892b5a7a",
+  "downloaded_at": "2026-12-21T16:19:31Z",
+  "verified_at": "2026-12-21T16:19:31Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "두개골 표본"
+  ],
+  "preview_image": "assets/nature/si3d_hesperocyon_sp_hesper/preview.png",
+  "turntable_image": "assets/nature/si3d_hesperocyon_sp_hesper/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 3540,
+      "vertices": 302,
+      "triangles": 600,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "21932a245da5aaf5ee58c4bae372e080395076c14813c32147c170fc7153f05b",
+      "repo_file": "assets/nature/si3d_hesperocyon_sp_hesper/si3d_hesperocyon_sp_hesper_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_hesperocyon_sp_hesper/si3d_hesperocyon_sp_hesper_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 166088,
+      "vertices": 12979,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "dd4393cbe7ec42da69f82cb1513bbddcd7461c10b013800b7a279784f3b58b37"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 149880,
+      "vertices": 12979,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "ec80de26a66e41ac1ee07454ea8bd3ce740aedd59f1e241f8c46720ba26de350"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 148864,
+      "vertices": 12979,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "bd2ec8daf9e1a67b265996e6170c02fbaa64b19fd8f3afa7f19b75e1892b5a7a"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 277892,
+      "vertices": 8667,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "360550de94ef5a5dbe53b52c3b5cd0f7274b410697a827f2ca644009acf04bcd",
+      "repo_file": "assets/nature/si3d_hesperocyon_sp_hesper/si3d_hesperocyon_sp_hesper_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_hesperocyon_sp_hesper/si3d_hesperocyon_sp_hesper_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 375924,
+      "vertices": 12979,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "ccc9fd2ad0dc047111773a64b500f2a5dde9f26e490613eec7efb99aa280caa0",
+      "repo_file": "assets/nature/si3d_hesperocyon_sp_hesper/si3d_hesperocyon_sp_hesper_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_hesperocyon_sp_hesper/si3d_hesperocyon_sp_hesper_web.glb"
+    }
+  }
+}

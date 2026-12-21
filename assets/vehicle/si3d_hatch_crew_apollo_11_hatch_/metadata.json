@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_hatch_crew_apollo_11_hatch_",
+  "name": "Hatch, Crew, Apollo 11",
+  "name_ko": "Hatch, Crew, Apollo 11 (스미소니언 우주선·항공)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Hatch, Crew, Apollo 11).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Hatch, Crew, Apollo 11).",
+  "category": "vehicle",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "S",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:e7514eea-3f12-490d-a2d0-999f2a1a70f7/resources/apollo-11-command-module-hatch-150k-4096.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Hatch, Crew, Apollo 11' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Hatch, Crew, Apollo 11' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 100707,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 4096,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.5196,
+        0,
+        -0.1726
+      ],
+      "max": [
+        0.5196,
+        0.7999,
+        0.1726
+      ],
+      "size": [
+        1.0391,
+        0.7999,
+        0.3452
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 11,360,624 B (150,000 tris) -> WEB 2,480,576 B (44,980 tris, meshopt) / VR 834,364 B (18,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "03410bd8147c07f423523598cd14b13126f101df781986dee1246b63aae7790f",
+  "downloaded_at": "2026-12-21T16:16:31Z",
+  "verified_at": "2026-12-21T16:16:31Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "vehicle",
+    "우주선·항공"
+  ],
+  "preview_image": "assets/vehicle/si3d_hatch_crew_apollo_11_hatch_/preview.png",
+  "turntable_image": "assets/vehicle/si3d_hatch_crew_apollo_11_hatch_/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 53060,
+      "vertices": 1424,
+      "triangles": 2974,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "1ac1fc23bf5d062f9bd3552c526a2e831aa454ccc00ea2ba21e9025e983b64f8",
+      "repo_file": "assets/vehicle/si3d_hatch_crew_apollo_11_hatch_/si3d_hatch_crew_apollo_11_hatch__collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/vehicle/si3d_hatch_crew_apollo_11_hatch_/si3d_hatch_crew_apollo_11_hatch__collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 8758072,
+      "vertices": 84395,
+      "triangles": 120000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "696c83e394b92d83e32e260ace320020a9fd27e2ad6cd1cd55df6d1726675427"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 11360800,
+      "vertices": 100707,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "fdaf1f77d762af96ff39fe14a14dccca7e30c283ed209eabcbce7b38224978c4"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 11360624,
+      "vertices": 100707,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "original",
+      "checksum": "03410bd8147c07f423523598cd14b13126f101df781986dee1246b63aae7790f"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 834364,
+      "vertices": 18458,
+      "triangles": 18000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "11a9761adaf0fae3b4c9e834f0314bac018d5b180ac5aee0947c4716cec38a4f",
+      "repo_file": "assets/vehicle/si3d_hatch_crew_apollo_11_hatch_/si3d_hatch_crew_apollo_11_hatch__vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/vehicle/si3d_hatch_crew_apollo_11_hatch_/si3d_hatch_crew_apollo_11_hatch__vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 2480576,
+      "vertices": 38685,
+      "triangles": 44980,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "c8e9cf30a069c20ec965593ff084d626a58e645e672b597d5b731b9987357d84",
+      "repo_file": "assets/vehicle/si3d_hatch_crew_apollo_11_hatch_/si3d_hatch_crew_apollo_11_hatch__web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/vehicle/si3d_hatch_crew_apollo_11_hatch_/si3d_hatch_crew_apollo_11_hatch__web.glb"
+    }
+  }
+}

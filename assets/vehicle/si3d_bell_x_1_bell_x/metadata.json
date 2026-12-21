@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_bell_x_1_bell_x",
+  "name": "Bell X-1",
+  "name_ko": "Bell X-1 (스미소니언 역사 항공기)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Bell X-1).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Bell X-1).",
+  "category": "vehicle",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "S",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:6c69a6bb-55e6-4356-8725-120ff7f8d652/p0-Part_01-100k-512.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Bell X-1' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Bell X-1' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 298488,
+    "triangles": 99526,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -4287.9956,
+        0,
+        -5202.9502
+      ],
+      "max": [
+        4287.9956,
+        3197.418,
+        5202.9502
+      ],
+      "size": [
+        8575.9912,
+        3197.418,
+        10405.9004
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 85.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,787,692 B (99,526 tris) -> WEB 3,644,888 B (98,370 tris, meshopt) / VR 3,622,140 B (98,370 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "cbe6bcd7a20d83f6407035f5ec4750790369ef11a78ab27b55e6dcd24f6709d0",
+  "downloaded_at": "2026-12-21T16:19:45Z",
+  "verified_at": "2026-12-21T16:19:45Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "vehicle",
+    "역사 항공기"
+  ],
+  "preview_image": "assets/vehicle/si3d_bell_x_1_bell_x/preview.png",
+  "turntable_image": "assets/vehicle/si3d_bell_x_1_bell_x/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 413440,
+      "vertices": 291455,
+      "triangles": 98370,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "e0f568bda2bcfdcf529e58f798ea0ca797dc52701de017bc97618ac21cb3da4f",
+      "repo_file": "assets/vehicle/si3d_bell_x_1_bell_x/si3d_bell_x_1_bell_x_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/vehicle/si3d_bell_x_1_bell_x/si3d_bell_x_1_bell_x_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 636952,
+      "vertices": 292078,
+      "triangles": 98550,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "b4c3f3c8f8b1c2ba0741ea1fcf4940b5542668d51853e29fccd395e0ff0a0983"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 839980,
+      "vertices": 292078,
+      "triangles": 98550,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "dfca7d072a6c8d29a6161dfebd9f527ca36cfcdb4e59fa19e0983202357e64be"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1787692,
+      "vertices": 298488,
+      "triangles": 99526,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "cbe6bcd7a20d83f6407035f5ec4750790369ef11a78ab27b55e6dcd24f6709d0"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 3622140,
+      "vertices": 291514,
+      "triangles": 98370,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "6d2e62c874637d98b1b81ba536d99522db3628ed262254a406cfce41f3007c67",
+      "repo_file": "assets/vehicle/si3d_bell_x_1_bell_x/si3d_bell_x_1_bell_x_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/vehicle/si3d_bell_x_1_bell_x/si3d_bell_x_1_bell_x_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 3644888,
+      "vertices": 291514,
+      "triangles": 98370,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "6e40c4fece4cde9ddd6eb65daf3b8b1d158e52a50bc77bb9c68c03183b1bb1ac",
+      "repo_file": "assets/vehicle/si3d_bell_x_1_bell_x/si3d_bell_x_1_bell_x_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/vehicle/si3d_bell_x_1_bell_x/si3d_bell_x_1_bell_x_web.glb"
+    }
+  }
+}

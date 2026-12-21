@@ -9,8 +9,8 @@
 - **License**: CC0 1.0 Universal (`GREEN` / `cc0`)
 - **License URL**: https://creativecommons.org/publicdomain/zero/1.0/
 - **Copyright Notice**: 'Mammuthus primigenius (Blumbach)' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.
-- **Verified Date**: 2026-12-21T14:03:37Z
-- **Downloaded Date**: 2026-12-21T14:03:37Z
+- **Verified Date**: 2026-12-21T16:18:14Z
+- **Downloaded Date**: 2026-12-21T16:18:14Z
 - **Original SHA-256 Checksum**: `235f06a68273772b500faa8748c13eafb1be17989fe602e8ae7abd8eefd57117`
 
 ## Usage Rights Matrix

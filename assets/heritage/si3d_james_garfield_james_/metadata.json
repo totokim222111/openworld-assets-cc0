@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_james_garfield_james_",
+  "name": "James Garfield",
+  "name_ko": "James Garfield (스미소니언 조각상)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (James Garfield).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (James Garfield).",
+  "category": "heritage",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:d2887438-0f09-4e72-887d-0966ff177149/resources/james-garfield-bronze-sculpture-150k-4096.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'James Garfield' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'James Garfield' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 85755,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 4096,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -84.7765,
+        0,
+        -70.7288
+      ],
+      "max": [
+        84.7765,
+        476.5648,
+        70.7288
+      ],
+      "size": [
+        169.5531,
+        476.5648,
+        141.4577
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 8,432,204 B (150,000 tris) -> WEB 1,803,244 B (90,000 tris, meshopt) / VR 617,192 B (34,998 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "f4b617a9b8b5f07176efe126f0952dd3286dc4db93c6982b2275ebb91cfd8bbc",
+  "downloaded_at": "2026-12-21T16:18:02Z",
+  "verified_at": "2026-12-21T16:18:02Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "heritage",
+    "조각상"
+  ],
+  "preview_image": "assets/heritage/si3d_james_garfield_james_/preview.png",
+  "turntable_image": "assets/heritage/si3d_james_garfield_james_/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 54976,
+      "vertices": 1498,
+      "triangles": 3000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "95401fd7238bbf0356d5c1aaca843a54bc1adf2354335780ef85b489b704c0de",
+      "repo_file": "assets/heritage/si3d_james_garfield_james_/si3d_james_garfield_james__collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_james_garfield_james_/si3d_james_garfield_james__collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 7402732,
+      "vertices": 85755,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "aa8dc4d5e4f0438c68ef143cdcd570ba93b23c85bb239defe887a710984a1e4c"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 8432360,
+      "vertices": 85755,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "ba0d7944681dcc09604e91aa384de93dadc70697985d0245fe3ea1f26a847880"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 8432204,
+      "vertices": 85755,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "original",
+      "checksum": "f4b617a9b8b5f07176efe126f0952dd3286dc4db93c6982b2275ebb91cfd8bbc"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 617192,
+      "vertices": 25650,
+      "triangles": 34998,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "66bd1af8587bd98175f9eb278c731caffc7b23e62d847b33d8eb90483fae9cac",
+      "repo_file": "assets/heritage/si3d_james_garfield_james_/si3d_james_garfield_james__vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_james_garfield_james_/si3d_james_garfield_james__vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1803244,
+      "vertices": 55312,
+      "triangles": 90000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "7d857f41bb3b3df2f8c476fac39102fe3a12f44b1327f34b2ab133f812f5301c",
+      "repo_file": "assets/heritage/si3d_james_garfield_james_/si3d_james_garfield_james__web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_james_garfield_james_/si3d_james_garfield_james__web.glb"
+    }
+  }
+}

@@ -9,8 +9,8 @@
 - **License**: CC0 1.0 Universal (`GREEN` / `cc0`)
 - **License URL**: https://creativecommons.org/publicdomain/zero/1.0/
 - **Copyright Notice**: 'George Washington' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.
-- **Verified Date**: 2026-12-21T14:03:20Z
-- **Downloaded Date**: 2026-12-21T14:03:20Z
+- **Verified Date**: 2026-12-21T16:17:31Z
+- **Downloaded Date**: 2026-12-21T16:17:31Z
 - **Original SHA-256 Checksum**: `818f69aa466c6524420b0a130fdf2daaf637acd965bc8147c2afe983ace2874f`
 
 ## Usage Rights Matrix

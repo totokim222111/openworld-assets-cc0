@@ -9,8 +9,8 @@
 - **License**: CC0 1.0 Universal (`GREEN` / `cc0`)
 - **License URL**: https://creativecommons.org/publicdomain/zero/1.0/
 - **Copyright Notice**: 'Hatch, Crew, Apollo 11: CAD Model' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.
-- **Verified Date**: 2026-12-21T14:02:41Z
-- **Downloaded Date**: 2026-12-21T14:02:41Z
+- **Verified Date**: 2026-12-21T16:16:40Z
+- **Downloaded Date**: 2026-12-21T16:16:40Z
 - **Original SHA-256 Checksum**: `e3ac03524a9a4176e370692692a355dbc3132da29d204a2b05a9dfa76402a7fe`
 
 ## Usage Rights Matrix
