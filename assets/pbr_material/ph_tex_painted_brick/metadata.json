@@ -1,0 +1,158 @@
+{
+  "asset_id": "ph_tex_painted_brick",
+  "name": "Painted Brick PBR",
+  "name_ko": "Painted Brick PBR 재질",
+  "description": "Photoscanned CC0 PBR texture set from Poly Haven (painted_brick).",
+  "description_ko": "",
+  "category": "pbr_material",
+  "subcategory": "wall",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Amal Kumar",
+  "source_url": "https://polyhaven.com/a/painted_brick",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/painted_brick/painted_brick_diff_2k.jpg",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Painted Brick PBR' by Amal Kumar via Poly Haven (https://polyhaven.com/a/painted_brick) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Painted Brick PBR' by Amal Kumar via Poly Haven (https://polyhaven.com/a/painted_brick) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 4,738,156 B (8,832 tris) -> WEB 914,256 B (8,832 tris, meshopt) / VR 797,500 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "042e08781538abc9490e68b05545a4e320c54ac1cb3cf39003a2d81e6ef8ba60",
+  "downloaded_at": "2026-12-22T06:05:42Z",
+  "verified_at": "2026-12-22T06:05:42Z",
+  "tags": [
+    "rustic architecture",
+    "rustic",
+    "old",
+    "wall",
+    "exterior",
+    "polyhaven",
+    "paint",
+    "plaster",
+    "rough",
+    "4k",
+    "painted",
+    "texture",
+    "pbr",
+    "worn",
+    "cc0"
+  ],
+  "preview_image": "assets/pbr_material/ph_tex_painted_brick/preview.png",
+  "turntable_image": "assets/pbr_material/ph_tex_painted_brick/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/ph_tex_painted_brick/ph_tex_painted_brick_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_painted_brick/ph_tex_painted_brick_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1417620,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "10f41f1706ab1cc01557cc721ac50448477f533176d18d6fe24cbb9ea9ac0657"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5391624,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "e738f31ffc44f6c3e1978b80f3f4fea914803e732390388a78331cdb3e8f424f"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 4738156,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "042e08781538abc9490e68b05545a4e320c54ac1cb3cf39003a2d81e6ef8ba60"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 797500,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "90b4c15ce1ee4c27e6f26e0b3bb734dbade5e2ebf2d869f5aa705727c0f24e5a",
+      "repo_file": "assets/pbr_material/ph_tex_painted_brick/ph_tex_painted_brick_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_painted_brick/ph_tex_painted_brick_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 914256,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "9958d4d2cb1eb5fdb33231f33db3203d42cf608ff1d364937c86ad91523a1860",
+      "repo_file": "assets/pbr_material/ph_tex_painted_brick/ph_tex_painted_brick_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_painted_brick/ph_tex_painted_brick_web.glb"
+    }
+  }
+}

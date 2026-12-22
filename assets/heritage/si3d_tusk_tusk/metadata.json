@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_tusk_tusk",
+  "name": "Tusk",
+  "name_ko": "Tusk (스미소니언 부조 조각)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Tusk).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Tusk).",
+  "category": "heritage",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:8af570ba-2c32-455f-befd-4a8b7278c2f4/nmafa-74_20_1a-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Tusk' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Tusk' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 14434,
+    "triangles": 20000,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -152.8616,
+        0,
+        -16.1044
+      ],
+      "max": [
+        152.8616,
+        48.9851,
+        16.1044
+      ],
+      "size": [
+        305.7232,
+        48.9851,
+        32.2089
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 172,324 B (20,000 tris) -> WEB 434,768 B (20,000 tris, meshopt) / VR 418,180 B (20,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "75ecac4f55484505ba41d65523d1579457f9390f8fdeccac927f18c8df0c8eb8",
+  "downloaded_at": "2026-12-22T06:18:15Z",
+  "verified_at": "2026-12-22T06:18:15Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "heritage",
+    "부조 조각"
+  ],
+  "preview_image": "assets/heritage/si3d_tusk_tusk/preview.png",
+  "turntable_image": "assets/heritage/si3d_tusk_tusk/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 6520,
+      "vertices": 751,
+      "triangles": 1498,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "79a2802d477ab0f4d5d1b28fbeb666e7755893c79a829d9cf1deb1bd1362cfa5",
+      "repo_file": "assets/heritage/si3d_tusk_tusk/si3d_tusk_tusk_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_tusk_tusk/si3d_tusk_tusk_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 193020,
+      "vertices": 14434,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "0614ec65f5118a5f54b82fcae6434c1480256d4960cb9bc692fd0718c5fe24c3"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 166884,
+      "vertices": 14434,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "52381c7484e9f970d39987b7f8595dbe01a2b2a7a110652df01e8db803ff1102"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 172324,
+      "vertices": 14434,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "75ecac4f55484505ba41d65523d1579457f9390f8fdeccac927f18c8df0c8eb8"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 418180,
+      "vertices": 14434,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "ebfb3c09af394f65c45d3d51cbb116f7551a01246d04e848d4c8958d6319a91a",
+      "repo_file": "assets/heritage/si3d_tusk_tusk/si3d_tusk_tusk_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_tusk_tusk/si3d_tusk_tusk_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 434768,
+      "vertices": 14434,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "65f40ab3e6c1414756a2dd88041ba31934d9febf381ca9e797b46a3faded7576",
+      "repo_file": "assets/heritage/si3d_tusk_tusk/si3d_tusk_tusk_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_tusk_tusk/si3d_tusk_tusk_web.glb"
+    }
+  }
+}

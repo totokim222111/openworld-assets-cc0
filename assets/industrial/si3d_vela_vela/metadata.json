@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_vela_vela",
+  "name": "Vela",
+  "name_ko": "Vela (스미소니언 천체 망원경)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Vela).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Vela).",
+  "category": "industrial",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:414a42d3-7445-46c8-a57d-9418738ea167/vela_ejecta_thumb_22k_512.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Vela' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Vela' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 27552,
+    "triangles": 22500,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -5.7411,
+        0,
+        -6.2745
+      ],
+      "max": [
+        5.7411,
+        33.2885,
+        6.2745
+      ],
+      "size": [
+        11.4822,
+        33.2885,
+        12.549
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 319,860 B (22,500 tris) -> WEB 800,948 B (22,489 tris, meshopt) / VR 727,152 B (20,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "33a5fe51dcfc0a3c3509755e90e05c7b3a1aeb37db2f68a48b2eb017c32185e9",
+  "downloaded_at": "2026-12-22T06:19:31Z",
+  "verified_at": "2026-12-22T06:19:31Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "industrial",
+    "천체 망원경"
+  ],
+  "preview_image": "assets/industrial/si3d_vela_vela/preview.png",
+  "turntable_image": "assets/industrial/si3d_vela_vela/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 14084,
+      "vertices": 2015,
+      "triangles": 999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "91e1d5dc2c97476d1237088d993de972f649bc33e51158b20a43578895ee228b",
+      "repo_file": "assets/industrial/si3d_vela_vela/si3d_vela_vela_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/industrial/si3d_vela_vela/si3d_vela_vela_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 328248,
+      "vertices": 27539,
+      "triangles": 22489,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "e236471ca5818f65307b4eba1da0575e49bae18c926a7042f77e086d455ef231"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 318172,
+      "vertices": 27539,
+      "triangles": 22489,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "ed8a8a8825acc5234f73eb4d45291e89f206f835aa8a00d99bb3c362c83a3802"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 319860,
+      "vertices": 27552,
+      "triangles": 22500,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "33a5fe51dcfc0a3c3509755e90e05c7b3a1aeb37db2f68a48b2eb017c32185e9"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 727152,
+      "vertices": 24950,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "5c4c1bc78b281f73fa88156267a4058b200bfa30e5f2ffccb31d2e89e850c14d",
+      "repo_file": "assets/industrial/si3d_vela_vela/si3d_vela_vela_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/industrial/si3d_vela_vela/si3d_vela_vela_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 800948,
+      "vertices": 27539,
+      "triangles": 22489,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "f548b3d4d65a0325b35c836de4fc5bd87bb2232a264d1af6ac8d2a8daa2b19b4",
+      "repo_file": "assets/industrial/si3d_vela_vela/si3d_vela_vela_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/industrial/si3d_vela_vela/si3d_vela_vela_web.glb"
+    }
+  }
+}

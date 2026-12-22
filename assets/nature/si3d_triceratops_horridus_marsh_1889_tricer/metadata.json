@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_triceratops_horridus_marsh_1889_tricer",
+  "name": "Triceratops horridus Marsh, 1889",
+  "name_ko": "Triceratops horridus Marsh, 1889 (스미소니언 공룡 골격)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Triceratops horridus Marsh, 1889).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Triceratops horridus Marsh, 1889).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "S",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:d8c623be-4ebc-11ea-b77f-2e728ce88125/Triceratops-100k-2048-high.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Triceratops horridus Marsh, 1889' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Triceratops horridus Marsh, 1889' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 74036,
+    "triangles": 100000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.4033,
+        0,
+        -0.8426
+      ],
+      "max": [
+        1.4033,
+        5.8843,
+        0.8426
+      ],
+      "size": [
+        2.8066,
+        5.8843,
+        1.6852
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 3,531,864 B (100,000 tris) -> WEB 1,540,344 B (34,989 tris, meshopt) / VR 612,888 B (11,999 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "7bb8cab59db6e34ac4f451cbc1929d9cbe49957c252d569f6f25aca47f5a6873",
+  "downloaded_at": "2026-12-22T06:14:45Z",
+  "verified_at": "2026-12-22T06:14:45Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "공룡 골격"
+  ],
+  "preview_image": "assets/nature/si3d_triceratops_horridus_marsh_1889_tricer/preview.png",
+  "turntable_image": "assets/nature/si3d_triceratops_horridus_marsh_1889_tricer/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 13148,
+      "vertices": 995,
+      "triangles": 1974,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "44db0c0ac9f914463f3244a32e14ddf2f6d64688b807b1a96eb4c10c29727b0f",
+      "repo_file": "assets/nature/si3d_triceratops_horridus_marsh_1889_tricer/si3d_triceratops_horridus_marsh_1889_tricer_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_triceratops_horridus_marsh_1889_tricer/si3d_triceratops_horridus_marsh_1889_tricer_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 3218412,
+      "vertices": 74031,
+      "triangles": 99990,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "3b1146a9fa30c7d9d8a0af9cd24307783f0aaa54adca1c93f2428ccef43a98fa"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 3483564,
+      "vertices": 74031,
+      "triangles": 99990,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "4869ee019b7b9696a2766964111dfd122bbac6a716bf54db4a2bba8c3be3cfd4"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 3531864,
+      "vertices": 74036,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "7bb8cab59db6e34ac4f451cbc1929d9cbe49957c252d569f6f25aca47f5a6873"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 612888,
+      "vertices": 16467,
+      "triangles": 11999,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "d8bb9a86178d0f39e5fbc6f92a9e1bca8120e727fcb38f51491dae8953bee8e4",
+      "repo_file": "assets/nature/si3d_triceratops_horridus_marsh_1889_tricer/si3d_triceratops_horridus_marsh_1889_tricer_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_triceratops_horridus_marsh_1889_tricer/si3d_triceratops_horridus_marsh_1889_tricer_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1540344,
+      "vertices": 34680,
+      "triangles": 34989,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "f3ff2d386637c03156dc6d81f924b19be90516ca95dcce1fd196158e209a6faf",
+      "repo_file": "assets/nature/si3d_triceratops_horridus_marsh_1889_tricer/si3d_triceratops_horridus_marsh_1889_tricer_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_triceratops_horridus_marsh_1889_tricer/si3d_triceratops_horridus_marsh_1889_tricer_web.glb"
+    }
+  }
+}

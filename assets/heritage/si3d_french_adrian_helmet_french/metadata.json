@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_french_adrian_helmet_french",
+  "name": "French Adrian Helmet",
+  "name_ko": "French Adrian Helmet (스미소니언 투구·갑주)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (French Adrian Helmet).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (French Adrian Helmet).",
+  "category": "heritage",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:69481624-3312-4f02-be4c-e8bb10ee84c4/2017-111-9_FrenchAdrianHelmet-RENDER-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'French Adrian Helmet' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'French Adrian Helmet' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 12714,
+    "triangles": 19997,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.1036,
+        0,
+        -0.0925
+      ],
+      "max": [
+        0.1036,
+        0.2872,
+        0.0925
+      ],
+      "size": [
+        0.2073,
+        0.2872,
+        0.1849
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 122,824 B (19,997 tris) -> WEB 349,476 B (19,997 tris, meshopt) / VR 340,952 B (19,997 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "a5c7dfa00cd4570bf62a899a76ea6099b2ba0e13d526b7f99ce4aa284e7da5f9",
+  "downloaded_at": "2026-12-22T06:18:22Z",
+  "verified_at": "2026-12-22T06:18:22Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "heritage",
+    "투구·갑주"
+  ],
+  "preview_image": "assets/heritage/si3d_french_adrian_helmet_french/preview.png",
+  "turntable_image": "assets/heritage/si3d_french_adrian_helmet_french/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 6736,
+      "vertices": 740,
+      "triangles": 1490,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "87c29437e3e6ac600e9109fba9dcdcb79c7b460c972d167f9c17c4485e3ecfd9",
+      "repo_file": "assets/heritage/si3d_french_adrian_helmet_french/si3d_french_adrian_helmet_french_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_french_adrian_helmet_french/si3d_french_adrian_helmet_french_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 133608,
+      "vertices": 12714,
+      "triangles": 19997,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "8a391353f28c351babecb444fe61428825a1ee69029bc5b9afb7bad549545ffc"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 127148,
+      "vertices": 12714,
+      "triangles": 19997,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "e2e4fe5979f693e0dfcedfd353dc26e9dc8a63aaf90f8ae7a86154aac60e3c9b"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 122824,
+      "vertices": 12714,
+      "triangles": 19997,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "a5c7dfa00cd4570bf62a899a76ea6099b2ba0e13d526b7f99ce4aa284e7da5f9"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 340952,
+      "vertices": 12714,
+      "triangles": 19997,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "cb0fcf2299cdc5dd92fa191eef1a5751378cce8f540c7f5611fd2aa67581d5a3",
+      "repo_file": "assets/heritage/si3d_french_adrian_helmet_french/si3d_french_adrian_helmet_french_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_french_adrian_helmet_french/si3d_french_adrian_helmet_french_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 349476,
+      "vertices": 12714,
+      "triangles": 19997,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "4d2865fb83683be34a72467404e91886c72cb6fe58041dea30181c0570625829",
+      "repo_file": "assets/heritage/si3d_french_adrian_helmet_french/si3d_french_adrian_helmet_french_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_french_adrian_helmet_french/si3d_french_adrian_helmet_french_web.glb"
+    }
+  }
+}

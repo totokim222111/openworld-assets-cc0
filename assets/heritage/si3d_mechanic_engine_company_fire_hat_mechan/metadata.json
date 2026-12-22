@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_mechanic_engine_company_fire_hat_mechan",
+  "name": "Mechanic Engine Company Fire Hat",
+  "name_ko": "Mechanic Engine Company Fire Hat (스미소니언 투구·갑주)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Mechanic Engine Company Fire Hat).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Mechanic Engine Company Fire Hat).",
+  "category": "heritage",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:17be92b7-269d-4a96-8bf7-2256338052c1/Mechanic_Engine_Company_Fire_Hat-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Mechanic Engine Company Fire Hat' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Mechanic Engine Company Fire Hat' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 11522,
+    "triangles": 20000,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.1519,
+        0,
+        -0.0795
+      ],
+      "max": [
+        0.1519,
+        0.3412,
+        0.0795
+      ],
+      "size": [
+        0.3038,
+        0.3412,
+        0.1591
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 115,336 B (20,000 tris) -> WEB 318,560 B (20,000 tris, meshopt) / VR 309,980 B (20,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "a4a295aa62db39a2261a2748b7fbd5c556cbb461687c2eab6aa6daddce72b2e6",
+  "downloaded_at": "2026-12-22T06:18:26Z",
+  "verified_at": "2026-12-22T06:18:26Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "heritage",
+    "투구·갑주"
+  ],
+  "preview_image": "assets/heritage/si3d_mechanic_engine_company_fire_hat_mechan/preview.png",
+  "turntable_image": "assets/heritage/si3d_mechanic_engine_company_fire_hat_mechan/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 6836,
+      "vertices": 749,
+      "triangles": 1494,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4baa277f5dc82bff9f8cc501aefee1ffb44bc72b94ba0492f6da30c30a3d1a5b",
+      "repo_file": "assets/heritage/si3d_mechanic_engine_company_fire_hat_mechan/si3d_mechanic_engine_company_fire_hat_mechan_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_mechanic_engine_company_fire_hat_mechan/si3d_mechanic_engine_company_fire_hat_mechan_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 128868,
+      "vertices": 11522,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "6be1fa5f9af6dc97a6c9bc5c5cb977e04dc309462d6a5af224824aa19cefdf69"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 124060,
+      "vertices": 11522,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "39e34480fdc58d0ca19c9d8521ec03093e7dd3a22c8b9a21fd55ce09f0a3b81d"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 115336,
+      "vertices": 11522,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "a4a295aa62db39a2261a2748b7fbd5c556cbb461687c2eab6aa6daddce72b2e6"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 309980,
+      "vertices": 11522,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "9cb74d450c0102d830259ec16375a3d84d80fa2a6ee30f5f8976028e242a66ea",
+      "repo_file": "assets/heritage/si3d_mechanic_engine_company_fire_hat_mechan/si3d_mechanic_engine_company_fire_hat_mechan_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_mechanic_engine_company_fire_hat_mechan/si3d_mechanic_engine_company_fire_hat_mechan_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 318560,
+      "vertices": 11522,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "0f16a0e8607cc4dd30665367fd11d6554ecdb98d34ea281e955cfd9cc91c9ad3",
+      "repo_file": "assets/heritage/si3d_mechanic_engine_company_fire_hat_mechan/si3d_mechanic_engine_company_fire_hat_mechan_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_mechanic_engine_company_fire_hat_mechan/si3d_mechanic_engine_company_fire_hat_mechan_web.glb"
+    }
+  }
+}

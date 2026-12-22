@@ -1,0 +1,157 @@
+{
+  "asset_id": "ph_model_ceiling_fan",
+  "name": "Ceiling Fan",
+  "name_ko": "Ceiling Fan (환경소품)",
+  "description": "Production-ready CC0 3D asset from Poly Haven (appliances, electronics).",
+  "description_ko": "Poly Haven 공개 CC0 PBR 3D 에셋 (appliances, electronics).",
+  "category": "prop",
+  "subcategory": "appliances",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Ulan Cabanilla",
+  "source_url": "https://polyhaven.com/a/ceiling_fan",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/ceiling_fan/ceiling_fan_2k.gltf",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Ceiling Fan' by Ulan Cabanilla via Poly Haven (https://polyhaven.com/a/ceiling_fan) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Ceiling Fan' by Ulan Cabanilla via Poly Haven (https://polyhaven.com/a/ceiling_fan) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLTF",
+    "vertices": 11153,
+    "triangles": 16356,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.7315,
+        0,
+        -0.7315
+      ],
+      "max": [
+        0.7315,
+        0.5163,
+        0.7315
+      ],
+      "size": [
+        1.4629,
+        0.5163,
+        1.4629
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 4,777 B (16,356 tris) -> WEB 306,216 B (14,998 tris, meshopt) / VR 127,048 B (4,998 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "2ba222ded2eb0a32754426624a862e52966b94268a3b569beec4c120c4bd87c4",
+  "downloaded_at": "2026-12-22T05:31:45Z",
+  "verified_at": "2026-12-22T05:31:45Z",
+  "tags": [
+    "cc0",
+    "air circulation",
+    "utility",
+    "polyhaven",
+    "ceiling",
+    "ventilation",
+    "cooling",
+    "pbr",
+    "fan",
+    "interior",
+    "fixture",
+    "3d-model",
+    "electronics",
+    "appliances"
+  ],
+  "preview_image": "assets/prop/ph_model_ceiling_fan/preview.png",
+  "turntable_image": "assets/prop/ph_model_ceiling_fan/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 13836,
+      "vertices": 430,
+      "triangles": 400,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "76653553e69e60a7868198716a97cd2b3ad07fe2e4f9fe1aeaac5511a6c68562",
+      "repo_file": "assets/prop/ph_model_ceiling_fan/ph_model_ceiling_fan_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/ph_model_ceiling_fan/ph_model_ceiling_fan_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 975000,
+      "vertices": 11153,
+      "triangles": 16356,
+      "draw_calls": 2,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "5feca9c24a425211288536757ef002a9ad4f2ee9dcf0b1fcd91b50da3b3ade11"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5196912,
+      "vertices": 11153,
+      "triangles": 16356,
+      "draw_calls": 2,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "170080890033014b2a5bde941ae854b0bfbbf43d99f4df8de7705634c223171c"
+    },
+    "SOURCE": {
+      "format": "GLTF",
+      "file_size": 4777,
+      "vertices": 11153,
+      "triangles": 16356,
+      "draw_calls": 2,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "2ba222ded2eb0a32754426624a862e52966b94268a3b569beec4c120c4bd87c4"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 127048,
+      "vertices": 4208,
+      "triangles": 4998,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "b78e81a8c4abf47d02047404245a221b912d81c97ef231ba673998ce1e9b870d",
+      "repo_file": "assets/prop/ph_model_ceiling_fan/ph_model_ceiling_fan_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/ph_model_ceiling_fan/ph_model_ceiling_fan_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 306216,
+      "vertices": 10453,
+      "triangles": 14998,
+      "draw_calls": 2,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "29e6093e259b97847d2f54866eb97c7786d679dd8ebad43fc0817dba64a54f7a",
+      "repo_file": "assets/prop/ph_model_ceiling_fan/ph_model_ceiling_fan_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/ph_model_ceiling_fan/ph_model_ceiling_fan_web.glb"
+    }
+  }
+}

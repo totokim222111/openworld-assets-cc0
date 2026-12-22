@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_amelia_earhart_s_flight_suit_amelia",
+  "name": "Amelia Earhart's flight suit",
+  "name_ko": "Amelia Earhart's flight suit (스미소니언 역사 선박)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Amelia Earhart's flight suit).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Amelia Earhart's flight suit).",
+  "category": "vehicle",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "S",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:37de05cb-6fe0-454b-811d-1a5d44505bc1/p0-Part_01-79k-512.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Amelia Earhart's flight suit' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Amelia Earhart's flight suit' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 235796,
+    "triangles": 78600,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -345.7577,
+        0,
+        -148.8423
+      ],
+      "max": [
+        345.7577,
+        1545.79,
+        148.8423
+      ],
+      "size": [
+        691.5153,
+        1545.79,
+        297.6847
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 85.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,770,224 B (78,600 tris) -> WEB 3,077,940 B (78,592 tris, meshopt) / VR 3,061,704 B (78,592 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "f6190bc48aed559ee00428705e9da689361a3afe904e1f6c5dbd8c1c6f6f9822",
+  "downloaded_at": "2026-12-22T06:15:58Z",
+  "verified_at": "2026-12-22T06:15:58Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "vehicle",
+    "역사 선박"
+  ],
+  "preview_image": "assets/vehicle/si3d_amelia_earhart_s_flight_suit_amelia/preview.png",
+  "turntable_image": "assets/vehicle/si3d_amelia_earhart_s_flight_suit_amelia/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 335752,
+      "vertices": 234544,
+      "triangles": 78592,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c51d09a283dc077810f122902f0350fdfd054a854bd7a6d1499822d7857ea812",
+      "repo_file": "assets/vehicle/si3d_amelia_earhart_s_flight_suit_amelia/si3d_amelia_earhart_s_flight_suit_amelia_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/vehicle/si3d_amelia_earhart_s_flight_suit_amelia/si3d_amelia_earhart_s_flight_suit_amelia_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 490020,
+      "vertices": 234599,
+      "triangles": 78600,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "749ce6aa54ac48883749030bbf03de02f05603768a256ade8c66265c27f369c9"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 628024,
+      "vertices": 234599,
+      "triangles": 78600,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "543cfc2936e9d6d9057196c81db276f58a75d1f146c277a062f5220bdc472562"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1770224,
+      "vertices": 235796,
+      "triangles": 78600,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "f6190bc48aed559ee00428705e9da689361a3afe904e1f6c5dbd8c1c6f6f9822"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 3061704,
+      "vertices": 234570,
+      "triangles": 78592,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "8e07a0a99b8aba40603f182bce8bffdeb55e663e4a73e1520e14f8e1adcb5f75",
+      "repo_file": "assets/vehicle/si3d_amelia_earhart_s_flight_suit_amelia/si3d_amelia_earhart_s_flight_suit_amelia_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/vehicle/si3d_amelia_earhart_s_flight_suit_amelia/si3d_amelia_earhart_s_flight_suit_amelia_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 3077940,
+      "vertices": 234570,
+      "triangles": 78592,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "98c3033f29fecf4252eebe18c865e9796326669ef7032192248f00b4bbf07390",
+      "repo_file": "assets/vehicle/si3d_amelia_earhart_s_flight_suit_amelia/si3d_amelia_earhart_s_flight_suit_amelia_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/vehicle/si3d_amelia_earhart_s_flight_suit_amelia/si3d_amelia_earhart_s_flight_suit_amelia_web.glb"
+    }
+  }
+}

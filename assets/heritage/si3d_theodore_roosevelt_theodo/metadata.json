@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_theodore_roosevelt_theodo",
+  "name": "Theodore Roosevelt",
+  "name_ko": "Theodore Roosevelt (스미소니언 청동 유물)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Theodore Roosevelt).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Theodore Roosevelt).",
+  "category": "heritage",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:1788235b-d2bc-4287-8fb5-f2965a069fd9/resources/theodore-roosevelt-bronze-relief-150k-4096.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Theodore Roosevelt' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Theodore Roosevelt' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 84740,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 4096,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -265.6483,
+        0,
+        -38.9081
+      ],
+      "max": [
+        265.6483,
+        531.8468,
+        38.9081
+      ],
+      "size": [
+        531.2965,
+        531.8468,
+        77.8162
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 8,972,984 B (150,000 tris) -> WEB 1,977,532 B (90,000 tris, meshopt) / VR 664,780 B (35,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "7e1ec094bad62a0668c61208106264dcb70adef63fa24dcdbff8598c4cab69af",
+  "downloaded_at": "2026-12-22T06:17:55Z",
+  "verified_at": "2026-12-22T06:17:55Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "heritage",
+    "청동 유물"
+  ],
+  "preview_image": "assets/heritage/si3d_theodore_roosevelt_theodo/preview.png",
+  "turntable_image": "assets/heritage/si3d_theodore_roosevelt_theodo/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 54960,
+      "vertices": 1499,
+      "triangles": 2994,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "67be046c5d0c320e18d55bb0f5fbb70026716b593931323cf325b9fe6196da87",
+      "repo_file": "assets/heritage/si3d_theodore_roosevelt_theodo/si3d_theodore_roosevelt_theodo_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_theodore_roosevelt_theodo/si3d_theodore_roosevelt_theodo_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 7645456,
+      "vertices": 84740,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "80634338a2f6d2963880b9ab9152d3ed60e72b9446d0846006834a260c475398"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 8973148,
+      "vertices": 84740,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "62dfc7d679110680db7aceb379d5d165d141bb7f720751365e7356def5ee5bba"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 8972984,
+      "vertices": 84740,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "original",
+      "checksum": "7e1ec094bad62a0668c61208106264dcb70adef63fa24dcdbff8598c4cab69af"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 664780,
+      "vertices": 24365,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "b8b7690bd7f7cd2b250bc75aa0becfc8826f659ca1dac8803b79aa2f395538d0",
+      "repo_file": "assets/heritage/si3d_theodore_roosevelt_theodo/si3d_theodore_roosevelt_theodo_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_theodore_roosevelt_theodo/si3d_theodore_roosevelt_theodo_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1977532,
+      "vertices": 53534,
+      "triangles": 90000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "af416d81392f454b810bbf1099955f54a2b1cc6e128628775d845034f250d3ac",
+      "repo_file": "assets/heritage/si3d_theodore_roosevelt_theodo/si3d_theodore_roosevelt_theodo_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_theodore_roosevelt_theodo/si3d_theodore_roosevelt_theodo_web.glb"
+    }
+  }
+}

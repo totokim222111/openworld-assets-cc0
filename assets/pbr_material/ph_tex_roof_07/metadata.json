@@ -1,0 +1,163 @@
+{
+  "asset_id": "ph_tex_roof_07",
+  "name": "Roof 07 PBR",
+  "name_ko": "Roof 07 PBR 재질",
+  "description": "Photoscanned CC0 PBR texture set from Poly Haven (roof_07).",
+  "description_ko": "",
+  "category": "pbr_material",
+  "subcategory": "roofing",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Rob Tuytel",
+  "source_url": "https://polyhaven.com/a/roof_07",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/roof_07/roof_07_diff_2k.jpg",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Roof 07 PBR' by Rob Tuytel via Poly Haven (https://polyhaven.com/a/roof_07) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Roof 07 PBR' by Rob Tuytel via Poly Haven (https://polyhaven.com/a/roof_07) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 4,479,800 B (8,832 tris) -> WEB 1,020,920 B (8,832 tris, meshopt) / VR 904,900 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "5bc2825a8ee83b4b2d57cc814cc9fc77ea1fedef27419e7899836e1aa5663927",
+  "downloaded_at": "2026-12-22T06:05:01Z",
+  "verified_at": "2026-12-22T06:05:01Z",
+  "tags": [
+    "roofing material",
+    "discolored",
+    "texture",
+    "mossy",
+    "weathered",
+    "rustic",
+    "tile roofing",
+    "roof",
+    "tiles",
+    "pbr",
+    "old",
+    "damaged",
+    "roofing",
+    "cc0",
+    "polyhaven",
+    "ceramic",
+    "clay tiles",
+    "overlapping tiles",
+    "4k",
+    "worn"
+  ],
+  "preview_image": "assets/pbr_material/ph_tex_roof_07/preview.png",
+  "turntable_image": "assets/pbr_material/ph_tex_roof_07/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/ph_tex_roof_07/ph_tex_roof_07_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_roof_07/ph_tex_roof_07_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1524284,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "592c16d47f98cbee42ba8e2fa6a506edbf0f6a23f8fdb2025a10cbf967b2a0d7"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5133264,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "d8fd352dc06e893c0e3392da16cc84b07bcdbb79d2f3a8ebef0520d0e3ea190c"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 4479800,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "5bc2825a8ee83b4b2d57cc814cc9fc77ea1fedef27419e7899836e1aa5663927"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 904900,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "65893dc3debdc9c4578c395b54110c293682e155219cec28a9758279d3e8226c",
+      "repo_file": "assets/pbr_material/ph_tex_roof_07/ph_tex_roof_07_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_roof_07/ph_tex_roof_07_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1020920,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "893ddf7544a1f22dfd44a2c85803ab4e0f133dac66a8f308d62614b11a996d40",
+      "repo_file": "assets/pbr_material/ph_tex_roof_07/ph_tex_roof_07_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_roof_07/ph_tex_roof_07_web.glb"
+    }
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "asset_id": "ph_tex_yellow_plaster",
+  "name": "Yellow Plaster PBR",
+  "name_ko": "Yellow Plaster PBR 재질",
+  "description": "Photoscanned CC0 PBR texture set from Poly Haven (yellow_plaster).",
+  "description_ko": "",
+  "category": "pbr_material",
+  "subcategory": "wall",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Rob Tuytel",
+  "source_url": "https://polyhaven.com/a/yellow_plaster",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/yellow_plaster/yellow_plaster_diff_2k.jpg",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Yellow Plaster PBR' by Rob Tuytel via Poly Haven (https://polyhaven.com/a/yellow_plaster) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Yellow Plaster PBR' by Rob Tuytel via Poly Haven (https://polyhaven.com/a/yellow_plaster) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 4,219,076 B (8,832 tris) -> WEB 633,520 B (8,832 tris, meshopt) / VR 539,180 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "9b982dd5417d336bbe78d6cde7fe1df0feb2e221666be5d500af134a57370891",
+  "downloaded_at": "2026-12-22T06:04:49Z",
+  "verified_at": "2026-12-22T06:04:49Z",
+  "tags": [
+    "scratched",
+    "cement",
+    "concrete",
+    "polyhaven",
+    "smooth",
+    "plastered",
+    "moss",
+    "yellow",
+    "4k",
+    "texture",
+    "pbr",
+    "worn",
+    "cc0"
+  ],
+  "preview_image": "assets/pbr_material/ph_tex_yellow_plaster/preview.png",
+  "turntable_image": "assets/pbr_material/ph_tex_yellow_plaster/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/ph_tex_yellow_plaster/ph_tex_yellow_plaster_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_yellow_plaster/ph_tex_yellow_plaster_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1136884,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "cd537ac4cb0c90ceb7e5da9b3d67f62da075e465ef5e827b91de5d0ba3f32397"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 4872536,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "e08a49a5c22c5b3c3fa3eeaf05bb1b5108d6618a3ab6df7da0d1332d9de0e33c"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 4219076,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "9b982dd5417d336bbe78d6cde7fe1df0feb2e221666be5d500af134a57370891"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 539180,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "32a615726ee832a5edb90bc2edf540aafb5d179744578bc171095efca9c44560",
+      "repo_file": "assets/pbr_material/ph_tex_yellow_plaster/ph_tex_yellow_plaster_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_yellow_plaster/ph_tex_yellow_plaster_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 633520,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "bd0f05847fb8abf0644789525f19d11692d5b86403356655a3bde28fa0b2c752",
+      "repo_file": "assets/pbr_material/ph_tex_yellow_plaster/ph_tex_yellow_plaster_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_yellow_plaster/ph_tex_yellow_plaster_web.glb"
+    }
+  }
+}

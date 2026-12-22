@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_chandra_x_ray_observatory_chandr",
+  "name": "Chandra X-ray Observatory",
+  "name_ko": "Chandra X-ray Observatory (스미소니언 천체 망원경)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Chandra X-ray Observatory).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Chandra X-ray Observatory).",
+  "category": "industrial",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:571330ee-71f5-4f81-b09e-ebb1ff0236d0/chandra-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Chandra X-ray Observatory' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Chandra X-ray Observatory' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 24762,
+    "triangles": 20000,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -10.8134,
+        0,
+        -15.3861
+      ],
+      "max": [
+        10.8134,
+        8.1462,
+        15.3861
+      ],
+      "size": [
+        21.6268,
+        8.1462,
+        30.7723
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,339,232 B (20,000 tris) -> WEB 706,188 B (20,000 tris, meshopt) / VR 696,780 B (20,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "1ab90a5f58e6abd660ef52243d0dd9324923738fcb02fab39fa273170400a481",
+  "downloaded_at": "2026-12-22T06:19:43Z",
+  "verified_at": "2026-12-22T06:19:43Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "industrial",
+    "천체 망원경"
+  ],
+  "preview_image": "assets/industrial/si3d_chandra_x_ray_observatory_chandr/preview.png",
+  "turntable_image": "assets/industrial/si3d_chandra_x_ray_observatory_chandr/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 40808,
+      "vertices": 9973,
+      "triangles": 6488,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "ebc759f3df9caf4d652df0ea731329fedf8a0c062e7116f2cb07ba8395d5f485",
+      "repo_file": "assets/industrial/si3d_chandra_x_ray_observatory_chandr/si3d_chandra_x_ray_observatory_chandr_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/industrial/si3d_chandra_x_ray_observatory_chandr/si3d_chandra_x_ray_observatory_chandr_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 262748,
+      "vertices": 24762,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "424ba702ce672f60d33ca9617076aa8c1f2a6250f4d74947e6ec8e920245bb2f"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 351712,
+      "vertices": 24762,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "2ca51f830e797eca145a20061d048d64dee04cf87ab0429a3dea175e5640abec"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1339232,
+      "vertices": 24762,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "1ab90a5f58e6abd660ef52243d0dd9324923738fcb02fab39fa273170400a481"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 696780,
+      "vertices": 24762,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "04e41571a03d6af51e47cccd23c91161a7684f095fe924e5f7b3400d5440db66",
+      "repo_file": "assets/industrial/si3d_chandra_x_ray_observatory_chandr/si3d_chandra_x_ray_observatory_chandr_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/industrial/si3d_chandra_x_ray_observatory_chandr/si3d_chandra_x_ray_observatory_chandr_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 706188,
+      "vertices": 24762,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "3a5848fe84a8ec4996da0452d4a36d761beda65e56e351ec9ebe6ded26078ca1",
+      "repo_file": "assets/industrial/si3d_chandra_x_ray_observatory_chandr/si3d_chandra_x_ray_observatory_chandr_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/industrial/si3d_chandra_x_ray_observatory_chandr/si3d_chandra_x_ray_observatory_chandr_web.glb"
+    }
+  }
+}

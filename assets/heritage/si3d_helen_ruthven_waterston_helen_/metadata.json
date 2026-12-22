@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_helen_ruthven_waterston_helen_",
+  "name": "Helen Ruthven Waterston",
+  "name_ko": "Helen Ruthven Waterston (스미소니언 흉상 조각)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Helen Ruthven Waterston).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Helen Ruthven Waterston).",
+  "category": "heritage",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:d825c526-69dd-472a-8d47-7da7fbe88fb7/saam_1983_95_181-waterson-polish-cleaned-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Helen Ruthven Waterston' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Helen Ruthven Waterston' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 12593,
+    "triangles": 20000,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0942,
+        0,
+        -0.0649
+      ],
+      "max": [
+        0.0942,
+        0.303,
+        0.0649
+      ],
+      "size": [
+        0.1884,
+        0.303,
+        0.1298
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 137,360 B (20,000 tris) -> WEB 364,940 B (20,000 tris, meshopt) / VR 355,280 B (20,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "c261ef247f5ad01892ab9bdac67875e96215585343c37ee12db0479f8d74999c",
+  "downloaded_at": "2026-12-22T06:17:22Z",
+  "verified_at": "2026-12-22T06:17:22Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "heritage",
+    "흉상 조각"
+  ],
+  "preview_image": "assets/heritage/si3d_helen_ruthven_waterston_helen_/preview.png",
+  "turntable_image": "assets/heritage/si3d_helen_ruthven_waterston_helen_/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 6816,
+      "vertices": 752,
+      "triangles": 1500,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "72bb0b18d280591b1f957f77ec2dbd82bfdbfde42a2890788e75c7fee218150a",
+      "repo_file": "assets/heritage/si3d_helen_ruthven_waterston_helen_/si3d_helen_ruthven_waterston_helen__collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_helen_ruthven_waterston_helen_/si3d_helen_ruthven_waterston_helen__collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 146412,
+      "vertices": 12593,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "4bc7631b43facf4d1f92981baca968c7b726b7d61f96948e272d58aa7837ba13"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 139740,
+      "vertices": 12593,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "0f5d744d239504709257760b820b557f6bf23f91c91c49044e00116e8361f10c"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 137360,
+      "vertices": 12593,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "c261ef247f5ad01892ab9bdac67875e96215585343c37ee12db0479f8d74999c"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 355280,
+      "vertices": 12593,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "eb0135a4fc0f074969f206ad17fb264202aadcf62f3d8160c560cea902444acb",
+      "repo_file": "assets/heritage/si3d_helen_ruthven_waterston_helen_/si3d_helen_ruthven_waterston_helen__vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_helen_ruthven_waterston_helen_/si3d_helen_ruthven_waterston_helen__vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 364940,
+      "vertices": 12593,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "74bf83033064b78440c47d6a8a11b545bd1b23e1189c8b40a0e7842998b4e5a8",
+      "repo_file": "assets/heritage/si3d_helen_ruthven_waterston_helen_/si3d_helen_ruthven_waterston_helen__web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_helen_ruthven_waterston_helen_/si3d_helen_ruthven_waterston_helen__web.glb"
+    }
+  }
+}

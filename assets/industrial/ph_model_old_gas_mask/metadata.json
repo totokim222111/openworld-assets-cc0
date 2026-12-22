@@ -1,0 +1,159 @@
+{
+  "asset_id": "ph_model_old_gas_mask",
+  "name": "Old Gas Mask",
+  "name_ko": "Old Gas Mask (산업시설)",
+  "description": "Production-ready CC0 3D asset from Poly Haven (collection: project_lighthouse, props, industrial, tools).",
+  "description_ko": "Poly Haven 공개 CC0 PBR 3D 에셋 (collection: project_lighthouse, props, industrial, tools).",
+  "category": "industrial",
+  "subcategory": "collection: project_lighthouse",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Michał Wiśniewski",
+  "source_url": "https://polyhaven.com/a/old_gas_mask",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/old_gas_mask/old_gas_mask_2k.gltf",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Old Gas Mask' by Michał Wiśniewski via Poly Haven (https://polyhaven.com/a/old_gas_mask) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Old Gas Mask' by Michał Wiśniewski via Poly Haven (https://polyhaven.com/a/old_gas_mask) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLTF",
+    "vertices": 13175,
+    "triangles": 18900,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.1053,
+        0,
+        -0.1544
+      ],
+      "max": [
+        0.1053,
+        1.1257,
+        0.1544
+      ],
+      "size": [
+        0.2105,
+        1.1257,
+        0.3087
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,773 B (18,900 tris) -> WEB 1,142,312 B (18,900 tris, meshopt) / VR 408,308 B (18,900 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "f12309d09555e2bf809a8e9e01ee552c07fe7b8877cb901cea1ad6a49f31b628",
+  "downloaded_at": "2026-12-22T05:37:14Z",
+  "verified_at": "2026-12-22T05:37:14Z",
+  "tags": [
+    "airfilter",
+    "props",
+    "vintage",
+    "antique",
+    "polyhaven",
+    "cc0",
+    "collection: project_lighthouse",
+    "postapocalyptic",
+    "chemical",
+    "industrial",
+    "pbr",
+    "warfare",
+    "3d-model",
+    "respirator",
+    "gasmask",
+    "tools"
+  ],
+  "preview_image": "assets/industrial/ph_model_old_gas_mask/preview.png",
+  "turntable_image": "assets/industrial/ph_model_old_gas_mask/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 28980,
+      "vertices": 913,
+      "triangles": 1000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "1a93006408021d501b10b7972bd8f4509de4411daf654a3bd227ab9df6344e13",
+      "repo_file": "assets/industrial/ph_model_old_gas_mask/ph_model_old_gas_mask_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/industrial/ph_model_old_gas_mask/ph_model_old_gas_mask_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1493868,
+      "vertices": 13175,
+      "triangles": 18900,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "6058d4567d63d13e37846d3b8e20ef741d91a19086bbaa0f6f2f916e1942355a"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 7040124,
+      "vertices": 13175,
+      "triangles": 18900,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "313cd4c340d76ad668af67840a027dcbbb5d5b44751baf224c367678eb643bbc"
+    },
+    "SOURCE": {
+      "format": "GLTF",
+      "file_size": 2773,
+      "vertices": 13175,
+      "triangles": 18900,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "f12309d09555e2bf809a8e9e01ee552c07fe7b8877cb901cea1ad6a49f31b628"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 408308,
+      "vertices": 13175,
+      "triangles": 18900,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "1565cc9461e1ecd5386417595c6f718ce25b49c2c33fbdeaeab6030983e15023",
+      "repo_file": "assets/industrial/ph_model_old_gas_mask/ph_model_old_gas_mask_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/industrial/ph_model_old_gas_mask/ph_model_old_gas_mask_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1142312,
+      "vertices": 13175,
+      "triangles": 18900,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "b1256e51f27be9e8392e9c379a2c33cfcb0dc4621b2e27e887b1d46edf9853a2",
+      "repo_file": "assets/industrial/ph_model_old_gas_mask/ph_model_old_gas_mask_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/industrial/ph_model_old_gas_mask/ph_model_old_gas_mask_web.glb"
+    }
+  }
+}

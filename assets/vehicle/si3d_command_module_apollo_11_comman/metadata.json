@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_command_module_apollo_11_comman",
+  "name": "Command Module, Apollo 11",
+  "name_ko": "Command Module, Apollo 11 (스미소니언 우주 캡슐)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Command Module, Apollo 11).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Command Module, Apollo 11).",
+  "category": "vehicle",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "S",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:d8c6457e-4ebc-11ea-b77f-2e728ce88125/resources/apollo_exterior-150k-4096.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Command Module, Apollo 11' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Command Module, Apollo 11' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 163812,
+    "triangles": 241166,
+    "materials": 3,
+    "texture_resolution": 4096,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -235.5086,
+        0,
+        -211.5343
+      ],
+      "max": [
+        235.5086,
+        416.148,
+        211.5343
+      ],
+      "size": [
+        471.0171,
+        416.148,
+        423.0686
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 14,624,036 B (241,166 tris) -> WEB 3,069,704 B (45,014 tris, meshopt) / VR 1,091,112 B (19,508 tris, 3 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "9938e0bdbf986e5a1857a1edc2f48a5780027d7d887af8eda208520e3053e0c6",
+  "downloaded_at": "2026-12-22T06:17:03Z",
+  "verified_at": "2026-12-22T06:17:03Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "vehicle",
+    "우주 캡슐"
+  ],
+  "preview_image": "assets/vehicle/si3d_command_module_apollo_11_comman/preview.png",
+  "turntable_image": "assets/vehicle/si3d_command_module_apollo_11_comman/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 156060,
+      "vertices": 5173,
+      "triangles": 5118,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "ab92bc7e9398c07615da96ceac99b354bf19d086614dd56344daf5f04f30954e",
+      "repo_file": "assets/vehicle/si3d_command_module_apollo_11_comman/si3d_command_module_apollo_11_comman_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/vehicle/si3d_command_module_apollo_11_comman/si3d_command_module_apollo_11_comman_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 9778060,
+      "vertices": 95942,
+      "triangles": 119983,
+      "draw_calls": 5,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "515c4cd1608390d501405eb78bf28e434103f7feb3ef0379d8c455d5610ca423"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 14614800,
+      "vertices": 163812,
+      "triangles": 241166,
+      "draw_calls": 5,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "3ec521a3eaa1f58b697a7fdb14e38af326220b21f0b45079dfd6346948c389be"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 14624036,
+      "vertices": 163812,
+      "triangles": 241166,
+      "draw_calls": 5,
+      "texture_max_res": 4096,
+      "compression": "original",
+      "checksum": "9938e0bdbf986e5a1857a1edc2f48a5780027d7d887af8eda208520e3053e0c6"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1091112,
+      "vertices": 25906,
+      "triangles": 19508,
+      "draw_calls": 3,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "c8d6355976f07836096020c6f009783c5b2ce0e3ba375203430418898065e037",
+      "repo_file": "assets/vehicle/si3d_command_module_apollo_11_comman/si3d_command_module_apollo_11_comman_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/vehicle/si3d_command_module_apollo_11_comman/si3d_command_module_apollo_11_comman_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 3069704,
+      "vertices": 46578,
+      "triangles": 45014,
+      "draw_calls": 5,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "c302be71541907bdb135f12bfe2d8080db63b4e05fa3aed1334eea65eea750e6",
+      "repo_file": "assets/vehicle/si3d_command_module_apollo_11_comman/si3d_command_module_apollo_11_comman_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/vehicle/si3d_command_module_apollo_11_comman/si3d_command_module_apollo_11_comman_web.glb"
+    }
+  }
+}

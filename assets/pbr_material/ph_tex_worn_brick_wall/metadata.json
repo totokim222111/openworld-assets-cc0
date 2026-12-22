@@ -1,0 +1,160 @@
+{
+  "asset_id": "ph_tex_worn_brick_wall",
+  "name": "Worn Brick Wall PBR",
+  "name_ko": "Worn Brick Wall PBR 재질",
+  "description": "Photoscanned CC0 PBR texture set from Poly Haven (worn_brick_wall).",
+  "description_ko": "",
+  "category": "pbr_material",
+  "subcategory": "wall",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Amal Kumar",
+  "source_url": "https://polyhaven.com/a/worn_brick_wall",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/worn_brick_wall/worn_brick_wall_diff_2k.jpg",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Worn Brick Wall PBR' by Amal Kumar via Poly Haven (https://polyhaven.com/a/worn_brick_wall) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Worn Brick Wall PBR' by Amal Kumar via Poly Haven (https://polyhaven.com/a/worn_brick_wall) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 5,238,128 B (8,832 tris) -> WEB 1,024,936 B (8,832 tris, meshopt) / VR 910,956 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "4e21b4d052f1022e32fbaaa57723897fd073286029ee97f5276004438dd5d1d2",
+  "downloaded_at": "2026-12-22T06:06:07Z",
+  "verified_at": "2026-12-22T06:06:07Z",
+  "tags": [
+    "weathered",
+    "texture",
+    "old",
+    "uneven",
+    "concrete",
+    "mortar",
+    "polyhaven",
+    "rough  ",
+    "weatherbeaten",
+    "rough concrete",
+    "rough",
+    "4k",
+    "stained",
+    "pbr",
+    "mossy",
+    "worn",
+    "cc0"
+  ],
+  "preview_image": "assets/pbr_material/ph_tex_worn_brick_wall/preview.png",
+  "turntable_image": "assets/pbr_material/ph_tex_worn_brick_wall/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/ph_tex_worn_brick_wall/ph_tex_worn_brick_wall_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_worn_brick_wall/ph_tex_worn_brick_wall_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1528300,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "407e1634411e86aec02a1a2f86d1c8ec59ffb7dea2f81b461e0dc8edff8d142b"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5891592,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "f7f08a2e5be0f95d7aee6b4633d42b8bf5c8dac17a054c7f7352a17906487907"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 5238128,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "4e21b4d052f1022e32fbaaa57723897fd073286029ee97f5276004438dd5d1d2"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 910956,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "598a31f05ffb7c435bc45bf6e64ea856ab612b265365da43ab3bc6fadebd61f4",
+      "repo_file": "assets/pbr_material/ph_tex_worn_brick_wall/ph_tex_worn_brick_wall_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_worn_brick_wall/ph_tex_worn_brick_wall_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1024936,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "0574f0a0aceb9114776a7b13d5eba98453719e75fb26bc38f2b95d85d7c29dda",
+      "repo_file": "assets/pbr_material/ph_tex_worn_brick_wall/ph_tex_worn_brick_wall_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_worn_brick_wall/ph_tex_worn_brick_wall_web.glb"
+    }
+  }
+}

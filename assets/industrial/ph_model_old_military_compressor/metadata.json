@@ -1,0 +1,157 @@
+{
+  "asset_id": "ph_model_old_military_compressor",
+  "name": "Old Military Compressor",
+  "name_ko": "Old Military Compressor (산업시설)",
+  "description": "Production-ready CC0 3D asset from Poly Haven (collection: project_lighthouse, industrial, tools).",
+  "description_ko": "Poly Haven 공개 CC0 PBR 3D 에셋 (collection: project_lighthouse, industrial, tools).",
+  "category": "industrial",
+  "subcategory": "collection: project_lighthouse",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Brian Speight",
+  "source_url": "https://polyhaven.com/a/old_military_compressor",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/old_military_compressor/old_military_compressor_2k.gltf",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Old Military Compressor' by Brian Speight via Poly Haven (https://polyhaven.com/a/old_military_compressor) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Old Military Compressor' by Brian Speight via Poly Haven (https://polyhaven.com/a/old_military_compressor) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLTF",
+    "vertices": 58353,
+    "triangles": 79042,
+    "materials": 2,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.2991,
+        0,
+        -0.8378
+      ],
+      "max": [
+        0.2991,
+        1.1791,
+        0.8378
+      ],
+      "size": [
+        0.5983,
+        1.1791,
+        1.6755
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 4,806 B (79,042 tris) -> WEB 1,907,976 B (50,093 tris, meshopt) / VR 634,752 B (20,180 tris, 2 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "d1dcc8781b8d99b60e0081fad4eb5b0745f3d106efc32b0cdd78197c01a66ce6",
+  "downloaded_at": "2026-12-22T05:36:22Z",
+  "verified_at": "2026-12-22T05:36:22Z",
+  "tags": [
+    "cart",
+    "tank",
+    "cc0",
+    "polyhaven",
+    "collection: project_lighthouse",
+    "maintenance",
+    "construction",
+    "industrial",
+    "automotive",
+    "pbr",
+    "workshop",
+    "3d-model",
+    "garage",
+    "tools"
+  ],
+  "preview_image": "assets/industrial/ph_model_old_military_compressor/preview.png",
+  "turntable_image": "assets/industrial/ph_model_old_military_compressor/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 57092,
+      "vertices": 1908,
+      "triangles": 1698,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "085fb9814b784ba75a37c7311a2df7c2f88e6cc4bd1b2491d8930b8f1d9c4ffb",
+      "repo_file": "assets/industrial/ph_model_old_military_compressor/ph_model_old_military_compressor_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/industrial/ph_model_old_military_compressor/ph_model_old_military_compressor_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 3695064,
+      "vertices": 58353,
+      "triangles": 79042,
+      "draw_calls": 2,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "14ce38107d016dda9a35f0f352ecc9667a11a44ef5f2d7d36af08d99bb96972b"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 9670864,
+      "vertices": 58353,
+      "triangles": 79042,
+      "draw_calls": 2,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "ee62ad2eac1d57590436cb8d59a95e1522dc672f1f6895b503a1a547a12634f1"
+    },
+    "SOURCE": {
+      "format": "GLTF",
+      "file_size": 4806,
+      "vertices": 58353,
+      "triangles": 79042,
+      "draw_calls": 2,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "d1dcc8781b8d99b60e0081fad4eb5b0745f3d106efc32b0cdd78197c01a66ce6"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 634752,
+      "vertices": 20424,
+      "triangles": 20180,
+      "draw_calls": 2,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "beff0a13a4647db5a90de1dee3214c6c0a716622a7c1a95342bf689d95b67321",
+      "repo_file": "assets/industrial/ph_model_old_military_compressor/ph_model_old_military_compressor_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/industrial/ph_model_old_military_compressor/ph_model_old_military_compressor_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1907976,
+      "vertices": 40843,
+      "triangles": 50093,
+      "draw_calls": 2,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "e061bc063cd382e2dab2c15eeb1177047a8f8a6c59f8c23ecfe0b40db78a0b25",
+      "repo_file": "assets/industrial/ph_model_old_military_compressor/ph_model_old_military_compressor_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/industrial/ph_model_old_military_compressor/ph_model_old_military_compressor_web.glb"
+    }
+  }
+}

@@ -1,0 +1,163 @@
+{
+  "asset_id": "ph_model_chemistry_set",
+  "name": "Chemistry Set",
+  "name_ko": "Chemistry Set (산업시설)",
+  "description": "Production-ready CC0 3D asset from Poly Haven (collection: project_lighthouse, industrial, props, tools).",
+  "description_ko": "Poly Haven 공개 CC0 PBR 3D 에셋 (collection: project_lighthouse, industrial, props, tools).",
+  "category": "industrial",
+  "subcategory": "collection: project_lighthouse",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Jiří Ptáček",
+  "source_url": "https://polyhaven.com/a/chemistry_set",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/chemistry_set/chemistry_set_2k.gltf",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Chemistry Set' by Jiří Ptáček via Poly Haven (https://polyhaven.com/a/chemistry_set) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Chemistry Set' by Jiří Ptáček via Poly Haven (https://polyhaven.com/a/chemistry_set) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLTF",
+    "vertices": 29136,
+    "triangles": 41958,
+    "materials": 2,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.5392,
+        0,
+        -0.177
+      ],
+      "max": [
+        0.5392,
+        0.429,
+        0.177
+      ],
+      "size": [
+        1.0784,
+        0.429,
+        0.3539
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 79,977 B (41,958 tris) -> WEB 1,708,512 B (41,958 tris, meshopt) / VR 566,044 B (21,120 tris, 2 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "2acefc123db9cfea682d2644cbc729420522fd0d44d13d4ede978c57f9c28d57",
+  "downloaded_at": "2026-12-22T05:35:44Z",
+  "verified_at": "2026-12-22T05:35:44Z",
+  "tags": [
+    "equipment",
+    "cc0",
+    "polyhaven",
+    "retort stand",
+    "beaker",
+    "laboratory",
+    "pbr",
+    "tools",
+    "testing",
+    "glassware",
+    "lab",
+    "science",
+    "graduated cylinder",
+    "collection: project_lighthouse",
+    "3d-model",
+    "props",
+    "test tubes",
+    "industrial",
+    "burette clamp",
+    "chemistry"
+  ],
+  "preview_image": "assets/industrial/ph_model_chemistry_set/preview.png",
+  "turntable_image": "assets/industrial/ph_model_chemistry_set/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 44100,
+      "vertices": 1248,
+      "triangles": 2174,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "0cb0e1db3ec5e499bf24ff3d798024698f0dd38e14dc8f5e5ed7738b53d470a6",
+      "repo_file": "assets/industrial/ph_model_chemistry_set/ph_model_chemistry_set_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/industrial/ph_model_chemistry_set/ph_model_chemistry_set_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2367172,
+      "vertices": 29136,
+      "triangles": 41958,
+      "draw_calls": 52,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "5e5bde395911bb6451e9f570d1d53b6db19c929ce2057495b827775554f1c653"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 7910884,
+      "vertices": 29136,
+      "triangles": 41958,
+      "draw_calls": 52,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "0fc0d95c44d0818c128f6418e78bd07f611211503dab2ff0ac6f1db338573461"
+    },
+    "SOURCE": {
+      "format": "GLTF",
+      "file_size": 79977,
+      "vertices": 29136,
+      "triangles": 41958,
+      "draw_calls": 52,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "2acefc123db9cfea682d2644cbc729420522fd0d44d13d4ede978c57f9c28d57"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 566044,
+      "vertices": 17725,
+      "triangles": 21120,
+      "draw_calls": 2,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "a853b7ea1f8abfbbd8fc83cc38a83d699d14f331d2e614987575d0e410e3c7c8",
+      "repo_file": "assets/industrial/ph_model_chemistry_set/ph_model_chemistry_set_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/industrial/ph_model_chemistry_set/ph_model_chemistry_set_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1708512,
+      "vertices": 29136,
+      "triangles": 41958,
+      "draw_calls": 52,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "9b25630ea316c977ad9327bf792171015579c822de3a929ae7f187cf18c1199d",
+      "repo_file": "assets/industrial/ph_model_chemistry_set/ph_model_chemistry_set_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/industrial/ph_model_chemistry_set/ph_model_chemistry_set_web.glb"
+    }
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "asset_id": "ph_model_boombox",
+  "name": "Boombox",
+  "name_ko": "Boombox (환경소품)",
+  "description": "Production-ready CC0 3D asset from Poly Haven (appliances, electronics, collection: hidden_alley).",
+  "description_ko": "Poly Haven 공개 CC0 PBR 3D 에셋 (appliances, electronics, collection: hidden_alley).",
+  "category": "prop",
+  "subcategory": "appliances",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Thomas Paul Mouilleron",
+  "source_url": "https://polyhaven.com/a/boombox",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/boombox/boombox_2k.gltf",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Boombox' by Thomas Paul Mouilleron via Poly Haven (https://polyhaven.com/a/boombox) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Boombox' by Thomas Paul Mouilleron via Poly Haven (https://polyhaven.com/a/boombox) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLTF",
+    "vertices": 8367,
+    "triangles": 10168,
+    "materials": 2,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.3619,
+        0,
+        -0.0932
+      ],
+      "max": [
+        0.3619,
+        0.4701,
+        0.0932
+      ],
+      "size": [
+        0.7238,
+        0.4701,
+        0.1865
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 4,656 B (10,168 tris) -> WEB 539,184 B (10,168 tris, meshopt) / VR 227,068 B (5,003 tris, 2 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "912e845c0d7a3ef2f3ee76af608a5b6e74f5dcf15f3f5272fa27b3d734d3e12e",
+  "downloaded_at": "2026-12-22T05:56:33Z",
+  "verified_at": "2026-12-22T05:56:33Z",
+  "tags": [
+    "cc0",
+    "polyhaven",
+    "loudspeaker",
+    "radio",
+    "stereo",
+    "portable",
+    "pbr",
+    "80's",
+    "collection: hidden_alley",
+    "electronics",
+    "3d-model",
+    "sound system",
+    "appliances",
+    "cd player"
+  ],
+  "preview_image": "assets/prop/ph_model_boombox/preview.png",
+  "turntable_image": "assets/prop/ph_model_boombox/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 30844,
+      "vertices": 1044,
+      "triangles": 793,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "5d76c7a03240eec03c9b8a3544144d14533198c5b59f031011785f0fc0321d6c",
+      "repo_file": "assets/prop/ph_model_boombox/ph_model_boombox_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/ph_model_boombox/ph_model_boombox_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1575160,
+      "vertices": 8367,
+      "triangles": 10168,
+      "draw_calls": 2,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "efc32e6bec2f02064fab11c112c32e2831c228ff0bf7fa0be638571cb722281a"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 9078516,
+      "vertices": 8367,
+      "triangles": 10168,
+      "draw_calls": 2,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "8484e73557f3047b2529861a5f37b94abd2543134f27eb46c396b25b823c1fb0"
+    },
+    "SOURCE": {
+      "format": "GLTF",
+      "file_size": 4656,
+      "vertices": 8367,
+      "triangles": 10168,
+      "draw_calls": 2,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "912e845c0d7a3ef2f3ee76af608a5b6e74f5dcf15f3f5272fa27b3d734d3e12e"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 227068,
+      "vertices": 4601,
+      "triangles": 5003,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "4771811af0f53b9873fe9c6be743b39fe1682d828038ac12f562573336e2ef9a",
+      "repo_file": "assets/prop/ph_model_boombox/ph_model_boombox_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/ph_model_boombox/ph_model_boombox_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 539184,
+      "vertices": 8367,
+      "triangles": 10168,
+      "draw_calls": 2,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "436f76eb296c806dccbf1ca35e85dd68221bc0db49b3dc4efe37f465348e5d00",
+      "repo_file": "assets/prop/ph_model_boombox/ph_model_boombox_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/ph_model_boombox/ph_model_boombox_web.glb"
+    }
+  }
+}
