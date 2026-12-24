@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_john_deere_plow_john_d",
+  "name": "John Deere Plow",
+  "name_ko": "John Deere Plow (스미소니언 고대 도구·유물)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (John Deere Plow).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (John Deere Plow).",
+  "category": "prop",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:d3ddac58-b467-40a4-93e6-8664b6a33997/John_Deere_Plow-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'John Deere Plow' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'John Deere Plow' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 14377,
+    "triangles": 20000,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.6132,
+        0,
+        -0.2587
+      ],
+      "max": [
+        0.6132,
+        0.3261,
+        0.2587
+      ],
+      "size": [
+        1.2265,
+        0.3261,
+        0.5174
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 159,356 B (20,000 tris) -> WEB 337,240 B (15,000 tris, meshopt) / VR 195,948 B (4,984 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "6a012b07faa207bee86c002dd777b072817708618731424e33c740438005affc",
+  "downloaded_at": "2026-12-24T08:08:13Z",
+  "verified_at": "2026-12-24T08:08:13Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "prop",
+    "고대 도구·유물"
+  ],
+  "preview_image": "assets/prop/si3d_john_deere_plow_john_d/preview.png",
+  "turntable_image": "assets/prop/si3d_john_deere_plow_john_d/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 3128,
+      "vertices": 197,
+      "triangles": 394,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c032a839999f81b75974555a3a3396abb261534057dd6a8b0421a669b449e3cc",
+      "repo_file": "assets/prop/si3d_john_deere_plow_john_d/si3d_john_deere_plow_john_d_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/si3d_john_deere_plow_john_d/si3d_john_deere_plow_john_d_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 171268,
+      "vertices": 14377,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "efa5a0ea437b01010d7edbcdf537c457ff42de8c3832630849b9e7721a2dc66d"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 151292,
+      "vertices": 14377,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "4c1a978ab3913d07f641d101dd30ddebe8b3e4b22e0f7bf05682d828b3f1869f"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 159356,
+      "vertices": 14377,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "6a012b07faa207bee86c002dd777b072817708618731424e33c740438005affc"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 195948,
+      "vertices": 5345,
+      "triangles": 4984,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "e57f07c3357f9e9789f51fd5f7f19c9f547be66da7fe56213b92482dd8e9c60b",
+      "repo_file": "assets/prop/si3d_john_deere_plow_john_d/si3d_john_deere_plow_john_d_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/si3d_john_deere_plow_john_d/si3d_john_deere_plow_john_d_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 337240,
+      "vertices": 11792,
+      "triangles": 15000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "b9f0e426c0a713aac2f012367848012245680dfa8cf8783d3fb2fc579edc0f4e",
+      "repo_file": "assets/prop/si3d_john_deere_plow_john_d/si3d_john_deere_plow_john_d_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/si3d_john_deere_plow_john_d/si3d_john_deere_plow_john_d_web.glb"
+    }
+  }
+}

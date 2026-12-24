@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_ringside_bell_from_dundee_s_5th_st_ringsi",
+  "name": "Ringside bell from Dundee's 5th St. Gym",
+  "name_ko": "Ringside bell from Dundee's 5th St. Gym (스미소니언 고대 도구·유물)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Ringside bell from Dundee's 5th St. Gym).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Ringside bell from Dundee's 5th St. Gym).",
+  "category": "prop",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:2cf9b771-56d8-40c4-9674-ab7b12204258/textured-0524288-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Ringside bell from Dundee's 5th St. Gym' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Ringside bell from Dundee's 5th St. Gym' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 14200,
+    "triangles": 20000,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.1681,
+        0,
+        -0.041
+      ],
+      "max": [
+        0.1681,
+        0.271,
+        0.041
+      ],
+      "size": [
+        0.3362,
+        0.271,
+        0.0819
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 162,068 B (20,000 tris) -> WEB 347,144 B (15,000 tris, meshopt) / VR 204,348 B (5,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "ed181e7e3e04d5baac95a1f40d16ae2fbeae82303560157423fa48c380ab9bbd",
+  "downloaded_at": "2026-12-24T08:08:10Z",
+  "verified_at": "2026-12-24T08:08:10Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "prop",
+    "고대 도구·유물"
+  ],
+  "preview_image": "assets/prop/si3d_ringside_bell_from_dundee_s_5th_st_ringsi/preview.png",
+  "turntable_image": "assets/prop/si3d_ringside_bell_from_dundee_s_5th_st_ringsi/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 3840,
+      "vertices": 184,
+      "triangles": 382,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4ebf671cc0f7db1b6600a7be53c5a6646a2753b0dae55587f38c000adfcbe989",
+      "repo_file": "assets/prop/si3d_ringside_bell_from_dundee_s_5th_st_ringsi/si3d_ringside_bell_from_dundee_s_5th_st_ringsi_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/si3d_ringside_bell_from_dundee_s_5th_st_ringsi/si3d_ringside_bell_from_dundee_s_5th_st_ringsi_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 175608,
+      "vertices": 14199,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "a96b60a56c4565e5abae53e08f4e02639e9287309c9e477a9427ace6f3412c1d"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 158040,
+      "vertices": 14199,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "3e77e39f3fd28fe1ac1ce5825da63a45d978d7108f10578b10e4d30d3218bb0f"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 162068,
+      "vertices": 14200,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "ed181e7e3e04d5baac95a1f40d16ae2fbeae82303560157423fa48c380ab9bbd"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 204348,
+      "vertices": 5296,
+      "triangles": 5000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "953040f88ec327d21de5922ede80dd586233fbf2a5493e0fd8d76394d4cdf51b",
+      "repo_file": "assets/prop/si3d_ringside_bell_from_dundee_s_5th_st_ringsi/si3d_ringside_bell_from_dundee_s_5th_st_ringsi_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/si3d_ringside_bell_from_dundee_s_5th_st_ringsi/si3d_ringside_bell_from_dundee_s_5th_st_ringsi_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 347144,
+      "vertices": 11655,
+      "triangles": 15000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "e521388b4f4cef3e86587dc2b58e8bbb5ff8bbe2e614b1ad821fff5f2a668642",
+      "repo_file": "assets/prop/si3d_ringside_bell_from_dundee_s_5th_st_ringsi/si3d_ringside_bell_from_dundee_s_5th_st_ringsi_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/si3d_ringside_bell_from_dundee_s_5th_st_ringsi/si3d_ringside_bell_from_dundee_s_5th_st_ringsi_web.glb"
+    }
+  }
+}

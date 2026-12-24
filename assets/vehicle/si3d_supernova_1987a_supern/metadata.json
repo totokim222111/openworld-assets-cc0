@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_supernova_1987a_supern",
+  "name": "Supernova 1987A",
+  "name_ko": "Supernova 1987A (스미소니언 인공위성)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Supernova 1987A).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Supernova 1987A).",
+  "category": "vehicle",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "S",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:cd21ddda-b4a3-438e-8e12-fe42e9ff0107/ejecta_2017.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Supernova 1987A' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Supernova 1987A' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 20676,
+    "triangles": 20000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.2141,
+        0,
+        -0.1893
+      ],
+      "max": [
+        0.2141,
+        0.4306,
+        0.1893
+      ],
+      "size": [
+        0.4282,
+        0.4306,
+        0.3785
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,430,136 B (20,000 tris) -> WEB 925,952 B (20,000 tris, meshopt) / VR 496,068 B (18,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "5ad229403f81c777023417493b129a8f33d82f2ecf1d43a713244c287fbd5ae2",
+  "downloaded_at": "2026-12-24T08:09:28Z",
+  "verified_at": "2026-12-24T08:09:28Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "vehicle",
+    "인공위성"
+  ],
+  "preview_image": "assets/vehicle/si3d_supernova_1987a_supern/preview.png",
+  "turntable_image": "assets/vehicle/si3d_supernova_1987a_supern/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 76856,
+      "vertices": 2529,
+      "triangles": 2516,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "31ab118a574a6b0a3192700f4a2323e9e76ab4e0371c644183aad719976a05e1",
+      "repo_file": "assets/vehicle/si3d_supernova_1987a_supern/si3d_supernova_1987a_supern_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/vehicle/si3d_supernova_1987a_supern/si3d_supernova_1987a_supern_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1390004,
+      "vertices": 20676,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "90e38726d489a38396ae1011089c7fa682d74fd7e9e400b9aea92ae6d99dcf4f"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2429832,
+      "vertices": 20676,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "8a39d9acb8a036724a6ee7b1d2a382b60089e3dd2ef902f635b05253fbf0015d"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 2430136,
+      "vertices": 20676,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "5ad229403f81c777023417493b129a8f33d82f2ecf1d43a713244c287fbd5ae2"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 496068,
+      "vertices": 19424,
+      "triangles": 18000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "00589bf02c014d66b8fd51d13ec10771a704a67b879926f904437d1d93e46e9a",
+      "repo_file": "assets/vehicle/si3d_supernova_1987a_supern/si3d_supernova_1987a_supern_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/vehicle/si3d_supernova_1987a_supern/si3d_supernova_1987a_supern_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 925952,
+      "vertices": 20676,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "bfad1d223f4fcfea22fed254654634a65d8298f08ba6e1049e461ad313f21cd5",
+      "repo_file": "assets/vehicle/si3d_supernova_1987a_supern/si3d_supernova_1987a_supern_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/vehicle/si3d_supernova_1987a_supern/si3d_supernova_1987a_supern_web.glb"
+    }
+  }
+}
