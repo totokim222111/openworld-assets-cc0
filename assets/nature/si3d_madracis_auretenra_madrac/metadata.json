@@ -1,0 +1,149 @@
+{
+  "asset_id": "si3d_madracis_auretenra_madrac",
+  "name": "Madracis auretenra",
+  "name_ko": "Madracis auretenra (스미소니언 해양 생물)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Madracis auretenra).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Madracis auretenra).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:66a50976-d9dc-4e7b-83a8-b9865f9ef50b/Madracis_auretenra-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Madracis auretenra' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Madracis auretenra' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 14664,
+    "triangles": 20000,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0262,
+        0,
+        -0.0413
+      ],
+      "max": [
+        0.0262,
+        0.1241,
+        0.0413
+      ],
+      "size": [
+        0.0525,
+        0.1241,
+        0.0826
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 187,056 B (20,000 tris) -> WEB 440,108 B (20,000 tris, meshopt) / VR 335,504 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "c1bf269f18c5abef73e97204750cb0f938dccc145fe4cce97af389304c39a30d",
+  "downloaded_at": "2026-12-25T18:47:43Z",
+  "verified_at": "2026-12-25T18:47:43Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "해양 생물"
+  ],
+  "preview_image": "assets/nature/si3d_madracis_auretenra_madrac/preview.png",
+  "turntable_image": "assets/nature/si3d_madracis_auretenra_madrac/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 3704,
+      "vertices": 293,
+      "triangles": 596,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "44a27921018fa74ed1749a1056b7046c3e28ee0dd0e006eaa479181c153ef6b0"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 209780,
+      "vertices": 14664,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "11bd7cb656625521ab70eb8c2e233c5c69e57000c8d8da759030b3ca51cee9a1"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 177812,
+      "vertices": 14664,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "270fd850836a5e462f4ebd61194068580e1d9693ca287e02d99ed613b2928bf4"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 187056,
+      "vertices": 14664,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "c1bf269f18c5abef73e97204750cb0f938dccc145fe4cce97af389304c39a30d"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 335504,
+      "vertices": 10048,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "864d24dfda032dc09f6de16b9196bdfa8249d17dc84d4a3e1d59ab7fef655f52",
+      "repo_file": "assets/nature/si3d_madracis_auretenra_madrac/si3d_madracis_auretenra_madrac_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_madracis_auretenra_madrac/si3d_madracis_auretenra_madrac_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 440108,
+      "vertices": 14664,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "06d9771035e6ec9cfe9e600ec79d6412136203bf19de793bab8e02704b562c82",
+      "repo_file": "assets/nature/si3d_madracis_auretenra_madrac/si3d_madracis_auretenra_madrac_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_madracis_auretenra_madrac/si3d_madracis_auretenra_madrac_web.glb"
+    }
+  }
+}

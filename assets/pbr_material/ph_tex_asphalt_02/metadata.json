@@ -1,0 +1,162 @@
+{
+  "asset_id": "ph_tex_asphalt_02",
+  "name": "Asphalt 02 PBR Material",
+  "name_ko": "Asphalt 02 PBR 텍스처",
+  "description": "4K/8K scanned CC0 PBR material from Poly Haven (terrain, road, man made, outdoor, floor).",
+  "description_ko": "Poly Haven 스캔 CC0 4K PBR 재질 (terrain, road, man made, outdoor, floor).",
+  "category": "pbr_material",
+  "subcategory": "terrain",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Rob Tuytel",
+  "source_url": "https://polyhaven.com/a/asphalt_02",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/asphalt_02/asphalt_02_diff_2k.jpg",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Asphalt 02 PBR Material' by Rob Tuytel via Poly Haven (https://polyhaven.com/a/asphalt_02) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Asphalt 02 PBR Material' by Rob Tuytel via Poly Haven (https://polyhaven.com/a/asphalt_02) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 6,293,932 B (8,832 tris) -> WEB 1,521,348 B (8,832 tris, meshopt) / VR 1,333,848 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "e48c5b05a80dd802f63243989f1d5eb316866f926ae399f020a86bda24520ba1",
+  "downloaded_at": "2026-12-25T19:41:24Z",
+  "verified_at": "2026-12-25T19:41:24Z",
+  "tags": [
+    "cc0",
+    "polyhaven",
+    "4k",
+    "tarmac road",
+    "asphalt road",
+    "grey",
+    "terrain",
+    "pbr",
+    "flat",
+    "texture",
+    "road",
+    "cracks",
+    "cracking",
+    "asphalt",
+    "cracked",
+    "outdoor",
+    "man made",
+    "gritty",
+    "floor",
+    "tar",
+    "weathered"
+  ],
+  "preview_image": "assets/pbr_material/ph_tex_asphalt_02/preview.png",
+  "turntable_image": "assets/pbr_material/ph_tex_asphalt_02/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2024708,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "406bb4d1ab8537c88dd1ee97ea026a8e30a8672195ec86ebbd80bc38f7a3dd7e"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 6947400,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "23d6457bfdcc556f0cc21ed437da33bee115a3eaee28a8efdf086c2dd277b7eb"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 6293932,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "e48c5b05a80dd802f63243989f1d5eb316866f926ae399f020a86bda24520ba1"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1333848,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "ba3b7762cb512be0d84053ba48430a4382240e73bb559a433484039d7aef561d",
+      "repo_file": "assets/pbr_material/ph_tex_asphalt_02/ph_tex_asphalt_02_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_asphalt_02/ph_tex_asphalt_02_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1521348,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "73b372ac479d4ae7ca3f87b78e5daaa60f7275a46508e1839830590ce01f3655",
+      "repo_file": "assets/pbr_material/ph_tex_asphalt_02/ph_tex_asphalt_02_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_asphalt_02/ph_tex_asphalt_02_web.glb"
+    }
+  }
+}

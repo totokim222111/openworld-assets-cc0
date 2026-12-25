@@ -1,0 +1,149 @@
+{
+  "asset_id": "si3d_miracinonyx_inexpectatus_cope_d_fe_miraci",
+  "name": "Miracinonyx inexpectatus (Cope): D: Femur",
+  "name_ko": "Miracinonyx inexpectatus (Cope): D: Femur (스미소니언 자연사 화석)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Miracinonyx inexpectatus (Cope): D: Femur).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Miracinonyx inexpectatus (Cope): D: Femur).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "S",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:2a743ea7-5be5-4126-887a-0a7a9c97a8e5/Miracinonyx_inexpectatus_-Cope-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Miracinonyx inexpectatus (Cope): D: Femur' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Miracinonyx inexpectatus (Cope): D: Femur' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 12421,
+    "triangles": 20000,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.1664,
+        0,
+        -0.0302
+      ],
+      "max": [
+        0.1664,
+        0.0975,
+        0.0302
+      ],
+      "size": [
+        0.3328,
+        0.0975,
+        0.0604
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 137,248 B (20,000 tris) -> WEB 354,584 B (20,000 tris, meshopt) / VR 263,108 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "cebe5f24ee628ff310204cb9b332508d39675515ebf9c79e43aa6134a2af200e",
+  "downloaded_at": "2026-12-25T18:42:00Z",
+  "verified_at": "2026-12-25T18:42:00Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사 화석"
+  ],
+  "preview_image": "assets/nature/si3d_miracinonyx_inexpectatus_cope_d_fe_miraci/preview.png",
+  "turntable_image": "assets/nature/si3d_miracinonyx_inexpectatus_cope_d_fe_miraci/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 3456,
+      "vertices": 302,
+      "triangles": 600,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "3bba361d4b29a3d703c176982fc66d52224db0476c035fc775a17c04d01b572b"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 160268,
+      "vertices": 12421,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "2595a5b4369a1fb8c1ba3900c59c7ebda1a21c0e35a26afb2fbce7c115605a0f"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 142884,
+      "vertices": 12421,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "83703502198f23c0a0a90bdbd0039bc9ffc7cdff9ba7793dd4eeccaf49a7d78d"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 137248,
+      "vertices": 12421,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "cebe5f24ee628ff310204cb9b332508d39675515ebf9c79e43aa6134a2af200e"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 263108,
+      "vertices": 8249,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "bd180ca8ec6b87e7fcf1d6109d4836f42df084158b85db9f321ac99ad3e2b94f",
+      "repo_file": "assets/nature/si3d_miracinonyx_inexpectatus_cope_d_fe_miraci/si3d_miracinonyx_inexpectatus_cope_d_fe_miraci_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_miracinonyx_inexpectatus_cope_d_fe_miraci/si3d_miracinonyx_inexpectatus_cope_d_fe_miraci_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 354584,
+      "vertices": 12421,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "c594a1089320c36cee4ba53559878e28d1b35b7115451580c37d9fbc181cb464",
+      "repo_file": "assets/nature/si3d_miracinonyx_inexpectatus_cope_d_fe_miraci/si3d_miracinonyx_inexpectatus_cope_d_fe_miraci_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_miracinonyx_inexpectatus_cope_d_fe_miraci/si3d_miracinonyx_inexpectatus_cope_d_fe_miraci_web.glb"
+    }
+  }
+}

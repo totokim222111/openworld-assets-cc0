@@ -1,0 +1,149 @@
+{
+  "asset_id": "si3d_crassostrea_virginica_crasso",
+  "name": "Crassostrea virginica",
+  "name_ko": "Crassostrea virginica (스미소니언 전통 다기·주전자)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Crassostrea virginica).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Crassostrea virginica).",
+  "category": "heritage",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:587a17cc-572f-4012-82c4-bc1d3a9199d4/Crassostrea_virginica-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Crassostrea virginica' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Crassostrea virginica' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 12789,
+    "triangles": 20000,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0495,
+        0,
+        -0.026
+      ],
+      "max": [
+        0.0495,
+        0.1438,
+        0.026
+      ],
+      "size": [
+        0.0991,
+        0.1438,
+        0.0519
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 153,992 B (20,000 tris) -> WEB 398,160 B (20,000 tris, meshopt) / VR 383,548 B (20,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "ff933753a38636a4e7473b0c50f0ba216e9fdf4f36efd84971e9edd9ed76b158",
+  "downloaded_at": "2026-12-25T19:35:44Z",
+  "verified_at": "2026-12-25T19:35:44Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "heritage",
+    "전통 다기·주전자"
+  ],
+  "preview_image": "assets/heritage/si3d_crassostrea_virginica_crasso/preview.png",
+  "turntable_image": "assets/heritage/si3d_crassostrea_virginica_crasso/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 6664,
+      "vertices": 747,
+      "triangles": 1494,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d1ff70a0587258cab0222c744e2991cd604006f08fa229be20d2379762fdbd5f"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 178120,
+      "vertices": 12789,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "ca282396c9b2c24b1153b264c28bd367f8e316a7f4b423d8e0214dec2d043034"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 156992,
+      "vertices": 12789,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "d6da892ddc07a91b7b5325d8f486b081ab99b73cc2886652956720e2e261eb0b"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 153992,
+      "vertices": 12789,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "ff933753a38636a4e7473b0c50f0ba216e9fdf4f36efd84971e9edd9ed76b158"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 383548,
+      "vertices": 12789,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "8e6ba45083bea1ac37686c0c3fb9bcf923f6d3253b3126a4bf2147cd88b7ff15",
+      "repo_file": "assets/heritage/si3d_crassostrea_virginica_crasso/si3d_crassostrea_virginica_crasso_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_crassostrea_virginica_crasso/si3d_crassostrea_virginica_crasso_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 398160,
+      "vertices": 12789,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "62a66f5079f69e764d6f67bacc305276c578b360913296a1cac025323321372c",
+      "repo_file": "assets/heritage/si3d_crassostrea_virginica_crasso/si3d_crassostrea_virginica_crasso_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_crassostrea_virginica_crasso/si3d_crassostrea_virginica_crasso_web.glb"
+    }
+  }
+}

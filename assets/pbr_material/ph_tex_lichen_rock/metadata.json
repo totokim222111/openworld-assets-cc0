@@ -1,0 +1,156 @@
+{
+  "asset_id": "ph_tex_lichen_rock",
+  "name": "Lichen Rock PBR",
+  "name_ko": "Lichen Rock PBR 재질",
+  "description": "Photoscanned CC0 PBR texture set from Poly Haven (lichen_rock).",
+  "description_ko": "",
+  "category": "pbr_material",
+  "subcategory": "collection: verdant_trail",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Rico Cilliers",
+  "source_url": "https://polyhaven.com/a/lichen_rock",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/lichen_rock/lichen_rock_diff_2k.jpg",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Lichen Rock PBR' by Rico Cilliers via Poly Haven (https://polyhaven.com/a/lichen_rock) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Lichen Rock PBR' by Rico Cilliers via Poly Haven (https://polyhaven.com/a/lichen_rock) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 5,649,176 B (8,832 tris) -> WEB 1,223,796 B (8,832 tris, meshopt) / VR 1,077,416 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "a2928b6fabb8ef1731b5be61a88da3aa21427ca80e1b7403b6fc6a20231f39b4",
+  "downloaded_at": "2026-12-25T20:57:32Z",
+  "verified_at": "2026-12-25T20:57:32Z",
+  "tags": [
+    "texture",
+    "rock",
+    "boulder",
+    "stone",
+    "rock face",
+    "polyhaven",
+    "pbr",
+    "cliff",
+    "moss",
+    "4k",
+    "rugged",
+    "cc0",
+    "lichen",
+    "nature",
+    "mossy"
+  ],
+  "preview_image": "assets/pbr_material/ph_tex_lichen_rock/preview.png",
+  "turntable_image": "assets/pbr_material/ph_tex_lichen_rock/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1727156,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "03df5269134927bba9f58e1d2939b68690352e2942b2f5c34cd39210893eb41d"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 6302640,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "7f27eb5f30a35f460088c8a687d79f11282d0956142e4732ccc4568d3330d698"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 5649176,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "a2928b6fabb8ef1731b5be61a88da3aa21427ca80e1b7403b6fc6a20231f39b4"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1077416,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "d21fc2b8bfeaf34129b565e6abce8c9d1b70aa05e6875ff6aaf0e3044ff8c450",
+      "repo_file": "assets/pbr_material/ph_tex_lichen_rock/ph_tex_lichen_rock_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_lichen_rock/ph_tex_lichen_rock_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1223796,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "54e11a21d68244f043e103961e47b4cd5a1734c84fc64a86a9f78af6fd80a265",
+      "repo_file": "assets/pbr_material/ph_tex_lichen_rock/ph_tex_lichen_rock_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_lichen_rock/ph_tex_lichen_rock_web.glb"
+    }
+  }
+}

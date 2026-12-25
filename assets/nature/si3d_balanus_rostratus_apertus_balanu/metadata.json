@@ -1,0 +1,149 @@
+{
+  "asset_id": "si3d_balanus_rostratus_apertus_balanu",
+  "name": "Balanus rostratus apertus",
+  "name_ko": "Balanus rostratus apertus (스미소니언 어류 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Balanus rostratus apertus).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Balanus rostratus apertus).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:420941c7-bbf4-430d-be28-c837d8a8b464/Balanus_rostratus_apertus-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Balanus rostratus apertus' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Balanus rostratus apertus' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 13732,
+    "triangles": 20000,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.018,
+        0,
+        -0.0178
+      ],
+      "max": [
+        0.018,
+        0.0443,
+        0.0178
+      ],
+      "size": [
+        0.036,
+        0.0443,
+        0.0355
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 168,680 B (20,000 tris) -> WEB 409,060 B (20,000 tris, meshopt) / VR 306,068 B (11,998 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "4fefa8309800735ab029d8c0ee84c97f4004f09034117cf10efee97d6986cd41",
+  "downloaded_at": "2026-12-25T19:19:01Z",
+  "verified_at": "2026-12-25T19:19:01Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "어류 표본"
+  ],
+  "preview_image": "assets/nature/si3d_balanus_rostratus_apertus_balanu/preview.png",
+  "turntable_image": "assets/nature/si3d_balanus_rostratus_apertus_balanu/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 3764,
+      "vertices": 301,
+      "triangles": 598,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "ec2f684dc3ead3510cc58c659cdc3fe4ec8edff83663e986e20314c65b723e39"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 182996,
+      "vertices": 13732,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "6534d834d926d0cc872c1e966a3233bfdf1a54816a83b92bf579a33f36d8375d"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 162472,
+      "vertices": 13732,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "d4397dc186de955d24317a203e0d901ae0296121a8fc747b3556db0d2428923c"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 168680,
+      "vertices": 13732,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "4fefa8309800735ab029d8c0ee84c97f4004f09034117cf10efee97d6986cd41"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 306068,
+      "vertices": 9307,
+      "triangles": 11998,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "b6a636e9467d1bafdfae09218d7517584a1e707c4a2844e3f51cfe356e79b671",
+      "repo_file": "assets/nature/si3d_balanus_rostratus_apertus_balanu/si3d_balanus_rostratus_apertus_balanu_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_balanus_rostratus_apertus_balanu/si3d_balanus_rostratus_apertus_balanu_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 409060,
+      "vertices": 13732,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "01addccf0a5704ab5048dbcfd1fc31efdacc8a48b14ca9976ca52c35b8014c56",
+      "repo_file": "assets/nature/si3d_balanus_rostratus_apertus_balanu/si3d_balanus_rostratus_apertus_balanu_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_balanus_rostratus_apertus_balanu/si3d_balanus_rostratus_apertus_balanu_web.glb"
+    }
+  }
+}

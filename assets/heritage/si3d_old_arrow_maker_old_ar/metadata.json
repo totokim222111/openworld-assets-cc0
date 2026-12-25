@@ -1,0 +1,149 @@
+{
+  "asset_id": "si3d_old_arrow_maker_old_ar",
+  "name": "Old Arrow Maker",
+  "name_ko": "Old Arrow Maker (스미소니언 조각상)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Old Arrow Maker).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Old Arrow Maker).",
+  "category": "heritage",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:99ca3d6f-6d54-45a5-9b95-f8c245a662c2/Old_Arrow_Maker-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Old Arrow Maker' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Old Arrow Maker' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 13453,
+    "triangles": 20000,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.1742,
+        0,
+        -0.1726
+      ],
+      "max": [
+        0.1742,
+        0.5419,
+        0.1726
+      ],
+      "size": [
+        0.3485,
+        0.5419,
+        0.3453
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 166,100 B (20,000 tris) -> WEB 420,904 B (20,000 tris, meshopt) / VR 405,468 B (20,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "3bf9c83769045e91e1b212af8f5739d1ea7c6e554a3eef159540f05b2887091b",
+  "downloaded_at": "2026-12-25T18:41:48Z",
+  "verified_at": "2026-12-25T18:41:48Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "heritage",
+    "조각상"
+  ],
+  "preview_image": "assets/heritage/si3d_old_arrow_maker_old_ar/preview.png",
+  "turntable_image": "assets/heritage/si3d_old_arrow_maker_old_ar/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 6680,
+      "vertices": 738,
+      "triangles": 1500,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "a86bf267e0815f8907d111913eff7599540126957e84a50c511cce7f216094f2"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 186700,
+      "vertices": 13453,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "691f0feb2a5cb300ac431c90d14e1231f8351721010c4a22e201c13224d98332"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 166228,
+      "vertices": 13453,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "207975218f53a1131a6757ff8af9c8e9ad591a2c74a49aa55baada4ad7c59612"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 166100,
+      "vertices": 13453,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "3bf9c83769045e91e1b212af8f5739d1ea7c6e554a3eef159540f05b2887091b"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 405468,
+      "vertices": 13453,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "9891a1845e5b74f8e27bd2af6cbe51653402a8f51d5bf71b0e6fb97779c49616",
+      "repo_file": "assets/heritage/si3d_old_arrow_maker_old_ar/si3d_old_arrow_maker_old_ar_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_old_arrow_maker_old_ar/si3d_old_arrow_maker_old_ar_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 420904,
+      "vertices": 13453,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "f3eb88754b1da38d119be913349a187f60b89f3ce05b04f1c6b9977ede7023ba",
+      "repo_file": "assets/heritage/si3d_old_arrow_maker_old_ar/si3d_old_arrow_maker_old_ar_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_old_arrow_maker_old_ar/si3d_old_arrow_maker_old_ar_web.glb"
+    }
+  }
+}

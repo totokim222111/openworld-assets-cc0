@@ -1,0 +1,149 @@
+{
+  "asset_id": "si3d_peinaleopolynoe_santacatalina_peinal",
+  "name": "Peinaleopolynoe santacatalina",
+  "name_ko": "Peinaleopolynoe santacatalina (스미소니언 고대 용기 유물)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Peinaleopolynoe santacatalina).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Peinaleopolynoe santacatalina).",
+  "category": "heritage",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:a52917fc-9b80-4734-bf18-ddd3230693a3/Peinaleopolynoe_santacatalina-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Peinaleopolynoe santacatalina' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Peinaleopolynoe santacatalina' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 129133,
+    "triangles": 98574,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -4.7712,
+        0,
+        -1.8956
+      ],
+      "max": [
+        4.7712,
+        21.433,
+        1.8956
+      ],
+      "size": [
+        9.5423,
+        21.433,
+        3.7913
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 85.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,037,032 B (98,574 tris) -> WEB 2,540,940 B (89,674 tris, meshopt) / VR 2,513,528 B (85,208 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "8f65641b6512cc00c0217b6d8f210de7f559eae998e249d233fd5b097988f8a9",
+  "downloaded_at": "2026-12-25T19:05:08Z",
+  "verified_at": "2026-12-25T19:05:08Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "heritage",
+    "고대 용기 유물"
+  ],
+  "preview_image": "assets/heritage/si3d_peinaleopolynoe_santacatalina_peinal/preview.png",
+  "turntable_image": "assets/heritage/si3d_peinaleopolynoe_santacatalina_peinal/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 18344,
+      "vertices": 411,
+      "triangles": 1810,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c646754199bd2efedd435847899be00a4d6c78c071b1be519f63730caa6feecb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 622424,
+      "vertices": 129109,
+      "triangles": 98574,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "a9340c297839bceba22623e3261d7f5a4a481a23e7bae113ac23cea85fb7e2cb"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 582732,
+      "vertices": 129109,
+      "triangles": 98574,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "e2c9ed9535a955ff6c9a615995cf35a78576aa9df5cf129395089d968eba17fe"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1037032,
+      "vertices": 129133,
+      "triangles": 98574,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "8f65641b6512cc00c0217b6d8f210de7f559eae998e249d233fd5b097988f8a9"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 2513528,
+      "vertices": 119166,
+      "triangles": 85208,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "8f0f829bb9c0f7519f5fdc6d412ebb75e4051fc7c8bd985bac5376d70eb8a5b6",
+      "repo_file": "assets/heritage/si3d_peinaleopolynoe_santacatalina_peinal/si3d_peinaleopolynoe_santacatalina_peinal_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_peinaleopolynoe_santacatalina_peinal/si3d_peinaleopolynoe_santacatalina_peinal_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 2540940,
+      "vertices": 122651,
+      "triangles": 89674,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "b5d9acb51f74050016dbc19e0c72b8f57f934f6bd2dfc3ebf6a8dc642ce54690",
+      "repo_file": "assets/heritage/si3d_peinaleopolynoe_santacatalina_peinal/si3d_peinaleopolynoe_santacatalina_peinal_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_peinaleopolynoe_santacatalina_peinal/si3d_peinaleopolynoe_santacatalina_peinal_web.glb"
+    }
+  }
+}

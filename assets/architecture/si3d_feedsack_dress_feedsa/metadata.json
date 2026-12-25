@@ -1,0 +1,149 @@
+{
+  "asset_id": "si3d_feedsack_dress_feedsa",
+  "name": "Feedsack Dress",
+  "name_ko": "Feedsack Dress (스미소니언 전통 가옥·건축)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Feedsack Dress).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Feedsack Dress).",
+  "category": "architecture",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "S",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:cce6919a-24ef-4849-9575-8aec57264fac/NMAH_1992_0102-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Feedsack Dress' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Feedsack Dress' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 15598,
+    "triangles": 20000,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.2162,
+        0,
+        -0.5384
+      ],
+      "max": [
+        0.2162,
+        0.4605,
+        0.5384
+      ],
+      "size": [
+        0.4325,
+        0.4605,
+        1.0768
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 209,716 B (20,000 tris) -> WEB 518,368 B (20,000 tris, meshopt) / VR 498,512 B (20,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "f29871c12c60f9d9f67b32da6eb9e35a2d32f7bbeb2b971b52c55e8805b6379e",
+  "downloaded_at": "2026-12-25T19:12:19Z",
+  "verified_at": "2026-12-25T19:12:19Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "architecture",
+    "전통 가옥·건축"
+  ],
+  "preview_image": "assets/architecture/si3d_feedsack_dress_feedsa/preview.png",
+  "turntable_image": "assets/architecture/si3d_feedsack_dress_feedsa/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 7260,
+      "vertices": 843,
+      "triangles": 1500,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "22382e7b4a682b5d58f60e92946d122dffe6f3b07f0c14c671afb04d94371325"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 266560,
+      "vertices": 15597,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "f474193e0303311b551c5e97d5edb5da0f4fb79a0a3210eeb2740ff6d81a0e5f"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 215536,
+      "vertices": 15597,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "4f403b87d3b5c0f6d274d85a126d0514fc6f4008ed14bf440f2070e763fc60ac"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 209716,
+      "vertices": 15598,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "f29871c12c60f9d9f67b32da6eb9e35a2d32f7bbeb2b971b52c55e8805b6379e"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 498512,
+      "vertices": 15597,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "5bd8602aa618e9fdc91e0cfb521e978b3e42fedc65a4ceb7ebc0cc27e2dcf460",
+      "repo_file": "assets/architecture/si3d_feedsack_dress_feedsa/si3d_feedsack_dress_feedsa_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/architecture/si3d_feedsack_dress_feedsa/si3d_feedsack_dress_feedsa_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 518368,
+      "vertices": 15597,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "c51b710d38c884a3609d5fdaca5cb81501c636fa2af35268e11860ff2ec1928c",
+      "repo_file": "assets/architecture/si3d_feedsack_dress_feedsa/si3d_feedsack_dress_feedsa_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/architecture/si3d_feedsack_dress_feedsa/si3d_feedsack_dress_feedsa_web.glb"
+    }
+  }
+}

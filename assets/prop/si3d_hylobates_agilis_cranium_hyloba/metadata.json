@@ -1,0 +1,149 @@
+{
+  "asset_id": "si3d_hylobates_agilis_cranium_hyloba",
+  "name": "Hylobates agilis: Cranium",
+  "name_ko": "Hylobates agilis: Cranium (스미소니언 고대 함·상자)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Hylobates agilis: Cranium).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Hylobates agilis: Cranium).",
+  "category": "prop",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:3ebb8219-7d17-49ca-92a4-cdf63f7e1469/USNM123154_cranium_-500_dec-150k-4096-high.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Hylobates agilis: Cranium' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Hylobates agilis: Cranium' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 123963,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 4096,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -34.9612,
+        0,
+        -52.6588
+      ],
+      "max": [
+        34.9612,
+        57.3098,
+        52.6588
+      ],
+      "size": [
+        69.9224,
+        57.3098,
+        105.3175
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 4,769,600 B (150,000 tris) -> WEB 1,222,192 B (33,740 tris, meshopt) / VR 1,013,824 B (33,778 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "c0eb4729d9e388a23fa13b8d09e510bf82d44857038315f7586b22f2938d8fda",
+  "downloaded_at": "2026-12-25T19:21:56Z",
+  "verified_at": "2026-12-25T19:21:56Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "prop",
+    "고대 함·상자"
+  ],
+  "preview_image": "assets/prop/si3d_hylobates_agilis_cranium_hyloba/preview.png",
+  "turntable_image": "assets/prop/si3d_hylobates_agilis_cranium_hyloba/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 20728,
+      "vertices": 1036,
+      "triangles": 2970,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b7a550b4d401867f2dfd0cdf8662abd10f58fa49619a8a86184ab3df3fd243cb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1252644,
+      "vertices": 50099,
+      "triangles": 39976,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "d5c7156eb9816be9ce9198ef1d99c936ca839994f77ce20a0f7ca59ccfef2fbe"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 4623548,
+      "vertices": 123963,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "f99215012627a20656a6a69bc789f43d71dc4b35515bb70ba2b20be2b4123d6e"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 4769600,
+      "vertices": 123963,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "original",
+      "checksum": "c0eb4729d9e388a23fa13b8d09e510bf82d44857038315f7586b22f2938d8fda"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1013824,
+      "vertices": 44651,
+      "triangles": 33778,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "4dfc6ec56c655f75fe03a5d7f262d4a17e015ba99310cd124c23c39afbe36241",
+      "repo_file": "assets/prop/si3d_hylobates_agilis_cranium_hyloba/si3d_hylobates_agilis_cranium_hyloba_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/si3d_hylobates_agilis_cranium_hyloba/si3d_hylobates_agilis_cranium_hyloba_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1222192,
+      "vertices": 44619,
+      "triangles": 33740,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "1c223f1e21d246341c9b796d9c38c5752c3c4fd7547db4ebe58679db9f592baf",
+      "repo_file": "assets/prop/si3d_hylobates_agilis_cranium_hyloba/si3d_hylobates_agilis_cranium_hyloba_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/si3d_hylobates_agilis_cranium_hyloba/si3d_hylobates_agilis_cranium_hyloba_web.glb"
+    }
+  }
+}

@@ -1,0 +1,159 @@
+{
+  "asset_id": "ph_tex_concrete_pavement",
+  "name": "Concrete Pavement PBR",
+  "name_ko": "Concrete Pavement PBR 재질",
+  "description": "Photoscanned CC0 PBR texture set from Poly Haven (concrete_pavement).",
+  "description_ko": "",
+  "category": "pbr_material",
+  "subcategory": "floor",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Charlotte Baglioni",
+  "source_url": "https://polyhaven.com/a/concrete_pavement",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_pavement/concrete_pavement_diff_2k.jpg",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Concrete Pavement PBR' by Charlotte Baglioni via Poly Haven (https://polyhaven.com/a/concrete_pavement) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Concrete Pavement PBR' by Charlotte Baglioni via Poly Haven (https://polyhaven.com/a/concrete_pavement) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 5,464,972 B (8,832 tris) -> WEB 1,065,784 B (8,832 tris, meshopt) / VR 934,988 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "b2200ceda81a16e1c4d58825edd9adeff5bdf90595638a100d6d381a602a5f7a",
+  "downloaded_at": "2026-12-25T20:59:27Z",
+  "verified_at": "2026-12-25T20:59:27Z",
+  "tags": [
+    "flat",
+    "rough",
+    "exterior",
+    "urban",
+    "floor",
+    "polyhaven",
+    "pavers",
+    "pbr",
+    "concrete",
+    "pavement",
+    "cement",
+    "outdoor flooring",
+    "coarse",
+    "cc0",
+    "sidewalk",
+    "4k",
+    "texture",
+    "rough  "
+  ],
+  "preview_image": "assets/pbr_material/ph_tex_concrete_pavement/preview.png",
+  "turntable_image": "assets/pbr_material/ph_tex_concrete_pavement/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1569148,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "45a130bc31399fe935f595f20e5498880b0e7de9b1a217335d09272250361309"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 6118440,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "f07bbc93c39687b86b32f704db6b0a4032e3624c02f5eb5b9654eaa33cea0970"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 5464972,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "b2200ceda81a16e1c4d58825edd9adeff5bdf90595638a100d6d381a602a5f7a"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 934988,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "133aa3153347ebbcb8223db38183cc1027e8aa9ad3bcbb35147e2c43da8a6b2c",
+      "repo_file": "assets/pbr_material/ph_tex_concrete_pavement/ph_tex_concrete_pavement_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_concrete_pavement/ph_tex_concrete_pavement_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1065784,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "ae11ceee1a2aef62b820775abaac6b826ac0afbdadbbb30670fa19182eb2cd76",
+      "repo_file": "assets/pbr_material/ph_tex_concrete_pavement/ph_tex_concrete_pavement_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_concrete_pavement/ph_tex_concrete_pavement_web.glb"
+    }
+  }
+}

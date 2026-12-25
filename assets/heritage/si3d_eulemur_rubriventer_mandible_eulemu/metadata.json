@@ -1,0 +1,149 @@
+{
+  "asset_id": "si3d_eulemur_rubriventer_mandible_eulemu",
+  "name": "Eulemur rubriventer: Mandible",
+  "name_ko": "Eulemur rubriventer: Mandible (스미소니언 고대 두상 조각)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Eulemur rubriventer: Mandible).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Eulemur rubriventer: Mandible).",
+  "category": "heritage",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:1851979a-50c1-4361-a0d0-2e7de9b20358/USNM63335_mandible_-100-150k-4096-high.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Eulemur rubriventer: Mandible' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Eulemur rubriventer: Mandible' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 70460,
+    "triangles": 117000,
+    "materials": 1,
+    "texture_resolution": 4096,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -20.6186,
+        0,
+        -29.9623
+      ],
+      "max": [
+        20.6186,
+        25.9297,
+        29.9623
+      ],
+      "size": [
+        41.2372,
+        25.9297,
+        59.9246
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,086,480 B (117,000 tris) -> WEB 1,460,344 B (90,000 tris, meshopt) / VR 671,240 B (35,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "72e25adb03df70b0fbbd58c837eeba3f9b5ae79d67840c5272aa39851dfd91d2",
+  "downloaded_at": "2026-12-25T19:34:08Z",
+  "verified_at": "2026-12-25T19:34:08Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "heritage",
+    "고대 두상 조각"
+  ],
+  "preview_image": "assets/heritage/si3d_eulemur_rubriventer_mandible_eulemu/preview.png",
+  "turntable_image": "assets/heritage/si3d_eulemur_rubriventer_mandible_eulemu/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10600,
+      "vertices": 1109,
+      "triangles": 2322,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c8db76c1623ad85af8e957e47779f90f678ffc0d48c6d7ad5bebc5b1cd8d02ad"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 942664,
+      "vertices": 70457,
+      "triangles": 117000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "6e4a6268015e5b03df458861296192ee670d954e305b3da65192f4b97b7c851b"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1135996,
+      "vertices": 70457,
+      "triangles": 117000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "58fd5d6e574664ecdfe9f252aee2dcecd4659fcfb2bc0f846d9cf0bc268255c6"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1086480,
+      "vertices": 70460,
+      "triangles": 117000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "original",
+      "checksum": "72e25adb03df70b0fbbd58c837eeba3f9b5ae79d67840c5272aa39851dfd91d2"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 671240,
+      "vertices": 26915,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "888cfa7e2b5df2306cadb33b379148aa71bdd058fb3cc49ce2db38890523df46",
+      "repo_file": "assets/heritage/si3d_eulemur_rubriventer_mandible_eulemu/si3d_eulemur_rubriventer_mandible_eulemu_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_eulemur_rubriventer_mandible_eulemu/si3d_eulemur_rubriventer_mandible_eulemu_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1460344,
+      "vertices": 56795,
+      "triangles": 90000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "12539545724d4dabbf4c9e92bec9d3a63570f92ea79b13de894f790fec1db7a5",
+      "repo_file": "assets/heritage/si3d_eulemur_rubriventer_mandible_eulemu/si3d_eulemur_rubriventer_mandible_eulemu_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_eulemur_rubriventer_mandible_eulemu/si3d_eulemur_rubriventer_mandible_eulemu_web.glb"
+    }
+  }
+}

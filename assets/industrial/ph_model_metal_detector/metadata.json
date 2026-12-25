@@ -1,0 +1,154 @@
+{
+  "asset_id": "ph_model_metal_detector",
+  "name": "Metal Detector",
+  "name_ko": "Metal Detector (산업시설)",
+  "description": "Production-ready CC0 3D asset from Poly Haven (props, electronics).",
+  "description_ko": "Poly Haven 공개 CC0 PBR 3D 에셋 (props, electronics).",
+  "category": "industrial",
+  "subcategory": "props",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Kuutti Siitonen",
+  "source_url": "https://polyhaven.com/a/metal_detector",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/metal_detector/metal_detector_2k.gltf",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Metal Detector' by Kuutti Siitonen via Poly Haven (https://polyhaven.com/a/metal_detector) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Metal Detector' by Kuutti Siitonen via Poly Haven (https://polyhaven.com/a/metal_detector) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLTF",
+    "vertices": 13399,
+    "triangles": 15518,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.1446,
+        0,
+        -0.5949
+      ],
+      "max": [
+        0.1446,
+        1.1219,
+        0.5949
+      ],
+      "size": [
+        0.2891,
+        1.1219,
+        1.1899
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 3,249 B (15,518 tris) -> WEB 932,828 B (15,518 tris, meshopt) / VR 371,956 B (15,518 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "a7568f7b7137901569ccff2b28d97e3052e4b552d38ab4a24362185c34fefe1f",
+  "downloaded_at": "2026-12-25T19:19:58Z",
+  "verified_at": "2026-12-25T19:19:58Z",
+  "tags": [
+    "detector",
+    "equipment",
+    "props",
+    "polyhaven",
+    "cc0",
+    "exploration",
+    "archaeology",
+    "technology",
+    "pbr",
+    "adventure",
+    "electronics",
+    "3d-model",
+    "treasure"
+  ],
+  "preview_image": "assets/industrial/ph_model_metal_detector/preview.png",
+  "turntable_image": "assets/industrial/ph_model_metal_detector/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 57816,
+      "vertices": 1943,
+      "triangles": 1666,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "53d712266a2570262b34f6b22ae8c7f24d83dc1f9d8aa282742992b7156cbece"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1285264,
+      "vertices": 13399,
+      "triangles": 15518,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "35da275689f18fbcadbad551fbf3adf01011244a02dd02975d07108b725f2304"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5935460,
+      "vertices": 13399,
+      "triangles": 15518,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "d391fb36920a4402c65b3e80ffefa47ecf15cd9efd35e922148577b199dd3de5"
+    },
+    "SOURCE": {
+      "format": "GLTF",
+      "file_size": 3249,
+      "vertices": 13399,
+      "triangles": 15518,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "a7568f7b7137901569ccff2b28d97e3052e4b552d38ab4a24362185c34fefe1f"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 371956,
+      "vertices": 13399,
+      "triangles": 15518,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "c9638797dded1e62ca0e4c0a0f211fc6020ae4431a65bc3d423617e879355161",
+      "repo_file": "assets/industrial/ph_model_metal_detector/ph_model_metal_detector_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/industrial/ph_model_metal_detector/ph_model_metal_detector_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 932828,
+      "vertices": 13399,
+      "triangles": 15518,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "4798ee846c48ad05c3025cb827f631d12ad11580016cbae997a5019e03169aee",
+      "repo_file": "assets/industrial/ph_model_metal_detector/ph_model_metal_detector_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/industrial/ph_model_metal_detector/ph_model_metal_detector_web.glb"
+    }
+  }
+}

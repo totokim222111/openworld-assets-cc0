@@ -1,0 +1,146 @@
+{
+  "asset_id": "khronos_directionallight",
+  "name": "Directional Light",
+  "name_ko": "Directional Light (Khronos PBR 표준 모델)",
+  "description": "Official Khronos Group glTF 2.0 PBR reference model (DirectionalLight).",
+  "description_ko": "Khronos Group 공식 glTF 2.0 PBR 표준 3D 모델 (DirectionalLight).",
+  "category": "prop",
+  "subcategory": "pbr_reference",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Khronos Group glTF Sample Assets",
+  "author": "2020, Public. [Creative Commons Zero v1.0 Universal](https://creativecommons.org/publicdom",
+  "source_url": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/DirectionalLight",
+  "original_download_url": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/DirectionalLight/glTF-Binary/DirectionalLight.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Directional Light' by 2020, Public. [Creative Commons Zero v1.0 Universal](https://creativecommons.org/publicdom via Khronos Group glTF Sample Assets (https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/DirectionalLight) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Directional Light' by 2020, Public. [Creative Commons Zero v1.0 Universal](https://creativecommons.org/publicdom via Khronos Group glTF Sample Assets (https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/DirectionalLight) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 16122,
+    "triangles": 31800,
+    "materials": 3,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.817,
+        0,
+        -0.217
+      ],
+      "max": [
+        0.817,
+        0.4341,
+        0.217
+      ],
+      "size": [
+        1.634,
+        0.4341,
+        0.434
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 69.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 453,520 B (31,800 tris) -> WEB 34,036 B (15,000 tris, meshopt) / VR 15,276 B (4,998 tris, 3 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "82e50feb151203f431a3b43985e9f4b2a54131b61a7a8677954922630d90f3de",
+  "downloaded_at": "2026-12-25T19:28:58Z",
+  "verified_at": "2026-12-25T19:28:58Z",
+  "tags": [
+    "gltf",
+    "khronos",
+    "directionallight",
+    "testing",
+    "pbr"
+  ],
+  "preview_image": "assets/prop/khronos_directionallight/preview.png",
+  "turntable_image": "assets/prop/khronos_directionallight/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 24396,
+      "vertices": 648,
+      "triangles": 1200,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "55381b8d0903b2dd20a3afcddf1806261ab77d2e5ff4cf85c08402ced05b07a8"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 194804,
+      "vertices": 16122,
+      "triangles": 31800,
+      "draw_calls": 3,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "affc18050884965d252535e94ea4fe876586a72019cb938008d6956aa31471ad"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 194804,
+      "vertices": 16122,
+      "triangles": 31800,
+      "draw_calls": 3,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "affc18050884965d252535e94ea4fe876586a72019cb938008d6956aa31471ad"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 453520,
+      "vertices": 16122,
+      "triangles": 31800,
+      "draw_calls": 3,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "82e50feb151203f431a3b43985e9f4b2a54131b61a7a8677954922630d90f3de"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 15276,
+      "vertices": 2586,
+      "triangles": 4998,
+      "draw_calls": 3,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "8062a2613d15376923c69e42c9c637afb9ba7da98777de05aae9050eedb3b4f5",
+      "repo_file": "assets/prop/khronos_directionallight/khronos_directionallight_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/khronos_directionallight/khronos_directionallight_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 34036,
+      "vertices": 7629,
+      "triangles": 15000,
+      "draw_calls": 3,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "267341eb0969314271716cb5703c0b0f66801900363770e684c868743b30cd02",
+      "repo_file": "assets/prop/khronos_directionallight/khronos_directionallight_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/khronos_directionallight/khronos_directionallight_web.glb"
+    }
+  }
+}

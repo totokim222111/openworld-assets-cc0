@@ -1,0 +1,149 @@
+{
+  "asset_id": "si3d_propithecus_diadema_mandible_propit",
+  "name": "Propithecus diadema: Mandible",
+  "name_ko": "Propithecus diadema: Mandible (스미소니언 박물관 두상 조각)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Propithecus diadema: Mandible).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Propithecus diadema: Mandible).",
+  "category": "heritage",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:02d8abd5-fd62-44f5-821a-da045111ee6c/USNM63350_Mandible_0-150k-4096-high.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Propithecus diadema: Mandible' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Propithecus diadema: Mandible' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 74358,
+    "triangles": 119746,
+    "materials": 1,
+    "texture_resolution": 4096,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -37.2927,
+        0,
+        -37.1971
+      ],
+      "max": [
+        37.2927,
+        10.7715,
+        37.1971
+      ],
+      "size": [
+        74.5854,
+        10.7715,
+        74.3942
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,096,856 B (119,746 tris) -> WEB 1,488,308 B (90,000 tris, meshopt) / VR 694,644 B (35,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "12cf6e35cc472e3da9168e348a5e907f4aeb1d9a39e58820e9ab18d93b604437",
+  "downloaded_at": "2026-12-25T19:15:39Z",
+  "verified_at": "2026-12-25T19:15:39Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "heritage",
+    "박물관 두상 조각"
+  ],
+  "preview_image": "assets/heritage/si3d_propithecus_diadema_mandible_propit/preview.png",
+  "turntable_image": "assets/heritage/si3d_propithecus_diadema_mandible_propit/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 11404,
+      "vertices": 1135,
+      "triangles": 2350,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "64a2a6005ea602ac53fd3bd87fa4930d5adc31234bd6f496b61f0a6f69b72d2a"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 947552,
+      "vertices": 74348,
+      "triangles": 119746,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "0f1eefbd4227468cef24bbfdc7eb18433a658aebbe18a6bee1685fe9be21aa6d"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1135908,
+      "vertices": 74348,
+      "triangles": 119746,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "b74184a94314c61a5fc56cbe5f8cfcca714a903da7fecbef53397436debd28b0"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1096856,
+      "vertices": 74358,
+      "triangles": 119746,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "original",
+      "checksum": "12cf6e35cc472e3da9168e348a5e907f4aeb1d9a39e58820e9ab18d93b604437"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 694644,
+      "vertices": 28417,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "57f61cfbed7e32e69a6cf42ae875e0e28a1c50dde9d71e75a97a7baa34f473b5",
+      "repo_file": "assets/heritage/si3d_propithecus_diadema_mandible_propit/si3d_propithecus_diadema_mandible_propit_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_propithecus_diadema_mandible_propit/si3d_propithecus_diadema_mandible_propit_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1488308,
+      "vertices": 59030,
+      "triangles": 90000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "3aa0b3a85e04faf4334b6bfaedfe5a0db31b3ec51b4dcc7bdea516c5322203a3",
+      "repo_file": "assets/heritage/si3d_propithecus_diadema_mandible_propit/si3d_propithecus_diadema_mandible_propit_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_propithecus_diadema_mandible_propit/si3d_propithecus_diadema_mandible_propit_web.glb"
+    }
+  }
+}

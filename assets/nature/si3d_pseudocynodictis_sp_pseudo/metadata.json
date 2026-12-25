@@ -1,0 +1,149 @@
+{
+  "asset_id": "si3d_pseudocynodictis_sp_pseudo",
+  "name": "Pseudocynodictis sp",
+  "name_ko": "Pseudocynodictis sp (스미소니언 두개골 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Pseudocynodictis sp).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Pseudocynodictis sp).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:0ad60c18-e01f-4042-87e8-0e34a5835d57/Pseudocynodictis_sp-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Pseudocynodictis sp' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Pseudocynodictis sp' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 12739,
+    "triangles": 20000,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0441,
+        0,
+        -0.0167
+      ],
+      "max": [
+        0.0441,
+        0.0433,
+        0.0167
+      ],
+      "size": [
+        0.0881,
+        0.0433,
+        0.0334
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 149,248 B (20,000 tris) -> WEB 375,412 B (20,000 tris, meshopt) / VR 277,248 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "c4cdb23916b1a9845015724c32ceb1cd2762848326a3b660b79948ff95d4e347",
+  "downloaded_at": "2026-12-25T18:45:25Z",
+  "verified_at": "2026-12-25T18:45:25Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "두개골 표본"
+  ],
+  "preview_image": "assets/nature/si3d_pseudocynodictis_sp_pseudo/preview.png",
+  "turntable_image": "assets/nature/si3d_pseudocynodictis_sp_pseudo/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 3604,
+      "vertices": 302,
+      "triangles": 600,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "2532e0ade553c101c2370127c70fb3bb5641b208f8389042e4caa01138c70680"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 167352,
+      "vertices": 12739,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "4baad222caed77eb2ef4f87887807ec22e0141018d7deaed71f577f076365fea"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 151276,
+      "vertices": 12739,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "e778dd8be7558d0019530d5aad05fe89c6a2ac6d35d446f34e3f06eaad9baf71"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 149248,
+      "vertices": 12739,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "c4cdb23916b1a9845015724c32ceb1cd2762848326a3b660b79948ff95d4e347"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 277248,
+      "vertices": 8437,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "dc9c1777a58b65ea01b5f086a233e042435493c5e94ef9b008831c3ee79a26b6",
+      "repo_file": "assets/nature/si3d_pseudocynodictis_sp_pseudo/si3d_pseudocynodictis_sp_pseudo_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_pseudocynodictis_sp_pseudo/si3d_pseudocynodictis_sp_pseudo_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 375412,
+      "vertices": 12739,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "2952df184a7227327247641353450c4d5ae6e47aba011b9a788b2ff6d11d77f3",
+      "repo_file": "assets/nature/si3d_pseudocynodictis_sp_pseudo/si3d_pseudocynodictis_sp_pseudo_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_pseudocynodictis_sp_pseudo/si3d_pseudocynodictis_sp_pseudo_web.glb"
+    }
+  }
+}

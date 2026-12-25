@@ -1,0 +1,149 @@
+{
+  "asset_id": "si3d_echinopora_undulata_echino",
+  "name": "Echinopora undulata",
+  "name_ko": "Echinopora undulata (스미소니언 조각상·유물)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Echinopora undulata).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Echinopora undulata).",
+  "category": "heritage",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "S",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:4e923578-5f87-4bbc-88ae-c1ce04591d8d/Echinopora_undulata-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Echinopora undulata' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Echinopora undulata' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 12393,
+    "triangles": 20000,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0359,
+        0,
+        -0.0525
+      ],
+      "max": [
+        0.0359,
+        0.1083,
+        0.0525
+      ],
+      "size": [
+        0.0719,
+        0.1083,
+        0.105
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 142,752 B (20,000 tris) -> WEB 379,436 B (20,000 tris, meshopt) / VR 367,052 B (20,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "d791ce47de03c420523c8d91421ecf4b5a3338e9930f2545ef00d29f3ab109db",
+  "downloaded_at": "2026-12-25T18:40:48Z",
+  "verified_at": "2026-12-25T18:40:48Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "heritage",
+    "조각상·유물"
+  ],
+  "preview_image": "assets/heritage/si3d_echinopora_undulata_echino/preview.png",
+  "turntable_image": "assets/heritage/si3d_echinopora_undulata_echino/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 6748,
+      "vertices": 752,
+      "triangles": 1500,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "f24f9e2747df46328150cc2c90898674efea3cc79d3a1735696314fbbf0ac05b"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 163932,
+      "vertices": 12393,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "642fe3a5f519aed1616a55ee2b6feb08d4feeb1e32247742e1ccaee41e80ffdf"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 147960,
+      "vertices": 12393,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "40f8d3f069b8e83487ad0e32948427830a44b1746bd0c82ffeb783ea0b85ec28"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 142752,
+      "vertices": 12393,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "d791ce47de03c420523c8d91421ecf4b5a3338e9930f2545ef00d29f3ab109db"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 367052,
+      "vertices": 12393,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "7c9fc92337f8c284fdb945dc42b3816f36e9bf9c9f2600fd64971f9b2c7d9aef",
+      "repo_file": "assets/heritage/si3d_echinopora_undulata_echino/si3d_echinopora_undulata_echino_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_echinopora_undulata_echino/si3d_echinopora_undulata_echino_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 379436,
+      "vertices": 12393,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "c01ec9d254092e57b84522728c9743d9c01433334229da121ac0600f2944c0f9",
+      "repo_file": "assets/heritage/si3d_echinopora_undulata_echino/si3d_echinopora_undulata_echino_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_echinopora_undulata_echino/si3d_echinopora_undulata_echino_web.glb"
+    }
+  }
+}

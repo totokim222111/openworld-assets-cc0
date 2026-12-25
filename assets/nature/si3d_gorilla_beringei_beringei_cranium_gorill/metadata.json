@@ -1,0 +1,149 @@
+{
+  "asset_id": "si3d_gorilla_beringei_beringei_cranium_gorill",
+  "name": "Gorilla beringei beringei: Cranium",
+  "name_ko": "Gorilla beringei beringei: Cranium (스미소니언 두개골 화석)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Gorilla beringei beringei: Cranium).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Gorilla beringei beringei: Cranium).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:239f6b3d-ce4b-4af8-b2d5-7ef5cbd7d185/USNM545033_Cranium_-600_dec-150k-4096-high.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Gorilla beringei beringei: Cranium' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Gorilla beringei beringei: Cranium' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 147776,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 4096,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -72.9665,
+        0,
+        -103.3734
+      ],
+      "max": [
+        72.9665,
+        124.366,
+        103.3734
+      ],
+      "size": [
+        145.9329,
+        124.366,
+        206.7467
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 85.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 7,423,528 B (150,000 tris) -> WEB 2,156,300 B (58,718 tris, meshopt) / VR 1,774,432 B (58,746 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "13cc2082cd25cf1488ad8af32087692430664621d48876d81518b156c0c809cf",
+  "downloaded_at": "2026-12-25T19:10:45Z",
+  "verified_at": "2026-12-25T19:10:45Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "두개골 화석"
+  ],
+  "preview_image": "assets/nature/si3d_gorilla_beringei_beringei_cranium_gorill/preview.png",
+  "turntable_image": "assets/nature/si3d_gorilla_beringei_beringei_cranium_gorill/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 20128,
+      "vertices": 970,
+      "triangles": 2750,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "eb0b8783bf3f1d18754f419e2cbfc1eddc496ef26c0e6137e9b7e5c64363c760"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2333948,
+      "vertices": 116185,
+      "triangles": 99954,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "5be0f464e84d38fdc0b2f0add0552e1f19cb3fefb77d4efd0f870a9df88dd1f2"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 7101816,
+      "vertices": 147776,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "5814125b88cd0af84f2e4b1d7f7ca44451277843cd00cd46e5198e060a8f0b1d"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 7423528,
+      "vertices": 147776,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "original",
+      "checksum": "13cc2082cd25cf1488ad8af32087692430664621d48876d81518b156c0c809cf"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1774432,
+      "vertices": 80976,
+      "triangles": 58746,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "fc8a7eede97d32608d5069147e0668a451bd953212ecb051126ef7b005171694",
+      "repo_file": "assets/nature/si3d_gorilla_beringei_beringei_cranium_gorill/si3d_gorilla_beringei_beringei_cranium_gorill_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_gorilla_beringei_beringei_cranium_gorill/si3d_gorilla_beringei_beringei_cranium_gorill_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 2156300,
+      "vertices": 80939,
+      "triangles": 58718,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "c5437aa12534d1f36c155342fd6e544ee9e553f23e4f18206472ecf8d87fd8c6",
+      "repo_file": "assets/nature/si3d_gorilla_beringei_beringei_cranium_gorill/si3d_gorilla_beringei_beringei_cranium_gorill_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_gorilla_beringei_beringei_cranium_gorill/si3d_gorilla_beringei_beringei_cranium_gorill_web.glb"
+    }
+  }
+}

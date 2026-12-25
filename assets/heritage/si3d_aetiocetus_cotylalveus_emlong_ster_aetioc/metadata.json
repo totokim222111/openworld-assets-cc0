@@ -1,0 +1,149 @@
+{
+  "asset_id": "si3d_aetiocetus_cotylalveus_emlong_ster_aetioc",
+  "name": "Aetiocetus cotylalveus Emlong: Sternum",
+  "name_ko": "Aetiocetus cotylalveus Emlong: Sternum (스미소니언 조각상·유물)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Aetiocetus cotylalveus Emlong: Sternum).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Aetiocetus cotylalveus Emlong: Sternum).",
+  "category": "heritage",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "S",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:926b31df-8167-4d6b-99c9-dea2f9c73a54/Aetiocetus_cotylalveus_Emlong-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Aetiocetus cotylalveus Emlong: Sternum' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Aetiocetus cotylalveus Emlong: Sternum' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 12414,
+    "triangles": 20000,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0531,
+        0,
+        -0.0279
+      ],
+      "max": [
+        0.0531,
+        0.1045,
+        0.0279
+      ],
+      "size": [
+        0.1062,
+        0.1045,
+        0.0559
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 139,496 B (20,000 tris) -> WEB 371,108 B (20,000 tris, meshopt) / VR 358,388 B (20,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "481158b71d5b7dfd6897de975510451735c3fceb58cb06f737e268ed281c3024",
+  "downloaded_at": "2026-12-25T18:40:24Z",
+  "verified_at": "2026-12-25T18:40:24Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "heritage",
+    "조각상·유물"
+  ],
+  "preview_image": "assets/heritage/si3d_aetiocetus_cotylalveus_emlong_ster_aetioc/preview.png",
+  "turntable_image": "assets/heritage/si3d_aetiocetus_cotylalveus_emlong_ster_aetioc/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 6780,
+      "vertices": 752,
+      "triangles": 1500,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "8c9e0018bb408f16802904d9d96092b76eb8199ac09cba2b7710c62d16736b6c"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 154308,
+      "vertices": 12414,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "65839ef9cae8c543d1d29f39da7a29b72bc170e55e43a4e0781819ff10d10a76"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 140768,
+      "vertices": 12414,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "0aa9ce3cbbda06ad241fbb32b031997a8fc163196b8af1a8aaddb79f0ff4b701"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 139496,
+      "vertices": 12414,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "481158b71d5b7dfd6897de975510451735c3fceb58cb06f737e268ed281c3024"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 358388,
+      "vertices": 12414,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "5c10123201f573248ac1cd64d782b6fdc85542f8f2e8c61ced96fc7c7fd00577",
+      "repo_file": "assets/heritage/si3d_aetiocetus_cotylalveus_emlong_ster_aetioc/si3d_aetiocetus_cotylalveus_emlong_ster_aetioc_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_aetiocetus_cotylalveus_emlong_ster_aetioc/si3d_aetiocetus_cotylalveus_emlong_ster_aetioc_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 371108,
+      "vertices": 12414,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "fd440a3edf0acbddedb09d0d7aea66c388f09287e77845c2d93ffedcf810ecae",
+      "repo_file": "assets/heritage/si3d_aetiocetus_cotylalveus_emlong_ster_aetioc/si3d_aetiocetus_cotylalveus_emlong_ster_aetioc_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_aetiocetus_cotylalveus_emlong_ster_aetioc/si3d_aetiocetus_cotylalveus_emlong_ster_aetioc_web.glb"
+    }
+  }
+}

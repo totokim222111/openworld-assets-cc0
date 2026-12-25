@@ -1,0 +1,159 @@
+{
+  "asset_id": "ph_tex_wood_table",
+  "name": "Wood Table PBR",
+  "name_ko": "Wood Table PBR 재질",
+  "description": "Photoscanned CC0 PBR texture set from Poly Haven (wood_table).",
+  "description_ko": "",
+  "category": "pbr_material",
+  "subcategory": "wood",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Dimitrios Savva",
+  "source_url": "https://polyhaven.com/a/wood_table",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/wood_table/wood_table_diff_2k.jpg",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Wood Table PBR' by Dimitrios Savva via Poly Haven (https://polyhaven.com/a/wood_table) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Wood Table PBR' by Dimitrios Savva via Poly Haven (https://polyhaven.com/a/wood_table) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 4,430,616 B (8,832 tris) -> WEB 831,776 B (8,832 tris, meshopt) / VR 718,116 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "bba0341e6dce3c9939ff23664af7bd3ab188adca3970aa3f3423bee942ef352e",
+  "downloaded_at": "2026-12-25T20:55:55Z",
+  "verified_at": "2026-12-25T20:55:55Z",
+  "tags": [
+    "roughhewn",
+    "pbr",
+    "pine",
+    "polyhaven",
+    "coated wood",
+    "saw marks",
+    "wood",
+    "planks",
+    "plank",
+    "4k",
+    "cc0",
+    "wooden knots",
+    "wood grain",
+    "coated finish",
+    "knots",
+    "pine wood",
+    "texture",
+    "wooden"
+  ],
+  "preview_image": "assets/pbr_material/ph_tex_wood_table/preview.png",
+  "turntable_image": "assets/pbr_material/ph_tex_wood_table/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1335140,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "718233f16be2d92f4c11cd46813e4162ab17820e98cfc1c71c50fd5e3e806a91"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5084080,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "6594871fa52b63ec535141a9f03aa4838dd1ef2566323078fe53e15f41bb38ef"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 4430616,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "bba0341e6dce3c9939ff23664af7bd3ab188adca3970aa3f3423bee942ef352e"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 718116,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "5f9aad001be8f8727cdbeeb3c6af7548d0d9d7fe5b81495389de0b703cd8f71e",
+      "repo_file": "assets/pbr_material/ph_tex_wood_table/ph_tex_wood_table_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_wood_table/ph_tex_wood_table_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 831776,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "25b3ad166236e65f70b35e00dad97fd34c9196ee1940fe2ea87198cc34eb4690",
+      "repo_file": "assets/pbr_material/ph_tex_wood_table/ph_tex_wood_table_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_wood_table/ph_tex_wood_table_web.glb"
+    }
+  }
+}

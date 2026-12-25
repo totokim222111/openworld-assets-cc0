@@ -1,0 +1,155 @@
+{
+  "asset_id": "ph_tex_rusty_metal",
+  "name": "Rusty Metal PBR",
+  "name_ko": "Rusty Metal PBR 재질",
+  "description": "Photoscanned CC0 PBR texture set from Poly Haven (rusty_metal).",
+  "description_ko": "",
+  "category": "pbr_material",
+  "subcategory": "metal",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Rob Tuytel",
+  "source_url": "https://polyhaven.com/a/rusty_metal",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rusty_metal/rusty_metal_diff_2k.jpg",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Rusty Metal PBR' by Rob Tuytel via Poly Haven (https://polyhaven.com/a/rusty_metal) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Rusty Metal PBR' by Rob Tuytel via Poly Haven (https://polyhaven.com/a/rusty_metal) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 4,201,340 B (8,832 tris) -> WEB 647,864 B (8,832 tris, meshopt) / VR 562,540 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "1c4eccfb19cf5cce8d1c99bede8fed06fc9aeb0e53ed1081d6a99837ea5fca0d",
+  "downloaded_at": "2026-12-25T19:25:57Z",
+  "verified_at": "2026-12-25T19:25:57Z",
+  "tags": [
+    "old",
+    "metal shutter",
+    "texture",
+    "rust",
+    "weathered",
+    "pbr",
+    "corrosion",
+    "polyhaven",
+    "rusty",
+    "cc0",
+    "dented",
+    "metal",
+    "4k",
+    "shutter"
+  ],
+  "preview_image": "assets/pbr_material/ph_tex_rusty_metal/preview.png",
+  "turntable_image": "assets/pbr_material/ph_tex_rusty_metal/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1151228,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "9bbcba8389da1cebb1ad293fe3cc8caf92520b9ef743acdeff7087dd99ef1da2"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 4854808,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "07387d0dc68cbbc15ad57a11a8aeec1b88d8f6d9e515d2038e0c8ecfdccea77d"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 4201340,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "1c4eccfb19cf5cce8d1c99bede8fed06fc9aeb0e53ed1081d6a99837ea5fca0d"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 562540,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "02bddd085f31e9e3470c61cdd22eded863dccc0a37bcdff1dfc0a04db7162555",
+      "repo_file": "assets/pbr_material/ph_tex_rusty_metal/ph_tex_rusty_metal_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_rusty_metal/ph_tex_rusty_metal_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 647864,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "712abdff935846f999210d3460e5fd669b1b62e5a29021c956d95e138b4075db",
+      "repo_file": "assets/pbr_material/ph_tex_rusty_metal/ph_tex_rusty_metal_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_rusty_metal/ph_tex_rusty_metal_web.glb"
+    }
+  }
+}

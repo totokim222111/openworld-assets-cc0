@@ -1,0 +1,154 @@
+{
+  "asset_id": "ph_tex_stone_tile_wall",
+  "name": "Stone Tile Wall PBR",
+  "name_ko": "Stone Tile Wall PBR 재질",
+  "description": "Photoscanned CC0 PBR texture set from Poly Haven (stone_tile_wall).",
+  "description_ko": "",
+  "category": "pbr_material",
+  "subcategory": "wall",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Charlotte Baglioni",
+  "source_url": "https://polyhaven.com/a/stone_tile_wall",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/stone_tile_wall/stone_tile_wall_diff_2k.jpg",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Stone Tile Wall PBR' by Charlotte Baglioni via Poly Haven (https://polyhaven.com/a/stone_tile_wall) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Stone Tile Wall PBR' by Charlotte Baglioni via Poly Haven (https://polyhaven.com/a/stone_tile_wall) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 3,520,384 B (8,832 tris) -> WEB 577,308 B (8,832 tris, meshopt) / VR 511,456 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "c93c634635341b4b8f95f84f8bbe31ae4cd19562cf4f31dc13bb7c88af210d66",
+  "downloaded_at": "2026-12-25T21:06:32Z",
+  "verified_at": "2026-12-25T21:06:32Z",
+  "tags": [
+    "texture",
+    "rough",
+    "roughhewn",
+    "stone",
+    "stonework",
+    "exterior",
+    "polyhaven",
+    "pbr",
+    "masonry",
+    "4k",
+    "wall",
+    "cc0",
+    "walling"
+  ],
+  "preview_image": "assets/pbr_material/ph_tex_stone_tile_wall/preview.png",
+  "turntable_image": "assets/pbr_material/ph_tex_stone_tile_wall/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1080672,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "a50dbc3e7bd3b0bd9591b680b4e4453a91e0b9023b0d0525955662c38934386f"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 4173848,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "83ea192f2dc40c769c5eb030c751b1f4526d499444f391ed25222e832c2ff761"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 3520384,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "c93c634635341b4b8f95f84f8bbe31ae4cd19562cf4f31dc13bb7c88af210d66"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 511456,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "f1ac0481182075f6b2eefd0c483b6ead1bb82235982457ddb7f25a5049acf5e4",
+      "repo_file": "assets/pbr_material/ph_tex_stone_tile_wall/ph_tex_stone_tile_wall_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_stone_tile_wall/ph_tex_stone_tile_wall_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 577308,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "3822ebccba71633563f828b50c130f0d8291789905e4da9b3d740b732644c620",
+      "repo_file": "assets/pbr_material/ph_tex_stone_tile_wall/ph_tex_stone_tile_wall_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_stone_tile_wall/ph_tex_stone_tile_wall_web.glb"
+    }
+  }
+}

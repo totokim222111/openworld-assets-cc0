@@ -1,0 +1,149 @@
+{
+  "asset_id": "si3d_symphalangus_syndactylus_mandible_sympha",
+  "name": "Symphalangus syndactylus: Mandible",
+  "name_ko": "Symphalangus syndactylus: Mandible (스미소니언 고대 두상 조각)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Symphalangus syndactylus: Mandible).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Symphalangus syndactylus: Mandible).",
+  "category": "heritage",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:172c40db-f4d0-464f-96a4-55c25d077b91/USNM171981_mandible_-400-150k-4096-high.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Symphalangus syndactylus: Mandible' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Symphalangus syndactylus: Mandible' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 117025,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 4096,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -34.7554,
+        0,
+        -41.7019
+      ],
+      "max": [
+        34.7554,
+        37.9168,
+        41.7019
+      ],
+      "size": [
+        69.5108,
+        37.9168,
+        83.4038
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 3,617,052 B (150,000 tris) -> WEB 2,388,644 B (89,994 tris, meshopt) / VR 1,054,904 B (34,992 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "e44e472db663f23d8afabb0f41aed3d8205af0db56b7e01a07162669566399b5",
+  "downloaded_at": "2026-12-25T19:35:17Z",
+  "verified_at": "2026-12-25T19:35:17Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "heritage",
+    "고대 두상 조각"
+  ],
+  "preview_image": "assets/heritage/si3d_symphalangus_syndactylus_mandible_sympha/preview.png",
+  "turntable_image": "assets/heritage/si3d_symphalangus_syndactylus_mandible_sympha/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 20032,
+      "vertices": 1027,
+      "triangles": 2828,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "45f0779d7db85f919a3e304cdec06463dec6208262729fc3ae1925eb51c75f3e"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2243008,
+      "vertices": 117025,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "2a8a1c30b59a104432e24fe00b05295bf9d2b646e235aa108b17194a5e3ab8c5"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 3535332,
+      "vertices": 117025,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "51af5f3fb38b7cd913de5163df760fbf1668e602121fc87de010ce8a413cbbce"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 3617052,
+      "vertices": 117025,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "original",
+      "checksum": "e44e472db663f23d8afabb0f41aed3d8205af0db56b7e01a07162669566399b5"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1054904,
+      "vertices": 41528,
+      "triangles": 34992,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "fb7337b8ada3f9cc88800430e99d386a4386f8c6f8253b79c5691ed2ec5594c7",
+      "repo_file": "assets/heritage/si3d_symphalangus_syndactylus_mandible_sympha/si3d_symphalangus_syndactylus_mandible_sympha_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_symphalangus_syndactylus_mandible_sympha/si3d_symphalangus_syndactylus_mandible_sympha_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 2388644,
+      "vertices": 83783,
+      "triangles": 89994,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "35d6d2b6965e0ab2f0455a10de2216853a12074751abdee0cec71e11a9d10081",
+      "repo_file": "assets/heritage/si3d_symphalangus_syndactylus_mandible_sympha/si3d_symphalangus_syndactylus_mandible_sympha_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_symphalangus_syndactylus_mandible_sympha/si3d_symphalangus_syndactylus_mandible_sympha_web.glb"
+    }
+  }
+}

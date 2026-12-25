@@ -1,0 +1,154 @@
+{
+  "asset_id": "ph_tex_japanese_stone_wall",
+  "name": "Japanese Stone Wall PBR Material",
+  "name_ko": "Japanese Stone Wall PBR 텍스처",
+  "description": "4K/8K scanned CC0 PBR material from Poly Haven (outdoor, man made, rock).",
+  "description_ko": "Poly Haven 스캔 CC0 4K PBR 재질 (outdoor, man made, rock).",
+  "category": "pbr_material",
+  "subcategory": "outdoor",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Rico Cilliers, Charlotte Baglioni, Dario Barresi",
+  "source_url": "https://polyhaven.com/a/japanese_stone_wall",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/japanese_stone_wall/japanese_stone_wall_diff_2k.jpg",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Japanese Stone Wall PBR Material' by Rico Cilliers, Charlotte Baglioni, Dario Barresi via Poly Haven (https://polyhaven.com/a/japanese_stone_wall) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Japanese Stone Wall PBR Material' by Rico Cilliers, Charlotte Baglioni, Dario Barresi via Poly Haven (https://polyhaven.com/a/japanese_stone_wall) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 5,567,184 B (8,832 tris) -> WEB 1,109,656 B (8,832 tris, meshopt) / VR 975,532 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "774c5e52a995d53822ca9d0a6f6bc16e641cd18f856c0a90d5b571c2c0e48608",
+  "downloaded_at": "2026-12-25T20:50:58Z",
+  "verified_at": "2026-12-25T20:50:58Z",
+  "tags": [
+    "cc0",
+    "polyhaven",
+    "rock",
+    "outdoor",
+    "4k",
+    "uneven",
+    "man made",
+    "wall",
+    "stone",
+    "rocks",
+    "pbr",
+    "stones",
+    "texture"
+  ],
+  "preview_image": "assets/pbr_material/ph_tex_japanese_stone_wall/preview.png",
+  "turntable_image": "assets/pbr_material/ph_tex_japanese_stone_wall/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1613020,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "bc31df1ee3caeb9f8af5157dcfa2416a632e333b466cf5d9bb4f5a565a563010"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 6220656,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "5b8100f50c12203e3296595952e541f525e1b9b300da56c6b949a802173a8769"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 5567184,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "774c5e52a995d53822ca9d0a6f6bc16e641cd18f856c0a90d5b571c2c0e48608"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 975532,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "88434095f480359857c53819b2d208b69ce9619ee89e20ff611ec663b9d79932",
+      "repo_file": "assets/pbr_material/ph_tex_japanese_stone_wall/ph_tex_japanese_stone_wall_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_japanese_stone_wall/ph_tex_japanese_stone_wall_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1109656,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "dc6a3e27cdff518ba8da374b3f3b90ed60bd97dfb222ff4457c3aefa7be107ca",
+      "repo_file": "assets/pbr_material/ph_tex_japanese_stone_wall/ph_tex_japanese_stone_wall_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_japanese_stone_wall/ph_tex_japanese_stone_wall_web.glb"
+    }
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "asset_id": "si3d_papio_hamadryas_mandible_papio_",
+  "name": "Papio hamadryas: Mandible",
+  "name_ko": "Papio hamadryas: Mandible (스미소니언 고대 함·상자)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Papio hamadryas: Mandible).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Papio hamadryas: Mandible).",
+  "category": "prop",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:241fa451-5d11-443c-8cc6-3025200eb35f/USNMA49732_mandible_-400-150k-4096-high.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Papio hamadryas: Mandible' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Papio hamadryas: Mandible' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 111130,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 4096,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -35.8607,
+        0,
+        -46.6534
+      ],
+      "max": [
+        35.8607,
+        46.269,
+        46.6534
+      ],
+      "size": [
+        71.7214,
+        46.269,
+        93.3068
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 3,544,276 B (150,000 tris) -> WEB 703,876 B (17,600 tris, meshopt) / VR 569,140 B (17,602 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "a63cfd7bdebaf5e7920ec64817c40edfee227b9ec43a0b751831aaa3ae66f11d",
+  "downloaded_at": "2026-12-25T19:20:51Z",
+  "verified_at": "2026-12-25T19:20:51Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "prop",
+    "고대 함·상자"
+  ],
+  "preview_image": "assets/prop/si3d_papio_hamadryas_mandible_papio_/preview.png",
+  "turntable_image": "assets/prop/si3d_papio_hamadryas_mandible_papio_/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 18144,
+      "vertices": 1106,
+      "triangles": 2820,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "3356f53cf89cbae8517058a54ec8cb5307215af3e177ddbc6e6ff5bd83e2d532"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 908972,
+      "vertices": 42669,
+      "triangles": 39986,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "692e3fd3356dcfb16c539d31712dbdcd60ea81e6627a0b91519e64af525598ec"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 3504196,
+      "vertices": 111130,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "5f481cea7e5def5f73933128bc4c89b72057cbfab990aec4f08f65f02c63e53a"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 3544276,
+      "vertices": 111130,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "original",
+      "checksum": "a63cfd7bdebaf5e7920ec64817c40edfee227b9ec43a0b751831aaa3ae66f11d"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 569140,
+      "vertices": 23445,
+      "triangles": 17602,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "3d4f329c58bd24d03e92c122b64fae50d91f019463ec78b592badf0b2c962e0f",
+      "repo_file": "assets/prop/si3d_papio_hamadryas_mandible_papio_/si3d_papio_hamadryas_mandible_papio__vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/si3d_papio_hamadryas_mandible_papio_/si3d_papio_hamadryas_mandible_papio__vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 703876,
+      "vertices": 23441,
+      "triangles": 17600,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "58dd725f1fcc6e82765b0dc8ee68dacc92313feb9e59d05b162034f2ed9b6f0f",
+      "repo_file": "assets/prop/si3d_papio_hamadryas_mandible_papio_/si3d_papio_hamadryas_mandible_papio__web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/si3d_papio_hamadryas_mandible_papio_/si3d_papio_hamadryas_mandible_papio__web.glb"
+    }
+  }
+}

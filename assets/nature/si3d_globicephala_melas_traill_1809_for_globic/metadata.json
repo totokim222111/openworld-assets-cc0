@@ -1,0 +1,149 @@
+{
+  "asset_id": "si3d_globicephala_melas_traill_1809_for_globic",
+  "name": "Globicephala melas (Traill, 1809): Forelimb",
+  "name_ko": "Globicephala melas (Traill, 1809): Forelimb (스미소니언 고래 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Globicephala melas (Traill, 1809): Forelimb).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Globicephala melas (Traill, 1809): Forelimb).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "S",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:038e6f32-b1cb-4252-9afb-759c26c82469/USNM_VZ_20980_pilot_whale_forelimb-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Globicephala melas (Traill, 1809): Forelimb' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Globicephala melas (Traill, 1809): Forelimb' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 14649,
+    "triangles": 20000,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -119.719,
+        0,
+        -448.6177
+      ],
+      "max": [
+        119.719,
+        140.804,
+        448.6177
+      ],
+      "size": [
+        239.438,
+        140.804,
+        897.2354
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 128,484 B (20,000 tris) -> WEB 367,352 B (19,990 tris, meshopt) / VR 272,136 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "c6a5a4f376d71a7dbd05d1ca1643499f7ad5bab332636807864feed742805162",
+  "downloaded_at": "2026-12-25T18:52:53Z",
+  "verified_at": "2026-12-25T18:52:53Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "고래 표본"
+  ],
+  "preview_image": "assets/nature/si3d_globicephala_melas_traill_1809_for_globic/preview.png",
+  "turntable_image": "assets/nature/si3d_globicephala_melas_traill_1809_for_globic/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 3376,
+      "vertices": 300,
+      "triangles": 600,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "16c500b211f0ef68d1d1313b33186a15b411292936265250cf191c5dbe040667"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 132164,
+      "vertices": 14639,
+      "triangles": 19990,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "6fc9a2ecdf32488959ae82929171e31eca794c61ece049738ef240b2e4be506c"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 121676,
+      "vertices": 14639,
+      "triangles": 19990,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "16d02b4cf85fa71efd577aa0673fb28293db6a4092939a2233f73320cab9ae9b"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 128484,
+      "vertices": 14649,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "c6a5a4f376d71a7dbd05d1ca1643499f7ad5bab332636807864feed742805162"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 272136,
+      "vertices": 10243,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "cbd003f34f4d6e2f7acc173e77713e91249e027f67a99f0e3cd0262491861118",
+      "repo_file": "assets/nature/si3d_globicephala_melas_traill_1809_for_globic/si3d_globicephala_melas_traill_1809_for_globic_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_globicephala_melas_traill_1809_for_globic/si3d_globicephala_melas_traill_1809_for_globic_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 367352,
+      "vertices": 14639,
+      "triangles": 19990,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "b9a706aa05d3ab991422cb3dc928dfa4ab7a10051f1396be2cca0aacfed3ffed",
+      "repo_file": "assets/nature/si3d_globicephala_melas_traill_1809_for_globic/si3d_globicephala_melas_traill_1809_for_globic_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_globicephala_melas_traill_1809_for_globic/si3d_globicephala_melas_traill_1809_for_globic_web.glb"
+    }
+  }
+}

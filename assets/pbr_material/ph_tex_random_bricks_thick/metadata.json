@@ -1,0 +1,151 @@
+{
+  "asset_id": "ph_tex_random_bricks_thick",
+  "name": "Random Bricks Thick PBR",
+  "name_ko": "Random Bricks Thick PBR 재질",
+  "description": "Photoscanned CC0 PBR texture set from Poly Haven (random_bricks_thick).",
+  "description_ko": "",
+  "category": "pbr_material",
+  "subcategory": "outdoor",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Rob Tuytel",
+  "source_url": "https://polyhaven.com/a/random_bricks_thick",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/random_bricks_thick/random_bricks_thick_diff_2k.jpg",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Random Bricks Thick PBR' by Rob Tuytel via Poly Haven (https://polyhaven.com/a/random_bricks_thick) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Random Bricks Thick PBR' by Rob Tuytel via Poly Haven (https://polyhaven.com/a/random_bricks_thick) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 5,587,812 B (8,832 tris) -> WEB 1,151,736 B (8,832 tris, meshopt) / VR 1,020,664 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "9977540065b58b75222a4d4a11a06cb34ed90bef0d7a390915680dfb9b7ad4f7",
+  "downloaded_at": "2026-12-25T21:06:47Z",
+  "verified_at": "2026-12-25T21:06:47Z",
+  "tags": [
+    "texture",
+    "rough",
+    "pbr",
+    "uneven",
+    "polyhaven",
+    "4k",
+    "cc0",
+    "discolored",
+    "damaged",
+    "old"
+  ],
+  "preview_image": "assets/pbr_material/ph_tex_random_bricks_thick/preview.png",
+  "turntable_image": "assets/pbr_material/ph_tex_random_bricks_thick/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1655100,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "719c208c00622e4cbda2770f1cb0f78db1a046a2e883c66d91a9dfcfac4288f2"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 6241272,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "7ee7e44e353a141d580070bfc09d4b99b8555b66426301be363a94a6a4438648"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 5587812,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "9977540065b58b75222a4d4a11a06cb34ed90bef0d7a390915680dfb9b7ad4f7"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1020664,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "5e17c8d072e3ead8c0ff48832ad7b5f1fc87bb089c5c9ea15e8371454960eb58",
+      "repo_file": "assets/pbr_material/ph_tex_random_bricks_thick/ph_tex_random_bricks_thick_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_random_bricks_thick/ph_tex_random_bricks_thick_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1151736,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "7b11d5a3c90b892b9c5bcedc3f4699b5ef101905c94a8d24e4a8183ddbfefd08",
+      "repo_file": "assets/pbr_material/ph_tex_random_bricks_thick/ph_tex_random_bricks_thick_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_random_bricks_thick/ph_tex_random_bricks_thick_web.glb"
+    }
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "asset_id": "si3d_cercopithecus_albogularis_kolbi_ma_cercop",
+  "name": "Cercopithecus albogularis kolbi: Mandible",
+  "name_ko": "Cercopithecus albogularis kolbi: Mandible (스미소니언 박물관 두상 조각)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Cercopithecus albogularis kolbi: Mandible).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Cercopithecus albogularis kolbi: Mandible).",
+  "category": "heritage",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:572dc81f-1e97-4c52-a808-6e5fd022e284/USNM452574_mandible_-100-150k-4096-high.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Cercopithecus albogularis kolbi: Mandible' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Cercopithecus albogularis kolbi: Mandible' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 96630,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 4096,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -32.5105,
+        0,
+        -40.4051
+      ],
+      "max": [
+        32.5105,
+        44.1514,
+        40.4051
+      ],
+      "size": [
+        65.0211,
+        44.1514,
+        80.8102
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,175,016 B (150,000 tris) -> WEB 1,791,448 B (90,000 tris, meshopt) / VR 786,740 B (35,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "5753e99c9082e3fc2332cf880d9298902d42e128022cdf6408cb755ffdea9c2e",
+  "downloaded_at": "2026-12-25T19:16:25Z",
+  "verified_at": "2026-12-25T19:16:25Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "heritage",
+    "박물관 두상 조각"
+  ],
+  "preview_image": "assets/heritage/si3d_cercopithecus_albogularis_kolbi_ma_cercop/preview.png",
+  "turntable_image": "assets/heritage/si3d_cercopithecus_albogularis_kolbi_ma_cercop/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 15396,
+      "vertices": 1298,
+      "triangles": 2922,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "e649bc05b5b31d8d68b1dd2872ac18a4bb90482c0e83fb9838289496f3624e15"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1514080,
+      "vertices": 96630,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "133c0cef6e763441c44645122ef4df9070e0a278addce28676f604656b1fd59e"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2229956,
+      "vertices": 96630,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "82b0a554e60af2f5e8baf9205cbb9c2260cb979e352b850ce2faed3870edd0af"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 2175016,
+      "vertices": 96630,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "original",
+      "checksum": "5753e99c9082e3fc2332cf880d9298902d42e128022cdf6408cb755ffdea9c2e"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 786740,
+      "vertices": 31090,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "3b30668e9c750c0f37c8ed7e8d946a158d946e2cbbfd63f6a45ab939a08fec4e",
+      "repo_file": "assets/heritage/si3d_cercopithecus_albogularis_kolbi_ma_cercop/si3d_cercopithecus_albogularis_kolbi_ma_cercop_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_cercopithecus_albogularis_kolbi_ma_cercop/si3d_cercopithecus_albogularis_kolbi_ma_cercop_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1791448,
+      "vertices": 65468,
+      "triangles": 90000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "82171ac372e3f055f70fec3e9838b64462dfcd79e4d1c2b1b99c85d6a42aa702",
+      "repo_file": "assets/heritage/si3d_cercopithecus_albogularis_kolbi_ma_cercop/si3d_cercopithecus_albogularis_kolbi_ma_cercop_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_cercopithecus_albogularis_kolbi_ma_cercop/si3d_cercopithecus_albogularis_kolbi_ma_cercop_web.glb"
+    }
+  }
+}

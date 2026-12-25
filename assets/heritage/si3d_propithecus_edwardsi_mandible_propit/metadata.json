@@ -1,0 +1,149 @@
+{
+  "asset_id": "si3d_propithecus_edwardsi_mandible_propit",
+  "name": "Propithecus edwardsi: Mandible",
+  "name_ko": "Propithecus edwardsi: Mandible (스미소니언 박물관 두상 조각)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Propithecus edwardsi: Mandible).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Propithecus edwardsi: Mandible).",
+  "category": "heritage",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:1a5c0afb-b720-434a-bc49-d8dd638fa4b2/USNM63353_Mandible_0-150k-4096-high.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Propithecus edwardsi: Mandible' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Propithecus edwardsi: Mandible' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 60774,
+    "triangles": 101127,
+    "materials": 1,
+    "texture_resolution": 4096,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -23.9688,
+        0,
+        -32.3887
+      ],
+      "max": [
+        23.9688,
+        37.6929,
+        32.3887
+      ],
+      "size": [
+        47.9376,
+        37.6929,
+        64.7774
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 976,656 B (101,127 tris) -> WEB 1,406,796 B (89,999 tris, meshopt) / VR 647,644 B (34,999 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "fa18e9624797193e8eb06cd891dd46bb379edbdb74e5836e89362ba5e84e12f7",
+  "downloaded_at": "2026-12-25T19:16:05Z",
+  "verified_at": "2026-12-25T19:16:05Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "heritage",
+    "박물관 두상 조각"
+  ],
+  "preview_image": "assets/heritage/si3d_propithecus_edwardsi_mandible_propit/preview.png",
+  "turntable_image": "assets/heritage/si3d_propithecus_edwardsi_mandible_propit/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 9452,
+      "vertices": 964,
+      "triangles": 2000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "878426e8b15adc47fe5411d55afa4c1f8eaf5127a7f9d32ae7da5d37ef027acc"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 834840,
+      "vertices": 60767,
+      "triangles": 101127,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "9bcd86d7692c3dbf45bc5fe2a3c0bcb4da9d52c7e13cba68648ffd4968afc7a8"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1021924,
+      "vertices": 60767,
+      "triangles": 101127,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "3e751f0b6e57980c9585eadff4bd5f48564594eae9837ee0e78a804bd83a83e6"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 976656,
+      "vertices": 60774,
+      "triangles": 101127,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "original",
+      "checksum": "fa18e9624797193e8eb06cd891dd46bb379edbdb74e5836e89362ba5e84e12f7"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 647644,
+      "vertices": 26006,
+      "triangles": 34999,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "a26b247169a5caa4d8ab83c6584c1318d8ab7ff4ccc5b4f3a8d161925c7feab5",
+      "repo_file": "assets/heritage/si3d_propithecus_edwardsi_mandible_propit/si3d_propithecus_edwardsi_mandible_propit_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_propithecus_edwardsi_mandible_propit/si3d_propithecus_edwardsi_mandible_propit_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1406796,
+      "vertices": 55154,
+      "triangles": 89999,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "e72e077211b4509068081bff845a6b245bc8e26624f970ffe08fcfefe256fc6e",
+      "repo_file": "assets/heritage/si3d_propithecus_edwardsi_mandible_propit/si3d_propithecus_edwardsi_mandible_propit_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_propithecus_edwardsi_mandible_propit/si3d_propithecus_edwardsi_mandible_propit_web.glb"
+    }
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "asset_id": "si3d_lagothrix_cana_mandible_lagoth",
+  "name": "Lagothrix cana: Mandible",
+  "name_ko": "Lagothrix cana: Mandible (스미소니언 박물관 두상 조각)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Lagothrix cana: Mandible).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Lagothrix cana: Mandible).",
+  "category": "heritage",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:f5599928-17b6-4098-8c24-8c9d9b7cb48d/USNM194342_mandible_-200-150k-4096-high.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Lagothrix cana: Mandible' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Lagothrix cana: Mandible' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 97761,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 4096,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -26.611,
+        0,
+        -34.084
+      ],
+      "max": [
+        26.611,
+        49.8975,
+        34.084
+      ],
+      "size": [
+        53.222,
+        49.8975,
+        68.168
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,250,064 B (150,000 tris) -> WEB 1,829,808 B (90,000 tris, meshopt) / VR 810,108 B (35,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "da9e54df009b9bd754fad375266b092fb4ebb8905c07b5f4b3855a37c94ef847",
+  "downloaded_at": "2026-12-25T19:13:49Z",
+  "verified_at": "2026-12-25T19:13:49Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "heritage",
+    "박물관 두상 조각"
+  ],
+  "preview_image": "assets/heritage/si3d_lagothrix_cana_mandible_lagoth/preview.png",
+  "turntable_image": "assets/heritage/si3d_lagothrix_cana_mandible_lagoth/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 16104,
+      "vertices": 1318,
+      "triangles": 2924,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "2ab9a79844bf699117fc4b22a0bcd538cb76145aea93245fce27919bd483c2dd"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1560596,
+      "vertices": 97753,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "392cebb382f4c984ff9b729986506a420c414294c513a9bfef8a924b1222d255"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2294780,
+      "vertices": 97753,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "9353fd36115ce19cf81f4cd988487058ef6c6efa2883023c5d66631d65de8673"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 2250064,
+      "vertices": 97761,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "original",
+      "checksum": "da9e54df009b9bd754fad375266b092fb4ebb8905c07b5f4b3855a37c94ef847"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 810108,
+      "vertices": 31795,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "842fa09e838e5d2010bdb3fe554c1e097175cdbf0ed3890d84b2c969c5eabdcb",
+      "repo_file": "assets/heritage/si3d_lagothrix_cana_mandible_lagoth/si3d_lagothrix_cana_mandible_lagoth_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_lagothrix_cana_mandible_lagoth/si3d_lagothrix_cana_mandible_lagoth_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1829808,
+      "vertices": 66538,
+      "triangles": 90000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "f2ca723bb5dece30e6a4cc0095deb0bbbb49a69d89517b6472bffbf65592457b",
+      "repo_file": "assets/heritage/si3d_lagothrix_cana_mandible_lagoth/si3d_lagothrix_cana_mandible_lagoth_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_lagothrix_cana_mandible_lagoth/si3d_lagothrix_cana_mandible_lagoth_web.glb"
+    }
+  }
+}

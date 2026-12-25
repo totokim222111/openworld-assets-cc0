@@ -1,0 +1,160 @@
+{
+  "asset_id": "ph_tex_herringbone_parquet",
+  "name": "Herringbone Parquet PBR Material",
+  "name_ko": "Herringbone Parquet PBR 텍스처",
+  "description": "4K/8K scanned CC0 PBR material from Poly Haven (man made, floor, wood).",
+  "description_ko": "Poly Haven 스캔 CC0 4K PBR 재질 (man made, floor, wood).",
+  "category": "pbr_material",
+  "subcategory": "man made",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Jenelle van Heerden, Sergej Majboroda",
+  "source_url": "https://polyhaven.com/a/herringbone_parquet",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/herringbone_parquet/herringbone_parquet_diff_2k.jpg",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Herringbone Parquet PBR Material' by Jenelle van Heerden, Sergej Majboroda via Poly Haven (https://polyhaven.com/a/herringbone_parquet) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Herringbone Parquet PBR Material' by Jenelle van Heerden, Sergej Majboroda via Poly Haven (https://polyhaven.com/a/herringbone_parquet) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 3,994,068 B (8,832 tris) -> WEB 589,816 B (8,832 tris, meshopt) / VR 527,652 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "93fbcf7d58b6f70a66b877d7b40df2ca7151e11a81297e0879134cfc9b7047af",
+  "downloaded_at": "2026-12-25T20:53:05Z",
+  "verified_at": "2026-12-25T20:53:05Z",
+  "tags": [
+    "wood",
+    "cc0",
+    "polyhaven",
+    "4k",
+    "pbr",
+    "texture",
+    "flooring",
+    "smooth",
+    "parquet flooring",
+    "interior design",
+    "shiny",
+    "plank",
+    "coated",
+    "man made",
+    "polished",
+    "pattern",
+    "floor",
+    "herringbone",
+    "wooden planks"
+  ],
+  "preview_image": "assets/pbr_material/ph_tex_herringbone_parquet/preview.png",
+  "turntable_image": "assets/pbr_material/ph_tex_herringbone_parquet/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1093180,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "b4da50eb5862da3b067e02f3c73bcf3d449dcfd889d4be0130c183d804137094"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 4647536,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "d0c113ab897a86d3bc045b71eadccd6bdb7d8832cfed31441cc4a6ebf8b7aba0"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 3994068,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "93fbcf7d58b6f70a66b877d7b40df2ca7151e11a81297e0879134cfc9b7047af"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 527652,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "66452a29f96f834dfa3d613a0665f64f5b9128dc4f7604b85b1c69e0d2bc795c",
+      "repo_file": "assets/pbr_material/ph_tex_herringbone_parquet/ph_tex_herringbone_parquet_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_herringbone_parquet/ph_tex_herringbone_parquet_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 589816,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "51965431b446a1dd806addd72e3c04469acf060018c30afc8c51ad8ef48591a8",
+      "repo_file": "assets/pbr_material/ph_tex_herringbone_parquet/ph_tex_herringbone_parquet_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_herringbone_parquet/ph_tex_herringbone_parquet_web.glb"
+    }
+  }
+}

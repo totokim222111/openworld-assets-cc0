@@ -1,0 +1,149 @@
+{
+  "asset_id": "si3d_presbytis_natunae_mandible_presby",
+  "name": "Presbytis natunae: Mandible",
+  "name_ko": "Presbytis natunae: Mandible (스미소니언 박물관 두상 조각)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Presbytis natunae: Mandible).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Presbytis natunae: Mandible).",
+  "category": "heritage",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:bc917af3-dbd0-45f5-9310-119fcca03cc7/USNM104845_mandible_-200-150k-4096-high.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Presbytis natunae: Mandible' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Presbytis natunae: Mandible' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 94974,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 4096,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -26.4391,
+        0,
+        -28.1982
+      ],
+      "max": [
+        26.4391,
+        35.305,
+        28.1982
+      ],
+      "size": [
+        52.8783,
+        35.305,
+        56.3964
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,491,436 B (150,000 tris) -> WEB 1,634,056 B (90,000 tris, meshopt) / VR 737,956 B (34,998 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "65e0646eede619af2d6f31b7f2b9dd9fe96a9e6a1e4cda56caa204092d28549b",
+  "downloaded_at": "2026-12-25T19:14:13Z",
+  "verified_at": "2026-12-25T19:14:13Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "heritage",
+    "박물관 두상 조각"
+  ],
+  "preview_image": "assets/heritage/si3d_presbytis_natunae_mandible_presby/preview.png",
+  "turntable_image": "assets/heritage/si3d_presbytis_natunae_mandible_presby/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 14424,
+      "vertices": 1341,
+      "triangles": 2938,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4e2e4406a009657d340f44b34c9a75d7dc24e32ca84fc1adb0194b8961793333"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1156160,
+      "vertices": 94974,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "e8d2cf05ae947c90b6190aaee34939953cbdd1ea04ff1d1cf525a51c28f77218"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1557160,
+      "vertices": 94974,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "f16d629c5d72d870a6cd2f3a01d51f69876aabf5e75f2b52a7a3b930ea152e0d"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1491436,
+      "vertices": 94974,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "original",
+      "checksum": "65e0646eede619af2d6f31b7f2b9dd9fe96a9e6a1e4cda56caa204092d28549b"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 737956,
+      "vertices": 29877,
+      "triangles": 34998,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "85bfbfd5e2d966310c8f9055f5fed42211464ac873fb0ad609a34a02871562a5",
+      "repo_file": "assets/heritage/si3d_presbytis_natunae_mandible_presby/si3d_presbytis_natunae_mandible_presby_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_presbytis_natunae_mandible_presby/si3d_presbytis_natunae_mandible_presby_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1634056,
+      "vertices": 63680,
+      "triangles": 90000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "e73bf0cff2dff94aabac18e972a5577c50e6bed846b6f6dbda50f5b29d2fa66d",
+      "repo_file": "assets/heritage/si3d_presbytis_natunae_mandible_presby/si3d_presbytis_natunae_mandible_presby_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_presbytis_natunae_mandible_presby/si3d_presbytis_natunae_mandible_presby_web.glb"
+    }
+  }
+}

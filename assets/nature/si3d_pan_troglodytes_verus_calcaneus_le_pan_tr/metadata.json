@@ -1,0 +1,149 @@
+{
+  "asset_id": "si3d_pan_troglodytes_verus_calcaneus_le_pan_tr",
+  "name": "Pan troglodytes verus: Calcaneus Left",
+  "name_ko": "Pan troglodytes verus: Calcaneus Left (스미소니언 자연사 골격 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Pan troglodytes verus: Calcaneus Left).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Pan troglodytes verus: Calcaneus Left).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "S",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:3f16e08f-d5f5-4e5c-ac75-aaec4e090d0d/USNM256973_calcaneus_left_-300-150k-4096-high.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Pan troglodytes verus: Calcaneus Left' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Pan troglodytes verus: Calcaneus Left' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 89734,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 4096,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -28.2691,
+        0,
+        -16.81
+      ],
+      "max": [
+        28.2691,
+        30.2586,
+        16.81
+      ],
+      "size": [
+        56.5382,
+        30.2586,
+        33.6199
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,469,764 B (150,000 tris) -> WEB 666,388 B (34,994 tris, meshopt) / VR 274,460 B (11,998 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "235cd8a7c4ae47811bfb1cf8706d9fb2acf5aecbfeece5361a13128c1e02a5ff",
+  "downloaded_at": "2026-12-25T18:58:37Z",
+  "verified_at": "2026-12-25T18:58:37Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사 골격 표본"
+  ],
+  "preview_image": "assets/nature/si3d_pan_troglodytes_verus_calcaneus_le_pan_tr/preview.png",
+  "turntable_image": "assets/nature/si3d_pan_troglodytes_verus_calcaneus_le_pan_tr/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 13260,
+      "vertices": 1340,
+      "triangles": 2948,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d73aab32957eaf58c6880d2ba512e012dc1cfaa28ad6cd12c3e938e210a79bd1"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 563740,
+      "vertices": 64385,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "e2aaee2a4dd1af8b67f68a4f786d6f04178f31b68c500150190c1356314f5c84"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1565240,
+      "vertices": 89730,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "b4958cdedb6526993d101e4d6d64b24e34500275055fdf997d852e0ec142a6dd"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1469764,
+      "vertices": 89734,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "original",
+      "checksum": "235cd8a7c4ae47811bfb1cf8706d9fb2acf5aecbfeece5361a13128c1e02a5ff"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 274460,
+      "vertices": 11011,
+      "triangles": 11998,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "892274a597757c062f3bb466bf8d15b74cc3de324a85862ba7f3a9a581534d2a",
+      "repo_file": "assets/nature/si3d_pan_troglodytes_verus_calcaneus_le_pan_tr/si3d_pan_troglodytes_verus_calcaneus_le_pan_tr_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_pan_troglodytes_verus_calcaneus_le_pan_tr/si3d_pan_troglodytes_verus_calcaneus_le_pan_tr_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 666388,
+      "vertices": 27658,
+      "triangles": 34994,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "3f176ab75de2595f086cc6c2b700a8fcf1a43151d1b44c4af31dfb7f242a6f46",
+      "repo_file": "assets/nature/si3d_pan_troglodytes_verus_calcaneus_le_pan_tr/si3d_pan_troglodytes_verus_calcaneus_le_pan_tr_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_pan_troglodytes_verus_calcaneus_le_pan_tr/si3d_pan_troglodytes_verus_calcaneus_le_pan_tr_web.glb"
+    }
+  }
+}

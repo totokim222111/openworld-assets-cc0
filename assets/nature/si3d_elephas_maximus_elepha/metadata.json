@@ -1,0 +1,149 @@
+{
+  "asset_id": "si3d_elephas_maximus_elepha",
+  "name": "Elephas maximus",
+  "name_ko": "Elephas maximus (스미소니언 화석 치아 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Elephas maximus).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Elephas maximus).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:ebcd7a7d-4f5b-4daa-807b-e384c56ea286/VZ258331-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Elephas maximus' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Elephas maximus' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 14574,
+    "triangles": 20000,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -136.3183,
+        0,
+        -45.1648
+      ],
+      "max": [
+        136.3183,
+        170.6579,
+        45.1648
+      ],
+      "size": [
+        272.6366,
+        170.6579,
+        90.3297
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 194,356 B (20,000 tris) -> WEB 454,496 B (20,000 tris, meshopt) / VR 350,616 B (11,996 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "5b01e96c91745dbc20b7e07c45ec0f17dd05c71e2a69d37eb5bcf64aea12045f",
+  "downloaded_at": "2026-12-25T19:23:02Z",
+  "verified_at": "2026-12-25T19:23:02Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "화석 치아 표본"
+  ],
+  "preview_image": "assets/nature/si3d_elephas_maximus_elepha/preview.png",
+  "turntable_image": "assets/nature/si3d_elephas_maximus_elepha/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 3544,
+      "vertices": 300,
+      "triangles": 600,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c980d908648507544e19a144189a0c4f2af5b76458613209327a05d7ac8a8d11"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 221992,
+      "vertices": 14574,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "15aaf19335753395878907c274a2f99329f18e26c664b4e1f72fa0815e4a6366"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 184776,
+      "vertices": 14574,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "a4b4505ed06cd68e6517e71f6242ff879536cbfbca74c34c86a4080ef9b9208c"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 194356,
+      "vertices": 14574,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "5b01e96c91745dbc20b7e07c45ec0f17dd05c71e2a69d37eb5bcf64aea12045f"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 350616,
+      "vertices": 9965,
+      "triangles": 11996,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "fc6d87bb342c87e77f86871f6340989020ce1c7ca2b80b75bce7f05735f177c4",
+      "repo_file": "assets/nature/si3d_elephas_maximus_elepha/si3d_elephas_maximus_elepha_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_elephas_maximus_elepha/si3d_elephas_maximus_elepha_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 454496,
+      "vertices": 14574,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "686b244c517428f0faceddcd81bd7dc0f934b4d4b81eb4157e0257ced188e071",
+      "repo_file": "assets/nature/si3d_elephas_maximus_elepha/si3d_elephas_maximus_elepha_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_elephas_maximus_elepha/si3d_elephas_maximus_elepha_web.glb"
+    }
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "asset_id": "si3d_poor_cupid_poor_c",
+  "name": "Poor Cupid",
+  "name_ko": "Poor Cupid (스미소니언 조각상)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Poor Cupid).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Poor Cupid).",
+  "category": "heritage",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:638268cf-4dc1-42fc-826b-936a62fd4ff6/saam_1983_95_182-poor_cupid-polish-main-meshdr-cleaned-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Poor Cupid' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Poor Cupid' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 13472,
+    "triangles": 19999,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.1599,
+        0,
+        -0.1807
+      ],
+      "max": [
+        0.1599,
+        0.6851,
+        0.1807
+      ],
+      "size": [
+        0.3198,
+        0.6851,
+        0.3614
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 161,204 B (19,999 tris) -> WEB 411,184 B (19,999 tris, meshopt) / VR 397,104 B (19,999 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "d4b683e89af85a6325acab29cbca28caf2f823cc70ccdc8c01c7c14389079a6c",
+  "downloaded_at": "2026-12-25T18:41:38Z",
+  "verified_at": "2026-12-25T18:41:38Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "heritage",
+    "조각상"
+  ],
+  "preview_image": "assets/heritage/si3d_poor_cupid_poor_c/preview.png",
+  "turntable_image": "assets/heritage/si3d_poor_cupid_poor_c/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 6824,
+      "vertices": 732,
+      "triangles": 1500,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "799bb9e0b60b03dd46a7f2cdd570cdbcb940fb68e1a5459cc84b28566fddefaf"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 177832,
+      "vertices": 13472,
+      "triangles": 19999,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "43d82d1ecccfb1fe863bc14a143e83766da164220e8cc94a35e0625a4b227a3d"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 159376,
+      "vertices": 13472,
+      "triangles": 19999,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "de63f0177b49c8a597325f6e6b59c02ee0fbd05c5071fd0745cc1eccae7ed609"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 161204,
+      "vertices": 13472,
+      "triangles": 19999,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "d4b683e89af85a6325acab29cbca28caf2f823cc70ccdc8c01c7c14389079a6c"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 397104,
+      "vertices": 13472,
+      "triangles": 19999,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "357206acdaeb6eea2f61cd59e3175151b4f37f0a04c554f8e2e66fcb1392acdc",
+      "repo_file": "assets/heritage/si3d_poor_cupid_poor_c/si3d_poor_cupid_poor_c_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_poor_cupid_poor_c/si3d_poor_cupid_poor_c_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 411184,
+      "vertices": 13472,
+      "triangles": 19999,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "8b3e01c1a22fc016d9d0018f346b0f68cc992ab244e0155221392eb6d9d23dd5",
+      "repo_file": "assets/heritage/si3d_poor_cupid_poor_c/si3d_poor_cupid_poor_c_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_poor_cupid_poor_c/si3d_poor_cupid_poor_c_web.glb"
+    }
+  }
+}

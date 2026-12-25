@@ -1,0 +1,153 @@
+{
+  "asset_id": "ph_model_bananas",
+  "name": "Bananas",
+  "name_ko": "Bananas (자연환경)",
+  "description": "Production-ready CC0 3D asset from Poly Haven (food, collection: project_lighthouse, nature).",
+  "description_ko": "Poly Haven 공개 CC0 PBR 3D 에셋 (food, collection: project_lighthouse, nature).",
+  "category": "nature",
+  "subcategory": "food",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Alexander Shulha",
+  "source_url": "https://polyhaven.com/a/bananas",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/bananas/bananas_2k.gltf",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Bananas' by Alexander Shulha via Poly Haven (https://polyhaven.com/a/bananas) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Bananas' by Alexander Shulha via Poly Haven (https://polyhaven.com/a/bananas) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLTF",
+    "vertices": 25224,
+    "triangles": 46868,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.3,
+        0,
+        -0.122
+      ],
+      "max": [
+        0.3,
+        0.1788,
+        0.122
+      ],
+      "size": [
+        0.6,
+        0.1788,
+        0.2441
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 8,796 B (46,868 tris) -> WEB 456,360 B (34,994 tris, meshopt) / VR 169,636 B (11,996 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "fc2aef01104e4bf7d1738a80c8ccbf0c5006175533c68ef29d1b073c426781d8",
+  "downloaded_at": "2026-12-25T18:47:22Z",
+  "verified_at": "2026-12-25T18:47:22Z",
+  "tags": [
+    "yellow",
+    "cc0",
+    "polyhaven",
+    "collection: project_lighthouse",
+    "ripe",
+    "nature",
+    "pbr",
+    "single banana",
+    "food",
+    "3d-model",
+    "fruit",
+    "banana bunch"
+  ],
+  "preview_image": "assets/nature/ph_model_bananas/preview.png",
+  "turntable_image": "assets/nature/ph_model_bananas/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 18296,
+      "vertices": 484,
+      "triangles": 932,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "f53271ac3b26da625c1c887303a9f080839fff7be1487ef5e627611e7e3c2610"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1574772,
+      "vertices": 25224,
+      "triangles": 46868,
+      "draw_calls": 5,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "1a5ae927c39b938f0212f72c2c5080f170a73c67e05532ebc073d76970e326be"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5565108,
+      "vertices": 25224,
+      "triangles": 46868,
+      "draw_calls": 5,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "d2ed35e5de60772b538780135e98023bf1e9b42b818c4d2d0555e84a7a24ed73"
+    },
+    "SOURCE": {
+      "format": "GLTF",
+      "file_size": 8796,
+      "vertices": 25224,
+      "triangles": 46868,
+      "draw_calls": 5,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "fc2aef01104e4bf7d1738a80c8ccbf0c5006175533c68ef29d1b073c426781d8"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 169636,
+      "vertices": 6965,
+      "triangles": 11996,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "1305ce03127aa730bab6064018bb0831d1066f4e03a0efedeed039c7fe9cf47b",
+      "repo_file": "assets/nature/ph_model_bananas/ph_model_bananas_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/ph_model_bananas/ph_model_bananas_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 456360,
+      "vertices": 19087,
+      "triangles": 34994,
+      "draw_calls": 5,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "499b2367190dc5b3d6774e907a2a736afb65a7fef87dae518a30e60e0c4fd00d",
+      "repo_file": "assets/nature/ph_model_bananas/ph_model_bananas_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/ph_model_bananas/ph_model_bananas_web.glb"
+    }
+  }
+}

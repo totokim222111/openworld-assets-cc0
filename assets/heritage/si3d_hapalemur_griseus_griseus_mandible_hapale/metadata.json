@@ -1,0 +1,149 @@
+{
+  "asset_id": "si3d_hapalemur_griseus_griseus_mandible_hapale",
+  "name": "Hapalemur griseus griseus: Mandible",
+  "name_ko": "Hapalemur griseus griseus: Mandible (스미소니언 박물관 두상 조각)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Hapalemur griseus griseus: Mandible).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Hapalemur griseus griseus: Mandible).",
+  "category": "heritage",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:3657b825-c7c4-4f5b-9211-4abf25b5951e/USNM63356_mandible_0-150k-4096-high.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Hapalemur griseus griseus: Mandible' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Hapalemur griseus griseus: Mandible' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 56003,
+    "triangles": 96598,
+    "materials": 1,
+    "texture_resolution": 4096,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -18.5441,
+        0,
+        -26.1474
+      ],
+      "max": [
+        18.5441,
+        29.4655,
+        26.1474
+      ],
+      "size": [
+        37.0881,
+        29.4655,
+        52.2949
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 928,216 B (96,598 tris) -> WEB 1,360,972 B (90,000 tris, meshopt) / VR 612,916 B (35,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "3784eb9f0ddc78f1c411f4eee6b0096d0c1f95b8dca1079b7c8330edccbfeb03",
+  "downloaded_at": "2026-12-25T19:12:51Z",
+  "verified_at": "2026-12-25T19:12:51Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "heritage",
+    "박물관 두상 조각"
+  ],
+  "preview_image": "assets/heritage/si3d_hapalemur_griseus_griseus_mandible_hapale/preview.png",
+  "turntable_image": "assets/heritage/si3d_hapalemur_griseus_griseus_mandible_hapale/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 8944,
+      "vertices": 1006,
+      "triangles": 1914,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "bb03caa5a5a68e9e7d700b32500aeb3f80490bde3512fc2c4f2c9b4d39401a19"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 805156,
+      "vertices": 55990,
+      "triangles": 96590,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "f5a71bc9773c8e6641e8be55c2303fffde77f6fa4e2b2e31d87da016b02d7851"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 983396,
+      "vertices": 55990,
+      "triangles": 96590,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "9dc2945381c96f4cb49e751e71e8960a6b5e43662eb5f7718321009b66fd5319"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 928216,
+      "vertices": 56003,
+      "triangles": 96598,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "original",
+      "checksum": "3784eb9f0ddc78f1c411f4eee6b0096d0c1f95b8dca1079b7c8330edccbfeb03"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 612916,
+      "vertices": 24162,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "d632a8eda027f7b40588a886252d3cf64385dd75f4488e53dfa66c2dc8a99c36",
+      "repo_file": "assets/heritage/si3d_hapalemur_griseus_griseus_mandible_hapale/si3d_hapalemur_griseus_griseus_mandible_hapale_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_hapalemur_griseus_griseus_mandible_hapale/si3d_hapalemur_griseus_griseus_mandible_hapale_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1360972,
+      "vertices": 52648,
+      "triangles": 90000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "076bac99bda920bbac6522e75287439c9734ff3c15a48bb37e1996329f590d55",
+      "repo_file": "assets/heritage/si3d_hapalemur_griseus_griseus_mandible_hapale/si3d_hapalemur_griseus_griseus_mandible_hapale_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_hapalemur_griseus_griseus_mandible_hapale/si3d_hapalemur_griseus_griseus_mandible_hapale_web.glb"
+    }
+  }
+}

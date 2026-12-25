@@ -1,0 +1,149 @@
+{
+  "asset_id": "si3d_astraea_fissicella_cellulosa_astrae",
+  "name": "Astraea (Fissicella) cellulosa",
+  "name_ko": "Astraea (Fissicella) cellulosa (스미소니언 해양 생물)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Astraea (Fissicella) cellulosa).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Astraea (Fissicella) cellulosa).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:a50e1d06-292e-44d9-8526-4c1d2e1d8f01/Astraea_-Fissicella-_cellulosa-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Astraea (Fissicella) cellulosa' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Astraea (Fissicella) cellulosa' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 17405,
+    "triangles": 20000,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0306,
+        0,
+        -0.0295
+      ],
+      "max": [
+        0.0306,
+        0.0592,
+        0.0295
+      ],
+      "size": [
+        0.0612,
+        0.0592,
+        0.0589
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 238,576 B (20,000 tris) -> WEB 529,128 B (20,000 tris, meshopt) / VR 413,684 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "c6094dbd508bbae123fc305fc66cdd05d62b9aafec41150aa304110aa41acd64",
+  "downloaded_at": "2026-12-25T18:47:55Z",
+  "verified_at": "2026-12-25T18:47:55Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "해양 생물"
+  ],
+  "preview_image": "assets/nature/si3d_astraea_fissicella_cellulosa_astrae/preview.png",
+  "turntable_image": "assets/nature/si3d_astraea_fissicella_cellulosa_astrae/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 3792,
+      "vertices": 302,
+      "triangles": 600,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "132e02c44b72992f80c27039848a2d9f15ff9c99deae3d3dd72835379a26348c"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 249656,
+      "vertices": 17405,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "ec3e6b6617c95095cea336fd8036e69058868679a3441d94de16e0397d8e8f70"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 205868,
+      "vertices": 17405,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "d00cb8096b079c784ba0a7192e12f6e099824d0f1bd4f3dc54e6da7cba009f20"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 238576,
+      "vertices": 17405,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "c6094dbd508bbae123fc305fc66cdd05d62b9aafec41150aa304110aa41acd64"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 413684,
+      "vertices": 12312,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "43582dec1c053fdd8282df3b7aaaa8864cfd3291d5e4ff155c0ececd512c7273",
+      "repo_file": "assets/nature/si3d_astraea_fissicella_cellulosa_astrae/si3d_astraea_fissicella_cellulosa_astrae_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_astraea_fissicella_cellulosa_astrae/si3d_astraea_fissicella_cellulosa_astrae_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 529128,
+      "vertices": 17405,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "cc88182041937c686c872d639ae0dacd340def320a804cd20ce0b968d63e3809",
+      "repo_file": "assets/nature/si3d_astraea_fissicella_cellulosa_astrae/si3d_astraea_fissicella_cellulosa_astrae_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_astraea_fissicella_cellulosa_astrae/si3d_astraea_fissicella_cellulosa_astrae_web.glb"
+    }
+  }
+}

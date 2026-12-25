@@ -1,0 +1,150 @@
+{
+  "asset_id": "ph_tex_yellow_brick",
+  "name": "Yellow Brick PBR",
+  "name_ko": "Yellow Brick PBR 재질",
+  "description": "Photoscanned CC0 PBR texture set from Poly Haven (yellow_brick).",
+  "description_ko": "",
+  "category": "pbr_material",
+  "subcategory": "brick",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Rob Tuytel",
+  "source_url": "https://polyhaven.com/a/yellow_brick",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/yellow_brick/yellow_brick_diff_2k.jpg",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Yellow Brick PBR' by Rob Tuytel via Poly Haven (https://polyhaven.com/a/yellow_brick) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Yellow Brick PBR' by Rob Tuytel via Poly Haven (https://polyhaven.com/a/yellow_brick) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 5,382,500 B (8,832 tris) -> WEB 1,388,188 B (8,832 tris, meshopt) / VR 1,223,536 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "a11e36a905b4b0f9f84662f8fd5e9e380623f2f6929cb441783cf2b5e7c16b61",
+  "downloaded_at": "2026-12-25T21:09:32Z",
+  "verified_at": "2026-12-25T21:09:32Z",
+  "tags": [
+    "texture",
+    "rough",
+    "yellow",
+    "polyhaven",
+    "pbr",
+    "lines",
+    "4k",
+    "cc0",
+    "neat"
+  ],
+  "preview_image": "assets/pbr_material/ph_tex_yellow_brick/preview.png",
+  "turntable_image": "assets/pbr_material/ph_tex_yellow_brick/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1891548,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "e33aa5a3e5afbf9b1e3925101d60339b0d1d94da182274da958a93b89a7e408b"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 6035968,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "881c9fd8bc23505fdd2dd7c1238b9ce818c146cc11f36d5502876993dfddca69"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 5382500,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "a11e36a905b4b0f9f84662f8fd5e9e380623f2f6929cb441783cf2b5e7c16b61"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1223536,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "8ea1c2aeb0f2b7eddb9dda0c478d8bc0c7b5f112b4774f0001309d261b046eb1",
+      "repo_file": "assets/pbr_material/ph_tex_yellow_brick/ph_tex_yellow_brick_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_yellow_brick/ph_tex_yellow_brick_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1388188,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "f14f5abae49993fca6e188d4c2ce3b377980e02afc19065f114f252bc6a1e65d",
+      "repo_file": "assets/pbr_material/ph_tex_yellow_brick/ph_tex_yellow_brick_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_yellow_brick/ph_tex_yellow_brick_web.glb"
+    }
+  }
+}

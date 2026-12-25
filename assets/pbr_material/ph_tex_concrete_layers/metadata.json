@@ -1,0 +1,159 @@
+{
+  "asset_id": "ph_tex_concrete_layers",
+  "name": "Concrete Layers PBR",
+  "name_ko": "Concrete Layers PBR 재질",
+  "description": "Photoscanned CC0 PBR texture set from Poly Haven (concrete_layers).",
+  "description_ko": "",
+  "category": "pbr_material",
+  "subcategory": "wall",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Amal Kumar",
+  "source_url": "https://polyhaven.com/a/concrete_layers",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_layers/concrete_layers_diff_2k.jpg",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Concrete Layers PBR' by Amal Kumar via Poly Haven (https://polyhaven.com/a/concrete_layers) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Concrete Layers PBR' by Amal Kumar via Poly Haven (https://polyhaven.com/a/concrete_layers) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 4,308,060 B (8,832 tris) -> WEB 711,544 B (8,832 tris, meshopt) / VR 622,236 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "074ddf8757fa4bbc59cb97d94914447f51d00eb3893cc136f932b2d45c001ab4",
+  "downloaded_at": "2026-12-25T21:01:11Z",
+  "verified_at": "2026-12-25T21:01:11Z",
+  "tags": [
+    "worn",
+    "scratched",
+    "cracked",
+    "rough",
+    "cracked cement",
+    "exterior",
+    "polyhaven",
+    "pbr",
+    "concrete",
+    "cement",
+    "weathered",
+    "wall",
+    "coarse",
+    "cc0",
+    "4k",
+    "chipped",
+    "texture",
+    "old"
+  ],
+  "preview_image": "assets/pbr_material/ph_tex_concrete_layers/preview.png",
+  "turntable_image": "assets/pbr_material/ph_tex_concrete_layers/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1214904,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "fd845c3896d7791714e5e08da9e98521cd55f0941816e766dd4a8a603e5bec20"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 4961520,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "fc102a6ffbee29719b87be848e19e7ee35cdf99976193a214917a6b2980ee395"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 4308060,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "074ddf8757fa4bbc59cb97d94914447f51d00eb3893cc136f932b2d45c001ab4"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 622236,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "40fb3018e08affb1b2fcadb476ae61feb2e72a753dedfc56ff4e407bd912cab3",
+      "repo_file": "assets/pbr_material/ph_tex_concrete_layers/ph_tex_concrete_layers_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_concrete_layers/ph_tex_concrete_layers_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 711544,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "ce8b3d761b3e600604dcbfd96444a044af2b90ec6a8f030fa4fc9c35062c083c",
+      "repo_file": "assets/pbr_material/ph_tex_concrete_layers/ph_tex_concrete_layers_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_concrete_layers/ph_tex_concrete_layers_web.glb"
+    }
+  }
+}

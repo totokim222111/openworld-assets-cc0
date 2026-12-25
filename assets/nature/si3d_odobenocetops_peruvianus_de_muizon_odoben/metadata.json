@@ -1,0 +1,149 @@
+{
+  "asset_id": "si3d_odobenocetops_peruvianus_de_muizon_odoben",
+  "name": "Odobenocetops peruvianus De Muizon",
+  "name_ko": "Odobenocetops peruvianus De Muizon (스미소니언 고래 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Odobenocetops peruvianus De Muizon).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Odobenocetops peruvianus De Muizon).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "S",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:3b896f42-b8f5-4798-af90-ad46e5d9fcb3/p0-Part_01-100k-512.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Odobenocetops peruvianus De Muizon' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Odobenocetops peruvianus De Muizon' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 103641,
+    "triangles": 99878,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -188.0276,
+        0,
+        -229.2859
+      ],
+      "max": [
+        188.0276,
+        343.0822,
+        229.2859
+      ],
+      "size": [
+        376.0552,
+        343.0822,
+        458.5719
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,069,916 B (99,878 tris) -> WEB 1,262,944 B (35,000 tris, meshopt) / VR 1,258,340 B (34,798 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "d7b9d684dfdd1366ce36438d9885a394d5ca8830c0b0a64de6a976f5593ab730",
+  "downloaded_at": "2026-12-25T18:53:04Z",
+  "verified_at": "2026-12-25T18:53:04Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "고래 표본"
+  ],
+  "preview_image": "assets/nature/si3d_odobenocetops_peruvianus_de_muizon_odoben/preview.png",
+  "turntable_image": "assets/nature/si3d_odobenocetops_peruvianus_de_muizon_odoben/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 185492,
+      "vertices": 53149,
+      "triangles": 32968,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "29f174700ace90776c2e8b4bac521d196dd573a8cb8f4463f87ee8f5511e1a5b"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 632004,
+      "vertices": 103357,
+      "triangles": 99878,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "4f522d55e6a47704d660dacfbcfe013f56301977987ff4034d8d60d500731cb3"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 792272,
+      "vertices": 103357,
+      "triangles": 99878,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "08f2e47289ccd6fe969f6d858b2a9f47f70479cdc0325f66208da992f3c77985"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1069916,
+      "vertices": 103641,
+      "triangles": 99878,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "d7b9d684dfdd1366ce36438d9885a394d5ca8830c0b0a64de6a976f5593ab730"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1258340,
+      "vertices": 57599,
+      "triangles": 34798,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "afd64d725476f221934725c06cdd292262adcfa372219f4b707274ae177893f3",
+      "repo_file": "assets/nature/si3d_odobenocetops_peruvianus_de_muizon_odoben/si3d_odobenocetops_peruvianus_de_muizon_odoben_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_odobenocetops_peruvianus_de_muizon_odoben/si3d_odobenocetops_peruvianus_de_muizon_odoben_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1262944,
+      "vertices": 57788,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "3c1107750532030109e87fe085b91f2bd5774378c4dd479c1ed59daa50f427a3",
+      "repo_file": "assets/nature/si3d_odobenocetops_peruvianus_de_muizon_odoben/si3d_odobenocetops_peruvianus_de_muizon_odoben_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_odobenocetops_peruvianus_de_muizon_odoben/si3d_odobenocetops_peruvianus_de_muizon_odoben_web.glb"
+    }
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "asset_id": "si3d_balanus_eyerdami_balanu",
+  "name": "Balanus eyerdami",
+  "name_ko": "Balanus eyerdami (스미소니언 조각상·유물)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Balanus eyerdami).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Balanus eyerdami).",
+  "category": "heritage",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "S",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:f67ffe2f-b2fb-414d-8e55-46a158b65505/Balanus_eyerdami-100k-ar.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Balanus eyerdami' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Balanus eyerdami' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 56625,
+    "triangles": 100000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0409,
+        0,
+        -0.037
+      ],
+      "max": [
+        0.0409,
+        0.0855,
+        0.037
+      ],
+      "size": [
+        0.0817,
+        0.0855,
+        0.0739
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,671,252 B (100,000 tris) -> WEB 2,191,520 B (90,000 tris, meshopt) / VR 853,368 B (35,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "b044e6f528d8bc231b86527d1e507117de87abc535fe5aac19af4087af4a9c27",
+  "downloaded_at": "2026-12-25T18:41:16Z",
+  "verified_at": "2026-12-25T18:41:16Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "heritage",
+    "조각상·유물"
+  ],
+  "preview_image": "assets/heritage/si3d_balanus_eyerdami_balanu/preview.png",
+  "turntable_image": "assets/heritage/si3d_balanus_eyerdami_balanu/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 9064,
+      "vertices": 1001,
+      "triangles": 2000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "dc541246860eccbb9ea68a789089de7dc85adaabc296df4e1e07c384642e7fd4"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1357944,
+      "vertices": 56625,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "3682a04c9ccfa452ac93117148ce6c67b70edf899d81274d019419d411809971"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1714408,
+      "vertices": 56625,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "28a165d3050cf740e480205dc0787cd0c1545c65327630851fe39683eceb9852"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1671252,
+      "vertices": 56625,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "b044e6f528d8bc231b86527d1e507117de87abc535fe5aac19af4087af4a9c27"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 853368,
+      "vertices": 23203,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "ba168c62e94e379a147d2c750cac8133c156358443e2a97831d0f9d81303a409",
+      "repo_file": "assets/heritage/si3d_balanus_eyerdami_balanu/si3d_balanus_eyerdami_balanu_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_balanus_eyerdami_balanu/si3d_balanus_eyerdami_balanu_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 2191520,
+      "vertices": 51597,
+      "triangles": 90000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "8248a334b57347e046fa5c775b2502eaea5854aac02bb57128900c4e9cf550be",
+      "repo_file": "assets/heritage/si3d_balanus_eyerdami_balanu/si3d_balanus_eyerdami_balanu_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_balanus_eyerdami_balanu/si3d_balanus_eyerdami_balanu_web.glb"
+    }
+  }
+}

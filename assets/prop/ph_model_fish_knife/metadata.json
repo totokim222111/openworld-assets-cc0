@@ -1,0 +1,153 @@
+{
+  "asset_id": "ph_model_fish_knife",
+  "name": "Fish Knife",
+  "name_ko": "Fish Knife (환경소품)",
+  "description": "Production-ready CC0 3D asset from Poly Haven (collection: project_lighthouse, props).",
+  "description_ko": "Poly Haven 공개 CC0 PBR 3D 에셋 (collection: project_lighthouse, props).",
+  "category": "prop",
+  "subcategory": "collection: project_lighthouse",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Mateusz Sadek",
+  "source_url": "https://polyhaven.com/a/fish_knife",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/fish_knife/fish_knife_2k.gltf",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Fish Knife' by Mateusz Sadek via Poly Haven (https://polyhaven.com/a/fish_knife) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Fish Knife' by Mateusz Sadek via Poly Haven (https://polyhaven.com/a/fish_knife) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLTF",
+    "vertices": 2460,
+    "triangles": 2736,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0145,
+        0,
+        -0.0081
+      ],
+      "max": [
+        0.0145,
+        0.2159,
+        0.0081
+      ],
+      "size": [
+        0.029,
+        0.2159,
+        0.0162
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 4,611 B (2,736 tris) -> WEB 505,276 B (2,736 tris, meshopt) / VR 154,112 B (2,736 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "16122a56cd71a80c630be0f2dd53b28096b9b32f5667b58f7bc7a7a1d1f51706",
+  "downloaded_at": "2026-12-25T19:15:08Z",
+  "verified_at": "2026-12-25T19:15:08Z",
+  "tags": [
+    "props",
+    "cc0",
+    "polyhaven",
+    "blade",
+    "collection: project_lighthouse",
+    "pbr",
+    "weapon",
+    "fishing",
+    "survival",
+    "sharp",
+    "dagger",
+    "3d-model"
+  ],
+  "preview_image": "assets/prop/ph_model_fish_knife/preview.png",
+  "turntable_image": "assets/prop/ph_model_fish_knife/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 13916,
+      "vertices": 436,
+      "triangles": 382,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "24a039984090ba934801624f1d3a0776c92b7f533b5a580f29ab3ea90b9c4134"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2650624,
+      "vertices": 2460,
+      "triangles": 2736,
+      "draw_calls": 2,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "b7e2c3fdf2fb0048e44a36147841e71007f4727fa05e911e139a2865cb74a087"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 9962984,
+      "vertices": 2460,
+      "triangles": 2736,
+      "draw_calls": 2,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "fbb687484637fa058b63d8e01047dc3e00871e2092a5fae180e99d70c8e834af"
+    },
+    "SOURCE": {
+      "format": "GLTF",
+      "file_size": 4611,
+      "vertices": 2460,
+      "triangles": 2736,
+      "draw_calls": 2,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "16122a56cd71a80c630be0f2dd53b28096b9b32f5667b58f7bc7a7a1d1f51706"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 154112,
+      "vertices": 2460,
+      "triangles": 2736,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "88aec55e321d51382219cdf36080c91ee85b81ae74144df02a8c4264584e698d",
+      "repo_file": "assets/prop/ph_model_fish_knife/ph_model_fish_knife_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/ph_model_fish_knife/ph_model_fish_knife_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 505276,
+      "vertices": 2460,
+      "triangles": 2736,
+      "draw_calls": 2,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "7dd1a4846f2bce17a1cf56b015e46e4085ad2b46626284fed7d318eab5465c76",
+      "repo_file": "assets/prop/ph_model_fish_knife/ph_model_fish_knife_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/ph_model_fish_knife/ph_model_fish_knife_web.glb"
+    }
+  }
+}

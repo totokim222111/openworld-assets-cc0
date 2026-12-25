@@ -1,0 +1,149 @@
+{
+  "asset_id": "si3d_pongo_pygmaeus_cranium_pongo_",
+  "name": "Pongo pygmaeus: cranium",
+  "name_ko": "Pongo pygmaeus: cranium (스미소니언 고대 두상 조각)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Pongo pygmaeus: cranium).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Pongo pygmaeus: cranium).",
+  "category": "heritage",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:fd6047ee-5de6-4280-aa75-41c941e6e228/USNM145303_Cranium_-500_dec-150k-4096-high.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Pongo pygmaeus: cranium' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Pongo pygmaeus: cranium' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 157784,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 4096,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -63.1676,
+        0,
+        -96.5369
+      ],
+      "max": [
+        63.1676,
+        121.6095,
+        96.5369
+      ],
+      "size": [
+        126.3353,
+        121.6095,
+        193.0738
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 85.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 7,955,420 B (150,000 tris) -> WEB 4,183,612 B (89,966 tris, meshopt) / VR 2,656,348 B (79,920 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "b04a9401119c968b1e457fa742f80cbafc31de9476ac8d9d3009eb5a609f2100",
+  "downloaded_at": "2026-12-25T19:33:44Z",
+  "verified_at": "2026-12-25T19:33:44Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "heritage",
+    "고대 두상 조각"
+  ],
+  "preview_image": "assets/heritage/si3d_pongo_pygmaeus_cranium_pongo_/preview.png",
+  "turntable_image": "assets/heritage/si3d_pongo_pygmaeus_cranium_pongo_/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 23976,
+      "vertices": 667,
+      "triangles": 2912,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "9f68ccfd675c8f5ba8e441c4cb54e342df54692cdaa4bb3919d212b14b1a4450"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 5531808,
+      "vertices": 157784,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "62e60d48797d17213852f3ee8ba78cabf6422a75bfda49417f2bc2177b53b89b"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 7541032,
+      "vertices": 157784,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "a5d34cac8c04c17ff6efc40d0f08f17790a6e74bcedc04c67480f0869d4f85b7"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 7955420,
+      "vertices": 157784,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "original",
+      "checksum": "b04a9401119c968b1e457fa742f80cbafc31de9476ac8d9d3009eb5a609f2100"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 2656348,
+      "vertices": 105515,
+      "triangles": 79920,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "63e926b38821db7951d19ac8858a9f825b95f3de64a0f36fc01be4b0e4262865",
+      "repo_file": "assets/heritage/si3d_pongo_pygmaeus_cranium_pongo_/si3d_pongo_pygmaeus_cranium_pongo__vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_pongo_pygmaeus_cranium_pongo_/si3d_pongo_pygmaeus_cranium_pongo__vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 4183612,
+      "vertices": 114696,
+      "triangles": 89966,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "5a545aef42c8f86f5e7c449a5adcbf08b93e87f8610a79ff64967d7ffb99e3b7",
+      "repo_file": "assets/heritage/si3d_pongo_pygmaeus_cranium_pongo_/si3d_pongo_pygmaeus_cranium_pongo__web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_pongo_pygmaeus_cranium_pongo_/si3d_pongo_pygmaeus_cranium_pongo__web.glb"
+    }
+  }
+}

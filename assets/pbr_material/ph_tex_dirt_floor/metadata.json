@@ -1,0 +1,156 @@
+{
+  "asset_id": "ph_tex_dirt_floor",
+  "name": "Dirt Floor PBR",
+  "name_ko": "Dirt Floor PBR 재질",
+  "description": "Photoscanned CC0 PBR texture set from Poly Haven (dirt_floor).",
+  "description_ko": "",
+  "category": "pbr_material",
+  "subcategory": "outdoor",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "eye-candy.xyz",
+  "source_url": "https://polyhaven.com/a/dirt_floor",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/dirt_floor/dirt_floor_diff_2k.jpg",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Dirt Floor PBR' by eye-candy.xyz via Poly Haven (https://polyhaven.com/a/dirt_floor) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Dirt Floor PBR' by eye-candy.xyz via Poly Haven (https://polyhaven.com/a/dirt_floor) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 5,217,668 B (8,832 tris) -> WEB 1,003,048 B (8,832 tris, meshopt) / VR 884,812 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "ea5909c18aa8125aaf41171a6526a2e94917b45d9727473c96a5f965f9c57db9",
+  "downloaded_at": "2026-12-25T20:59:43Z",
+  "verified_at": "2026-12-25T20:59:43Z",
+  "tags": [
+    "ground",
+    "dirt",
+    "pathway",
+    "forest",
+    "brown",
+    "uneven",
+    "polyhaven",
+    "pbr",
+    "mud",
+    "debris",
+    "4k",
+    "cc0",
+    "nature",
+    "texture",
+    "woodland"
+  ],
+  "preview_image": "assets/pbr_material/ph_tex_dirt_floor/preview.png",
+  "turntable_image": "assets/pbr_material/ph_tex_dirt_floor/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1506412,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "79fdf55f37dd3e9a572886c7b3ee1379d7857af0d7bd8e78e7be07c09774ef6d"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5871136,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "2c3ce56331e410293c960cb83561b52607167c39a88cdd02e9b81498aa436228"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 5217668,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "ea5909c18aa8125aaf41171a6526a2e94917b45d9727473c96a5f965f9c57db9"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 884812,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "61c3a2119a4f1cea5f7f688a226c71b45596677f8ed33f7085dac5999ad55143",
+      "repo_file": "assets/pbr_material/ph_tex_dirt_floor/ph_tex_dirt_floor_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_dirt_floor/ph_tex_dirt_floor_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1003048,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "f0b9e98c1cc2464f8a2f1a269f38acc78cbec6c20af61bb34d1ff891785d4553",
+      "repo_file": "assets/pbr_material/ph_tex_dirt_floor/ph_tex_dirt_floor_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_dirt_floor/ph_tex_dirt_floor_web.glb"
+    }
+  }
+}

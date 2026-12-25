@@ -1,0 +1,149 @@
+{
+  "asset_id": "si3d_pourtalosmilia_conferta_pourta",
+  "name": "Pourtalosmilia conferta",
+  "name_ko": "Pourtalosmilia conferta (스미소니언 은제 유물)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Pourtalosmilia conferta).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Pourtalosmilia conferta).",
+  "category": "heritage",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:eae76471-9357-4426-8362-4e3c933602fc/Pourtalosmilia_conferta-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Pourtalosmilia conferta' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Pourtalosmilia conferta' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 21636,
+    "triangles": 20000,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0989,
+        0,
+        -0.0957
+      ],
+      "max": [
+        0.0989,
+        0.1655,
+        0.0957
+      ],
+      "size": [
+        0.1979,
+        0.1655,
+        0.1914
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 305,124 B (20,000 tris) -> WEB 669,932 B (20,000 tris, meshopt) / VR 647,812 B (20,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "ed09744d8b4dd96e068974ac5efef06e1054a5717f01233772daab923e5e7e84",
+  "downloaded_at": "2026-12-25T19:23:25Z",
+  "verified_at": "2026-12-25T19:23:25Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "heritage",
+    "은제 유물"
+  ],
+  "preview_image": "assets/heritage/si3d_pourtalosmilia_conferta_pourta/preview.png",
+  "turntable_image": "assets/heritage/si3d_pourtalosmilia_conferta_pourta/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 8960,
+      "vertices": 659,
+      "triangles": 1474,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b4c324f74b8e999da6204b6bb15825c38d6ee58d5ae40af17d57454bbcf636c4"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 305304,
+      "vertices": 21636,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "e3748abf6444c0059c558a7641538d4b65cefbc037a2ed68e16d30af648bec58"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 244536,
+      "vertices": 21636,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "964fc4d9c5ff8ece00fb3a83e5cf650c3b13723884c9cb65a41e8c5195b9684b"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 305124,
+      "vertices": 21636,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "ed09744d8b4dd96e068974ac5efef06e1054a5717f01233772daab923e5e7e84"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 647812,
+      "vertices": 21636,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "4834cf78d576a33b201858dc238184b29971e0d6c244db9d06bc5aff6c795126",
+      "repo_file": "assets/heritage/si3d_pourtalosmilia_conferta_pourta/si3d_pourtalosmilia_conferta_pourta_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_pourtalosmilia_conferta_pourta/si3d_pourtalosmilia_conferta_pourta_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 669932,
+      "vertices": 21636,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "99d78113b7fdffc232b714622cafbda340f239832e8b9704e4728d2646e1243a",
+      "repo_file": "assets/heritage/si3d_pourtalosmilia_conferta_pourta/si3d_pourtalosmilia_conferta_pourta_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_pourtalosmilia_conferta_pourta/si3d_pourtalosmilia_conferta_pourta_web.glb"
+    }
+  }
+}

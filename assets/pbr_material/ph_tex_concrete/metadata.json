@@ -1,0 +1,156 @@
+{
+  "asset_id": "ph_tex_concrete",
+  "name": "Concrete PBR Material",
+  "name_ko": "Concrete PBR 텍스처",
+  "description": "4K/8K scanned CC0 PBR material from Poly Haven (plaster-concrete, man made, dirty, outdoor, wall, concrete).",
+  "description_ko": "Poly Haven 스캔 CC0 4K PBR 재질 (plaster-concrete, man made, dirty, outdoor, wall, concrete).",
+  "category": "pbr_material",
+  "subcategory": "plaster-concrete",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Rob Tuytel",
+  "source_url": "https://polyhaven.com/a/concrete",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete/concrete_diff_2k.jpg",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Concrete PBR Material' by Rob Tuytel via Poly Haven (https://polyhaven.com/a/concrete) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Concrete PBR Material' by Rob Tuytel via Poly Haven (https://polyhaven.com/a/concrete) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 4,518,712 B (8,832 tris) -> WEB 715,728 B (8,832 tris, meshopt) / VR 630,748 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "c797bd48dbd14570c095614161bbaa40fce6976a0c9802123e7086417de20b0c",
+  "downloaded_at": "2026-12-25T20:52:10Z",
+  "verified_at": "2026-12-25T20:52:10Z",
+  "tags": [
+    "concrete",
+    "old",
+    "cc0",
+    "polyhaven",
+    "plaster-concrete",
+    "bare",
+    "outdoor",
+    "4k",
+    "man made",
+    "wall",
+    "pbr",
+    "panels",
+    "texture",
+    "weathered",
+    "dirty"
+  ],
+  "preview_image": "assets/pbr_material/ph_tex_concrete/preview.png",
+  "turntable_image": "assets/pbr_material/ph_tex_concrete/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1219092,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "47aea8e50bbf0a8fecdae840276bc7e2f552eb11898a0d7d1dd50ba4cdcb828e"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5172176,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "1e09062d071e7bdce20d70d78491a37c2bc0e601276c3c08ea775f809e7b227e"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 4518712,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "c797bd48dbd14570c095614161bbaa40fce6976a0c9802123e7086417de20b0c"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 630748,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "85ec3330c30f382631d59b4370fbcbf290fc8232254fe56c9dffcb7225fb151d",
+      "repo_file": "assets/pbr_material/ph_tex_concrete/ph_tex_concrete_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_concrete/ph_tex_concrete_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 715728,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "bb0593f2a95e4b9547666f4e891732af31f722e6feb51618eb40b06e34906615",
+      "repo_file": "assets/pbr_material/ph_tex_concrete/ph_tex_concrete_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_concrete/ph_tex_concrete_web.glb"
+    }
+  }
+}

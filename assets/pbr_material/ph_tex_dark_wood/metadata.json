@@ -1,0 +1,158 @@
+{
+  "asset_id": "ph_tex_dark_wood",
+  "name": "Dark Wood PBR Material",
+  "name_ko": "Dark Wood PBR 텍스처",
+  "description": "4K/8K scanned CC0 PBR material from Poly Haven (wood, indoor).",
+  "description_ko": "Poly Haven 스캔 CC0 4K PBR 재질 (wood, indoor).",
+  "category": "pbr_material",
+  "subcategory": "wood",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Dario Barresi, Dimitrios Savva, Rico Cilliers",
+  "source_url": "https://polyhaven.com/a/dark_wood",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/dark_wood/dark_wood_diff_2k.jpg",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Dark Wood PBR Material' by Dario Barresi, Dimitrios Savva, Rico Cilliers via Poly Haven (https://polyhaven.com/a/dark_wood) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Dark Wood PBR Material' by Dario Barresi, Dimitrios Savva, Rico Cilliers via Poly Haven (https://polyhaven.com/a/dark_wood) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 3,531,944 B (8,832 tris) -> WEB 603,952 B (8,832 tris, meshopt) / VR 534,516 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "cb727c2bf12e9f04176135b5d4a0090e8338d3b1b3ebb1448c2473db6efc606b",
+  "downloaded_at": "2026-12-25T19:42:45Z",
+  "verified_at": "2026-12-25T19:42:45Z",
+  "tags": [
+    "wood",
+    "dark cherry",
+    "hardwood",
+    "indoor",
+    "polyhaven",
+    "cherry wood",
+    "cc0",
+    "4k",
+    "wooden",
+    "smooth",
+    "pbr",
+    "satin finish",
+    "grain",
+    "texture",
+    "brown",
+    "mahogany",
+    "cabinet"
+  ],
+  "preview_image": "assets/pbr_material/ph_tex_dark_wood/preview.png",
+  "turntable_image": "assets/pbr_material/ph_tex_dark_wood/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1107316,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "3640d6aa8f682dd19d07fb2291113f773168fb1923e4d47b379e0de7703a444f"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 4185416,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "2d271126d7413fdcded983e4232b5a8a71cfc6ecf2d7dce1dc18ecc850ccd743"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 3531944,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "cb727c2bf12e9f04176135b5d4a0090e8338d3b1b3ebb1448c2473db6efc606b"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 534516,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "f4e67d0931a2a031fd4faa1c770124e459a8fdac772ce3ec5bb59242802eb366",
+      "repo_file": "assets/pbr_material/ph_tex_dark_wood/ph_tex_dark_wood_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_dark_wood/ph_tex_dark_wood_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 603952,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "e82a078d5563da58383bfaf0f728da5b56067f39faa382509d3cd8c8e9400461",
+      "repo_file": "assets/pbr_material/ph_tex_dark_wood/ph_tex_dark_wood_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_dark_wood/ph_tex_dark_wood_web.glb"
+    }
+  }
+}

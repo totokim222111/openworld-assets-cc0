@@ -1,0 +1,157 @@
+{
+  "asset_id": "ph_tex_herringbone_pavement",
+  "name": "Herringbone Pavement PBR",
+  "name_ko": "Herringbone Pavement PBR 재질",
+  "description": "Photoscanned CC0 PBR texture set from Poly Haven (herringbone_pavement).",
+  "description_ko": "",
+  "category": "pbr_material",
+  "subcategory": "floor",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Charlotte Baglioni",
+  "source_url": "https://polyhaven.com/a/herringbone_pavement",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/herringbone_pavement/herringbone_pavement_diff_2k.jpg",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Herringbone Pavement PBR' by Charlotte Baglioni via Poly Haven (https://polyhaven.com/a/herringbone_pavement) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Herringbone Pavement PBR' by Charlotte Baglioni via Poly Haven (https://polyhaven.com/a/herringbone_pavement) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 4,902,024 B (8,832 tris) -> WEB 837,968 B (8,832 tris, meshopt) / VR 738,684 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "5e1ea9f0f1d8ebc23c7d68b3c3531e6a28b0aaacfd91ed69348bc2dba0c1ec4c",
+  "downloaded_at": "2026-12-25T21:11:39Z",
+  "verified_at": "2026-12-25T21:11:39Z",
+  "tags": [
+    "texture",
+    "patterned",
+    "rough",
+    "pbr",
+    "urban",
+    "polyhaven",
+    "interlocking bricks",
+    "pavement",
+    "herringbone",
+    "4k",
+    "cc0",
+    "sidewalk",
+    "brick",
+    "pavement patterned",
+    "city",
+    "bricks"
+  ],
+  "preview_image": "assets/pbr_material/ph_tex_herringbone_pavement/preview.png",
+  "turntable_image": "assets/pbr_material/ph_tex_herringbone_pavement/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1341332,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "163baf53b03be3cddc0c136d3ca62df62a9737ab872f5b568e474fae43251704"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5555496,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "9e02a580013f5e93f2464a6c8b5b9361b1d43b9d5cddd003d360640622f418f9"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 4902024,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "5e1ea9f0f1d8ebc23c7d68b3c3531e6a28b0aaacfd91ed69348bc2dba0c1ec4c"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 738684,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "b9b2f825fcda503ec4f172da348d6a624f5664bdb9414b43d1f503a9ed865153",
+      "repo_file": "assets/pbr_material/ph_tex_herringbone_pavement/ph_tex_herringbone_pavement_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_herringbone_pavement/ph_tex_herringbone_pavement_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 837968,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "6330303784b724e57a81b333c308ceada55c932055dbedb9d23f704968b52d24",
+      "repo_file": "assets/pbr_material/ph_tex_herringbone_pavement/ph_tex_herringbone_pavement_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_herringbone_pavement/ph_tex_herringbone_pavement_web.glb"
+    }
+  }
+}

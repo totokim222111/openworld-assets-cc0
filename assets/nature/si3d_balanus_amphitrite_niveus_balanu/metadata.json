@@ -1,0 +1,149 @@
+{
+  "asset_id": "si3d_balanus_amphitrite_niveus_balanu",
+  "name": "Balanus amphitrite niveus",
+  "name_ko": "Balanus amphitrite niveus (스미소니언 어류 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Balanus amphitrite niveus).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Balanus amphitrite niveus).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:f87e3c52-f15c-49c2-9caf-2b30d1e7ed2f/Balanus_amphitrite_niveus-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Balanus amphitrite niveus' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Balanus amphitrite niveus' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 14297,
+    "triangles": 20000,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0247,
+        0,
+        -0.0161
+      ],
+      "max": [
+        0.0247,
+        0.0689,
+        0.0161
+      ],
+      "size": [
+        0.0495,
+        0.0689,
+        0.0321
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 199,420 B (20,000 tris) -> WEB 462,596 B (20,000 tris, meshopt) / VR 367,856 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "e86c2176b553e46ed7bd10eb172c893347ddbe593610fa14ee061176849f2771",
+  "downloaded_at": "2026-12-25T19:17:57Z",
+  "verified_at": "2026-12-25T19:17:57Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "어류 표본"
+  ],
+  "preview_image": "assets/nature/si3d_balanus_amphitrite_niveus_balanu/preview.png",
+  "turntable_image": "assets/nature/si3d_balanus_amphitrite_niveus_balanu/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 3868,
+      "vertices": 302,
+      "triangles": 600,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "feb4006accd2266debd9221aa0ef1c0ff6aa96d8584a40a373697be1bf1e8087"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 238104,
+      "vertices": 14297,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "bcb03b72266026eb02decc3b9d1a8cad41711912668277906e47c57c3d19d492"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 191248,
+      "vertices": 14297,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "ea2bc4ee0e56f2e3e2417e6af547f452cb0ad70eef034eade47f2392a2c3be03"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 199420,
+      "vertices": 14297,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "e86c2176b553e46ed7bd10eb172c893347ddbe593610fa14ee061176849f2771"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 367856,
+      "vertices": 10091,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "383688f362a56dbe88664cad9f67098da28c79eb996c44f77abdd04956c9a4fa",
+      "repo_file": "assets/nature/si3d_balanus_amphitrite_niveus_balanu/si3d_balanus_amphitrite_niveus_balanu_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_balanus_amphitrite_niveus_balanu/si3d_balanus_amphitrite_niveus_balanu_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 462596,
+      "vertices": 14297,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "ceb4ecbf502c0c5693cbad27ca9d1605aa08f6d4c97538e6f6f2f8572139c469",
+      "repo_file": "assets/nature/si3d_balanus_amphitrite_niveus_balanu/si3d_balanus_amphitrite_niveus_balanu_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_balanus_amphitrite_niveus_balanu/si3d_balanus_amphitrite_niveus_balanu_web.glb"
+    }
+  }
+}

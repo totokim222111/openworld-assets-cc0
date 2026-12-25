@@ -1,0 +1,149 @@
+{
+  "asset_id": "si3d_gorilla_gorilla_gorilla_cuneiform1_gorill",
+  "name": "Gorilla gorilla gorilla: Cuneiform1 Left",
+  "name_ko": "Gorilla gorilla gorilla: Cuneiform1 Left (스미소니언 자연사 골격 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Gorilla gorilla gorilla: Cuneiform1 Left).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Gorilla gorilla gorilla: Cuneiform1 Left).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "S",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:586c07a2-5482-4822-9a2c-ff5e6f2a1cc6/USNM220060_cuneiform1_left_-100-150k-4096-high.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Gorilla gorilla gorilla: Cuneiform1 Left' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Gorilla gorilla gorilla: Cuneiform1 Left' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 11548,
+    "triangles": 22500,
+    "materials": 1,
+    "texture_resolution": 4096,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -10.3181,
+        0,
+        -13.8683
+      ],
+      "max": [
+        10.3181,
+        16.3732,
+        13.8683
+      ],
+      "size": [
+        20.6362,
+        16.3732,
+        27.7367
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 245,080 B (22,500 tris) -> WEB 271,412 B (22,500 tris, meshopt) / VR 164,044 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "d5c01f3076c2b22daa1c90918e7805f72661b034093eeda97f9b04830bef1939",
+  "downloaded_at": "2026-12-25T18:59:20Z",
+  "verified_at": "2026-12-25T18:59:20Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사 골격 표본"
+  ],
+  "preview_image": "assets/nature/si3d_gorilla_gorilla_gorilla_cuneiform1_gorill/preview.png",
+  "turntable_image": "assets/nature/si3d_gorilla_gorilla_gorilla_cuneiform1_gorill/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 3424,
+      "vertices": 302,
+      "triangles": 600,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "694e82b391c66b8564bf22daf7455fbaa74920c9968d020f0b6f709d8fc7493d"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 98464,
+      "vertices": 11548,
+      "triangles": 22500,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "789418f0961354909ec77006871bd3c6937b2fcaf4ead2409a5f25c40a94363b"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 264956,
+      "vertices": 11548,
+      "triangles": 22500,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "7839dd56f736580fffc6126c90095161fe77db3bb9c89bf2567999f69d46102b"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 245080,
+      "vertices": 11548,
+      "triangles": 22500,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "original",
+      "checksum": "d5c01f3076c2b22daa1c90918e7805f72661b034093eeda97f9b04830bef1939"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 164044,
+      "vertices": 6292,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "87c9398f9fd275b1ae79ab868930b07b423e95155805472c53b6f787f826853f",
+      "repo_file": "assets/nature/si3d_gorilla_gorilla_gorilla_cuneiform1_gorill/si3d_gorilla_gorilla_gorilla_cuneiform1_gorill_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_gorilla_gorilla_gorilla_cuneiform1_gorill/si3d_gorilla_gorilla_gorilla_cuneiform1_gorill_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 271412,
+      "vertices": 11548,
+      "triangles": 22500,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "f8a824c28c55540accb626e8d278039afec9f3fb446a8da20e169ec46f769abb",
+      "repo_file": "assets/nature/si3d_gorilla_gorilla_gorilla_cuneiform1_gorill/si3d_gorilla_gorilla_gorilla_cuneiform1_gorill_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_gorilla_gorilla_gorilla_cuneiform1_gorill/si3d_gorilla_gorilla_gorilla_cuneiform1_gorill_web.glb"
+    }
+  }
+}

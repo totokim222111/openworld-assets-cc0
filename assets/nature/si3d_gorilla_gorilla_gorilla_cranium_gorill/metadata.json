@@ -1,0 +1,149 @@
+{
+  "asset_id": "si3d_gorilla_gorilla_gorilla_cranium_gorill",
+  "name": "Gorilla gorilla gorilla: Cranium",
+  "name_ko": "Gorilla gorilla gorilla: Cranium (스미소니언 자연사 골격 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Gorilla gorilla gorilla: Cranium).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Gorilla gorilla gorilla: Cranium).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "S",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:ab49688a-1fc5-4a87-b104-070132887f69/USNM220060_Cranium_-400_dec-150k-4096-high.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Gorilla gorilla gorilla: Cranium' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Gorilla gorilla gorilla: Cranium' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 148498,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 4096,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -69.6141,
+        0,
+        -116.033
+      ],
+      "max": [
+        69.6141,
+        121.4936,
+        116.033
+      ],
+      "size": [
+        139.2283,
+        121.4936,
+        232.066
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 85.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 7,105,900 B (150,000 tris) -> WEB 2,201,452 B (63,212 tris, meshopt) / VR 1,841,372 B (63,178 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "95a39c570dfd042afa09bf7dc339ba57f29727efe2055f858096b6b70bf77a8a",
+  "downloaded_at": "2026-12-25T19:00:57Z",
+  "verified_at": "2026-12-25T19:00:57Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사 골격 표본"
+  ],
+  "preview_image": "assets/nature/si3d_gorilla_gorilla_gorilla_cranium_gorill/preview.png",
+  "turntable_image": "assets/nature/si3d_gorilla_gorilla_gorilla_cranium_gorill/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 21252,
+      "vertices": 934,
+      "triangles": 2924,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "48e38cbc25adcf8d1754c455da1d338c61d9099cce45ddf58d2d441806bce536"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2201816,
+      "vertices": 116521,
+      "triangles": 99942,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "7ee0ea976bdb382176163ab60a5293ba5daeebc20b78a38821c6633432645cd3"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 6774372,
+      "vertices": 148498,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "5b01c923cb1c6162f47d625aac77edfbacd7a814843906583f246ec457366087"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 7105900,
+      "vertices": 148498,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "original",
+      "checksum": "95a39c570dfd042afa09bf7dc339ba57f29727efe2055f858096b6b70bf77a8a"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1841372,
+      "vertices": 84860,
+      "triangles": 63178,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "57380b31c64339c8fb1804581b7ed8259f36d5f976905d81071dc8296719bfb8",
+      "repo_file": "assets/nature/si3d_gorilla_gorilla_gorilla_cranium_gorill/si3d_gorilla_gorilla_gorilla_cranium_gorill_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_gorilla_gorilla_gorilla_cranium_gorill/si3d_gorilla_gorilla_gorilla_cranium_gorill_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 2201452,
+      "vertices": 84897,
+      "triangles": 63212,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "33726ccb36acf1c6d8c642f16483da34d58f258da5207ca513660e5df3f51939",
+      "repo_file": "assets/nature/si3d_gorilla_gorilla_gorilla_cranium_gorill/si3d_gorilla_gorilla_gorilla_cranium_gorill_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_gorilla_gorilla_gorilla_cranium_gorill/si3d_gorilla_gorilla_gorilla_cranium_gorill_web.glb"
+    }
+  }
+}

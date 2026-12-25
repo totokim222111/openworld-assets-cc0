@@ -1,0 +1,149 @@
+{
+  "asset_id": "si3d_pongo_pygmaeus_mandible_pongo_",
+  "name": "Pongo pygmaeus: mandible",
+  "name_ko": "Pongo pygmaeus: mandible (스미소니언 박물관 두상 조각)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Pongo pygmaeus: mandible).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Pongo pygmaeus: mandible).",
+  "category": "heritage",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:ffa94ff4-85c2-4a79-b53f-49c2a285b31c/USNM296650_Mandible_-600_new-150k-4096-high.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Pongo pygmaeus: mandible' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Pongo pygmaeus: mandible' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 116949,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 4096,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -60.6796,
+        0,
+        -53.5128
+      ],
+      "max": [
+        60.6796,
+        64.1946,
+        53.5128
+      ],
+      "size": [
+        121.3593,
+        64.1946,
+        107.0255
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 4,388,452 B (150,000 tris) -> WEB 2,924,080 B (89,980 tris, meshopt) / VR 1,227,904 B (34,986 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "890499b5cfed593261e94be54a72e7bda9f0585fb3a827584d9ded25719eb9d4",
+  "downloaded_at": "2026-12-25T19:15:13Z",
+  "verified_at": "2026-12-25T19:15:13Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "heritage",
+    "박물관 두상 조각"
+  ],
+  "preview_image": "assets/heritage/si3d_pongo_pygmaeus_mandible_pongo_/preview.png",
+  "turntable_image": "assets/heritage/si3d_pongo_pygmaeus_mandible_pongo_/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 17632,
+      "vertices": 1191,
+      "triangles": 2860,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c949f8f9368988e96c296aebc29517e177fc575c071fbe7e06bb864fffbc28e6"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 3389600,
+      "vertices": 116949,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "00b4a06c0fc56949102070a4a76b4b624fb149dd1b213dd4bcc7d8d4a846e9af"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 4309512,
+      "vertices": 116949,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "82121c60ae33edff766c1c1fda8549651917a9035b97cfa7750473cc4fc248f8"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 4388452,
+      "vertices": 116949,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "original",
+      "checksum": "890499b5cfed593261e94be54a72e7bda9f0585fb3a827584d9ded25719eb9d4"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1227904,
+      "vertices": 40782,
+      "triangles": 34986,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "fead5c28830fc193305cd7ba8c6b1053202661256739dcf9e347dae85eb89d3b",
+      "repo_file": "assets/heritage/si3d_pongo_pygmaeus_mandible_pongo_/si3d_pongo_pygmaeus_mandible_pongo__vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_pongo_pygmaeus_mandible_pongo_/si3d_pongo_pygmaeus_mandible_pongo__vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 2924080,
+      "vertices": 83219,
+      "triangles": 89980,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "cc248a202373f1f9a12c20210ec55d69aa5d3d88ee19496c1de62ac1db300e15",
+      "repo_file": "assets/heritage/si3d_pongo_pygmaeus_mandible_pongo_/si3d_pongo_pygmaeus_mandible_pongo__web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_pongo_pygmaeus_mandible_pongo_/si3d_pongo_pygmaeus_mandible_pongo__web.glb"
+    }
+  }
+}

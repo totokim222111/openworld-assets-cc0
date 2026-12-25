@@ -1,0 +1,155 @@
+{
+  "asset_id": "ph_model_tire_pump",
+  "name": "Tire Pump",
+  "name_ko": "Tire Pump (산업시설)",
+  "description": "Production-ready CC0 3D asset from Poly Haven (tools, props, collection: the_shed).",
+  "description_ko": "Poly Haven 공개 CC0 PBR 3D 에셋 (tools, props, collection: the_shed).",
+  "category": "industrial",
+  "subcategory": "tools",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Garrison Gager",
+  "source_url": "https://polyhaven.com/a/tire_pump",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/tire_pump/tire_pump_2k.gltf",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Tire Pump' by Garrison Gager via Poly Haven (https://polyhaven.com/a/tire_pump) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Tire Pump' by Garrison Gager via Poly Haven (https://polyhaven.com/a/tire_pump) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLTF",
+    "vertices": 4827,
+    "triangles": 6572,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.1274,
+        0,
+        -0.0505
+      ],
+      "max": [
+        0.1274,
+        0.5795,
+        0.0505
+      ],
+      "size": [
+        0.2549,
+        0.5795,
+        0.101
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,735 B (6,572 tris) -> WEB 809,752 B (6,572 tris, meshopt) / VR 247,596 B (6,572 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "b59433e672172693bfc5da3c275eee2ff3fc7c0dadc215261de15e0396b722b2",
+  "downloaded_at": "2026-12-25T19:14:03Z",
+  "verified_at": "2026-12-25T19:14:03Z",
+  "tags": [
+    "shed",
+    "props",
+    "cc0",
+    "polyhaven",
+    "collection: the_shed",
+    "pump",
+    "wheel",
+    "3d-model",
+    "pbr",
+    "matress",
+    "inflate",
+    "tire",
+    "garage",
+    "tools"
+  ],
+  "preview_image": "assets/industrial/ph_model_tire_pump/preview.png",
+  "turntable_image": "assets/industrial/ph_model_tire_pump/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 22708,
+      "vertices": 651,
+      "triangles": 999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "35511346678113a0d9d04cf12db25edefd01eab94529acfb890ead3af0fc3abb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 932548,
+      "vertices": 4827,
+      "triangles": 6572,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "7b5b8f3c2c8dd6103a55d3e45ef83360d1be953a60f18418f17efcb09a41e418"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5818596,
+      "vertices": 4827,
+      "triangles": 6572,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "9841df0389253ec7bc57312b347755dbdafd666d2c024714cd6fe3f65ae93408"
+    },
+    "SOURCE": {
+      "format": "GLTF",
+      "file_size": 2735,
+      "vertices": 4827,
+      "triangles": 6572,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "b59433e672172693bfc5da3c275eee2ff3fc7c0dadc215261de15e0396b722b2"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 247596,
+      "vertices": 4827,
+      "triangles": 6572,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "de36ab54f160ee674e7bf64cb0584365df80bfe4ce22166bbf06becfbc270b25",
+      "repo_file": "assets/industrial/ph_model_tire_pump/ph_model_tire_pump_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/industrial/ph_model_tire_pump/ph_model_tire_pump_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 809752,
+      "vertices": 4827,
+      "triangles": 6572,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "3d12a83cd2daa5f0477c6f92835e372f00c1ad5ecb59bef889e430aa6474aa2f",
+      "repo_file": "assets/industrial/ph_model_tire_pump/ph_model_tire_pump_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/industrial/ph_model_tire_pump/ph_model_tire_pump_web.glb"
+    }
+  }
+}

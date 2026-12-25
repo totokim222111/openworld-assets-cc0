@@ -1,0 +1,149 @@
+{
+  "asset_id": "si3d_platygonus_intermedius_gidley_1920_platyg",
+  "name": "Platygonus intermedius Gidley, 1920",
+  "name_ko": "Platygonus intermedius Gidley, 1920 (스미소니언 조각상·유물)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Platygonus intermedius Gidley, 1920).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Platygonus intermedius Gidley, 1920).",
+  "category": "heritage",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "S",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:46978059-5122-4ec7-92d5-a66fdc5fbe05/Platygonus_intermedius_Gidley,_1920-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Platygonus intermedius Gidley, 1920' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Platygonus intermedius Gidley, 1920' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 12653,
+    "triangles": 20000,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.1021,
+        0,
+        -0.0619
+      ],
+      "max": [
+        0.1021,
+        0.3747,
+        0.0619
+      ],
+      "size": [
+        0.2041,
+        0.3747,
+        0.1237
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 155,608 B (20,000 tris) -> WEB 404,860 B (19,999 tris, meshopt) / VR 389,000 B (19,999 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "6ba21d5b8446ba7ab0d741d776c28813007347bc586e336c514efd47eead0be1",
+  "downloaded_at": "2026-12-25T18:40:44Z",
+  "verified_at": "2026-12-25T18:40:44Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "heritage",
+    "조각상·유물"
+  ],
+  "preview_image": "assets/heritage/si3d_platygonus_intermedius_gidley_1920_platyg/preview.png",
+  "turntable_image": "assets/heritage/si3d_platygonus_intermedius_gidley_1920_platyg/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 6604,
+      "vertices": 746,
+      "triangles": 1500,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "9507556f568a47dbdd49af26a03bb7b1a08bec592c4220ed2983d1e5f002d304"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 186008,
+      "vertices": 12653,
+      "triangles": 19999,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "1b35b94a8cbeba656c6f17f2729ddc8f7cf0bf057bec43b1d0cd0566474fc860"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 160368,
+      "vertices": 12653,
+      "triangles": 19999,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "0dfb01ddc2d5c1c999cf78c70dd432f6b95b315c32a94bb64b49edd2bd7b6745"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 155608,
+      "vertices": 12653,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "6ba21d5b8446ba7ab0d741d776c28813007347bc586e336c514efd47eead0be1"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 389000,
+      "vertices": 12653,
+      "triangles": 19999,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "6c658b5aa8a25570f2fe10d49193be1f1140f5cf6fdd06c9a780c4f4439b2df3",
+      "repo_file": "assets/heritage/si3d_platygonus_intermedius_gidley_1920_platyg/si3d_platygonus_intermedius_gidley_1920_platyg_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_platygonus_intermedius_gidley_1920_platyg/si3d_platygonus_intermedius_gidley_1920_platyg_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 404860,
+      "vertices": 12653,
+      "triangles": 19999,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "8426b125acc6b5ed765ec167a8c8c0ca2b864fc6dce6d2e1df56b37694f38105",
+      "repo_file": "assets/heritage/si3d_platygonus_intermedius_gidley_1920_platyg/si3d_platygonus_intermedius_gidley_1920_platyg_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_platygonus_intermedius_gidley_1920_platyg/si3d_platygonus_intermedius_gidley_1920_platyg_web.glb"
+    }
+  }
+}

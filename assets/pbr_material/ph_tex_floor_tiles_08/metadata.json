@@ -1,0 +1,157 @@
+{
+  "asset_id": "ph_tex_floor_tiles_08",
+  "name": "Floor Tiles 08 PBR Material",
+  "name_ko": "Floor Tiles 08 PBR 텍스처",
+  "description": "4K/8K scanned CC0 PBR material from Poly Haven (floor, clean, indoor, outdoor, man made).",
+  "description_ko": "Poly Haven 스캔 CC0 4K PBR 재질 (floor, clean, indoor, outdoor, man made).",
+  "category": "pbr_material",
+  "subcategory": "floor",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Rob Tuytel",
+  "source_url": "https://polyhaven.com/a/floor_tiles_08",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/floor_tiles_08/floor_tiles_08_diff_2k.jpg",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Floor Tiles 08 PBR Material' by Rob Tuytel via Poly Haven (https://polyhaven.com/a/floor_tiles_08) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Floor Tiles 08 PBR Material' by Rob Tuytel via Poly Haven (https://polyhaven.com/a/floor_tiles_08) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 3,949,440 B (8,832 tris) -> WEB 518,688 B (8,832 tris, meshopt) / VR 479,524 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "8a896e53af1c8d1aef7ae6b2a7477d96e21c87a8c4ae5085a0507a40e649c409",
+  "downloaded_at": "2026-12-25T20:51:30Z",
+  "verified_at": "2026-12-25T20:51:30Z",
+  "tags": [
+    "indoor",
+    "floor",
+    "polyhaven",
+    "cc0",
+    "square",
+    "regular",
+    "outdoor",
+    "4k",
+    "man made",
+    "tiles",
+    "beige",
+    "pbr",
+    "texture",
+    "grid",
+    "ceramic",
+    "clean"
+  ],
+  "preview_image": "assets/pbr_material/ph_tex_floor_tiles_08/preview.png",
+  "turntable_image": "assets/pbr_material/ph_tex_floor_tiles_08/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1022048,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "046e0fd4eb67930f8a19063e3000fb79dfb957bd89189a000bc3c00ca4215d20"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 4602912,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "ccb9a108970ca64b6844a475de28ab14cceff191ea891b714e30b324de8878e9"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 3949440,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "8a896e53af1c8d1aef7ae6b2a7477d96e21c87a8c4ae5085a0507a40e649c409"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 479524,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "f6542e4d6afaff88fe2d0fac391516098a35b2b5a020a3c2621436b5438c1d83",
+      "repo_file": "assets/pbr_material/ph_tex_floor_tiles_08/ph_tex_floor_tiles_08_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_floor_tiles_08/ph_tex_floor_tiles_08_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 518688,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "b539ff6e850df2ebab8cd2a5655f8354bc96980d98f83c0c72a471687dc7d6f2",
+      "repo_file": "assets/pbr_material/ph_tex_floor_tiles_08/ph_tex_floor_tiles_08_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_floor_tiles_08/ph_tex_floor_tiles_08_web.glb"
+    }
+  }
+}

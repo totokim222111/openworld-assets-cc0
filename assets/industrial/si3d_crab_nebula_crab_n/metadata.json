@@ -1,0 +1,149 @@
+{
+  "asset_id": "si3d_crab_nebula_crab_n",
+  "name": "Crab Nebula",
+  "name_ko": "Crab Nebula (스미소니언 역사 엔진·기계)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Crab Nebula).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Crab Nebula).",
+  "category": "industrial",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "S",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:6634445f-6955-4bc8-aeaf-db2d7610133b/crab-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Crab Nebula' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Crab Nebula' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 14930,
+    "triangles": 20000,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -51.2728,
+        0,
+        -53.3908
+      ],
+      "max": [
+        51.2728,
+        114.1386,
+        53.3908
+      ],
+      "size": [
+        102.5457,
+        114.1386,
+        106.7815
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 158,924 B (20,000 tris) -> WEB 413,992 B (19,998 tris, meshopt) / VR 404,424 B (19,998 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "46f1b0509a52524ff1ee7ae7ac5dfc8a926dbf7ee7053a7f7761f08c93d8929b",
+  "downloaded_at": "2026-12-25T18:56:47Z",
+  "verified_at": "2026-12-25T18:56:47Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "industrial",
+    "역사 엔진·기계"
+  ],
+  "preview_image": "assets/industrial/si3d_crab_nebula_crab_n/preview.png",
+  "turntable_image": "assets/industrial/si3d_crab_nebula_crab_n/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 5516,
+      "vertices": 476,
+      "triangles": 984,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b94425e2ca54f18f18876f69924dc488c3ba0c350f25252e74dda5c823c837a5"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 158300,
+      "vertices": 14927,
+      "triangles": 19998,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "ada65a3684ba2ee11e27b3fd299daa7920b2ad2998688b68c0f1e0715fa77259"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 149220,
+      "vertices": 14927,
+      "triangles": 19998,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "ae509d62064b562f946273772bd00378438c6a36563879d8b3c307a7fb2567e9"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 158924,
+      "vertices": 14930,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "46f1b0509a52524ff1ee7ae7ac5dfc8a926dbf7ee7053a7f7761f08c93d8929b"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 404424,
+      "vertices": 14927,
+      "triangles": 19998,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "4edc2622400a2c482199fd0bda9c05f4d9b5d4c254df47edd0640913ac4e47fe",
+      "repo_file": "assets/industrial/si3d_crab_nebula_crab_n/si3d_crab_nebula_crab_n_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/industrial/si3d_crab_nebula_crab_n/si3d_crab_nebula_crab_n_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 413992,
+      "vertices": 14927,
+      "triangles": 19998,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "a73379ee084fbe3bc01acc47c7849ccf5d75dbcea1a32e147869f7a3ad4b3ba1",
+      "repo_file": "assets/industrial/si3d_crab_nebula_crab_n/si3d_crab_nebula_crab_n_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/industrial/si3d_crab_nebula_crab_n/si3d_crab_nebula_crab_n_web.glb"
+    }
+  }
+}

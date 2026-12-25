@@ -1,0 +1,149 @@
+{
+  "asset_id": "si3d_papio_hamadryas_cranium_papio_",
+  "name": "Papio hamadryas: Cranium",
+  "name_ko": "Papio hamadryas: Cranium (스미소니언 고대 함·상자)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Papio hamadryas: Cranium).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Papio hamadryas: Cranium).",
+  "category": "prop",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:df70ff3b-7b63-4c15-90c0-68d205dbc407/USNMA49732_cranium_-700_dec-150k-4096-high.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Papio hamadryas: Cranium' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Papio hamadryas: Cranium' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 124837,
+    "triangles": 149999,
+    "materials": 1,
+    "texture_resolution": 4096,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -40.4786,
+        0,
+        -69.0074
+      ],
+      "max": [
+        40.4786,
+        68.3124,
+        69.0074
+      ],
+      "size": [
+        80.9572,
+        68.3124,
+        138.0147
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 5,299,876 B (149,999 tris) -> WEB 1,308,064 B (34,564 tris, meshopt) / VR 1,059,160 B (34,557 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "cc4b6f202188a583bd98d89bc1e463efac1944f28600425f93744bdf40b33d41",
+  "downloaded_at": "2026-12-25T19:21:32Z",
+  "verified_at": "2026-12-25T19:21:32Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "prop",
+    "고대 함·상자"
+  ],
+  "preview_image": "assets/prop/si3d_papio_hamadryas_cranium_papio_/preview.png",
+  "turntable_image": "assets/prop/si3d_papio_hamadryas_cranium_papio_/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 21220,
+      "vertices": 1108,
+      "triangles": 2907,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "7bfd2972a03612c5b7a18fd17755e2f1b70e4421b8ca7e4511543e90d5f7ffd2"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1421852,
+      "vertices": 51143,
+      "triangles": 39994,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "ecbeb9ddc1067fde1626798c899e19dde0a91d557a004615437fe53a248ae5ea"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5147380,
+      "vertices": 124837,
+      "triangles": 149999,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "6edb31e9cf82ebd8df47a34a892e243b3824406985e7ccf83e38e7bc644260d8"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 5299876,
+      "vertices": 124837,
+      "triangles": 149999,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "original",
+      "checksum": "cc4b6f202188a583bd98d89bc1e463efac1944f28600425f93744bdf40b33d41"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1059160,
+      "vertices": 46329,
+      "triangles": 34557,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "3569bc24c5c4e36eea30011d457eb01622f086f647595b06a62499bf4349d5b1",
+      "repo_file": "assets/prop/si3d_papio_hamadryas_cranium_papio_/si3d_papio_hamadryas_cranium_papio__vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/si3d_papio_hamadryas_cranium_papio_/si3d_papio_hamadryas_cranium_papio__vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1308064,
+      "vertices": 46335,
+      "triangles": 34564,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "18c88a9291a342c401b2337e103a79d799d364dce7badd42ebb15bc2f239c2fe",
+      "repo_file": "assets/prop/si3d_papio_hamadryas_cranium_papio_/si3d_papio_hamadryas_cranium_papio__web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/si3d_papio_hamadryas_cranium_papio_/si3d_papio_hamadryas_cranium_papio__web.glb"
+    }
+  }
+}

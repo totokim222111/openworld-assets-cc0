@@ -1,0 +1,156 @@
+{
+  "asset_id": "ph_tex_white_rough_plaster",
+  "name": "White Rough Plaster PBR Material",
+  "name_ko": "White Rough Plaster PBR 텍스처",
+  "description": "4K/8K scanned CC0 PBR material from Poly Haven (plaster-concrete, man made, wall, outdoor, indoor, dirty).",
+  "description_ko": "Poly Haven 스캔 CC0 4K PBR 재질 (plaster-concrete, man made, wall, outdoor, indoor, dirty).",
+  "category": "pbr_material",
+  "subcategory": "plaster-concrete",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Rob Tuytel",
+  "source_url": "https://polyhaven.com/a/white_rough_plaster",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/white_rough_plaster/white_rough_plaster_diff_2k.jpg",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'White Rough Plaster PBR Material' by Rob Tuytel via Poly Haven (https://polyhaven.com/a/white_rough_plaster) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'White Rough Plaster PBR Material' by Rob Tuytel via Poly Haven (https://polyhaven.com/a/white_rough_plaster) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 5,299,008 B (8,832 tris) -> WEB 995,952 B (8,832 tris, meshopt) / VR 878,380 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "3bdf65f818984dd0e4cce51c0209a437baa47dcfc010a1c2dc03050572aaf6f3",
+  "downloaded_at": "2026-12-25T20:53:47Z",
+  "verified_at": "2026-12-25T20:53:47Z",
+  "tags": [
+    "rough",
+    "indoor",
+    "polyhaven",
+    "plaster-concrete",
+    "outdoor",
+    "cc0",
+    "4k",
+    "man made",
+    "wall",
+    "pbr",
+    "broken",
+    "chipped",
+    "texture",
+    "damaged",
+    "dirty"
+  ],
+  "preview_image": "assets/pbr_material/ph_tex_white_rough_plaster/preview.png",
+  "turntable_image": "assets/pbr_material/ph_tex_white_rough_plaster/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1499316,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "31348c186be136928dc32de92ccde2ff7d7b67e523fdb3e259821ba4790db392"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5952472,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "8c71db4517f3c3ca7717e245ad2b4ae62d2e3ace0edf06676ba3104ad96ee70e"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 5299008,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "3bdf65f818984dd0e4cce51c0209a437baa47dcfc010a1c2dc03050572aaf6f3"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 878380,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "3a248d8e94d383948574888ee93e76304c905af582d3efdea116338179d74fa6",
+      "repo_file": "assets/pbr_material/ph_tex_white_rough_plaster/ph_tex_white_rough_plaster_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_white_rough_plaster/ph_tex_white_rough_plaster_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 995952,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "ccc2489230e27eb4ba33e0ccf53300abc930542c24e6ab2f62d2c8de827b2761",
+      "repo_file": "assets/pbr_material/ph_tex_white_rough_plaster/ph_tex_white_rough_plaster_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_white_rough_plaster/ph_tex_white_rough_plaster_web.glb"
+    }
+  }
+}

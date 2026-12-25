@@ -1,0 +1,162 @@
+{
+  "asset_id": "ph_tex_raw_plank_wall",
+  "name": "Raw Plank Wall PBR Material",
+  "name_ko": "Raw Plank Wall PBR 텍스처",
+  "description": "4K/8K scanned CC0 PBR material from Poly Haven (wall, man made, raw wood, wood).",
+  "description_ko": "Poly Haven 스캔 CC0 4K PBR 재질 (wall, man made, raw wood, wood).",
+  "category": "pbr_material",
+  "subcategory": "wall",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Dimitrios Savva",
+  "source_url": "https://polyhaven.com/a/raw_plank_wall",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/raw_plank_wall/raw_plank_wall_diff_2k.jpg",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Raw Plank Wall PBR Material' by Dimitrios Savva via Poly Haven (https://polyhaven.com/a/raw_plank_wall) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Raw Plank Wall PBR Material' by Dimitrios Savva via Poly Haven (https://polyhaven.com/a/raw_plank_wall) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 3,798,412 B (8,832 tris) -> WEB 589,352 B (8,832 tris, meshopt) / VR 534,804 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "369c83542e9e129acec85d939468efc30ae6d275dcb16c3adabdedb9c4035d37",
+  "downloaded_at": "2026-12-25T20:53:59Z",
+  "verified_at": "2026-12-25T20:53:59Z",
+  "tags": [
+    "wood",
+    "cc0",
+    "polyhaven",
+    "4k",
+    "pbr",
+    "texture",
+    "wooden",
+    "planks",
+    "raw wood",
+    "chipped",
+    "grain",
+    "worn",
+    "knotty pine",
+    "scratched",
+    "man made",
+    "discolored",
+    "wall",
+    "damaged",
+    "cabin",
+    "roughhewn",
+    "weathered"
+  ],
+  "preview_image": "assets/pbr_material/ph_tex_raw_plank_wall/preview.png",
+  "turntable_image": "assets/pbr_material/ph_tex_raw_plank_wall/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1092716,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "654156484d1a69019461f50c3e02cdadaf14f9dd673fe9475199fd9573a7cae9"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 4451880,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "f561ae904d8e6edcc47c874d2c40712106ca205f9107a03a2c1de4c5c549bde6"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 3798412,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "369c83542e9e129acec85d939468efc30ae6d275dcb16c3adabdedb9c4035d37"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 534804,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "b53424bb14f928863c677131b13e9631e9df994b9d7902ef60a0d17445d3234a",
+      "repo_file": "assets/pbr_material/ph_tex_raw_plank_wall/ph_tex_raw_plank_wall_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_raw_plank_wall/ph_tex_raw_plank_wall_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 589352,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "db6d493d6ad9717e850ac755efd39c60af2fa4b887bef183963126b6c63c19b6",
+      "repo_file": "assets/pbr_material/ph_tex_raw_plank_wall/ph_tex_raw_plank_wall_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_raw_plank_wall/ph_tex_raw_plank_wall_web.glb"
+    }
+  }
+}

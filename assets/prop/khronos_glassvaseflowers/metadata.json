@@ -1,0 +1,147 @@
+{
+  "asset_id": "khronos_glassvaseflowers",
+  "name": "Glass Vase with Flowers",
+  "name_ko": "Glass Vase with Flowers (Khronos PBR 표준 모델)",
+  "description": "Official Khronos Group glTF 2.0 PBR reference model (GlassVaseFlowers).",
+  "description_ko": "Khronos Group 공식 glTF 2.0 PBR 표준 3D 모델 (GlassVaseFlowers).",
+  "category": "prop",
+  "subcategory": "pbr_reference",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Khronos Group glTF Sample Assets",
+  "author": "2023, Public. [Creative Commons Zero v1.0 Universal](https://creativecommons.org/publicdom",
+  "source_url": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/GlassVaseFlowers",
+  "original_download_url": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/GlassVaseFlowers/glTF-Binary/GlassVaseFlowers.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Glass Vase with Flowers' by 2023, Public. [Creative Commons Zero v1.0 Universal](https://creativecommons.org/publicdom via Khronos Group glTF Sample Assets (https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/GlassVaseFlowers) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Glass Vase with Flowers' by 2023, Public. [Creative Commons Zero v1.0 Universal](https://creativecommons.org/publicdom via Khronos Group glTF Sample Assets (https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/GlassVaseFlowers) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 5989,
+    "triangles": 10218,
+    "materials": 3,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.1086,
+        0,
+        -0.0712
+      ],
+      "max": [
+        0.1086,
+        0.2032,
+        0.0712
+      ],
+      "size": [
+        0.2173,
+        0.2032,
+        0.1425
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 97.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,819,824 B (10,218 tris) -> WEB 217,692 B (10,218 tris, meshopt) / VR 157,324 B (6,862 tris, 3 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "faa2e19329961652b585cc62132ef50b1d95dca8a6a2fd63409158e680563761",
+  "downloaded_at": "2026-12-25T19:29:08Z",
+  "verified_at": "2026-12-25T19:29:08Z",
+  "tags": [
+    "glassvaseflowers",
+    "gltf",
+    "extension",
+    "khronos",
+    "video",
+    "pbr"
+  ],
+  "preview_image": "assets/prop/khronos_glassvaseflowers/preview.png",
+  "turntable_image": "assets/prop/khronos_glassvaseflowers/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 23960,
+      "vertices": 746,
+      "triangles": 798,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c8731e78df2a06a3a5efbe49e6dde052032985071ecfbf8666cad2f8d59e0d21"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 363136,
+      "vertices": 5989,
+      "triangles": 10218,
+      "draw_calls": 3,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "8c175405f9c4fd784f745b229d50cecebb57b0a291a048c9931097c73a2af10c"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1819984,
+      "vertices": 5989,
+      "triangles": 10218,
+      "draw_calls": 3,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "371fda9dfc121ca989c2783f9110c609574140d386e781ff541d33b4022274e6"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1819824,
+      "vertices": 5989,
+      "triangles": 10218,
+      "draw_calls": 3,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "faa2e19329961652b585cc62132ef50b1d95dca8a6a2fd63409158e680563761"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 157324,
+      "vertices": 4666,
+      "triangles": 6862,
+      "draw_calls": 3,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "b2b3fc2facde3adac0d598cc493a8e6fe2eae5bb6c765500ce5abd3f5ffb8ce3",
+      "repo_file": "assets/prop/khronos_glassvaseflowers/khronos_glassvaseflowers_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/khronos_glassvaseflowers/khronos_glassvaseflowers_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 217692,
+      "vertices": 5989,
+      "triangles": 10218,
+      "draw_calls": 3,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "baf06c7f3efd08f2695696b5cbf1fea6c132d531470f6e6ca7f4de2009eab1dd",
+      "repo_file": "assets/prop/khronos_glassvaseflowers/khronos_glassvaseflowers_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/khronos_glassvaseflowers/khronos_glassvaseflowers_web.glb"
+    }
+  }
+}

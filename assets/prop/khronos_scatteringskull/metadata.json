@@ -1,0 +1,146 @@
+{
+  "asset_id": "khronos_scatteringskull",
+  "name": "Skull",
+  "name_ko": "Skull (Khronos PBR 표준 모델)",
+  "description": "Official Khronos Group glTF 2.0 PBR reference model (ScatteringSkull).",
+  "description_ko": "Khronos Group 공식 glTF 2.0 PBR 표준 3D 모델 (ScatteringSkull).",
+  "category": "prop",
+  "subcategory": "pbr_reference",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Khronos Group glTF Sample Assets",
+  "author": "2025, Public. [Creative Commons Zero v1.0 Universal](https://creativecommons.org/publicdom",
+  "source_url": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/ScatteringSkull",
+  "original_download_url": "https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/main/Models/ScatteringSkull/glTF-Binary/ScatteringSkull.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Skull' by 2025, Public. [Creative Commons Zero v1.0 Universal](https://creativecommons.org/publicdom via Khronos Group glTF Sample Assets (https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/ScatteringSkull) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Skull' by 2025, Public. [Creative Commons Zero v1.0 Universal](https://creativecommons.org/publicdom via Khronos Group glTF Sample Assets (https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/ScatteringSkull) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 97880,
+    "triangles": 188871,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.1021,
+        0,
+        -0.1697
+      ],
+      "max": [
+        0.1021,
+        0.2528,
+        0.1697
+      ],
+      "size": [
+        0.2042,
+        0.2528,
+        0.3394
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 8,959,408 B (188,871 tris) -> WEB 197,260 B (15,000 tris, meshopt) / VR 80,052 B (4,998 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "88a385136eb874ca1b598965e0d673c055e2860e135408a8cd40b586e46f0c3a",
+  "downloaded_at": "2026-12-25T19:30:03Z",
+  "verified_at": "2026-12-25T19:30:03Z",
+  "tags": [
+    "gltf",
+    "khronos",
+    "scatteringskull",
+    "testing",
+    "pbr"
+  ],
+  "preview_image": "assets/prop/khronos_scatteringskull/preview.png",
+  "turntable_image": "assets/prop/khronos_scatteringskull/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 68252,
+      "vertices": 1832,
+      "triangles": 3776,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "5ef874918fa825c58b9ed8f39d919ecee63876326a468b4687c9d6dd7eeb0ff4"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1099304,
+      "vertices": 22443,
+      "triangles": 39999,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "ff840bc592d3ef26c822be04ecbf85772a7aad27ed6baa0436ee44e732b77a24"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 7392592,
+      "vertices": 97880,
+      "triangles": 188871,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "1351cfad0e04861f24e0a7711ca9c7e8fb8ef21feb29af756f911fd539bce554"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 8959408,
+      "vertices": 97880,
+      "triangles": 188871,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "88a385136eb874ca1b598965e0d673c055e2860e135408a8cd40b586e46f0c3a"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 80052,
+      "vertices": 3391,
+      "triangles": 4998,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "2bca698f8b1c04b406d15e017607107fb911d3d86290a5aed4f9322f99690254",
+      "repo_file": "assets/prop/khronos_scatteringskull/khronos_scatteringskull_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/khronos_scatteringskull/khronos_scatteringskull_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 197260,
+      "vertices": 9240,
+      "triangles": 15000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "98d14ea2eddef62c3a13d67758dbbe1891855f1a20a347fea5f5c4c1d9245c43",
+      "repo_file": "assets/prop/khronos_scatteringskull/khronos_scatteringskull_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/khronos_scatteringskull/khronos_scatteringskull_web.glb"
+    }
+  }
+}

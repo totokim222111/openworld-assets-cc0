@@ -1,0 +1,153 @@
+{
+  "asset_id": "ph_tex_asphalt_pit_lane",
+  "name": "Asphalt Pit Lane PBR",
+  "name_ko": "Asphalt Pit Lane PBR 재질",
+  "description": "Photoscanned CC0 PBR texture set from Poly Haven (asphalt_pit_lane).",
+  "description_ko": "",
+  "category": "pbr_material",
+  "subcategory": "floor",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Dimitrios Savva",
+  "source_url": "https://polyhaven.com/a/asphalt_pit_lane",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/asphalt_pit_lane/asphalt_pit_lane_diff_2k.jpg",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Asphalt Pit Lane PBR' by Dimitrios Savva via Poly Haven (https://polyhaven.com/a/asphalt_pit_lane) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Asphalt Pit Lane PBR' by Dimitrios Savva via Poly Haven (https://polyhaven.com/a/asphalt_pit_lane) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 5,304,360 B (8,832 tris) -> WEB 1,030,136 B (8,832 tris, meshopt) / VR 906,324 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "bd9dce5938f06840e1b757479a6d404f96285d6453c0fa9601c6914b36390074",
+  "downloaded_at": "2026-12-25T20:56:38Z",
+  "verified_at": "2026-12-25T20:56:38Z",
+  "tags": [
+    "roadway",
+    "pbr",
+    "asphalt road",
+    "tarmac road",
+    "road",
+    "polyhaven",
+    "asphalt",
+    "4k",
+    "cc0",
+    "pit lane",
+    "race track",
+    "texture"
+  ],
+  "preview_image": "assets/pbr_material/ph_tex_asphalt_pit_lane/preview.png",
+  "turntable_image": "assets/pbr_material/ph_tex_asphalt_pit_lane/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1533500,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "2a7c06006304a3fbc854b8f537281a914db9a51bd78369bd7c7588c64078e1e3"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5957824,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "44acdc5a909a4105d097bb340065a6b2fa791d775d67d8b443e3b3a366492182"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 5304360,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "bd9dce5938f06840e1b757479a6d404f96285d6453c0fa9601c6914b36390074"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 906324,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "edce18eb09d95864d3f61de4b32c90802a7d7c66f5b3b8970368fc74be102952",
+      "repo_file": "assets/pbr_material/ph_tex_asphalt_pit_lane/ph_tex_asphalt_pit_lane_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_asphalt_pit_lane/ph_tex_asphalt_pit_lane_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1030136,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "1bdbe000a50206f37c5ed0f7bffc2d08447056aa7bbd9785910a9a6d0d197392",
+      "repo_file": "assets/pbr_material/ph_tex_asphalt_pit_lane/ph_tex_asphalt_pit_lane_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_asphalt_pit_lane/ph_tex_asphalt_pit_lane_web.glb"
+    }
+  }
+}

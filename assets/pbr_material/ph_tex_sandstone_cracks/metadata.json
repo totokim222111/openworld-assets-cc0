@@ -1,0 +1,159 @@
+{
+  "asset_id": "ph_tex_sandstone_cracks",
+  "name": "Sandstone Cracks PBR Material",
+  "name_ko": "Sandstone Cracks PBR 텍스처",
+  "description": "4K/8K scanned CC0 PBR material from Poly Haven (wall, floor, natural, man made, outdoor, road, terrain).",
+  "description_ko": "Poly Haven 스캔 CC0 4K PBR 재질 (wall, floor, natural, man made, outdoor, road, terrain).",
+  "category": "pbr_material",
+  "subcategory": "wall",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Rob Tuytel",
+  "source_url": "https://polyhaven.com/a/sandstone_cracks",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/sandstone_cracks/sandstone_cracks_diff_2k.jpg",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Sandstone Cracks PBR Material' by Rob Tuytel via Poly Haven (https://polyhaven.com/a/sandstone_cracks) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Sandstone Cracks PBR Material' by Rob Tuytel via Poly Haven (https://polyhaven.com/a/sandstone_cracks) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 5,788,580 B (8,832 tris) -> WEB 1,231,268 B (8,832 tris, meshopt) / VR 1,060,184 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "7eabfeff170067eee2631db7a8eff1f68d38349f541188f1e51c1325a2087343",
+  "downloaded_at": "2026-12-25T19:46:36Z",
+  "verified_at": "2026-12-25T19:46:36Z",
+  "tags": [
+    "rough",
+    "floor",
+    "polyhaven",
+    "cc0",
+    "sandstone",
+    "outdoor",
+    "4k",
+    "ground",
+    "man made",
+    "wall",
+    "terrain",
+    "dirt",
+    "pbr",
+    "natural",
+    "plaster",
+    "texture",
+    "road",
+    "cracked"
+  ],
+  "preview_image": "assets/pbr_material/ph_tex_sandstone_cracks/preview.png",
+  "turntable_image": "assets/pbr_material/ph_tex_sandstone_cracks/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1734628,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "f9a823e39a498977295a798c3f2bf4a109892c10943d5faaf5228436d294eec4"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 6442048,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "60dadb78a9a90cd295dce885babd3a3847c37b4b1f33eb06e5d087c94d848d3a"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 5788580,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "7eabfeff170067eee2631db7a8eff1f68d38349f541188f1e51c1325a2087343"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1060184,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "05f08d19e2d2331a97c5d919dc58d0b0bd1b923b1b3647592258d0ba4a17bb17",
+      "repo_file": "assets/pbr_material/ph_tex_sandstone_cracks/ph_tex_sandstone_cracks_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_sandstone_cracks/ph_tex_sandstone_cracks_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1231268,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "30c527ea79f69df87ccebbe093582e70ff0470483fa5862479724601fae3a94c",
+      "repo_file": "assets/pbr_material/ph_tex_sandstone_cracks/ph_tex_sandstone_cracks_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_sandstone_cracks/ph_tex_sandstone_cracks_web.glb"
+    }
+  }
+}

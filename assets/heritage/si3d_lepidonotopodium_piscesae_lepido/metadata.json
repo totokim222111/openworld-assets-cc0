@@ -1,0 +1,149 @@
+{
+  "asset_id": "si3d_lepidonotopodium_piscesae_lepido",
+  "name": "Lepidonotopodium piscesae",
+  "name_ko": "Lepidonotopodium piscesae (스미소니언 고대 용기 유물)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Lepidonotopodium piscesae).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Lepidonotopodium piscesae).",
+  "category": "heritage",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:aa644b5b-b30f-4981-a766-8699b285c761/Lepidonotopodium_piscesae-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Lepidonotopodium piscesae' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Lepidonotopodium piscesae' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 180613,
+    "triangles": 136596,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -6.4455,
+        0,
+        -3.8588
+      ],
+      "max": [
+        6.4455,
+        27.8617,
+        3.8588
+      ],
+      "size": [
+        12.8909,
+        27.8617,
+        7.7175
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 85.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,343,504 B (136,596 tris) -> WEB 3,375,152 B (119,826 tris, meshopt) / VR 3,363,608 B (119,836 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "2f55ed539cc14e82533a9e4fa4bb8b0bff12ba663823a81908e895c2b1dfdccd",
+  "downloaded_at": "2026-12-25T19:04:44Z",
+  "verified_at": "2026-12-25T19:04:44Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "heritage",
+    "고대 용기 유물"
+  ],
+  "preview_image": "assets/heritage/si3d_lepidonotopodium_piscesae_lepido/preview.png",
+  "turntable_image": "assets/heritage/si3d_lepidonotopodium_piscesae_lepido/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 23060,
+      "vertices": 685,
+      "triangles": 2618,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4a51b3bf172b346d61f5dedcaaf56ea73ca2404450fe312c1bb563fcf8d7fbc6"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 756756,
+      "vertices": 180587,
+      "triangles": 136596,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "d9a10c1492ccded949d3c6689d96bc9e709af47a8929a27e095f8705bb730346"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 725384,
+      "vertices": 180587,
+      "triangles": 136596,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "156ce7d323aeb3435063b50a0094d08d545def85b56bc0dc3e627b6afc6bda32"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1343504,
+      "vertices": 180613,
+      "triangles": 136596,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "2f55ed539cc14e82533a9e4fa4bb8b0bff12ba663823a81908e895c2b1dfdccd"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 3363608,
+      "vertices": 168075,
+      "triangles": 119836,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "5bcd1896c552b2217bfc2792b7e833fec3904657502731152eb998f26ee744d5",
+      "repo_file": "assets/heritage/si3d_lepidonotopodium_piscesae_lepido/si3d_lepidonotopodium_piscesae_lepido_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_lepidonotopodium_piscesae_lepido/si3d_lepidonotopodium_piscesae_lepido_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 3375152,
+      "vertices": 168077,
+      "triangles": 119826,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "f53754ac87fd0c558fcea3c6d0eac2bbaa2c0058f734f766a41239c4e6714f3f",
+      "repo_file": "assets/heritage/si3d_lepidonotopodium_piscesae_lepido/si3d_lepidonotopodium_piscesae_lepido_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_lepidonotopodium_piscesae_lepido/si3d_lepidonotopodium_piscesae_lepido_web.glb"
+    }
+  }
+}

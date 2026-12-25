@@ -1,0 +1,149 @@
+{
+  "asset_id": "si3d_gorilla_gorilla_gorilla_mandible_gorill",
+  "name": "Gorilla gorilla gorilla: Mandible",
+  "name_ko": "Gorilla gorilla gorilla: Mandible (스미소니언 자연사 골격 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Gorilla gorilla gorilla: Mandible).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Gorilla gorilla gorilla: Mandible).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "S",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:6a9147ab-e6c5-4c48-978c-2af89d71fddc/USNM220060_Mandible_-300-150k-4096-high.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Gorilla gorilla gorilla: Mandible' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Gorilla gorilla gorilla: Mandible' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 106866,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 4096,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -58.8929,
+        0,
+        -68.7553
+      ],
+      "max": [
+        58.8929,
+        96.3237,
+        68.7553
+      ],
+      "size": [
+        117.7859,
+        96.3237,
+        137.5106
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,637,684 B (150,000 tris) -> WEB 915,980 B (34,994 tris, meshopt) / VR 471,612 B (14,764 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "83143aae14828d5c030a84d4092716cdc09706f40b8e4c30db707c65b38cee82",
+  "downloaded_at": "2026-12-25T18:59:59Z",
+  "verified_at": "2026-12-25T18:59:59Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사 골격 표본"
+  ],
+  "preview_image": "assets/nature/si3d_gorilla_gorilla_gorilla_mandible_gorill/preview.png",
+  "turntable_image": "assets/nature/si3d_gorilla_gorilla_gorilla_mandible_gorill/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 17660,
+      "vertices": 1294,
+      "triangles": 2898,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "dcefbfc17274acb334b050664d008018f3838c25cc74ca1ec064d0d04b791d5f"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 890620,
+      "vertices": 80574,
+      "triangles": 99998,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "02534dfb6da50de9d7350d78506d485f1937dd23f9d03ba2efece31071c3f627"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2627016,
+      "vertices": 106866,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "05f6f1dd61e1e058ff172059f68ad7ad0d8bed256a5a1c655c40d54c66541bb6"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 2637684,
+      "vertices": 106866,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "original",
+      "checksum": "83143aae14828d5c030a84d4092716cdc09706f40b8e4c30db707c65b38cee82"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 471612,
+      "vertices": 19784,
+      "triangles": 14764,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "0c56c4d6dc11c69a46294829690159e01b20f25ad8bb6fc461782bb9c61e9d6c",
+      "repo_file": "assets/nature/si3d_gorilla_gorilla_gorilla_mandible_gorill/si3d_gorilla_gorilla_gorilla_mandible_gorill_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_gorilla_gorilla_gorilla_mandible_gorill/si3d_gorilla_gorilla_gorilla_mandible_gorill_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 915980,
+      "vertices": 36740,
+      "triangles": 34994,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "29dfc8ad43fe85e15a6f006d5370cab5f887f155829a032faf8698eb45d32517",
+      "repo_file": "assets/nature/si3d_gorilla_gorilla_gorilla_mandible_gorill/si3d_gorilla_gorilla_gorilla_mandible_gorill_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_gorilla_gorilla_gorilla_mandible_gorill/si3d_gorilla_gorilla_gorilla_mandible_gorill_web.glb"
+    }
+  }
+}

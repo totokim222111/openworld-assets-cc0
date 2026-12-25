@@ -1,0 +1,149 @@
+{
+  "asset_id": "si3d_sapajus_apella_cranium_sapaju",
+  "name": "Sapajus apella: Cranium",
+  "name_ko": "Sapajus apella: Cranium (스미소니언 두개골 화석)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Sapajus apella: Cranium).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Sapajus apella: Cranium).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:2a85529b-da67-4dbe-bd3e-1c5754f331b8/USNM268935_Cranium_-500_dec-150k-4096-high.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Sapajus apella: Cranium' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Sapajus apella: Cranium' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 107641,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 4096,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -33.0825,
+        0,
+        -47.6978
+      ],
+      "max": [
+        33.0825,
+        56.4059,
+        47.6978
+      ],
+      "size": [
+        66.1649,
+        56.4059,
+        95.3956
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 4,261,044 B (150,000 tris) -> WEB 1,100,556 B (34,992 tris, meshopt) / VR 605,884 B (18,096 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "b6f2f9b5ff01499f3fbc0d75de38e083491ec2e945c2efa4849a6ae04bd98a2b",
+  "downloaded_at": "2026-12-25T19:09:31Z",
+  "verified_at": "2026-12-25T19:09:31Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "두개골 화석"
+  ],
+  "preview_image": "assets/nature/si3d_sapajus_apella_cranium_sapaju/preview.png",
+  "turntable_image": "assets/nature/si3d_sapajus_apella_cranium_sapaju/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 17264,
+      "vertices": 1103,
+      "triangles": 2836,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "a4b4085110d18fa35d73ab3af9f92d32dd8c0fe8635bd165b82696aa29b8a1b1"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1399060,
+      "vertices": 80986,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "458c9e1115d5ed88a74eea5da6513e1ebf3926e893e5ed9be1f28f2408c93331"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 4226644,
+      "vertices": 107627,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "a41e0d0a418568458e72efdefdc535a1bd0b9a57e7ceb60039f230aa2c3d83bb"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 4261044,
+      "vertices": 107641,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "original",
+      "checksum": "b6f2f9b5ff01499f3fbc0d75de38e083491ec2e945c2efa4849a6ae04bd98a2b"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 605884,
+      "vertices": 23542,
+      "triangles": 18096,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "a763f8c66aae0fdf9524a69ff455b41b046c5b36d4966336f9cb98dbafeda055",
+      "repo_file": "assets/nature/si3d_sapajus_apella_cranium_sapaju/si3d_sapajus_apella_cranium_sapaju_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_sapajus_apella_cranium_sapaju/si3d_sapajus_apella_cranium_sapaju_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1100556,
+      "vertices": 37738,
+      "triangles": 34992,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "75ccc7c1020a6b51c6eaab684b18cf94c1b8b8c4415e1387944b5b875a1ef5e6",
+      "repo_file": "assets/nature/si3d_sapajus_apella_cranium_sapaju/si3d_sapajus_apella_cranium_sapaju_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_sapajus_apella_cranium_sapaju/si3d_sapajus_apella_cranium_sapaju_web.glb"
+    }
+  }
+}

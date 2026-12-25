@@ -1,0 +1,156 @@
+{
+  "asset_id": "ph_tex_granular_concrete",
+  "name": "Granular Concrete PBR Material",
+  "name_ko": "Granular Concrete PBR 텍스처",
+  "description": "4K/8K scanned CC0 PBR material from Poly Haven (concrete, man made, floor, plaster-concrete).",
+  "description_ko": "Poly Haven 스캔 CC0 4K PBR 재질 (concrete, man made, floor, plaster-concrete).",
+  "category": "pbr_material",
+  "subcategory": "concrete",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Dario Barresi, Michael Jenkins",
+  "source_url": "https://polyhaven.com/a/granular_concrete",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/granular_concrete/granular_concrete_diff_2k.jpg",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Granular Concrete PBR Material' by Dario Barresi, Michael Jenkins via Poly Haven (https://polyhaven.com/a/granular_concrete) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Granular Concrete PBR Material' by Dario Barresi, Michael Jenkins via Poly Haven (https://polyhaven.com/a/granular_concrete) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 5,255,052 B (8,832 tris) -> WEB 1,040,560 B (8,832 tris, meshopt) / VR 918,028 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "2f80bd34ce8d4f03a906bd6afdbaf17f01b3f31bf2e527ea7effc2cf617612fe",
+  "downloaded_at": "2026-12-25T20:52:52Z",
+  "verified_at": "2026-12-25T20:52:52Z",
+  "tags": [
+    "concrete",
+    "rough",
+    "floor",
+    "polyhaven",
+    "rock",
+    "plaster-concrete",
+    "cc0",
+    "4k",
+    "ground",
+    "man made",
+    "dirt",
+    "pbr",
+    "stones",
+    "gravel",
+    "texture"
+  ],
+  "preview_image": "assets/pbr_material/ph_tex_granular_concrete/preview.png",
+  "turntable_image": "assets/pbr_material/ph_tex_granular_concrete/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1543924,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "07834a9aebb8b6c4f87a471b7f006bfea241fa48c3534d0edbdd465b9aabb6d4"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5908520,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "725ed86857883071f7bb8adfc2ce28ebd994a5c689117a2c56ed3cc5f38c6408"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 5255052,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "2f80bd34ce8d4f03a906bd6afdbaf17f01b3f31bf2e527ea7effc2cf617612fe"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 918028,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "52a42d045284f3241a400d89a88cd3695401f08d1b617688cd598c3c69e15d34",
+      "repo_file": "assets/pbr_material/ph_tex_granular_concrete/ph_tex_granular_concrete_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_granular_concrete/ph_tex_granular_concrete_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1040560,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "6aa470ea135874e7549ec1a0ed31c02bb19e5278e36f6c2d6c3b159a3df75ff8",
+      "repo_file": "assets/pbr_material/ph_tex_granular_concrete/ph_tex_granular_concrete_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_granular_concrete/ph_tex_granular_concrete_web.glb"
+    }
+  }
+}

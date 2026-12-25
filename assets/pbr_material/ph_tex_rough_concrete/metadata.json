@@ -1,0 +1,153 @@
+{
+  "asset_id": "ph_tex_rough_concrete",
+  "name": "Rough Concrete PBR",
+  "name_ko": "Rough Concrete PBR 재질",
+  "description": "Photoscanned CC0 PBR texture set from Poly Haven (rough_concrete).",
+  "description_ko": "",
+  "category": "pbr_material",
+  "subcategory": "man made",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Dimitrios Savva",
+  "source_url": "https://polyhaven.com/a/rough_concrete",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rough_concrete/rough_concrete_diff_2k.jpg",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Rough Concrete PBR' by Dimitrios Savva via Poly Haven (https://polyhaven.com/a/rough_concrete) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Rough Concrete PBR' by Dimitrios Savva via Poly Haven (https://polyhaven.com/a/rough_concrete) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 5,934,176 B (8,832 tris) -> WEB 1,301,748 B (8,832 tris, meshopt) / VR 1,165,608 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "384c5d3b136a0bf59fe21b5c0b2722e06ada5bfb6f9dc054570e43c113860b47",
+  "downloaded_at": "2026-12-25T19:23:38Z",
+  "verified_at": "2026-12-25T19:23:38Z",
+  "tags": [
+    "texture",
+    "4k",
+    "pbr",
+    "grey",
+    "white",
+    "polyhaven",
+    "cc0",
+    "rough",
+    "coarse",
+    "concrete",
+    "dry",
+    "plaster"
+  ],
+  "preview_image": "assets/pbr_material/ph_tex_rough_concrete/preview.png",
+  "turntable_image": "assets/pbr_material/ph_tex_rough_concrete/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1805108,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "f9ff5c49210e6cf8d154cd94fb86e8ff77acce2349645d60b0e64be9a7a2e151"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 6587640,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "6169c8cf35495b524e46ead99100aad66ee42caf0a5ede6bc58eef46d1f04fc3"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 5934176,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "384c5d3b136a0bf59fe21b5c0b2722e06ada5bfb6f9dc054570e43c113860b47"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1165608,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "67635ffb5c0ec636e378307b4de031ceaa3fa06dc506385b9a642c347e45d492",
+      "repo_file": "assets/pbr_material/ph_tex_rough_concrete/ph_tex_rough_concrete_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_rough_concrete/ph_tex_rough_concrete_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1301748,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "1ffa8fc3cc7311b5a29d4ffc8fcdc52d6d54cff030a6d9ac39a2c4a33275deef",
+      "repo_file": "assets/pbr_material/ph_tex_rough_concrete/ph_tex_rough_concrete_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_rough_concrete/ph_tex_rough_concrete_web.glb"
+    }
+  }
+}

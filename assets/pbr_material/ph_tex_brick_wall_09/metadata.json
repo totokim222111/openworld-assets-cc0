@@ -1,0 +1,155 @@
+{
+  "asset_id": "ph_tex_brick_wall_09",
+  "name": "Brick Wall 09 PBR",
+  "name_ko": "Brick Wall 09 PBR 재질",
+  "description": "Photoscanned CC0 PBR texture set from Poly Haven (brick_wall_09).",
+  "description_ko": "",
+  "category": "pbr_material",
+  "subcategory": "wall",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Rob Tuytel, Matterfield",
+  "source_url": "https://polyhaven.com/a/brick_wall_09",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/brick_wall_09/brick_wall_09_diff_2k.jpg",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Brick Wall 09 PBR' by Rob Tuytel, Matterfield via Poly Haven (https://polyhaven.com/a/brick_wall_09) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Brick Wall 09 PBR' by Rob Tuytel, Matterfield via Poly Haven (https://polyhaven.com/a/brick_wall_09) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 4,605,360 B (8,832 tris) -> WEB 850,208 B (8,832 tris, meshopt) / VR 738,980 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "d081b24446129953401f159765ae1051340ca798ce365d20a2af9153f383c7d4",
+  "downloaded_at": "2026-12-25T21:01:33Z",
+  "verified_at": "2026-12-25T21:01:33Z",
+  "tags": [
+    "texture",
+    "rough",
+    "building",
+    "red brick",
+    "exterior",
+    "polyhaven",
+    "pbr",
+    "structure",
+    "4k",
+    "wall",
+    "outdoor",
+    "cc0",
+    "brick",
+    "construction"
+  ],
+  "preview_image": "assets/pbr_material/ph_tex_brick_wall_09/preview.png",
+  "turntable_image": "assets/pbr_material/ph_tex_brick_wall_09/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1353572,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "9d500702e6b3e83615b2724eb689c7bb57a970996bf46f4296ca1c8f0fd080eb"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5258824,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "b9c3c35b2a86d7e42005e473028a4db996d767744ff42d3814513ac39035d978"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 4605360,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "d081b24446129953401f159765ae1051340ca798ce365d20a2af9153f383c7d4"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 738980,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "5c6301c4393299d0f817cb4675eaa2dc8f05d8b7fb283ded0a0db8779d064d01",
+      "repo_file": "assets/pbr_material/ph_tex_brick_wall_09/ph_tex_brick_wall_09_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_brick_wall_09/ph_tex_brick_wall_09_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 850208,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "81dbd7a35bb253f6919aef004c7a129723e30d5af7a9876f8710bf144f3bfc17",
+      "repo_file": "assets/pbr_material/ph_tex_brick_wall_09/ph_tex_brick_wall_09_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_brick_wall_09/ph_tex_brick_wall_09_web.glb"
+    }
+  }
+}

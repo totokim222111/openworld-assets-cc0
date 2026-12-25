@@ -1,0 +1,149 @@
+{
+  "asset_id": "si3d_coryphodon_elephantopus_cope_a_jaw_coryph",
+  "name": "Coryphodon elephantopus (Cope): A: Jaw Fragment",
+  "name_ko": "Coryphodon elephantopus (Cope): A: Jaw Fragment (스미소니언 역사 엔진·기계)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Coryphodon elephantopus (Cope): A: Jaw Fragment).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Coryphodon elephantopus (Cope): A: Jaw Fragment).",
+  "category": "industrial",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "S",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:d32a239a-ce70-4734-b0b9-3d3560163602/Coryphodon_elephantopus_-Cope-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Coryphodon elephantopus (Cope): A: Jaw Fragment' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Coryphodon elephantopus (Cope): A: Jaw Fragment' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 13133,
+    "triangles": 20000,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0743,
+        0,
+        -0.0512
+      ],
+      "max": [
+        0.0743,
+        0.1241,
+        0.0512
+      ],
+      "size": [
+        0.1485,
+        0.1241,
+        0.1024
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 165,756 B (20,000 tris) -> WEB 416,144 B (20,000 tris, meshopt) / VR 400,624 B (20,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "95b72f9d8e922de14bcd022a35feb85371905df90538b93c8a2c6d81f2a66c32",
+  "downloaded_at": "2026-12-25T18:57:02Z",
+  "verified_at": "2026-12-25T18:57:02Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "industrial",
+    "역사 엔진·기계"
+  ],
+  "preview_image": "assets/industrial/si3d_coryphodon_elephantopus_cope_a_jaw_coryph/preview.png",
+  "turntable_image": "assets/industrial/si3d_coryphodon_elephantopus_cope_a_jaw_coryph/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 5036,
+      "vertices": 502,
+      "triangles": 1000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b45b8c043f4d27c4cd2672da8f005fc0c2955065183921235c7fd03b1afb462e"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 186632,
+      "vertices": 13133,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "4f0b3014ed4f11493935040280375cf9537574e2e2b01f50f88610627ba29c00"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 162136,
+      "vertices": 13133,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "0e9567084d8990d8df8391ffb99a14afd339bd9f70add27a14ffa9faed749ff4"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 165756,
+      "vertices": 13133,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "95b72f9d8e922de14bcd022a35feb85371905df90538b93c8a2c6d81f2a66c32"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 400624,
+      "vertices": 13133,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "b18a6b67df7f61fef5447059c495544dd23dc665d09bf822799129293f2142ab",
+      "repo_file": "assets/industrial/si3d_coryphodon_elephantopus_cope_a_jaw_coryph/si3d_coryphodon_elephantopus_cope_a_jaw_coryph_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/industrial/si3d_coryphodon_elephantopus_cope_a_jaw_coryph/si3d_coryphodon_elephantopus_cope_a_jaw_coryph_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 416144,
+      "vertices": 13133,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "dc85d2176ce004fa8bf869f8537295e96f7c40d983fd5d2ac43dd6392e14b687",
+      "repo_file": "assets/industrial/si3d_coryphodon_elephantopus_cope_a_jaw_coryph/si3d_coryphodon_elephantopus_cope_a_jaw_coryph_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/industrial/si3d_coryphodon_elephantopus_cope_a_jaw_coryph/si3d_coryphodon_elephantopus_cope_a_jaw_coryph_web.glb"
+    }
+  }
+}

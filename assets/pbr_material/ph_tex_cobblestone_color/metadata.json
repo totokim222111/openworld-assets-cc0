@@ -1,0 +1,150 @@
+{
+  "asset_id": "ph_tex_cobblestone_color",
+  "name": "Cobblestone Color PBR",
+  "name_ko": "Cobblestone Color PBR 재질",
+  "description": "Photoscanned CC0 PBR texture set from Poly Haven (cobblestone_color).",
+  "description_ko": "",
+  "category": "pbr_material",
+  "subcategory": "floor",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Rob Tuytel",
+  "source_url": "https://polyhaven.com/a/cobblestone_color",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/cobblestone_color/cobblestone_color_diff_2k.jpg",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Cobblestone Color PBR' by Rob Tuytel via Poly Haven (https://polyhaven.com/a/cobblestone_color) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Cobblestone Color PBR' by Rob Tuytel via Poly Haven (https://polyhaven.com/a/cobblestone_color) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 5,237,624 B (8,832 tris) -> WEB 973,800 B (8,832 tris, meshopt) / VR 853,852 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "5f761d7dc4441888e36c4182666d8ca71ea3aa33947d0cb82a84add9ac8d1e69",
+  "downloaded_at": "2026-12-25T19:28:22Z",
+  "verified_at": "2026-12-25T19:28:22Z",
+  "tags": [
+    "old",
+    "pavement",
+    "moss",
+    "cobblestone",
+    "pbr",
+    "texture",
+    "polyhaven",
+    "cc0",
+    "4k"
+  ],
+  "preview_image": "assets/pbr_material/ph_tex_cobblestone_color/preview.png",
+  "turntable_image": "assets/pbr_material/ph_tex_cobblestone_color/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1477164,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "47f94a0517d361cafaef7eb1b58a32b227d9604eab50ba9546878d238aecd246"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5891088,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "2af42a74c1736b6c9357a47bf4b0d2d3de5774d5c65108e7ff36a676e2d117e6"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 5237624,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "5f761d7dc4441888e36c4182666d8ca71ea3aa33947d0cb82a84add9ac8d1e69"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 853852,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "62f353e22ff311bb41e3998d9034ab63bfa3310e68b44afa7299c087d5c828d9",
+      "repo_file": "assets/pbr_material/ph_tex_cobblestone_color/ph_tex_cobblestone_color_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_cobblestone_color/ph_tex_cobblestone_color_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 973800,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "007d128c5d2f46c2df51c92f681b70be4e9ead5c7f600467498a7c4179804829",
+      "repo_file": "assets/pbr_material/ph_tex_cobblestone_color/ph_tex_cobblestone_color_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_cobblestone_color/ph_tex_cobblestone_color_web.glb"
+    }
+  }
+}

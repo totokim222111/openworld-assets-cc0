@@ -1,0 +1,149 @@
+{
+  "asset_id": "si3d_orbiter_space_shuttle_ov_103_disco_orbite",
+  "name": "Space Shuttle Discovery OV-103 (Smithsonian CC0)",
+  "name_ko": "우주왕복선 디스커버리호 OV-103 (스미소니언 CC0)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Orbiter, Space Shuttle, OV-103, Discovery).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Orbiter, Space Shuttle, OV-103, Discovery).",
+  "category": "vehicle",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "S",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:d8c636ce-4ebc-11ea-b77f-2e728ce88125/resources/Orbiter_Space_Shuttle_OV-103_Discovery-150k-4096.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Orbiter, Space Shuttle, OV-103, Discovery' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Orbiter, Space Shuttle, OV-103, Discovery' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 129029,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 4096,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -11.9049,
+        0,
+        -18.7968
+      ],
+      "max": [
+        11.9049,
+        15.8265,
+        18.7968
+      ],
+      "size": [
+        23.8098,
+        15.8265,
+        37.5936
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 85.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 14,551,376 B (150,000 tris) -> WEB 3,403,240 B (44,981 tris, meshopt) / VR 1,531,448 B (39,527 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "f980a20f076b65de7c2f193d1d84e7a7d7c642e3123a40e2dbe8e4a649685117",
+  "downloaded_at": "2026-12-25T18:54:13Z",
+  "verified_at": "2026-12-25T18:54:13Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "vehicle",
+    "역사 선박"
+  ],
+  "preview_image": "assets/vehicle/si3d_orbiter_space_shuttle_ov_103_disco_orbite/preview.png",
+  "turntable_image": "assets/vehicle/si3d_orbiter_space_shuttle_ov_103_disco_orbite/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 49908,
+      "vertices": 1298,
+      "triangles": 2956,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "1624cbbec75fa6a88b1004ceca0bf0e263bc8a9e227ecc9d6859396ac84c74e4"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 11821004,
+      "vertices": 112993,
+      "triangles": 119996,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "aff327cdbafbea0c6587f60469e7b5200ae85a6436cd2e23090db76edddb0951"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 14551532,
+      "vertices": 129029,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "ca4bfef48dda2aa16acb2b455354f2c43e15c7207b0085a06104689a09d900bd"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 14551376,
+      "vertices": 129029,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "original",
+      "checksum": "f980a20f076b65de7c2f193d1d84e7a7d7c642e3123a40e2dbe8e4a649685117"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1531448,
+      "vertices": 54561,
+      "triangles": 39527,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "e98ee9761c9ac60d697cdba7317cd22af964f0aa161693c5cc56ac0f021721bf",
+      "repo_file": "assets/vehicle/si3d_orbiter_space_shuttle_ov_103_disco_orbite/si3d_orbiter_space_shuttle_ov_103_disco_orbite_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/vehicle/si3d_orbiter_space_shuttle_ov_103_disco_orbite/si3d_orbiter_space_shuttle_ov_103_disco_orbite_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 3403240,
+      "vertices": 59554,
+      "triangles": 44981,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "7b656ce225edf778c2675d9a2f4b30ebbfac4824be80670604fda61fd5f3b5d6",
+      "repo_file": "assets/vehicle/si3d_orbiter_space_shuttle_ov_103_disco_orbite/si3d_orbiter_space_shuttle_ov_103_disco_orbite_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/vehicle/si3d_orbiter_space_shuttle_ov_103_disco_orbite/si3d_orbiter_space_shuttle_ov_103_disco_orbite_web.glb"
+    }
+  }
+}

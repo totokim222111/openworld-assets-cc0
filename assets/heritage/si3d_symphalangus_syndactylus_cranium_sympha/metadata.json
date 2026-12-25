@@ -1,0 +1,149 @@
+{
+  "asset_id": "si3d_symphalangus_syndactylus_cranium_sympha",
+  "name": "Symphalangus syndactylus: Cranium",
+  "name_ko": "Symphalangus syndactylus: Cranium (스미소니언 고대 두상 조각)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Symphalangus syndactylus: Cranium).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Symphalangus syndactylus: Cranium).",
+  "category": "heritage",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:14e69c86-c924-4cb3-ad08-a31225aea361/USNM395691_cranium_-500_dec-150k-4096-high.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Symphalangus syndactylus: Cranium' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Symphalangus syndactylus: Cranium' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 122719,
+    "triangles": 149999,
+    "materials": 1,
+    "texture_resolution": 4096,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -34.9886,
+        0,
+        -56.5583
+      ],
+      "max": [
+        34.9886,
+        60.1521,
+        56.5583
+      ],
+      "size": [
+        69.9772,
+        60.1521,
+        113.1166
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 4,864,068 B (149,999 tris) -> WEB 2,873,060 B (89,965 tris, meshopt) / VR 1,258,152 B (34,994 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "0d68f2f9e5690215f074a900aabdd6a0e92a04b6338efed4387a1e122dc44f4d",
+  "downloaded_at": "2026-12-25T19:34:56Z",
+  "verified_at": "2026-12-25T19:34:56Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "heritage",
+    "고대 두상 조각"
+  ],
+  "preview_image": "assets/heritage/si3d_symphalangus_syndactylus_cranium_sympha/preview.png",
+  "turntable_image": "assets/heritage/si3d_symphalangus_syndactylus_cranium_sympha/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 18816,
+      "vertices": 1178,
+      "triangles": 2824,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b4bbd7cb4600ba644e98d3e8f8983b4535cd53ca025be5ebed66fe67fc2c0bfc"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 3227384,
+      "vertices": 122719,
+      "triangles": 149999,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "8d302fb7ae039b2458f6c2aa0214d739e05d4669fb23813cd9509520a68c4b37"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 4728464,
+      "vertices": 122719,
+      "triangles": 149999,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "ef34392f4c5dc8abfce38f68ba4bf76d01ad59e78778d15f319c1ce856e44639"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 4864068,
+      "vertices": 122719,
+      "triangles": 149999,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "original",
+      "checksum": "0d68f2f9e5690215f074a900aabdd6a0e92a04b6338efed4387a1e122dc44f4d"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1258152,
+      "vertices": 44939,
+      "triangles": 34994,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "74aa29c266ddc3469c7e499f57dfec48e460175087bba4ddda0b5bfa3ad944c8",
+      "repo_file": "assets/heritage/si3d_symphalangus_syndactylus_cranium_sympha/si3d_symphalangus_syndactylus_cranium_sympha_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_symphalangus_syndactylus_cranium_sympha/si3d_symphalangus_syndactylus_cranium_sympha_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 2873060,
+      "vertices": 88447,
+      "triangles": 89965,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "0b58db34553aeefc930c45bef7b10c7301a270f98bca82ad585020caba99c2d8",
+      "repo_file": "assets/heritage/si3d_symphalangus_syndactylus_cranium_sympha/si3d_symphalangus_syndactylus_cranium_sympha_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_symphalangus_syndactylus_cranium_sympha/si3d_symphalangus_syndactylus_cranium_sympha_web.glb"
+    }
+  }
+}

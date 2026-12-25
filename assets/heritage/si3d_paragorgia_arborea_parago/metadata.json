@@ -1,0 +1,149 @@
+{
+  "asset_id": "si3d_paragorgia_arborea_parago",
+  "name": "Paragorgia arborea",
+  "name_ko": "Paragorgia arborea (스미소니언 고대 용기 유물)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Paragorgia arborea).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Paragorgia arborea).",
+  "category": "heritage",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:b5042d3e-47cf-43e5-9340-f209069606f3/Paragorgia_arborea-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Paragorgia arborea' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Paragorgia arborea' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 13959,
+    "triangles": 20000,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.1964,
+        0,
+        -0.0978
+      ],
+      "max": [
+        0.1964,
+        0.1326,
+        0.0978
+      ],
+      "size": [
+        0.3928,
+        0.1326,
+        0.1956
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 173,512 B (20,000 tris) -> WEB 439,896 B (20,000 tris, meshopt) / VR 420,704 B (20,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "a3eea91f9de609ac2e7e948b2dde93b4f2d1ab3cfaff2c0cf94a29eb6efa6685",
+  "downloaded_at": "2026-12-25T19:01:53Z",
+  "verified_at": "2026-12-25T19:01:53Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "heritage",
+    "고대 용기 유물"
+  ],
+  "preview_image": "assets/heritage/si3d_paragorgia_arborea_parago/preview.png",
+  "turntable_image": "assets/heritage/si3d_paragorgia_arborea_parago/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 6656,
+      "vertices": 752,
+      "triangles": 1500,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "eb8d2040225e954be445c634fbcb42312a1dff1f6e4e203cf5ca683632d9f6c2"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 202784,
+      "vertices": 13959,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "ed4e309efcc4e26d85e0ec6be0c6dadd7f1e8dc2fdf34995afedef86e73c09d8"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 170624,
+      "vertices": 13959,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "b4441ebc2d7d1400babb756d9904c33ada4998c875fa1a5462a9632598600658"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 173512,
+      "vertices": 13959,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "a3eea91f9de609ac2e7e948b2dde93b4f2d1ab3cfaff2c0cf94a29eb6efa6685"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 420704,
+      "vertices": 13959,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "319577dba10d4433e02927c6a268544c14657978d54b664bad00f2b71773bfc8",
+      "repo_file": "assets/heritage/si3d_paragorgia_arborea_parago/si3d_paragorgia_arborea_parago_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_paragorgia_arborea_parago/si3d_paragorgia_arborea_parago_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 439896,
+      "vertices": 13959,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "be278eb38ed4915c0743df4f9bf684757012542e0cdaa02ba77c084a9201af4d",
+      "repo_file": "assets/heritage/si3d_paragorgia_arborea_parago/si3d_paragorgia_arborea_parago_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_paragorgia_arborea_parago/si3d_paragorgia_arborea_parago_web.glb"
+    }
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "asset_id": "si3d_cidaris_blakei_cidari",
+  "name": "Cidaris blakei",
+  "name_ko": "Cidaris blakei (스미소니언 고대 용기 유물)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Cidaris blakei).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Cidaris blakei).",
+  "category": "heritage",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:5a1b80ef-55a3-4c04-9376-45b441f09c6c/Cidaris_blakei-100k-ar.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Cidaris blakei' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Cidaris blakei' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 60856,
+    "triangles": 100000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0678,
+        0,
+        -0.0267
+      ],
+      "max": [
+        0.0678,
+        0.1166,
+        0.0267
+      ],
+      "size": [
+        0.1356,
+        0.1166,
+        0.0534
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,238,824 B (100,000 tris) -> WEB 2,697,072 B (90,000 tris, meshopt) / VR 1,056,324 B (35,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "4352cddb06c5531b040881f7650f04e8773ca920b01835e6d00e5212138050d9",
+  "downloaded_at": "2026-12-25T19:03:19Z",
+  "verified_at": "2026-12-25T19:03:19Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "heritage",
+    "고대 용기 유물"
+  ],
+  "preview_image": "assets/heritage/si3d_cidaris_blakei_cidari/preview.png",
+  "turntable_image": "assets/heritage/si3d_cidaris_blakei_cidari/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 9100,
+      "vertices": 975,
+      "triangles": 1990,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b8172b7939505f58f7432b047fd2ae855789caac6f2298eb2ae53a87db1c5e01"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1816932,
+      "vertices": 60843,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "9dd6bfd8505bac29dde55b071ff35a77462836bb656cc882de3a327628ac46ea"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2260552,
+      "vertices": 60843,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "7509ec47b7836d596db872d8ef19d910d350ec03273038c6f0239d5014ffc157"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 2238824,
+      "vertices": 60856,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "4352cddb06c5531b040881f7650f04e8773ca920b01835e6d00e5212138050d9"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1056324,
+      "vertices": 26506,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "d54e7fc89893d0709a1cd02c9612984d10fa2d020da095a4f94ac025f84edcec",
+      "repo_file": "assets/heritage/si3d_cidaris_blakei_cidari/si3d_cidaris_blakei_cidari_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_cidaris_blakei_cidari/si3d_cidaris_blakei_cidari_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 2697072,
+      "vertices": 55776,
+      "triangles": 90000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "0307b21fba8c415a50843a861e0599c6a5da86cf348fab02b971dd012e44e43d",
+      "repo_file": "assets/heritage/si3d_cidaris_blakei_cidari/si3d_cidaris_blakei_cidari_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_cidaris_blakei_cidari/si3d_cidaris_blakei_cidari_web.glb"
+    }
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "asset_id": "ph_model_gamepad",
+  "name": "Gamepad",
+  "name_ko": "Gamepad (환경소품)",
+  "description": "Production-ready CC0 3D asset from Poly Haven (props).",
+  "description_ko": "Poly Haven 공개 CC0 PBR 3D 에셋 (props).",
+  "category": "prop",
+  "subcategory": "props",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Josh Dean",
+  "source_url": "https://polyhaven.com/a/gamepad",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/gamepad/gamepad_2k.gltf",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Gamepad' by Josh Dean via Poly Haven (https://polyhaven.com/a/gamepad) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Gamepad' by Josh Dean via Poly Haven (https://polyhaven.com/a/gamepad) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLTF",
+    "vertices": 6235,
+    "triangles": 9546,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.202,
+        0,
+        -0.2175
+      ],
+      "max": [
+        0.202,
+        0.0189,
+        0.2175
+      ],
+      "size": [
+        0.4041,
+        0.0189,
+        0.435
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,728 B (9,546 tris) -> WEB 194,596 B (9,546 tris, meshopt) / VR 94,652 B (5,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "b22a98dad25dc212deb023c90a6402f4e0aed47d7d5657305073e0e7c5f576b7",
+  "downloaded_at": "2026-12-25T19:09:41Z",
+  "verified_at": "2026-12-25T19:09:41Z",
+  "tags": [
+    "cc0",
+    "polyhaven",
+    "video",
+    "console",
+    "lounge",
+    "playstation",
+    "remote",
+    "pbr",
+    "living room",
+    "joystick",
+    "nintendo",
+    "80's",
+    "entertainment",
+    "3d-model",
+    "gaming",
+    "tv",
+    "props",
+    "indoor games",
+    "game",
+    "controller",
+    "xbox"
+  ],
+  "preview_image": "assets/prop/ph_model_gamepad/preview.png",
+  "turntable_image": "assets/prop/ph_model_gamepad/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 9068,
+      "vertices": 236,
+      "triangles": 384,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b9b61a0078c4982ff8c111676ea491e3230329035c3db9122b9a82adf1c891d8"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 719328,
+      "vertices": 6235,
+      "triangles": 9546,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "8411cf1f92ac3fe5413df68224d7c1e4b6c452a305adb80fa1fdb7975d144281"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 4017012,
+      "vertices": 6235,
+      "triangles": 9546,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "cb885fe686d233a5715f1524656c3b26804d0ae50c86e9a29079fc8e136b9cd1"
+    },
+    "SOURCE": {
+      "format": "GLTF",
+      "file_size": 2728,
+      "vertices": 6235,
+      "triangles": 9546,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "b22a98dad25dc212deb023c90a6402f4e0aed47d7d5657305073e0e7c5f576b7"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 94652,
+      "vertices": 3750,
+      "triangles": 5000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "61a64ae25eb602c6c886c5ca6573edd2eedbb6ea97b46fc52611b803f2126327",
+      "repo_file": "assets/prop/ph_model_gamepad/ph_model_gamepad_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/ph_model_gamepad/ph_model_gamepad_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 194596,
+      "vertices": 6235,
+      "triangles": 9546,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "f17e574154fd8ef426250b9add35bc581e1d4a1eef3f749b49843c41e1be9ec0",
+      "repo_file": "assets/prop/ph_model_gamepad/ph_model_gamepad_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/ph_model_gamepad/ph_model_gamepad_web.glb"
+    }
+  }
+}
