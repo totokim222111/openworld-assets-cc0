@@ -1,7 +1,7 @@
 # License & Provenance Record
 
 - **Asset ID**: `ph_model_korean_public_payphone_01`
-- **Asset Name**: Korean Public Payphone 01 (Korean Public Payphone 01 (환경소품))
+- **Asset Name**: Korean Public Payphone (1990s Retro PBR Scan) (한국 공중전화기 (1990년대 레트로 PBR))
 - **Original Author / Creator**: UM JOORIN
 - **Provider / Institution**: Poly Haven
 - **Original Source URL**: https://polyhaven.com/a/korean_public_payphone_01

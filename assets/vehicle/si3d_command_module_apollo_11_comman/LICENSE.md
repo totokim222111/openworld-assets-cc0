@@ -1,7 +1,7 @@
 # License & Provenance Record
 
 - **Asset ID**: `si3d_command_module_apollo_11_comman`
-- **Asset Name**: Command Module, Apollo 11 (Command Module, Apollo 11 (스미소니언 우주 캡슐))
+- **Asset Name**: Apollo 11 Command Module "Columbia" (Smithsonian 3D) (아폴로 11호 사령선 컬럼비아 (스미소니언))
 - **Original Author / Creator**: Smithsonian Institution Digitization Program Office
 - **Provider / Institution**: Smithsonian Institution 3D Digitization
 - **Original Source URL**: https://3d.si.edu/
