@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_siderastrea_glynni_sidera",
+  "name": "Siderastrea glynni",
+  "name_ko": "Siderastrea glynni (스미소니언 조각상·유물)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Siderastrea glynni).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Siderastrea glynni).",
+  "category": "heritage",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "S",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:ea3db9bf-aefe-4e27-8384-f637fc3296c8/Siderastrea_glynni-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Siderastrea glynni' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Siderastrea glynni' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 11011,
+    "triangles": 20000,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0326,
+        0,
+        -0.0196
+      ],
+      "max": [
+        0.0326,
+        0.0561,
+        0.0196
+      ],
+      "size": [
+        0.0653,
+        0.0561,
+        0.0392
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 114,696 B (20,000 tris) -> WEB 335,324 B (20,000 tris, meshopt) / VR 324,036 B (20,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "37a94cae5afa30c6ccbf2f843ae6f0d9d4718effe3527c56018ab4509367f8d4",
+  "downloaded_at": "2026-12-25T03:52:10Z",
+  "verified_at": "2026-12-25T03:52:10Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "heritage",
+    "조각상·유물"
+  ],
+  "preview_image": "assets/heritage/si3d_siderastrea_glynni_sidera/preview.png",
+  "turntable_image": "assets/heritage/si3d_siderastrea_glynni_sidera/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 7152,
+      "vertices": 752,
+      "triangles": 1500,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "7a12e8d28648d44711e3c2a5a12665c00b704049f88f5c53f2571b80e0cd487a",
+      "repo_file": "assets/heritage/si3d_siderastrea_glynni_sidera/si3d_siderastrea_glynni_sidera_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_siderastrea_glynni_sidera/si3d_siderastrea_glynni_sidera_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 143444,
+      "vertices": 11011,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "ae8e21bff14aa188b889f55dc9dc7c1ecae7dea93253abe1f9e280818b3b88f0"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 128948,
+      "vertices": 11011,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "874556809c0567cbec8f45e76592500d40df2030ff0abf9a18d7c197ca9a381a"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 114696,
+      "vertices": 11011,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "37a94cae5afa30c6ccbf2f843ae6f0d9d4718effe3527c56018ab4509367f8d4"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 324036,
+      "vertices": 11011,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "d19ff80ecd0ecebd8e75bcbc7290c80a3d6bea9b6f11def33ec14c72af34059b",
+      "repo_file": "assets/heritage/si3d_siderastrea_glynni_sidera/si3d_siderastrea_glynni_sidera_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_siderastrea_glynni_sidera/si3d_siderastrea_glynni_sidera_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 335324,
+      "vertices": 11011,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "b45ff9272d33519765bf511aa2f24ab72244283b09dffb4165ccfe6f513e05ed",
+      "repo_file": "assets/heritage/si3d_siderastrea_glynni_sidera/si3d_siderastrea_glynni_sidera_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_siderastrea_glynni_sidera/si3d_siderastrea_glynni_sidera_web.glb"
+    }
+  }
+}

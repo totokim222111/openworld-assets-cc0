@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_tycho_supernova_remnant_tycho_",
+  "name": "Tycho Supernova Remnant",
+  "name_ko": "Tycho Supernova Remnant (스미소니언 패류·해양 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Tycho Supernova Remnant).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Tycho Supernova Remnant).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:c0bc58e6-b172-4543-ad58-50261aea523c/Tycho_Ejecta_Whole_Decimated_50percent-cleaned-45k-2048.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Tycho Supernova Remnant' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Tycho Supernova Remnant' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 35492,
+    "triangles": 45000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -101.0649,
+        0,
+        -107.9718
+      ],
+      "max": [
+        101.0649,
+        212.2397,
+        107.9718
+      ],
+      "size": [
+        202.1299,
+        212.2397,
+        215.9435
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,603,444 B (45,000 tris) -> WEB 1,226,976 B (34,963 tris, meshopt) / VR 661,980 B (19,813 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "0510167fe7a1cd5505e98984d9e46d147bf26d786f9b4b6410575b6574c59175",
+  "downloaded_at": "2026-12-25T04:00:42Z",
+  "verified_at": "2026-12-25T04:00:42Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "패류·해양 표본"
+  ],
+  "preview_image": "assets/nature/si3d_tycho_supernova_remnant_tycho_/preview.png",
+  "turntable_image": "assets/nature/si3d_tycho_supernova_remnant_tycho_/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 11712,
+      "vertices": 647,
+      "triangles": 1665,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "9202f15592d08207284576fdb05f718794645afe49c9afcb1f3ddb855abe98ed",
+      "repo_file": "assets/nature/si3d_tycho_supernova_remnant_tycho_/si3d_tycho_supernova_remnant_tycho__collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_tycho_supernova_remnant_tycho_/si3d_tycho_supernova_remnant_tycho__collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1729228,
+      "vertices": 35452,
+      "triangles": 44996,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "4bc1662fdce8121f6d3b3bb4625c23d041136f4b5b017f0281d7001f8d0e4b3c"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1532656,
+      "vertices": 35452,
+      "triangles": 44996,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "c68478b7f835516fadf614f05f70638a22c817989ad351dbe612b8204c178316"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1603444,
+      "vertices": 35492,
+      "triangles": 45000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "0510167fe7a1cd5505e98984d9e46d147bf26d786f9b4b6410575b6574c59175"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 661980,
+      "vertices": 19510,
+      "triangles": 19813,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "371c2313b9b48e9ff8e23a213b5efd4482c7a56a3e0392aa214e9978b1a674eb",
+      "repo_file": "assets/nature/si3d_tycho_supernova_remnant_tycho_/si3d_tycho_supernova_remnant_tycho__vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_tycho_supernova_remnant_tycho_/si3d_tycho_supernova_remnant_tycho__vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1226976,
+      "vertices": 28953,
+      "triangles": 34963,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "51d9d001e46692ec57a3a63358818c3dcbd3917d4d6cbc4dbaf317cdd0420d49",
+      "repo_file": "assets/nature/si3d_tycho_supernova_remnant_tycho_/si3d_tycho_supernova_remnant_tycho__web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_tycho_supernova_remnant_tycho_/si3d_tycho_supernova_remnant_tycho__web.glb"
+    }
+  }
+}

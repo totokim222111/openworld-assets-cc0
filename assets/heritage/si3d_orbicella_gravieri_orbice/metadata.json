@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_orbicella_gravieri_orbice",
+  "name": "Orbicella gravieri",
+  "name_ko": "Orbicella gravieri (스미소니언 조각상·유물)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Orbicella gravieri).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Orbicella gravieri).",
+  "category": "heritage",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "S",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:1bfa3c44-7aa4-4ebe-9da9-6c98062af1e2/Orbicella_gravieri-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Orbicella gravieri' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Orbicella gravieri' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 13380,
+    "triangles": 20000,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0499,
+        0,
+        -0.0457
+      ],
+      "max": [
+        0.0499,
+        0.1179,
+        0.0457
+      ],
+      "size": [
+        0.0999,
+        0.1179,
+        0.0913
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 188,284 B (20,000 tris) -> WEB 454,256 B (20,000 tris, meshopt) / VR 435,976 B (20,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "1c9a798e5c8e92f805141898c2c585ce38be23bf9728ff4e9aa1976ec5981b48",
+  "downloaded_at": "2026-12-25T03:52:03Z",
+  "verified_at": "2026-12-25T03:52:03Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "heritage",
+    "조각상·유물"
+  ],
+  "preview_image": "assets/heritage/si3d_orbicella_gravieri_orbice/preview.png",
+  "turntable_image": "assets/heritage/si3d_orbicella_gravieri_orbice/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 6880,
+      "vertices": 745,
+      "triangles": 1498,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "e211983b5ff3a5c7ccb4ca9b1d7a6047195c99a95ff19bc0c866c085849d8651",
+      "repo_file": "assets/heritage/si3d_orbicella_gravieri_orbice/si3d_orbicella_gravieri_orbice_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_orbicella_gravieri_orbice/si3d_orbicella_gravieri_orbice_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 220060,
+      "vertices": 13380,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "cd7aec43ec8b310cf88cde4bf8be8803d005bd0ad58e4080ea53587bb8db556a"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 181668,
+      "vertices": 13380,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "30549b903111f69b103743d567f1aa352e0624de43b4173b7737545103106863"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 188284,
+      "vertices": 13380,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "1c9a798e5c8e92f805141898c2c585ce38be23bf9728ff4e9aa1976ec5981b48"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 435976,
+      "vertices": 13380,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "b9e9394d0114fa3a4c3d795ea74b34136f23e55d1bb99c34a782143f243995a0",
+      "repo_file": "assets/heritage/si3d_orbicella_gravieri_orbice/si3d_orbicella_gravieri_orbice_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_orbicella_gravieri_orbice/si3d_orbicella_gravieri_orbice_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 454256,
+      "vertices": 13380,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "ac72c601d824d06be31a1a0689b08bafdc708be591f3575181f408179f4384a7",
+      "repo_file": "assets/heritage/si3d_orbicella_gravieri_orbice/si3d_orbicella_gravieri_orbice_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_orbicella_gravieri_orbice/si3d_orbicella_gravieri_orbice_web.glb"
+    }
+  }
+}

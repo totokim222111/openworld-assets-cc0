@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_cher_ami_cher_a",
+  "name": "Cher Ami",
+  "name_ko": "Cher Ami (스미소니언 패류·해양 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Cher Ami).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Cher Ami).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:687b5a18-e20d-481c-bff3-698d506cd69b/nmah-af_30714-cher_ami-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Cher Ami' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Cher Ami' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 21663,
+    "triangles": 24214,
+    "materials": 3,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0693,
+        0,
+        -0.1329
+      ],
+      "max": [
+        0.0693,
+        0.23,
+        0.1329
+      ],
+      "size": [
+        0.1385,
+        0.23,
+        0.2658
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,044,132 B (24,214 tris) -> WEB 459,836 B (24,214 tris, meshopt) / VR 344,140 B (11,996 tris, 3 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "0c35b59227ba45ebc6c8a529c34ed2c01a561586ae06605d401455439b0335eb",
+  "downloaded_at": "2026-12-25T04:00:30Z",
+  "verified_at": "2026-12-25T04:00:30Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "패류·해양 표본"
+  ],
+  "preview_image": "assets/nature/si3d_cher_ami_cher_a/preview.png",
+  "turntable_image": "assets/nature/si3d_cher_ami_cher_a/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 214972,
+      "vertices": 7424,
+      "triangles": 5843,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "3a9dff36b503a8766c5d53142d16f6ee65f3144a674896a7e52e1a4cd229352a",
+      "repo_file": "assets/nature/si3d_cher_ami_cher_a/si3d_cher_ami_cher_a_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_cher_ami_cher_a/si3d_cher_ami_cher_a_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1000008,
+      "vertices": 21663,
+      "triangles": 24214,
+      "draw_calls": 3,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "37f08a2e9997b76a2eec699ba99e9a9d11f177b89d02ef4ff34ba07b54b3f784"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1023872,
+      "vertices": 21663,
+      "triangles": 24214,
+      "draw_calls": 3,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "23dadb608b0e9743dccdfaa000d1b638adbee942fb9655cbb33b70eeb376aa3c"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1044132,
+      "vertices": 21663,
+      "triangles": 24214,
+      "draw_calls": 3,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "0c35b59227ba45ebc6c8a529c34ed2c01a561586ae06605d401455439b0335eb"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 344140,
+      "vertices": 13845,
+      "triangles": 11996,
+      "draw_calls": 3,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "9ccc54f70da62313826e9b673d26d14b9062a7adcf611ac7d77e20ae88ffceb8",
+      "repo_file": "assets/nature/si3d_cher_ami_cher_a/si3d_cher_ami_cher_a_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_cher_ami_cher_a/si3d_cher_ami_cher_a_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 459836,
+      "vertices": 21663,
+      "triangles": 24214,
+      "draw_calls": 3,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "18fcb2eebd4b71930beef98c6adc1747335eaa8758eee5df6b89926146d581ff",
+      "repo_file": "assets/nature/si3d_cher_ami_cher_a/si3d_cher_ami_cher_a_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_cher_ami_cher_a/si3d_cher_ami_cher_a_web.glb"
+    }
+  }
+}

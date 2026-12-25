@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_kneeling_winged_monster_kneeli",
+  "name": "Kneeling winged monster",
+  "name_ko": "Kneeling winged monster (스미소니언 불교 문화유산)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Kneeling winged monster).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Kneeling winged monster).",
+  "category": "heritage",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "S",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:0dc68216-3651-44c7-99cf-18e5d4d1eb9f/resources/kneeling-winged-monster-150k-4096.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Kneeling winged monster' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Kneeling winged monster' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 82126,
+    "triangles": 149999,
+    "materials": 1,
+    "texture_resolution": 4096,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -246.2157,
+        0,
+        -203.3414
+      ],
+      "max": [
+        246.2157,
+        869.494,
+        203.3414
+      ],
+      "size": [
+        492.4314,
+        869.494,
+        406.6827
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 10,873,824 B (149,999 tris) -> WEB 2,629,860 B (90,000 tris, meshopt) / VR 803,148 B (34,998 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "220d38e1ea848f31dd6fd8ba11552b19da127c4f9c46494f145602c4a69a2864",
+  "downloaded_at": "2026-12-25T03:51:24Z",
+  "verified_at": "2026-12-25T03:51:24Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "heritage",
+    "불교 문화유산"
+  ],
+  "preview_image": "assets/heritage/si3d_kneeling_winged_monster_kneeli/preview.png",
+  "turntable_image": "assets/heritage/si3d_kneeling_winged_monster_kneeli/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 55700,
+      "vertices": 1529,
+      "triangles": 2998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4317e3a8602ed667e0ef1410c96b2b23da3a269c3de9b8e4fc8d2e3f177ce748",
+      "repo_file": "assets/heritage/si3d_kneeling_winged_monster_kneeli/si3d_kneeling_winged_monster_kneeli_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_kneeling_winged_monster_kneeli/si3d_kneeling_winged_monster_kneeli_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 9286980,
+      "vertices": 82126,
+      "triangles": 149999,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "a625ee607e98f0bd5cb3fbf58aa660d564b8445b356c0abb88e6d3590f2bd7e9"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 10873984,
+      "vertices": 82126,
+      "triangles": 149999,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "cbae3ec1b3873cd7ba920bd95d3acc332797f9b05b51cbf706a98d854240c71d"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 10873824,
+      "vertices": 82126,
+      "triangles": 149999,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "original",
+      "checksum": "220d38e1ea848f31dd6fd8ba11552b19da127c4f9c46494f145602c4a69a2864"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 803148,
+      "vertices": 22554,
+      "triangles": 34998,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "12213fd3d6ffa94992f7aff8c6bbb7f201928b2e22ebbd61d82aa8913bee0d54",
+      "repo_file": "assets/heritage/si3d_kneeling_winged_monster_kneeli/si3d_kneeling_winged_monster_kneeli_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_kneeling_winged_monster_kneeli/si3d_kneeling_winged_monster_kneeli_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 2629860,
+      "vertices": 51693,
+      "triangles": 90000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "c7de6c051d7e4048aa3b6dcdcd4d179ae8915b69ae3fdcba86122708ecaa549f",
+      "repo_file": "assets/heritage/si3d_kneeling_winged_monster_kneeli/si3d_kneeling_winged_monster_kneeli_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_kneeling_winged_monster_kneeli/si3d_kneeling_winged_monster_kneeli_web.glb"
+    }
+  }
+}

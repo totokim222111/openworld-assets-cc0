@@ -1,0 +1,161 @@
+{
+  "asset_id": "ph_model_crowbar_01",
+  "name": "Crowbar 01",
+  "name_ko": "Crowbar 01 (산업시설)",
+  "description": "Production-ready CC0 3D asset from Poly Haven (tools, industrial, props, collection: the_shed).",
+  "description_ko": "Poly Haven 공개 CC0 PBR 3D 에셋 (tools, industrial, props, collection: the_shed).",
+  "category": "industrial",
+  "subcategory": "tools",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Alexander Otterbeck",
+  "source_url": "https://polyhaven.com/a/crowbar_01",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/crowbar_01/crowbar_01_2k.gltf",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Crowbar 01' by Alexander Otterbeck via Poly Haven (https://polyhaven.com/a/crowbar_01) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Crowbar 01' by Alexander Otterbeck via Poly Haven (https://polyhaven.com/a/crowbar_01) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLTF",
+    "vertices": 1402,
+    "triangles": 2300,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0202,
+        0,
+        -0.0638
+      ],
+      "max": [
+        0.0202,
+        0.5554,
+        0.0638
+      ],
+      "size": [
+        0.0404,
+        0.5554,
+        0.1276
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,741 B (2,300 tris) -> WEB 1,113,216 B (2,300 tris, meshopt) / VR 246,308 B (2,300 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "a4a2f395c36aa3b561a739978f2a2cda42fffa838eca1c5ce8462152f9ec635d",
+  "downloaded_at": "2026-12-25T04:29:21Z",
+  "verified_at": "2026-12-25T04:29:21Z",
+  "tags": [
+    "shed",
+    "props",
+    "cc0",
+    "polyhaven",
+    "used",
+    "collection: the_shed",
+    "carpentry",
+    "nails",
+    "construction",
+    "industrial",
+    "pbr",
+    "farmhouse",
+    "workshop",
+    "3d-model",
+    "metal",
+    "dirty",
+    "garage",
+    "tools"
+  ],
+  "preview_image": "assets/industrial/ph_model_crowbar_01/preview.png",
+  "turntable_image": "assets/industrial/ph_model_crowbar_01/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 19136,
+      "vertices": 502,
+      "triangles": 1000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "1acc5962e742e930b0133d944f086729e746b0d3d18dfe216f88b9fc7ae990f6",
+      "repo_file": "assets/industrial/ph_model_crowbar_01/ph_model_crowbar_01_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/industrial/ph_model_crowbar_01/ph_model_crowbar_01_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1150088,
+      "vertices": 1402,
+      "triangles": 2300,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "a784dbb1e3b853e10d7375994c1127c691999a5c7cd7ba1d363df33e3239ccce"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5944932,
+      "vertices": 1402,
+      "triangles": 2300,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "eadb62b8ef8e6d7e090e84007906664ec181d098df8d92f632c73406a8358167"
+    },
+    "SOURCE": {
+      "format": "GLTF",
+      "file_size": 2741,
+      "vertices": 1402,
+      "triangles": 2300,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "a4a2f395c36aa3b561a739978f2a2cda42fffa838eca1c5ce8462152f9ec635d"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 246308,
+      "vertices": 1402,
+      "triangles": 2300,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "0f0bd2ea7ed59e973976434e3ce3260b561001c49078b977e8ea998eefa3bf02",
+      "repo_file": "assets/industrial/ph_model_crowbar_01/ph_model_crowbar_01_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/industrial/ph_model_crowbar_01/ph_model_crowbar_01_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1113216,
+      "vertices": 1402,
+      "triangles": 2300,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "00e25ae34445524e29a47d5bb6078bf1e42a338b0cfe304c33f1b934a7bd2e24",
+      "repo_file": "assets/industrial/ph_model_crowbar_01/ph_model_crowbar_01_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/industrial/ph_model_crowbar_01/ph_model_crowbar_01_web.glb"
+    }
+  }
+}

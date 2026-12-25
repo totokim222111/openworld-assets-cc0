@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_the_dying_tecumseh_the_dy",
+  "name": "The Dying Tecumseh",
+  "name_ko": "The Dying Tecumseh (스미소니언 조각상)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (The Dying Tecumseh).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (The Dying Tecumseh).",
+  "category": "heritage",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:a572abe8-d60a-4ad5-aa86-6609e85ec4a6/The_Dying_Tecumseh-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'The Dying Tecumseh' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'The Dying Tecumseh' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 15246,
+    "triangles": 20000,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.9856,
+        0,
+        -0.7864
+      ],
+      "max": [
+        0.9856,
+        1.0159,
+        0.7864
+      ],
+      "size": [
+        1.9712,
+        1.0159,
+        1.5727
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 185,948 B (20,000 tris) -> WEB 455,784 B (19,998 tris, meshopt) / VR 440,756 B (19,998 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "cfbd087c270ce97cf534cea4ac5cb4d30b54a42d4cc03392acf94ece3e52aed7",
+  "downloaded_at": "2026-12-25T03:53:05Z",
+  "verified_at": "2026-12-25T03:53:05Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "heritage",
+    "조각상"
+  ],
+  "preview_image": "assets/heritage/si3d_the_dying_tecumseh_the_dy/preview.png",
+  "turntable_image": "assets/heritage/si3d_the_dying_tecumseh_the_dy/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 6876,
+      "vertices": 749,
+      "triangles": 1500,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b5429cda55d83d0bda288545db59035d73b6606953a7931bc65b2bbdf6d7b723",
+      "repo_file": "assets/heritage/si3d_the_dying_tecumseh_the_dy/si3d_the_dying_tecumseh_the_dy_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_the_dying_tecumseh_the_dy/si3d_the_dying_tecumseh_the_dy_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 196008,
+      "vertices": 15244,
+      "triangles": 19998,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "5efa57e5b0832ba26001e6227705f10f17a3fe925bd8dfbe6fb66e23b0c05577"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 173152,
+      "vertices": 15244,
+      "triangles": 19998,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "567248ea3eec6ce07e22e97910ccfe473ac74165c69bc6eeb4d03075eba645ec"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 185948,
+      "vertices": 15246,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "cfbd087c270ce97cf534cea4ac5cb4d30b54a42d4cc03392acf94ece3e52aed7"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 440756,
+      "vertices": 15244,
+      "triangles": 19998,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "0365b27345b5cbfd8e28b5d34cf95865243bc968e0a1bf4a2cf30306073f3132",
+      "repo_file": "assets/heritage/si3d_the_dying_tecumseh_the_dy/si3d_the_dying_tecumseh_the_dy_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_the_dying_tecumseh_the_dy/si3d_the_dying_tecumseh_the_dy_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 455784,
+      "vertices": 15244,
+      "triangles": 19998,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "8a8cac55c204daca06f235b160139dde2c3ec93c1c8b8eb79955796f9f8dd557",
+      "repo_file": "assets/heritage/si3d_the_dying_tecumseh_the_dy/si3d_the_dying_tecumseh_the_dy_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_the_dying_tecumseh_the_dy/si3d_the_dying_tecumseh_the_dy_web.glb"
+    }
+  }
+}

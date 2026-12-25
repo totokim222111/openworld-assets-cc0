@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_sunstone_capital_base_sunsto",
+  "name": "Sunstone Capital: Base",
+  "name_ko": "Sunstone Capital: Base (스미소니언 사원·건축 유물)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Sunstone Capital: Base).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Sunstone Capital: Base).",
+  "category": "architecture",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "S",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:57b37e00-2c5c-45fb-b92d-09dfd80ccf19/Sunstone_Capital-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Sunstone Capital: Base' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Sunstone Capital: Base' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 12711,
+    "triangles": 19999,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -432.9913,
+        0,
+        -495.1084
+      ],
+      "max": [
+        432.9913,
+        1575.3272,
+        495.1084
+      ],
+      "size": [
+        865.9827,
+        1575.3272,
+        990.2168
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 155,352 B (19,999 tris) -> WEB 398,012 B (19,999 tris, meshopt) / VR 382,780 B (19,999 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "aba7d86fe4b836ad3f8a8dd334d3bc25c386dafed7f6eff08e9d838695ac5bcd",
+  "downloaded_at": "2026-12-25T03:58:29Z",
+  "verified_at": "2026-12-25T03:58:29Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "architecture",
+    "사원·건축 유물"
+  ],
+  "preview_image": "assets/architecture/si3d_sunstone_capital_base_sunsto/preview.png",
+  "turntable_image": "assets/architecture/si3d_sunstone_capital_base_sunsto/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 6884,
+      "vertices": 769,
+      "triangles": 1498,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "331d4ac8c37c50489292374e9e0c7de301f1a80ed1f7f7ab9494f085b7b09d68",
+      "repo_file": "assets/architecture/si3d_sunstone_capital_base_sunsto/si3d_sunstone_capital_base_sunsto_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/architecture/si3d_sunstone_capital_base_sunsto/si3d_sunstone_capital_base_sunsto_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 177636,
+      "vertices": 12711,
+      "triangles": 19999,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "0987bf554b0bc3dde8afb09cc38cf5850abd34e146a4e8b64f3117e7344bc5d7"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 155384,
+      "vertices": 12711,
+      "triangles": 19999,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "61cb5b5f8aa074953a4232882e8595264efb977d58f87cb0bcbc259687742c9c"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 155352,
+      "vertices": 12711,
+      "triangles": 19999,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "aba7d86fe4b836ad3f8a8dd334d3bc25c386dafed7f6eff08e9d838695ac5bcd"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 382780,
+      "vertices": 12711,
+      "triangles": 19999,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "66a6d26509974eea35ee7b0d7225c2d5cc3e1e723f58b4e7cacbeb5344be64a9",
+      "repo_file": "assets/architecture/si3d_sunstone_capital_base_sunsto/si3d_sunstone_capital_base_sunsto_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/architecture/si3d_sunstone_capital_base_sunsto/si3d_sunstone_capital_base_sunsto_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 398012,
+      "vertices": 12711,
+      "triangles": 19999,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "bfa33f0feef298030a87eef372d7eb0d361357c601e11b274c0d13032cc4c3bf",
+      "repo_file": "assets/architecture/si3d_sunstone_capital_base_sunsto/si3d_sunstone_capital_base_sunsto_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/architecture/si3d_sunstone_capital_base_sunsto/si3d_sunstone_capital_base_sunsto_web.glb"
+    }
+  }
+}

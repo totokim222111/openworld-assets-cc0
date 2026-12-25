@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_figure_of_a_dancer_figure",
+  "name": "Figure of a Dancer",
+  "name_ko": "Figure of a Dancer (스미소니언 도자기 유물)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Figure of a Dancer).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Figure of a Dancer).",
+  "category": "heritage",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:88de08dd-b8ab-470a-b987-ed6fe35def04/resources/figure-of-a-dancer-150k-4096.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Figure of a Dancer' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Figure of a Dancer' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 86277,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 4096,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -118.9577,
+        0,
+        -91.2819
+      ],
+      "max": [
+        118.9577,
+        445.8739,
+        91.2819
+      ],
+      "size": [
+        237.9154,
+        445.8739,
+        182.5637
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 6,544,620 B (150,000 tris) -> WEB 1,325,604 B (90,000 tris, meshopt) / VR 518,600 B (35,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "e7d005fd8854506139e916f3a67946020d3350e72b9a2def6bd4f093ca9ddcad",
+  "downloaded_at": "2026-12-25T03:59:19Z",
+  "verified_at": "2026-12-25T03:59:19Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "heritage",
+    "도자기 유물"
+  ],
+  "preview_image": "assets/heritage/si3d_figure_of_a_dancer_figure/preview.png",
+  "turntable_image": "assets/heritage/si3d_figure_of_a_dancer_figure/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 55032,
+      "vertices": 1500,
+      "triangles": 3000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "0d3f6cce99ecbb577e9278c5338418ef226d36f831026d3cbb197a636d38be65",
+      "repo_file": "assets/heritage/si3d_figure_of_a_dancer_figure/si3d_figure_of_a_dancer_figure_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_figure_of_a_dancer_figure/si3d_figure_of_a_dancer_figure_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 5753232,
+      "vertices": 86277,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "e99cac755a6125170fe0c8e89dce1b33936f14492d57eda2b8379234a4cceee1"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 6544768,
+      "vertices": 86277,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "a97c055ab562ed3ce9b3d4f72bbe58b65583bd5dcc65417f13c6432f59d2f22e"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 6544620,
+      "vertices": 86277,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "original",
+      "checksum": "e7d005fd8854506139e916f3a67946020d3350e72b9a2def6bd4f093ca9ddcad"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 518600,
+      "vertices": 25461,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "062095a53935166f3e9e7493c23e176d43f3d6e92deefc7f1ebaa4106143d15d",
+      "repo_file": "assets/heritage/si3d_figure_of_a_dancer_figure/si3d_figure_of_a_dancer_figure_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_figure_of_a_dancer_figure/si3d_figure_of_a_dancer_figure_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1325604,
+      "vertices": 55644,
+      "triangles": 90000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "ab87f4bc0702a15ef0fedb0c862de0c8c5a7aecae8dcf409e7ad531df6af80c3",
+      "repo_file": "assets/heritage/si3d_figure_of_a_dancer_figure/si3d_figure_of_a_dancer_figure_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_figure_of_a_dancer_figure/si3d_figure_of_a_dancer_figure_web.glb"
+    }
+  }
+}

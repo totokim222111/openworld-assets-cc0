@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_sigambra_wassi_sigamb",
+  "name": "Sigambra wassi",
+  "name_ko": "Sigambra wassi (스미소니언 조각상·유물)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Sigambra wassi).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Sigambra wassi).",
+  "category": "heritage",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "S",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:624929ef-61e1-47cc-a2a6-d26044414010/Sigambra_wassi-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Sigambra wassi' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Sigambra wassi' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 21956,
+    "triangles": 20000,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -2.8604,
+        0,
+        -2.5225
+      ],
+      "max": [
+        2.8604,
+        37.3992,
+        2.5225
+      ],
+      "size": [
+        5.7207,
+        37.3992,
+        5.045
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 244,052 B (20,000 tris) -> WEB 578,300 B (20,000 tris, meshopt) / VR 566,420 B (20,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "70f03bdfdc7b240805b4aebb55d12956d53fd7c3f8a8d2e68a62f7425c409941",
+  "downloaded_at": "2026-12-25T03:52:16Z",
+  "verified_at": "2026-12-25T03:52:16Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "heritage",
+    "조각상·유물"
+  ],
+  "preview_image": "assets/heritage/si3d_sigambra_wassi_sigamb/preview.png",
+  "turntable_image": "assets/heritage/si3d_sigambra_wassi_sigamb/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 7824,
+      "vertices": 652,
+      "triangles": 1404,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "9bc35c6543045f68edf63d197ec7d7043421602ca29fecbee7dacba8b66a5788",
+      "repo_file": "assets/heritage/si3d_sigambra_wassi_sigamb/si3d_sigambra_wassi_sigamb_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_sigambra_wassi_sigamb/si3d_sigambra_wassi_sigamb_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 228196,
+      "vertices": 21956,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "95c4fb9816fbd524cc5bea469f68f362e62bd9152a0c2695f0b88892d3f63faf"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 187768,
+      "vertices": 21956,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "1ac08a8708260c7edb72a25de8e63bd98d3e6cf538017504686953daf3a40108"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 244052,
+      "vertices": 21956,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "70f03bdfdc7b240805b4aebb55d12956d53fd7c3f8a8d2e68a62f7425c409941"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 566420,
+      "vertices": 21956,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "d02d555b248cb0e8cd4aefca779563b846480177db2fc3390f498d8479f9de21",
+      "repo_file": "assets/heritage/si3d_sigambra_wassi_sigamb/si3d_sigambra_wassi_sigamb_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_sigambra_wassi_sigamb/si3d_sigambra_wassi_sigamb_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 578300,
+      "vertices": 21956,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "bf63b606a136122db2fdc395bbe63fc405aca3abd1f132468193a9a3b32764e9",
+      "repo_file": "assets/heritage/si3d_sigambra_wassi_sigamb/si3d_sigambra_wassi_sigamb_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_sigambra_wassi_sigamb/si3d_sigambra_wassi_sigamb_web.glb"
+    }
+  }
+}

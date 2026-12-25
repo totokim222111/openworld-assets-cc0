@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_leptophoca_lenis_true_skull_leptop",
+  "name": "Leptophoca lenis True: Skull",
+  "name_ko": "Leptophoca lenis True: Skull (스미소니언 두개골 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Leptophoca lenis True: Skull).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Leptophoca lenis True: Skull).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:e45041be-c65c-4430-b882-0a86aff69c26/Leptophoca_lenis_True-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Leptophoca lenis True: Skull' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Leptophoca lenis True: Skull' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 14637,
+    "triangles": 20000,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0899,
+        0,
+        -0.0267
+      ],
+      "max": [
+        0.0899,
+        0.1396,
+        0.0267
+      ],
+      "size": [
+        0.1798,
+        0.1396,
+        0.0534
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 177,496 B (20,000 tris) -> WEB 424,560 B (20,000 tris, meshopt) / VR 321,108 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "85c7e3aea4c6533d6ed276c6828b3aeceb80281a9c518bce183a41c155eb19fe",
+  "downloaded_at": "2026-12-25T03:53:15Z",
+  "verified_at": "2026-12-25T03:53:15Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "두개골 표본"
+  ],
+  "preview_image": "assets/nature/si3d_leptophoca_lenis_true_skull_leptop/preview.png",
+  "turntable_image": "assets/nature/si3d_leptophoca_lenis_true_skull_leptop/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 3852,
+      "vertices": 295,
+      "triangles": 600,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "67b5b44c999b13ff3de92adb1636a0cad3d215dfcae8128e46412199019b8393",
+      "repo_file": "assets/nature/si3d_leptophoca_lenis_true_skull_leptop/si3d_leptophoca_lenis_true_skull_leptop_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_leptophoca_lenis_true_skull_leptop/si3d_leptophoca_lenis_true_skull_leptop_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 188168,
+      "vertices": 14637,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "ae66ae65a9049d5fb498433948822699c93b5bb626febe0fc328b00e7b9a2386"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 166268,
+      "vertices": 14637,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "439795c3b57b0c329110a8e0aa2ea00b6335f0018ca2d10d4fdda31252f2f661"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 177496,
+      "vertices": 14637,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "85c7e3aea4c6533d6ed276c6828b3aeceb80281a9c518bce183a41c155eb19fe"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 321108,
+      "vertices": 10063,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "6b9963f973f52d03b45b8b2ed526b45c9f010ca1483c1a49d516b738d4ceb2ce",
+      "repo_file": "assets/nature/si3d_leptophoca_lenis_true_skull_leptop/si3d_leptophoca_lenis_true_skull_leptop_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_leptophoca_lenis_true_skull_leptop/si3d_leptophoca_lenis_true_skull_leptop_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 424560,
+      "vertices": 14637,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "511bef43f35a0812a857538c1d1863b82d255cece9658e68997d88d51355ee5d",
+      "repo_file": "assets/nature/si3d_leptophoca_lenis_true_skull_leptop/si3d_leptophoca_lenis_true_skull_leptop_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_leptophoca_lenis_true_skull_leptop/si3d_leptophoca_lenis_true_skull_leptop_web.glb"
+    }
+  }
+}

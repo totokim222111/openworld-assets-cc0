@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_kylix_kylix",
+  "name": "Kylix",
+  "name_ko": "Kylix (스미소니언 도자기 유물)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Kylix).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Kylix).",
+  "category": "heritage",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:547c78d1-620b-40c4-982e-01928870fef4/kylix-20k-512-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Kylix' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Kylix' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 11669,
+    "triangles": 20000,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -110.0431,
+        0,
+        -88.3811
+      ],
+      "max": [
+        110.0431,
+        74.3293,
+        88.3811
+      ],
+      "size": [
+        220.0862,
+        74.3293,
+        176.7621
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 103,368 B (20,000 tris) -> WEB 321,012 B (20,000 tris, meshopt) / VR 312,456 B (20,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "08b3bda5c9ba3837bede9b379fbce39be05ff79875804f10cfae84466c76ddaa",
+  "downloaded_at": "2026-12-25T03:58:47Z",
+  "verified_at": "2026-12-25T03:58:47Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "heritage",
+    "도자기 유물"
+  ],
+  "preview_image": "assets/heritage/si3d_kylix_kylix/preview.png",
+  "turntable_image": "assets/heritage/si3d_kylix_kylix/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 6644,
+      "vertices": 750,
+      "triangles": 1500,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "e1add97d6576a5aa459a017dd6af94e77d73705a62a47566493952d1639889f5",
+      "repo_file": "assets/heritage/si3d_kylix_kylix/si3d_kylix_kylix_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_kylix_kylix/si3d_kylix_kylix_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 123968,
+      "vertices": 11669,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "928bf382e8d0c054b33ea29a37f06bcbbe543726b798d08b635379ad4ffa478a"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 119064,
+      "vertices": 11669,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "c88ca1c19ed71b24eb0dc3abbdaf7ec22c5646f16ce5eb5556978017add7ffdb"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 103368,
+      "vertices": 11669,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "08b3bda5c9ba3837bede9b379fbce39be05ff79875804f10cfae84466c76ddaa"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 312456,
+      "vertices": 11669,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "97b8fb9e1d70b558375d4fa3adc2a230c936a9af88f5f5ae662ac99b86f81757",
+      "repo_file": "assets/heritage/si3d_kylix_kylix/si3d_kylix_kylix_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_kylix_kylix/si3d_kylix_kylix_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 321012,
+      "vertices": 11669,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "ad86904fc11b6423c10a5af5816a350d4e64e7b0d60d0edf7f0fe2d132301188",
+      "repo_file": "assets/heritage/si3d_kylix_kylix/si3d_kylix_kylix_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_kylix_kylix/si3d_kylix_kylix_web.glb"
+    }
+  }
+}

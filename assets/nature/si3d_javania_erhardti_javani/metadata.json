@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_javania_erhardti_javani",
+  "name": "Javania erhardti",
+  "name_ko": "Javania erhardti (스미소니언 해양 생물)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Javania erhardti).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Javania erhardti).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:17d39d09-4a02-42a1-8382-5dbda1613490/Javania_erhardti-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Javania erhardti' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Javania erhardti' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 13623,
+    "triangles": 20000,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0191,
+        0,
+        -0.0139
+      ],
+      "max": [
+        0.0191,
+        0.023,
+        0.0139
+      ],
+      "size": [
+        0.0382,
+        0.023,
+        0.0279
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 178,620 B (20,000 tris) -> WEB 424,632 B (20,000 tris, meshopt) / VR 326,216 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "0335f2b092b10ac664b91e059817555b97a616e863e40183b1f2f136de7c79b2",
+  "downloaded_at": "2026-12-25T03:57:37Z",
+  "verified_at": "2026-12-25T03:57:37Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "해양 생물"
+  ],
+  "preview_image": "assets/nature/si3d_javania_erhardti_javani/preview.png",
+  "turntable_image": "assets/nature/si3d_javania_erhardti_javani/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 3600,
+      "vertices": 302,
+      "triangles": 600,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "07ad70405425238ed8f957199647ccdce225cfc5f8c37f3761b7304ab618f58a",
+      "repo_file": "assets/nature/si3d_javania_erhardti_javani/si3d_javania_erhardti_javani_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_javania_erhardti_javani/si3d_javania_erhardti_javani_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 203420,
+      "vertices": 13623,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "8fdc288a4a1748c6b8d86c7524d5218aebc43e39907aea9747bbc5bf10c7b229"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 176276,
+      "vertices": 13623,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "7d44f58dc23030741d2b7339cd1e4f7fa43f858c4e5b4c0768e2a09c8bc39933"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 178620,
+      "vertices": 13623,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "0335f2b092b10ac664b91e059817555b97a616e863e40183b1f2f136de7c79b2"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 326216,
+      "vertices": 9326,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "23fcef4e73a8521935728dc4ca273fb3397f11353e8a0d96d23086a05ccad3bb",
+      "repo_file": "assets/nature/si3d_javania_erhardti_javani/si3d_javania_erhardti_javani_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_javania_erhardti_javani/si3d_javania_erhardti_javani_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 424632,
+      "vertices": 13623,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "a6814354feba0eab0666d912386490aeb95ad8ceee3bdb8b572fb8f08cf468ba",
+      "repo_file": "assets/nature/si3d_javania_erhardti_javani/si3d_javania_erhardti_javani_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_javania_erhardti_javani/si3d_javania_erhardti_javani_web.glb"
+    }
+  }
+}
