@@ -1,0 +1,157 @@
+{
+  "asset_id": "acg_onyx013",
+  "name": "Onyx013 PBR Material",
+  "name_ko": "Onyx013 PBR 재질 (4K CC0)",
+  "description": "Seamless CC0 PBR material set from ambientCG (Material; tags: 13, black, dark, marble, onyx, smooth, stone).",
+  "description_ko": "ambientCG 공개 CC0 PBR 텍스처 세트 (Material).",
+  "category": "pbr_material",
+  "subcategory": "material",
+  "asset_tier": "B",
+  "country": "DE",
+  "region": "Europe",
+  "location": "",
+  "provider": "ambientCG",
+  "author": "Lennart Demes (ambientCG)",
+  "source_url": "https://ambientcg.com/view?id=Onyx013",
+  "original_download_url": "https://ambientcg.com/get?file=Onyx013_2K-JPG.zip",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Onyx013 PBR Material' by Lennart Demes (ambientCG) via ambientCG (https://ambientcg.com/view?id=Onyx013) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Onyx013 PBR Material' by Lennart Demes (ambientCG) via ambientCG (https://ambientcg.com/view?id=Onyx013) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 12,245,484 B (8,832 tris) -> WEB 636,896 B (8,832 tris, meshopt) / VR 588,412 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "6db253e4992ed2a02992d4b23dd0ef89951f60d60194e850ef4fc28a98cae98c",
+  "downloaded_at": "2026-12-25T09:48:47Z",
+  "verified_at": "2026-12-25T09:48:47Z",
+  "tags": [
+    "texture",
+    "dark",
+    "13",
+    "cc0",
+    "smooth",
+    "pbr",
+    "4k",
+    "텍스처",
+    "marble",
+    "stone",
+    "재질",
+    "black",
+    "onyx",
+    "ambientcg"
+  ],
+  "preview_image": "assets/pbr_material/acg_onyx013/preview.png",
+  "turntable_image": "assets/pbr_material/acg_onyx013/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/acg_onyx013/acg_onyx013_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_onyx013/acg_onyx013_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1140260,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "78f4446caf704c60dfdb0dead67365925f90892391124a9f5e965caa8a38c2be"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 4080408,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "cffd5a3906935c0ba26108dcfb0ea02b1d7892a291010adf701ed14a0b42ac10"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 12245484,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "6db253e4992ed2a02992d4b23dd0ef89951f60d60194e850ef4fc28a98cae98c"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 588412,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "8608e5e170dcdf9551582d6d5faa2211c7e21fb0df0aee0bb4c36f280963b664",
+      "repo_file": "assets/pbr_material/acg_onyx013/acg_onyx013_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_onyx013/acg_onyx013_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 636896,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "7cc58bca424d20a3ca946c8dbca7041552fb84aa96229cf44df640784c7176f0",
+      "repo_file": "assets/pbr_material/acg_onyx013/acg_onyx013_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_onyx013/acg_onyx013_web.glb"
+    }
+  }
+}

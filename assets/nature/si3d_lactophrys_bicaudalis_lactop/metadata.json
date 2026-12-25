@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_lactophrys_bicaudalis_lactop",
+  "name": "Lactophrys bicaudalis",
+  "name_ko": "Lactophrys bicaudalis (스미소니언 어류 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Lactophrys bicaudalis).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Lactophrys bicaudalis).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:b64f9c0a-3634-4043-9b1d-a2aaf2823317/usnm_273167_test-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Lactophrys bicaudalis' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Lactophrys bicaudalis' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 13207,
+    "triangles": 20000,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -39.4517,
+        0,
+        -124.8721
+      ],
+      "max": [
+        39.4517,
+        98.9647,
+        124.8721
+      ],
+      "size": [
+        78.9035,
+        98.9647,
+        249.7442
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 156,076 B (20,000 tris) -> WEB 389,952 B (20,000 tris, meshopt) / VR 297,116 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "69e5aa57940b4059534495e42a07fa0c81b77d357979e709a9734fbfdf5f317f",
+  "downloaded_at": "2026-12-25T09:43:44Z",
+  "verified_at": "2026-12-25T09:43:44Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "어류 표본"
+  ],
+  "preview_image": "assets/nature/si3d_lactophrys_bicaudalis_lactop/preview.png",
+  "turntable_image": "assets/nature/si3d_lactophrys_bicaudalis_lactop/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 3560,
+      "vertices": 295,
+      "triangles": 590,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "217d17f9f2d23398f91700e258c364333e58a0f101e0305bcf4f69c3730b3fe9",
+      "repo_file": "assets/nature/si3d_lactophrys_bicaudalis_lactop/si3d_lactophrys_bicaudalis_lactop_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_lactophrys_bicaudalis_lactop/si3d_lactophrys_bicaudalis_lactop_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 181140,
+      "vertices": 13207,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "2c7f5a70af4e2acf5200cbf8a0b790b53540bae5f72423648bb276dc099b23a0"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 155176,
+      "vertices": 13207,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "7eb6846df5dc868796c8fb01e1fc1ac15bd967d2d78d1324eb539180d44be06c"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 156076,
+      "vertices": 13207,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "69e5aa57940b4059534495e42a07fa0c81b77d357979e709a9734fbfdf5f317f"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 297116,
+      "vertices": 9033,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "ee38d2329d9c91193496ddc14cee7deb0f1d1cfaa92566af5a6b1c3e203d993c",
+      "repo_file": "assets/nature/si3d_lactophrys_bicaudalis_lactop/si3d_lactophrys_bicaudalis_lactop_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_lactophrys_bicaudalis_lactop/si3d_lactophrys_bicaudalis_lactop_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 389952,
+      "vertices": 13207,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "7a513cf3486374fa6072c5dd2be22452269842ca8b57ed14242a47f38b88bdc1",
+      "repo_file": "assets/nature/si3d_lactophrys_bicaudalis_lactop/si3d_lactophrys_bicaudalis_lactop_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_lactophrys_bicaudalis_lactop/si3d_lactophrys_bicaudalis_lactop_web.glb"
+    }
+  }
+}

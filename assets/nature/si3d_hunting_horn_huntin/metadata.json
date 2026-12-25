@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_hunting_horn_huntin",
+  "name": "Hunting horn",
+  "name_ko": "Hunting horn (스미소니언 코끼리·포유류 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Hunting horn).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Hunting horn).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:ad94884b-fdd7-4fc3-a692-e53b787d78e6/nmafa-2005_6_9-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Hunting horn' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Hunting horn' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 12901,
+    "triangles": 20000,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -320.1468,
+        0,
+        -43.9877
+      ],
+      "max": [
+        320.1468,
+        187.9883,
+        43.9877
+      ],
+      "size": [
+        640.2936,
+        187.9883,
+        87.9754
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 165,664 B (20,000 tris) -> WEB 398,376 B (19,948 tris, meshopt) / VR 308,944 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "3676a6ee68b0e4260eb4d55e947213a0f70605686c2ec8d2c19cea177da69bbc",
+  "downloaded_at": "2026-12-25T09:43:34Z",
+  "verified_at": "2026-12-25T09:43:34Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "코끼리·포유류 표본"
+  ],
+  "preview_image": "assets/nature/si3d_hunting_horn_huntin/preview.png",
+  "turntable_image": "assets/nature/si3d_hunting_horn_huntin/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 3592,
+      "vertices": 301,
+      "triangles": 596,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "53447f9357f2594225702f2f4e13903c422dee7f78bb246448acadc8697612d6",
+      "repo_file": "assets/nature/si3d_hunting_horn_huntin/si3d_hunting_horn_huntin_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_hunting_horn_huntin/si3d_hunting_horn_huntin_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 200732,
+      "vertices": 12843,
+      "triangles": 19948,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "9681e4f2709268fcebfa6db822bb920c7140d0aa18501357385c723c4609b16b"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 169172,
+      "vertices": 12843,
+      "triangles": 19948,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "02ad8de971866ec6a2ada6baf632d4741f4fe82593ddd01b6b132b12dd904132"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 165664,
+      "vertices": 12901,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "3676a6ee68b0e4260eb4d55e947213a0f70605686c2ec8d2c19cea177da69bbc"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 308944,
+      "vertices": 8669,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "8cf68f34b1248878f71e74254c190181ff0c95f35b3b13fee6148186adece726",
+      "repo_file": "assets/nature/si3d_hunting_horn_huntin/si3d_hunting_horn_huntin_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_hunting_horn_huntin/si3d_hunting_horn_huntin_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 398376,
+      "vertices": 12843,
+      "triangles": 19948,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "bc60387c96e853822ab26e8b3a143b56c0d3138b5b1d48c1c76a03b79e659042",
+      "repo_file": "assets/nature/si3d_hunting_horn_huntin/si3d_hunting_horn_huntin_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_hunting_horn_huntin/si3d_hunting_horn_huntin_web.glb"
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_carcharhinus_altimus_carcha",
+  "name": "Carcharhinus altimus",
+  "name_ko": "Carcharhinus altimus (스미소니언 전통 가옥·건축)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Carcharhinus altimus).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Carcharhinus altimus).",
+  "category": "architecture",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "S",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:d490078d-f538-4bbc-ba7f-977dcd69cd86/USNM_112589-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Carcharhinus altimus' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Carcharhinus altimus' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 16020,
+    "triangles": 20000,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -151.1938,
+        0,
+        -114.6851
+      ],
+      "max": [
+        151.1938,
+        114.7681,
+        114.6851
+      ],
+      "size": [
+        302.3876,
+        114.7681,
+        229.3701
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 205,440 B (20,000 tris) -> WEB 494,476 B (20,000 tris, meshopt) / VR 475,284 B (20,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "ec865b92bc2c806f12880d86d0e3b51f79c21aef220ccb487f660cc861f4ba82",
+  "downloaded_at": "2026-12-25T09:41:49Z",
+  "verified_at": "2026-12-25T09:41:49Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "architecture",
+    "전통 가옥·건축"
+  ],
+  "preview_image": "assets/architecture/si3d_carcharhinus_altimus_carcha/preview.png",
+  "turntable_image": "assets/architecture/si3d_carcharhinus_altimus_carcha/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 6916,
+      "vertices": 745,
+      "triangles": 1494,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "731552e8a929eed3169f46aa002b0ad52aabc9ea0b34580710e5a18c3de9aeed",
+      "repo_file": "assets/architecture/si3d_carcharhinus_altimus_carcha/si3d_carcharhinus_altimus_carcha_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/architecture/si3d_carcharhinus_altimus_carcha/si3d_carcharhinus_altimus_carcha_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 224664,
+      "vertices": 16020,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "b12faecb2c4b956063d1a30437dfd9170d8255e7d6b1eaacf41e3765f1d2a444"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 187188,
+      "vertices": 16020,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "ed54951d83b4b46550479fc7783e149a033e475bd50f72679887f9eb74aad062"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 205440,
+      "vertices": 16020,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "ec865b92bc2c806f12880d86d0e3b51f79c21aef220ccb487f660cc861f4ba82"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 475284,
+      "vertices": 16020,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "fb8d41271d159f1b45f77f0c2ca27eadc13993a5360608670eb52d989b62f457",
+      "repo_file": "assets/architecture/si3d_carcharhinus_altimus_carcha/si3d_carcharhinus_altimus_carcha_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/architecture/si3d_carcharhinus_altimus_carcha/si3d_carcharhinus_altimus_carcha_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 494476,
+      "vertices": 16020,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "55658443c8b53756faca27fbbcda60600311d446c9f8f5a8a4dad474b48be2cb",
+      "repo_file": "assets/architecture/si3d_carcharhinus_altimus_carcha/si3d_carcharhinus_altimus_carcha_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/architecture/si3d_carcharhinus_altimus_carcha/si3d_carcharhinus_altimus_carcha_web.glb"
+    }
+  }
+}

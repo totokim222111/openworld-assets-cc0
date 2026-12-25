@@ -1,0 +1,160 @@
+{
+  "asset_id": "ph_model_circuit_board",
+  "name": "Circuit Board",
+  "name_ko": "Circuit Board (환경소품)",
+  "description": "Production-ready CC0 3D asset from Poly Haven (collection: project_lighthouse, electronics).",
+  "description_ko": "Poly Haven 공개 CC0 PBR 3D 에셋 (collection: project_lighthouse, electronics).",
+  "category": "prop",
+  "subcategory": "collection: project_lighthouse",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Benny Weimer",
+  "source_url": "https://polyhaven.com/a/circuit_board",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/circuit_board/circuit_board_2k.gltf",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Circuit Board' by Benny Weimer via Poly Haven (https://polyhaven.com/a/circuit_board) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Circuit Board' by Benny Weimer via Poly Haven (https://polyhaven.com/a/circuit_board) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLTF",
+    "vertices": 18273,
+    "triangles": 14430,
+    "materials": 2,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.2018,
+        0,
+        -0.1987
+      ],
+      "max": [
+        0.2018,
+        0.0783,
+        0.1987
+      ],
+      "size": [
+        0.4035,
+        0.0783,
+        0.3974
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 4,682 B (14,430 tris) -> WEB 752,800 B (14,430 tris, meshopt) / VR 250,904 B (5,271 tris, 2 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "ba5fff9bc75e2c806c21c6ab68d03e3f39a246bdb521a10357378bac33c1fdef",
+  "downloaded_at": "2026-12-25T09:32:23Z",
+  "verified_at": "2026-12-25T09:32:23Z",
+  "tags": [
+    "components",
+    "polyhaven",
+    "chip",
+    "wiring",
+    "collection: project_lighthouse",
+    "cc0",
+    "power",
+    "power supply",
+    "electrical",
+    "pbr",
+    "computer",
+    "pc hardware",
+    "motherboard",
+    "3d-model",
+    "electronics",
+    "connectors",
+    "circuit"
+  ],
+  "preview_image": "assets/prop/ph_model_circuit_board/preview.png",
+  "turntable_image": "assets/prop/ph_model_circuit_board/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 230276,
+      "vertices": 8422,
+      "triangles": 4506,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "26238094ea1b81eb78cce9113149e15f739ec3ff75e267a0cada5568828401f0",
+      "repo_file": "assets/prop/ph_model_circuit_board/ph_model_circuit_board_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/ph_model_circuit_board/ph_model_circuit_board_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2747272,
+      "vertices": 18273,
+      "triangles": 14430,
+      "draw_calls": 2,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "e0ecddcd758131fc591feb8de08480fa52517804c5cbe2f62f50ab0a79e1a8d7"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 9894552,
+      "vertices": 18273,
+      "triangles": 14430,
+      "draw_calls": 2,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "576414a37b7c94303910c5faa1c5575c3539b8cee5039ac057346ce191c1b01b"
+    },
+    "SOURCE": {
+      "format": "GLTF",
+      "file_size": 4682,
+      "vertices": 18273,
+      "triangles": 14430,
+      "draw_calls": 2,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "ba5fff9bc75e2c806c21c6ab68d03e3f39a246bdb521a10357378bac33c1fdef"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 250904,
+      "vertices": 9609,
+      "triangles": 5271,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "5bcfc01f1593510832daa9a137fd7c64b29b81c40fe4dee69d07e4dbbaae6f2b",
+      "repo_file": "assets/prop/ph_model_circuit_board/ph_model_circuit_board_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/ph_model_circuit_board/ph_model_circuit_board_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 752800,
+      "vertices": 18273,
+      "triangles": 14430,
+      "draw_calls": 2,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "c7bdce7517e50991bea5b0ab7c9f0b5e8d802a044cb9d1b8ac18016e3822837b",
+      "repo_file": "assets/prop/ph_model_circuit_board/ph_model_circuit_board_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/ph_model_circuit_board/ph_model_circuit_board_web.glb"
+    }
+  }
+}

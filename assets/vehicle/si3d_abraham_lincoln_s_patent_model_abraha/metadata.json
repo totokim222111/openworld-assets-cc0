@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_abraham_lincoln_s_patent_model_abraha",
+  "name": "Abraham Lincoln's Patent Model",
+  "name_ko": "Abraham Lincoln's Patent Model (스미소니언 역사 선박·보트)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Abraham Lincoln's Patent Model).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Abraham Lincoln's Patent Model).",
+  "category": "vehicle",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:9172faae-dbbe-424a-a9e7-56f4428a06dd/lincoln_patent_model-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Abraham Lincoln's Patent Model' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Abraham Lincoln's Patent Model' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 16323,
+    "triangles": 20000,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.3419,
+        0,
+        -0.1255
+      ],
+      "max": [
+        0.3419,
+        0.1237,
+        0.1255
+      ],
+      "size": [
+        0.6838,
+        0.1237,
+        0.2509
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 201,636 B (20,000 tris) -> WEB 475,148 B (20,000 tris, meshopt) / VR 437,632 B (18,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "19fddffa3367097fe5aefc55be01e4a6e1190ee43a27095f6829a58abc2a78d4",
+  "downloaded_at": "2026-12-25T09:41:34Z",
+  "verified_at": "2026-12-25T09:41:34Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "vehicle",
+    "역사 선박·보트"
+  ],
+  "preview_image": "assets/vehicle/si3d_abraham_lincoln_s_patent_model_abraha/preview.png",
+  "turntable_image": "assets/vehicle/si3d_abraham_lincoln_s_patent_model_abraha/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 5084,
+      "vertices": 344,
+      "triangles": 780,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "29767300ff11756adaa9aaec089225c5f66504a9fa9733a36c6c73a3880b1f15",
+      "repo_file": "assets/vehicle/si3d_abraham_lincoln_s_patent_model_abraha/si3d_abraham_lincoln_s_patent_model_abraha_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/vehicle/si3d_abraham_lincoln_s_patent_model_abraha/si3d_abraham_lincoln_s_patent_model_abraha_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 212344,
+      "vertices": 16319,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "4afcad9b96e431f9f0fb761cfe5f7856eece20b2395492fa99136b0f6dc2b2da"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 182220,
+      "vertices": 16319,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "33da1f38a22f9e86de30aae37ea2d73d291a33914a692950361c50d74224256e"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 201636,
+      "vertices": 16323,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "19fddffa3367097fe5aefc55be01e4a6e1190ee43a27095f6829a58abc2a78d4"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 437632,
+      "vertices": 15294,
+      "triangles": 18000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "dc448c9e2033586da243409e2a2cdb01d4a422aee4f7e3cabfc72a764910c786",
+      "repo_file": "assets/vehicle/si3d_abraham_lincoln_s_patent_model_abraha/si3d_abraham_lincoln_s_patent_model_abraha_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/vehicle/si3d_abraham_lincoln_s_patent_model_abraha/si3d_abraham_lincoln_s_patent_model_abraha_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 475148,
+      "vertices": 16319,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "ba57f915a52b193c00ab391a420d568c7030a9ee28ef0d3907d958831d0769d6",
+      "repo_file": "assets/vehicle/si3d_abraham_lincoln_s_patent_model_abraha/si3d_abraham_lincoln_s_patent_model_abraha_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/vehicle/si3d_abraham_lincoln_s_patent_model_abraha/si3d_abraham_lincoln_s_patent_model_abraha_web.glb"
+    }
+  }
+}

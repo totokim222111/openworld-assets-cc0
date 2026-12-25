@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_diodon_hystrix_diodon",
+  "name": "Diodon hystrix",
+  "name_ko": "Diodon hystrix (스미소니언 어류 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Diodon hystrix).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Diodon hystrix).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:e0bdb234-d604-41fd-8f47-27368159c476/USNM_195928-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Diodon hystrix' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Diodon hystrix' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 18369,
+    "triangles": 20000,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0782,
+        0,
+        -0.0272
+      ],
+      "max": [
+        0.0782,
+        0.0743,
+        0.0272
+      ],
+      "size": [
+        0.1563,
+        0.0743,
+        0.0544
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 251,436 B (20,000 tris) -> WEB 546,164 B (20,000 tris, meshopt) / VR 437,028 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "90cd6cac3271c67c895c3c22f685de29cdd4d61668fbcd2a538e2cea65a2281c",
+  "downloaded_at": "2026-12-25T09:43:39Z",
+  "verified_at": "2026-12-25T09:43:39Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "어류 표본"
+  ],
+  "preview_image": "assets/nature/si3d_diodon_hystrix_diodon/preview.png",
+  "turntable_image": "assets/nature/si3d_diodon_hystrix_diodon/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 3700,
+      "vertices": 298,
+      "triangles": 598,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "de875692cae57da9b6a7224609646b84fb3db8ed2b014541c342782bfb7bf664",
+      "repo_file": "assets/nature/si3d_diodon_hystrix_diodon/si3d_diodon_hystrix_diodon_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_diodon_hystrix_diodon/si3d_diodon_hystrix_diodon_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 266284,
+      "vertices": 18369,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "b5bbebed222f78fb2f0fdfd12d0e1247cdfcf82469ed1ebe69f95b6fcd052e98"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 219000,
+      "vertices": 18369,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "17ab5860f2ab7ad88aca286dec7032189e59bb0cb4c4cf02ef64d2d81229cb22"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 251436,
+      "vertices": 18369,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "90cd6cac3271c67c895c3c22f685de29cdd4d61668fbcd2a538e2cea65a2281c"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 437028,
+      "vertices": 13072,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "f4ec8afabcbd69ae292fe46e2d5dfc863c5bfec6906ee6440fa43cfc49dd6405",
+      "repo_file": "assets/nature/si3d_diodon_hystrix_diodon/si3d_diodon_hystrix_diodon_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_diodon_hystrix_diodon/si3d_diodon_hystrix_diodon_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 546164,
+      "vertices": 18369,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "1bf53bca48b3ccc8dc4259421b09a608f09ab1f838a521cbc4b67286ca50e0bb",
+      "repo_file": "assets/nature/si3d_diodon_hystrix_diodon/si3d_diodon_hystrix_diodon_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_diodon_hystrix_diodon/si3d_diodon_hystrix_diodon_web.glb"
+    }
+  }
+}

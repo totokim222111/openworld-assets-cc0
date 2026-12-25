@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_phyllopteryx_taeniolatus_phyllo",
+  "name": "Phyllopteryx taeniolatus",
+  "name_ko": "Phyllopteryx taeniolatus (스미소니언 어류 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Phyllopteryx taeniolatus).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Phyllopteryx taeniolatus).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:4d6a5e3c-65a0-41e9-81d5-9f4116139471/USNM_111086-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Phyllopteryx taeniolatus' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Phyllopteryx taeniolatus' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 13234,
+    "triangles": 20000,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0379,
+        0,
+        -0.009
+      ],
+      "max": [
+        0.0379,
+        0.2609,
+        0.009
+      ],
+      "size": [
+        0.0757,
+        0.2609,
+        0.018
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 130,260 B (20,000 tris) -> WEB 354,924 B (20,000 tris, meshopt) / VR 266,040 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "eaacc7576eed08a9946e18dab5290653752c320abbcd5abd420d0d2815085a5d",
+  "downloaded_at": "2026-12-25T09:43:47Z",
+  "verified_at": "2026-12-25T09:43:47Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "어류 표본"
+  ],
+  "preview_image": "assets/nature/si3d_phyllopteryx_taeniolatus_phyllo/preview.png",
+  "turntable_image": "assets/nature/si3d_phyllopteryx_taeniolatus_phyllo/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 3464,
+      "vertices": 299,
+      "triangles": 598,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "ccbfccfd84a30672b341ee028be17b38826753144725a411ba25d47013ff8600",
+      "repo_file": "assets/nature/si3d_phyllopteryx_taeniolatus_phyllo/si3d_phyllopteryx_taeniolatus_phyllo_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_phyllopteryx_taeniolatus_phyllo/si3d_phyllopteryx_taeniolatus_phyllo_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 149608,
+      "vertices": 13233,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "29040c60b8fb2d39ffb328df5eb54bb79ce805888f2f5f039f53b18b1de844ac"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 133108,
+      "vertices": 13233,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "666389f1add2c2368fdc414975bd3e233c5dbbf40668a273f0f79ba42000f65d"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 130260,
+      "vertices": 13234,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "eaacc7576eed08a9946e18dab5290653752c320abbcd5abd420d0d2815085a5d"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 266040,
+      "vertices": 9049,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "7a67d78fa09bb914d920de94a15848eef30afa0ab17c34ce14b0760649f3497d",
+      "repo_file": "assets/nature/si3d_phyllopteryx_taeniolatus_phyllo/si3d_phyllopteryx_taeniolatus_phyllo_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_phyllopteryx_taeniolatus_phyllo/si3d_phyllopteryx_taeniolatus_phyllo_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 354924,
+      "vertices": 13233,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "2981cbbbd9da192332716f68cfa753e112127d52dfc420bb951409e1a533473a",
+      "repo_file": "assets/nature/si3d_phyllopteryx_taeniolatus_phyllo/si3d_phyllopteryx_taeniolatus_phyllo_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_phyllopteryx_taeniolatus_phyllo/si3d_phyllopteryx_taeniolatus_phyllo_web.glb"
+    }
+  }
+}

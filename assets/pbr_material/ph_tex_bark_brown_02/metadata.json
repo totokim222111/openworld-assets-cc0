@@ -1,0 +1,157 @@
+{
+  "asset_id": "ph_tex_bark_brown_02",
+  "name": "Bark Brown 02 PBR Material",
+  "name_ko": "Bark Brown 02 PBR 텍스처",
+  "description": "4K/8K scanned CC0 PBR material from Poly Haven (wood, outdoor, natural, bark).",
+  "description_ko": "Poly Haven 스캔 CC0 4K PBR 재질 (wood, outdoor, natural, bark).",
+  "category": "pbr_material",
+  "subcategory": "wood",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Rob Tuytel",
+  "source_url": "https://polyhaven.com/a/bark_brown_02",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/bark_brown_02/bark_brown_02_diff_2k.jpg",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Bark Brown 02 PBR Material' by Rob Tuytel via Poly Haven (https://polyhaven.com/a/bark_brown_02) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Bark Brown 02 PBR Material' by Rob Tuytel via Poly Haven (https://polyhaven.com/a/bark_brown_02) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 5,640,348 B (8,832 tris) -> WEB 1,218,004 B (8,832 tris, meshopt) / VR 1,063,984 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "ad16cc8d4eceaffbad93e655f1b34f06ef982b2576d330d2a501e6821b23e978",
+  "downloaded_at": "2026-12-25T09:42:00Z",
+  "verified_at": "2026-12-25T09:42:00Z",
+  "tags": [
+    "wood",
+    "cc0",
+    "polyhaven",
+    "4k",
+    "forest",
+    "outdoor",
+    "tree trunk",
+    "knots",
+    "pbr",
+    "tree",
+    "wooden knots",
+    "natural",
+    "texture",
+    "bark"
+  ],
+  "preview_image": "assets/pbr_material/ph_tex_bark_brown_02/preview.png",
+  "turntable_image": "assets/pbr_material/ph_tex_bark_brown_02/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/ph_tex_bark_brown_02/ph_tex_bark_brown_02_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_bark_brown_02/ph_tex_bark_brown_02_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1721364,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "44c52717ff146192b2c401dad5f352da1b8a2f39e907a9c3bd693b07e731a6b4"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 6293816,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "23abbcd7baf9dd042deb975f59940ec53ca7595526778f5d40a22b6e7ead6e91"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 5640348,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "ad16cc8d4eceaffbad93e655f1b34f06ef982b2576d330d2a501e6821b23e978"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1063984,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "a2c16cb8de0effcf2a3e4b53184013d3de4fd85a6582c3e3ed29c0a8fee2a805",
+      "repo_file": "assets/pbr_material/ph_tex_bark_brown_02/ph_tex_bark_brown_02_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_bark_brown_02/ph_tex_bark_brown_02_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1218004,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "72db9d4c2626903f100ba128dd2f6aac62f075679c8fdde4da806915f6b55437",
+      "repo_file": "assets/pbr_material/ph_tex_bark_brown_02/ph_tex_bark_brown_02_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_bark_brown_02/ph_tex_bark_brown_02_web.glb"
+    }
+  }
+}

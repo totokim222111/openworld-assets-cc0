@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_cyathea_furfuracea_baker_cyathe",
+  "name": "Cyathea furfuracea Baker",
+  "name_ko": "Cyathea furfuracea Baker (스미소니언 식물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Cyathea furfuracea Baker).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Cyathea furfuracea Baker).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:4ad9717b-8c81-4b9d-a843-025a60785170/Cyathea_furfuracea_Baker-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Cyathea furfuracea Baker' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Cyathea furfuracea Baker' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 17817,
+    "triangles": 20000,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.2029,
+        0,
+        -0.0489
+      ],
+      "max": [
+        0.2029,
+        0.1807,
+        0.0489
+      ],
+      "size": [
+        0.4058,
+        0.1807,
+        0.0977
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 228,080 B (20,000 tris) -> WEB 514,132 B (20,000 tris, meshopt) / VR 404,248 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "835bf2c54b75b83fe16ce969adf0ca9a3a5870a01a1fb17746d32d9a24d14513",
+  "downloaded_at": "2026-12-25T09:45:46Z",
+  "verified_at": "2026-12-25T09:45:46Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "식물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_cyathea_furfuracea_baker_cyathe/preview.png",
+  "turntable_image": "assets/nature/si3d_cyathea_furfuracea_baker_cyathe/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 4124,
+      "vertices": 295,
+      "triangles": 599,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "8b13ff07e070243d8ebcf232cfa95588c1942646146e71f1f37bb83aab2dbc6c",
+      "repo_file": "assets/nature/si3d_cyathea_furfuracea_baker_cyathe/si3d_cyathea_furfuracea_baker_cyathe_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_cyathea_furfuracea_baker_cyathe/si3d_cyathea_furfuracea_baker_cyathe_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 236748,
+      "vertices": 17817,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "4c6a9703b04d4f532eb3608bc4f638ee20574b8ea5549637901a58b295798196"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 196260,
+      "vertices": 17817,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "bf9b14977a54166842176d5fd2efb781b3feffab77ca3e79f33148f4e3f24f76"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 228080,
+      "vertices": 17817,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "835bf2c54b75b83fe16ce969adf0ca9a3a5870a01a1fb17746d32d9a24d14513"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 404248,
+      "vertices": 12857,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "11a9f5527b71773576793bd720fc8dd490e8078f4aef421d5ae31bad3fc3640c",
+      "repo_file": "assets/nature/si3d_cyathea_furfuracea_baker_cyathe/si3d_cyathea_furfuracea_baker_cyathe_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_cyathea_furfuracea_baker_cyathe/si3d_cyathea_furfuracea_baker_cyathe_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 514132,
+      "vertices": 17817,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "cb615d0ba9ee61824f9df790d043cb929361119a0ef5bc81a7ee6d9e1bbb30c9",
+      "repo_file": "assets/nature/si3d_cyathea_furfuracea_baker_cyathe/si3d_cyathea_furfuracea_baker_cyathe_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_cyathea_furfuracea_baker_cyathe/si3d_cyathea_furfuracea_baker_cyathe_web.glb"
+    }
+  }
+}

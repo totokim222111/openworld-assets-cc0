@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_model_of_the_greek_slave_model_",
+  "name": "Model of the Greek Slave",
+  "name_ko": "Model of the Greek Slave (스미소니언 박물관 조각상)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Model of the Greek Slave).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Model of the Greek Slave).",
+  "category": "heritage",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:8edffe56-c358-4c3a-a61f-019f615ccef0/resources/greek-slave-plaster-cast-150k-4096.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Model of the Greek Slave' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Model of the Greek Slave' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 89893,
+    "triangles": 149999,
+    "materials": 1,
+    "texture_resolution": 4096,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -9.8462,
+        0,
+        -10.0393
+      ],
+      "max": [
+        9.8462,
+        66.2516,
+        10.0393
+      ],
+      "size": [
+        19.6923,
+        66.2516,
+        20.0786
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 9,038,672 B (149,999 tris) -> WEB 1,988,460 B (89,995 tris, meshopt) / VR 719,188 B (34,993 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "efb782e02fbef9b0501484175e3238a38a5fe5800ca29b4f2e3afa849c4860f4",
+  "downloaded_at": "2026-12-25T09:43:19Z",
+  "verified_at": "2026-12-25T09:43:19Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "heritage",
+    "박물관 조각상"
+  ],
+  "preview_image": "assets/heritage/si3d_model_of_the_greek_slave_model_/preview.png",
+  "turntable_image": "assets/heritage/si3d_model_of_the_greek_slave_model_/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 54952,
+      "vertices": 1498,
+      "triangles": 2996,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "9746e8326ff5e1638919d8ef7b6bdbd41a6e01737cd663105f6abed5f4998ef5",
+      "repo_file": "assets/heritage/si3d_model_of_the_greek_slave_model_/si3d_model_of_the_greek_slave_model__collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_model_of_the_greek_slave_model_/si3d_model_of_the_greek_slave_model__collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 7524744,
+      "vertices": 89893,
+      "triangles": 149999,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "200be2ff309a6b96f76d1fc65d7bbbccd5fe0d862f817a395ba286b70eb5cb08"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 9038828,
+      "vertices": 89893,
+      "triangles": 149999,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "42f54a9b64f7f6051a863e1c48e5b0d9b3dca36099ef4b9acbad856388c3b32a"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 9038672,
+      "vertices": 89893,
+      "triangles": 149999,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "original",
+      "checksum": "efb782e02fbef9b0501484175e3238a38a5fe5800ca29b4f2e3afa849c4860f4"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 719188,
+      "vertices": 27823,
+      "triangles": 34993,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "8112bca1935e77450d194685d5afd075b5e80ef74857f8bf41f8d3d6609f5a2f",
+      "repo_file": "assets/heritage/si3d_model_of_the_greek_slave_model_/si3d_model_of_the_greek_slave_model__vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_model_of_the_greek_slave_model_/si3d_model_of_the_greek_slave_model__vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1988460,
+      "vertices": 58961,
+      "triangles": 89995,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "cf2ed9b562db3f48e76f1427b96b0d240a2e2825528ae99cee6a768ee4b9731c",
+      "repo_file": "assets/heritage/si3d_model_of_the_greek_slave_model_/si3d_model_of_the_greek_slave_model__web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_model_of_the_greek_slave_model_/si3d_model_of_the_greek_slave_model__web.glb"
+    }
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "asset_id": "ph_model_retro_multimeter",
+  "name": "Retro Multimeter",
+  "name_ko": "Retro Multimeter (산업시설)",
+  "description": "Production-ready CC0 3D asset from Poly Haven (collection: project_lighthouse, electronics, industrial, tools, instrument, props).",
+  "description_ko": "Poly Haven 공개 CC0 PBR 3D 에셋 (collection: project_lighthouse, electronics, industrial, tools, instrument, props).",
+  "category": "industrial",
+  "subcategory": "collection: project_lighthouse",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "elli moeller",
+  "source_url": "https://polyhaven.com/a/retro_multimeter",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/retro_multimeter/retro_multimeter_2k.gltf",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Retro Multimeter' by elli moeller via Poly Haven (https://polyhaven.com/a/retro_multimeter) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Retro Multimeter' by elli moeller via Poly Haven (https://polyhaven.com/a/retro_multimeter) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLTF",
+    "vertices": 6865,
+    "triangles": 8948,
+    "materials": 2,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.108,
+        0,
+        -0.1013
+      ],
+      "max": [
+        0.108,
+        0.2786,
+        0.1013
+      ],
+      "size": [
+        0.216,
+        0.2786,
+        0.2026
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 13,821 B (8,948 tris) -> WEB 512,076 B (8,948 tris, meshopt) / VR 216,736 B (8,948 tris, 2 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "2cd18491b38aedf6d33d1ac84c1693974b8b3b2447d7df147c5f80e21d3fe5bf",
+  "downloaded_at": "2026-12-25T09:34:38Z",
+  "verified_at": "2026-12-25T09:34:38Z",
+  "tags": [
+    "old",
+    "vintage",
+    "antique",
+    "props",
+    "polyhaven",
+    "collection: project_lighthouse",
+    "cc0",
+    "ammeter",
+    "voltmeter",
+    "industrial",
+    "pbr",
+    "analog",
+    "engineering",
+    "instrument",
+    "3d-model",
+    "electronics",
+    "tools"
+  ],
+  "preview_image": "assets/industrial/ph_model_retro_multimeter/preview.png",
+  "turntable_image": "assets/industrial/ph_model_retro_multimeter/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 32992,
+      "vertices": 1029,
+      "triangles": 1198,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "73018592579f83634e6c29e1a8a28d02e2e31945ce0d17529c0729ff353c18a9",
+      "repo_file": "assets/industrial/ph_model_retro_multimeter/ph_model_retro_multimeter_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/industrial/ph_model_retro_multimeter/ph_model_retro_multimeter_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 674108,
+      "vertices": 6865,
+      "triangles": 8948,
+      "draw_calls": 8,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "816784f59a48c19e53a3664fdecf86aaea9c333aed30f28c4c794360076d56e5"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 4239696,
+      "vertices": 6865,
+      "triangles": 8948,
+      "draw_calls": 8,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "69a514daf2e0244f3f65454c2f09403806321efcc22e27503b43726d54c23d88"
+    },
+    "SOURCE": {
+      "format": "GLTF",
+      "file_size": 13821,
+      "vertices": 6865,
+      "triangles": 8948,
+      "draw_calls": 8,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "2cd18491b38aedf6d33d1ac84c1693974b8b3b2447d7df147c5f80e21d3fe5bf"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 216736,
+      "vertices": 6865,
+      "triangles": 8948,
+      "draw_calls": 2,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "7a23272e57f6f43e3160939e7f302a20742260b8b3d4f7a0a343f9914a758a09",
+      "repo_file": "assets/industrial/ph_model_retro_multimeter/ph_model_retro_multimeter_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/industrial/ph_model_retro_multimeter/ph_model_retro_multimeter_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 512076,
+      "vertices": 6865,
+      "triangles": 8948,
+      "draw_calls": 8,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "e8eedfffd11033deaa49fa52a93d90669cd0217d2931ed80b7adf8eef93b6870",
+      "repo_file": "assets/industrial/ph_model_retro_multimeter/ph_model_retro_multimeter_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/industrial/ph_model_retro_multimeter/ph_model_retro_multimeter_web.glb"
+    }
+  }
+}

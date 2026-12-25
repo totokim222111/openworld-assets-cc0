@@ -1,0 +1,157 @@
+{
+  "asset_id": "ph_model_moon_rock_06",
+  "name": "Moon Rock 06",
+  "name_ko": "Moon Rock 06 (자연환경)",
+  "description": "Production-ready CC0 3D asset from Poly Haven (rocks, collection: moon, nature).",
+  "description_ko": "Poly Haven 공개 CC0 PBR 3D 에셋 (rocks, collection: moon, nature).",
+  "category": "nature",
+  "subcategory": "rocks",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Greg Zaal, Jenelle van Heerden, Rico Cilliers",
+  "source_url": "https://polyhaven.com/a/moon_rock_06",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Models/gltf/2k/moon_rock_06/moon_rock_06_2k.gltf",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Moon Rock 06' by Greg Zaal, Jenelle van Heerden, Rico Cilliers via Poly Haven (https://polyhaven.com/a/moon_rock_06) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Moon Rock 06' by Greg Zaal, Jenelle van Heerden, Rico Cilliers via Poly Haven (https://polyhaven.com/a/moon_rock_06) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLTF",
+    "vertices": 3861,
+    "triangles": 6920,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0429,
+        0,
+        -0.0459
+      ],
+      "max": [
+        0.0429,
+        0.055,
+        0.0459
+      ],
+      "size": [
+        0.0857,
+        0.055,
+        0.0918
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,790 B (6,920 tris) -> WEB 209,508 B (6,920 tris, meshopt) / VR 110,152 B (6,920 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "8d37d47bb8c10717c34f7567e07211ca32be982ab78657ebf5fb982222dfde5e",
+  "downloaded_at": "2026-12-25T09:30:25Z",
+  "verified_at": "2026-12-25T09:30:25Z",
+  "tags": [
+    "rough texture",
+    "cc0",
+    "polyhaven",
+    "extraterrestrial",
+    "nature",
+    "space",
+    "3d-model",
+    "rocks",
+    "pbr",
+    "collection: moon",
+    "regolith",
+    "dusted",
+    "dirty",
+    "lunar"
+  ],
+  "preview_image": "assets/nature/ph_model_moon_rock_06/preview.png",
+  "turntable_image": "assets/nature/ph_model_moon_rock_06/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 11956,
+      "vertices": 302,
+      "triangles": 600,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "cbf3e88cb68ff15df5a46e9b263e26558524ee7c7fc143c643c30a422542f6b0",
+      "repo_file": "assets/nature/ph_model_moon_rock_06/ph_model_moon_rock_06_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/ph_model_moon_rock_06/ph_model_moon_rock_06_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 777252,
+      "vertices": 3861,
+      "triangles": 6920,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "d0acd168915ce4c6ab2d80cdac0d287b36cb29b8cb5cdf7665c0c8e70f82b0d4"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 4796704,
+      "vertices": 3861,
+      "triangles": 6920,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "6c7df11b6b9eaac9d7353aa29091265fe60d9997d2e146a09849b9f78739a9c0"
+    },
+    "SOURCE": {
+      "format": "GLTF",
+      "file_size": 2790,
+      "vertices": 3861,
+      "triangles": 6920,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "8d37d47bb8c10717c34f7567e07211ca32be982ab78657ebf5fb982222dfde5e"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 110152,
+      "vertices": 3861,
+      "triangles": 6920,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "519c7e19796ac83f3b445956be646e50cfce27021435310a14aa83c0fc3f21dc",
+      "repo_file": "assets/nature/ph_model_moon_rock_06/ph_model_moon_rock_06_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/ph_model_moon_rock_06/ph_model_moon_rock_06_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 209508,
+      "vertices": 3861,
+      "triangles": 6920,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "fef4d3a4bd7f8e1b94dc03245ba6aa3046e7d64fba28bbdde19b7ea98dba9813",
+      "repo_file": "assets/nature/ph_model_moon_rock_06/ph_model_moon_rock_06_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/ph_model_moon_rock_06/ph_model_moon_rock_06_web.glb"
+    }
+  }
+}

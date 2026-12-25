@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_neoparadoxia_sp_tooth_neopar",
+  "name": "Neoparadoxia sp: Tooth",
+  "name_ko": "Neoparadoxia sp: Tooth (스미소니언 화석 치아 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Neoparadoxia sp: Tooth).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Neoparadoxia sp: Tooth).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:4eefd106-7590-401c-99f6-74e5e5580aac/Neoparadoxia_sp-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Neoparadoxia sp: Tooth' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Neoparadoxia sp: Tooth' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 11681,
+    "triangles": 20000,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0522,
+        0,
+        -0.0153
+      ],
+      "max": [
+        0.0522,
+        0.0442,
+        0.0153
+      ],
+      "size": [
+        0.1045,
+        0.0442,
+        0.0306
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 118,540 B (20,000 tris) -> WEB 329,408 B (20,000 tris, meshopt) / VR 236,660 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "173d988102c0d64c14a121b32c1d1ded9dd6dfd0fc696e89e6b8cb89b5017b27",
+  "downloaded_at": "2026-12-25T09:45:40Z",
+  "verified_at": "2026-12-25T09:45:40Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "화석 치아 표본"
+  ],
+  "preview_image": "assets/nature/si3d_neoparadoxia_sp_tooth_neopar/preview.png",
+  "turntable_image": "assets/nature/si3d_neoparadoxia_sp_tooth_neopar/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 3524,
+      "vertices": 302,
+      "triangles": 600,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "eb1fda6934e4d6062cc8e439bd49cb23136331af5919362df9af7a6d8fcba1ba",
+      "repo_file": "assets/nature/si3d_neoparadoxia_sp_tooth_neopar/si3d_neoparadoxia_sp_tooth_neopar_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_neoparadoxia_sp_tooth_neopar/si3d_neoparadoxia_sp_tooth_neopar_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 137912,
+      "vertices": 11681,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "0c8946502dc2919ae6ac59370c3fdb507c0de58376cfe814292905c52b8896e1"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 127440,
+      "vertices": 11681,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "d72875265db4d39283a468a4fffce7366436bd7d3c2e6f041adeace383ee0ad8"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 118540,
+      "vertices": 11681,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "173d988102c0d64c14a121b32c1d1ded9dd6dfd0fc696e89e6b8cb89b5017b27"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 236660,
+      "vertices": 7598,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "7308f8211a2601a66659f557a574435312e1c69b39eadeac94dfd61d5605fed6",
+      "repo_file": "assets/nature/si3d_neoparadoxia_sp_tooth_neopar/si3d_neoparadoxia_sp_tooth_neopar_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_neoparadoxia_sp_tooth_neopar/si3d_neoparadoxia_sp_tooth_neopar_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 329408,
+      "vertices": 11681,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "6108a6b77bf21d8a269eb50f969a08485e71418a71c957a76e629ca6dde683f9",
+      "repo_file": "assets/nature/si3d_neoparadoxia_sp_tooth_neopar/si3d_neoparadoxia_sp_tooth_neopar_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_neoparadoxia_sp_tooth_neopar/si3d_neoparadoxia_sp_tooth_neopar_web.glb"
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_armchair_with_slip_seat_armcha",
+  "name": "Armchair with slip seat",
+  "name_ko": "Armchair with slip seat (스미소니언 동물·말 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Armchair with slip seat).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Armchair with slip seat).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:2632d078-a354-412c-825e-e70d2f546793/armchair-with-slip-seat-(usa),-ca-1820-20k-512-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Armchair with slip seat' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Armchair with slip seat' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 13442,
+    "triangles": 20000,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -280.6247,
+        0,
+        -365.8524
+      ],
+      "max": [
+        280.6247,
+        1026.6804,
+        365.8524
+      ],
+      "size": [
+        561.2495,
+        1026.6804,
+        731.7048
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 107,156 B (20,000 tris) -> WEB 329,660 B (20,000 tris, meshopt) / VR 239,404 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "6f2c004273ed5adb3cd91beeb32d760f1edcab7a9be1039244847dd2c6035c31",
+  "downloaded_at": "2026-12-25T09:43:30Z",
+  "verified_at": "2026-12-25T09:43:30Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "동물·말 표본"
+  ],
+  "preview_image": "assets/nature/si3d_armchair_with_slip_seat_armcha/preview.png",
+  "turntable_image": "assets/nature/si3d_armchair_with_slip_seat_armcha/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 3392,
+      "vertices": 287,
+      "triangles": 600,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "0c9d7ea10973eb3defd75dfacc22f3ed1d1ce3bf83dc028091d97cd3d7c2d1d1",
+      "repo_file": "assets/nature/si3d_armchair_with_slip_seat_armcha/si3d_armchair_with_slip_seat_armcha_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_armchair_with_slip_seat_armcha/si3d_armchair_with_slip_seat_armcha_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 114400,
+      "vertices": 13437,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "0ac80948cc1fdb9968f3658f215109b31d5bd026fbb578d72a8bde805349a911"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 111244,
+      "vertices": 13437,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "566372ec5f67b9a7a14f912f58d7af52ce932f22eb094a40fc016bd42968917c"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 107156,
+      "vertices": 13442,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "6f2c004273ed5adb3cd91beeb32d760f1edcab7a9be1039244847dd2c6035c31"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 239404,
+      "vertices": 9076,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "576817fa6726443ed2e0cf9225fe5c718382a8ae8c1aa7dd71a210dcda70c900",
+      "repo_file": "assets/nature/si3d_armchair_with_slip_seat_armcha/si3d_armchair_with_slip_seat_armcha_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_armchair_with_slip_seat_armcha/si3d_armchair_with_slip_seat_armcha_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 329660,
+      "vertices": 13437,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "56bed0d7b10b45a31ac690c019bde4f19acedd8f8eac0195297727a427bf9e77",
+      "repo_file": "assets/nature/si3d_armchair_with_slip_seat_armcha/si3d_armchair_with_slip_seat_armcha_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_armchair_with_slip_seat_armcha/si3d_armchair_with_slip_seat_armcha_web.glb"
+    }
+  }
+}
