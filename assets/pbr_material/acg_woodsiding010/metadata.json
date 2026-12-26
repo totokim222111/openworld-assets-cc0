@@ -1,0 +1,155 @@
+{
+  "asset_id": "acg_woodsiding010",
+  "name": "WoodSiding010 PBR Material",
+  "name_ko": "WoodSiding010 PBR 재질 (4K CC0)",
+  "description": "Seamless CC0 PBR material set from ambientCG (Material; tags: 10, shingles, siding, weathered, wood).",
+  "description_ko": "ambientCG 공개 CC0 PBR 텍스처 세트 (Material).",
+  "category": "pbr_material",
+  "subcategory": "material",
+  "asset_tier": "B",
+  "country": "DE",
+  "region": "Europe",
+  "location": "",
+  "provider": "ambientCG",
+  "author": "Lennart Demes (ambientCG)",
+  "source_url": "https://ambientcg.com/view?id=WoodSiding010",
+  "original_download_url": "https://ambientcg.com/get?file=WoodSiding010_2K-JPG.zip",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'WoodSiding010 PBR Material' by Lennart Demes (ambientCG) via ambientCG (https://ambientcg.com/view?id=WoodSiding010) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'WoodSiding010 PBR Material' by Lennart Demes (ambientCG) via ambientCG (https://ambientcg.com/view?id=WoodSiding010) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 28,211,764 B (8,832 tris) -> WEB 812,320 B (8,832 tris, meshopt) / VR 686,404 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "92be3303005beff600113b2660fd74968e05b229795a4b0623da6b6c9c5b4bf1",
+  "downloaded_at": "2026-12-26T15:33:59Z",
+  "verified_at": "2026-12-26T15:33:59Z",
+  "tags": [
+    "weathered",
+    "siding",
+    "4k",
+    "ambientcg",
+    "pbr",
+    "texture",
+    "텍스처",
+    "10",
+    "wood",
+    "cc0",
+    "재질",
+    "shingles"
+  ],
+  "preview_image": "assets/pbr_material/acg_woodsiding010/preview.png",
+  "turntable_image": "assets/pbr_material/acg_woodsiding010/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/acg_woodsiding010/acg_woodsiding010_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_woodsiding010/acg_woodsiding010_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1315684,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "ca57aa9fbccb3672c8589edf1cf33b4b883fb97e3964384e27d37d5850079b19"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5186480,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "4f012a0b7577ea1c2f610f060691f06cffa2ed32381cbdffd2c0892e2d5a1af8"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 28211764,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "92be3303005beff600113b2660fd74968e05b229795a4b0623da6b6c9c5b4bf1"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 686404,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "edbd29e78c02401b1c07093a98ef524e89abbf2c7cec78da40ab8fc893c04aa4",
+      "repo_file": "assets/pbr_material/acg_woodsiding010/acg_woodsiding010_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_woodsiding010/acg_woodsiding010_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 812320,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "3aac285c489eafe1b1e3183d18c562332f2a29ab88bf442afe29c84acdf7819c",
+      "repo_file": "assets/pbr_material/acg_woodsiding010/acg_woodsiding010_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_woodsiding010/acg_woodsiding010_web.glb"
+    }
+  }
+}

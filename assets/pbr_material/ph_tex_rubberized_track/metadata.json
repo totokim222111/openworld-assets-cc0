@@ -1,0 +1,155 @@
+{
+  "asset_id": "ph_tex_rubberized_track",
+  "name": "Rubberized Track PBR",
+  "name_ko": "Rubberized Track PBR 재질",
+  "description": "Photoscanned CC0 PBR texture set from Poly Haven (rubberized_track).",
+  "description_ko": "",
+  "category": "pbr_material",
+  "subcategory": "floor",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Charlotte Baglioni",
+  "source_url": "https://polyhaven.com/a/rubberized_track",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rubberized_track/rubberized_track_diff_2k.jpg",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Rubberized Track PBR' by Charlotte Baglioni via Poly Haven (https://polyhaven.com/a/rubberized_track) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Rubberized Track PBR' by Charlotte Baglioni via Poly Haven (https://polyhaven.com/a/rubberized_track) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 4,961,696 B (8,832 tris) -> WEB 928,384 B (8,832 tris, meshopt) / VR 814,124 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "c004ee2b4975f853489582751a27b90bb3fd08d37e46070a678823caa90825db",
+  "downloaded_at": "2026-12-26T13:29:21Z",
+  "verified_at": "2026-12-26T13:29:21Z",
+  "tags": [
+    "track",
+    "polyhaven",
+    "rubber",
+    "gym floor",
+    "cc0",
+    "pbr",
+    "rubberized",
+    "texture",
+    "athletics",
+    "gym",
+    "4k",
+    "running"
+  ],
+  "preview_image": "assets/pbr_material/ph_tex_rubberized_track/preview.png",
+  "turntable_image": "assets/pbr_material/ph_tex_rubberized_track/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/ph_tex_rubberized_track/ph_tex_rubberized_track_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_rubberized_track/ph_tex_rubberized_track_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1431748,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "3d6576e088f40aafd6ae682399dd3f86106d086b26140b2fdab6ae9a1e336656"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5615168,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "d97247c42116a9435c1306010c64dd1df0ee26606d8bf3f185eaf1e6386e9887"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 4961696,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "c004ee2b4975f853489582751a27b90bb3fd08d37e46070a678823caa90825db"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 814124,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "1aff3e68da888437a9d144b57ce622a0cd7cc1fe4f5be1e439adb60fb4c5796b",
+      "repo_file": "assets/pbr_material/ph_tex_rubberized_track/ph_tex_rubberized_track_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_rubberized_track/ph_tex_rubberized_track_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 928384,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "c8c0ec093e183e2adda8790cee942c4a508e6ba722a75cefa9ad5f573d231b6a",
+      "repo_file": "assets/pbr_material/ph_tex_rubberized_track/ph_tex_rubberized_track_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_rubberized_track/ph_tex_rubberized_track_web.glb"
+    }
+  }
+}

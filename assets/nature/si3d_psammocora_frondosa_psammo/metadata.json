@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_psammocora_frondosa_psammo",
+  "name": "Psammocora frondosa",
+  "name_ko": "Psammocora frondosa (스미소니언 해양 생물)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Psammocora frondosa).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Psammocora frondosa).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:b239bc97-5f6a-4303-aa02-224201fd1b33/Psammocora_frondosa-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Psammocora frondosa' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Psammocora frondosa' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 19808,
+    "triangles": 20000,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.1043,
+        0,
+        -0.0912
+      ],
+      "max": [
+        0.1043,
+        0.2622,
+        0.0912
+      ],
+      "size": [
+        0.2086,
+        0.2622,
+        0.1824
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 289,512 B (20,000 tris) -> WEB 611,888 B (20,000 tris, meshopt) / VR 504,540 B (12,902 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "7b0d438d68e664ed2728584ab8a765515f82ac60c9c6d81368277c088278518e",
+  "downloaded_at": "2026-12-26T13:18:25Z",
+  "verified_at": "2026-12-26T13:18:25Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "해양 생물"
+  ],
+  "preview_image": "assets/nature/si3d_psammocora_frondosa_psammo/preview.png",
+  "turntable_image": "assets/nature/si3d_psammocora_frondosa_psammo/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 5564,
+      "vertices": 186,
+      "triangles": 544,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "7205094492d40c029608168b18c49afabad22f3953bed9886efd09f11a396ccf",
+      "repo_file": "assets/nature/si3d_psammocora_frondosa_psammo/si3d_psammocora_frondosa_psammo_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_psammocora_frondosa_psammo/si3d_psammocora_frondosa_psammo_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 294140,
+      "vertices": 19808,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "207aea0654488a01367558d248d21169c9c66773fa8f79822e24246a911fa383"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 236180,
+      "vertices": 19808,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "22dedfe3285c3a3f6fa9acc5777e7488abbb54b8711d3e8b87d6d2d05df01e73"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 289512,
+      "vertices": 19808,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "7b0d438d68e664ed2728584ab8a765515f82ac60c9c6d81368277c088278518e"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 504540,
+      "vertices": 15017,
+      "triangles": 12902,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "ee5bf28afc2789c868df6737bd870fcd4fa88964ca37d4b228848d12fed4db57",
+      "repo_file": "assets/nature/si3d_psammocora_frondosa_psammo/si3d_psammocora_frondosa_psammo_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_psammocora_frondosa_psammo/si3d_psammocora_frondosa_psammo_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 611888,
+      "vertices": 19808,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "bed0be318541bd018e997b75b5f44fc3cd3314b076d18c0a020af45bdc4f15c4",
+      "repo_file": "assets/nature/si3d_psammocora_frondosa_psammo/si3d_psammocora_frondosa_psammo_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_psammocora_frondosa_psammo/si3d_psammocora_frondosa_psammo_web.glb"
+    }
+  }
+}

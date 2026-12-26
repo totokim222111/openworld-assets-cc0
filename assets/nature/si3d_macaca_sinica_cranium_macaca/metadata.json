@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_macaca_sinica_cranium_macaca",
+  "name": "Macaca sinica: Cranium",
+  "name_ko": "Macaca sinica: Cranium (스미소니언 두개골 화석)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Macaca sinica: Cranium).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Macaca sinica: Cranium).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:e5249753-70ee-475b-a6ce-d61ef616c69a/USNM271190_cranium_-400_dec-150k-1024-low.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Macaca sinica: Cranium' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Macaca sinica: Cranium' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 132670,
+    "triangles": 149999,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -34.2728,
+        0,
+        -52.8065
+      ],
+      "max": [
+        34.2728,
+        52.1071,
+        52.8065
+      ],
+      "size": [
+        68.5457,
+        52.1071,
+        105.6131
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 97.0,
+    "game_ready_score": 85.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,382,772 B (149,999 tris) -> WEB 1,588,076 B (44,599 tris, meshopt) / VR 1,351,332 B (44,578 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "6bf85d92709fb2980c3309372f3fb30b829991796753ece7c5a1fdde7e0c66ab",
+  "downloaded_at": "2026-12-26T14:47:35Z",
+  "verified_at": "2026-12-26T14:47:35Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "두개골 화석"
+  ],
+  "preview_image": "assets/nature/si3d_macaca_sinica_cranium_macaca/preview.png",
+  "turntable_image": "assets/nature/si3d_macaca_sinica_cranium_macaca/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 21228,
+      "vertices": 941,
+      "triangles": 2863,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "acc746fbdb6986297c80be423459fc5374f02920c78ca8f0e94e1a457c2ff755",
+      "repo_file": "assets/nature/si3d_macaca_sinica_cranium_macaca/si3d_macaca_sinica_cranium_macaca_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_macaca_sinica_cranium_macaca/si3d_macaca_sinica_cranium_macaca_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 935536,
+      "vertices": 103578,
+      "triangles": 99977,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "22bf9943a5fbd23b2822f7645e8c21ad0e2285112e9acae0829b4380b94a4b80"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1161432,
+      "vertices": 132669,
+      "triangles": 149999,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "bcb50884024176611cdeac700237d7ebc9c9d71dd413ef2e6a6852e46ed28b15"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1382772,
+      "vertices": 132670,
+      "triangles": 149999,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "6bf85d92709fb2980c3309372f3fb30b829991796753ece7c5a1fdde7e0c66ab"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1351332,
+      "vertices": 59797,
+      "triangles": 44578,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "4c36fba70c382e16a0483bdff53ed284237031c819380cdf0d6040d68af97e96",
+      "repo_file": "assets/nature/si3d_macaca_sinica_cranium_macaca/si3d_macaca_sinica_cranium_macaca_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_macaca_sinica_cranium_macaca/si3d_macaca_sinica_cranium_macaca_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1588076,
+      "vertices": 59805,
+      "triangles": 44599,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "b461fc0be61180034cb08ad98a0a0f0587cb81c651bfe70e75cc727141451f60",
+      "repo_file": "assets/nature/si3d_macaca_sinica_cranium_macaca/si3d_macaca_sinica_cranium_macaca_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_macaca_sinica_cranium_macaca/si3d_macaca_sinica_cranium_macaca_web.glb"
+    }
+  }
+}

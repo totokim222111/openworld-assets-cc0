@@ -1,0 +1,157 @@
+{
+  "asset_id": "ph_tex_playground_sand",
+  "name": "Playground Sand PBR",
+  "name_ko": "Playground Sand PBR 재질",
+  "description": "Photoscanned CC0 PBR texture set from Poly Haven (playground_sand).",
+  "description_ko": "",
+  "category": "pbr_material",
+  "subcategory": "outdoor",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "eye-candy.xyz",
+  "source_url": "https://polyhaven.com/a/playground_sand",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/playground_sand/playground_sand_diff_2k.jpg",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Playground Sand PBR' by eye-candy.xyz via Poly Haven (https://polyhaven.com/a/playground_sand) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Playground Sand PBR' by eye-candy.xyz via Poly Haven (https://polyhaven.com/a/playground_sand) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 5,227,384 B (8,832 tris) -> WEB 1,052,960 B (8,832 tris, meshopt) / VR 939,940 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "61793a42ca081830517234bbab74721d744213b753324d87cc26637e63dd2811",
+  "downloaded_at": "2026-12-26T13:48:04Z",
+  "verified_at": "2026-12-26T13:48:04Z",
+  "tags": [
+    "sand",
+    "pbr",
+    "4k",
+    "cc0",
+    "ground",
+    "texture",
+    "footprints",
+    "polyhaven",
+    "brown",
+    "dirty",
+    "rough",
+    "floor",
+    "wet",
+    "playground"
+  ],
+  "preview_image": "assets/pbr_material/ph_tex_playground_sand/preview.png",
+  "turntable_image": "assets/pbr_material/ph_tex_playground_sand/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/ph_tex_playground_sand/ph_tex_playground_sand_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_playground_sand/ph_tex_playground_sand_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1556324,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "7cb462a82688841981c1f3ee9076a3ff108b0b47d8b7eed9c16367605f6faf34"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5880856,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "7bb5673654c459c9753ad671fd1d661ea737c884ea55c1ba697a7a18ff1bf4f3"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 5227384,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "61793a42ca081830517234bbab74721d744213b753324d87cc26637e63dd2811"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 939940,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "e18673f27c6194b3a1a1d2834df7939d6151bc51afe6f43a25c6a5237a7c0032",
+      "repo_file": "assets/pbr_material/ph_tex_playground_sand/ph_tex_playground_sand_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_playground_sand/ph_tex_playground_sand_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1052960,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "d2a3431b6fa7cf6e26995d31afebd99b15d4916c7e400e3e81f97c77676a9650",
+      "repo_file": "assets/pbr_material/ph_tex_playground_sand/ph_tex_playground_sand_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_playground_sand/ph_tex_playground_sand_web.glb"
+    }
+  }
+}

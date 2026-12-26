@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_varecia_variegata_cranium_vareci",
+  "name": "Varecia variegata: Cranium",
+  "name_ko": "Varecia variegata: Cranium (스미소니언 고생물 뼈 화석)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Varecia variegata: Cranium).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Varecia variegata: Cranium).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:0ba8aae6-f365-4e9f-92fb-7a4cdd622a5c/USNM016199_cranium_-600-150k-4096-high.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Varecia variegata: Cranium' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Varecia variegata: Cranium' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 100521,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 4096,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -28.8011,
+        0,
+        -49.2175
+      ],
+      "max": [
+        28.8011,
+        41.0131,
+        49.2175
+      ],
+      "size": [
+        57.6022,
+        41.0131,
+        98.4351
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 3,235,272 B (150,000 tris) -> WEB 939,232 B (34,998 tris, meshopt) / VR 411,816 B (11,996 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "ee296ea9be6cdd74d939c17a0d401cb18e60a08cc00fae3369b04d74db9c6940",
+  "downloaded_at": "2026-12-26T13:33:46Z",
+  "verified_at": "2026-12-26T13:33:46Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "고생물 뼈 화석"
+  ],
+  "preview_image": "assets/nature/si3d_varecia_variegata_cranium_vareci/preview.png",
+  "turntable_image": "assets/nature/si3d_varecia_variegata_cranium_vareci/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 15920,
+      "vertices": 1360,
+      "triangles": 2964,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "68c5e35217d86770d41793fe4eabcd1942172af4ebcce30acd53e6c6a12f1a6d",
+      "repo_file": "assets/nature/si3d_varecia_variegata_cranium_vareci/si3d_varecia_variegata_cranium_vareci_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_varecia_variegata_cranium_vareci/si3d_varecia_variegata_cranium_vareci_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1081148,
+      "vertices": 74528,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "588164a2ae90bcf1b69ac2b22764c161b49d3bf0405ec5970537385897d7394b"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 3259420,
+      "vertices": 100493,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "8463c337f7493ecbae6e8d57e649c0f8d7172d65e22af07020ef7f0add96bbcb"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 3235272,
+      "vertices": 100521,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "original",
+      "checksum": "ee296ea9be6cdd74d939c17a0d401cb18e60a08cc00fae3369b04d74db9c6940"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 411816,
+      "vertices": 15103,
+      "triangles": 11996,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "e14d592844cbf4cf9b146e8693f8ecd5e4ec91a6829a340dc13e02d9720b3860",
+      "repo_file": "assets/nature/si3d_varecia_variegata_cranium_vareci/si3d_varecia_variegata_cranium_vareci_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_varecia_variegata_cranium_vareci/si3d_varecia_variegata_cranium_vareci_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 939232,
+      "vertices": 33813,
+      "triangles": 34998,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "7205a875f83e9e0d490a30245fc127a8a9586f23b13292a5ec7a64fed51ccb49",
+      "repo_file": "assets/nature/si3d_varecia_variegata_cranium_vareci/si3d_varecia_variegata_cranium_vareci_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_varecia_variegata_cranium_vareci/si3d_varecia_variegata_cranium_vareci_web.glb"
+    }
+  }
+}

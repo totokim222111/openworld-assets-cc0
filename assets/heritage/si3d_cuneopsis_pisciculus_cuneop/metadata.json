@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_cuneopsis_pisciculus_cuneop",
+  "name": "Cuneopsis pisciculus",
+  "name_ko": "Cuneopsis pisciculus (스미소니언 중국 고대 유물)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Cuneopsis pisciculus).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Cuneopsis pisciculus).",
+  "category": "heritage",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "S",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:81ba2d26-ca0d-4913-beab-76da50a88334/Cuneopsis_pisciculus-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Cuneopsis pisciculus' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Cuneopsis pisciculus' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 11108,
+    "triangles": 20000,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0207,
+        0,
+        -0.0063
+      ],
+      "max": [
+        0.0207,
+        0.049,
+        0.0063
+      ],
+      "size": [
+        0.0414,
+        0.049,
+        0.0125
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 90,852 B (20,000 tris) -> WEB 292,568 B (20,000 tris, meshopt) / VR 286,484 B (20,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "f653bcd985403a28fa1ac97dd5a873ef56f9ce415c1b1c4fbc88a95ff06d89f4",
+  "downloaded_at": "2026-12-26T13:37:42Z",
+  "verified_at": "2026-12-26T13:37:42Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "heritage",
+    "중국 고대 유물"
+  ],
+  "preview_image": "assets/heritage/si3d_cuneopsis_pisciculus_cuneop/preview.png",
+  "turntable_image": "assets/heritage/si3d_cuneopsis_pisciculus_cuneop/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 6480,
+      "vertices": 752,
+      "triangles": 1500,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "701eb119bc28b744075f43a430e04f75fa4d5b9e9742280f5ae7b60b3f5c36eb",
+      "repo_file": "assets/heritage/si3d_cuneopsis_pisciculus_cuneop/si3d_cuneopsis_pisciculus_cuneop_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_cuneopsis_pisciculus_cuneop/si3d_cuneopsis_pisciculus_cuneop_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 107768,
+      "vertices": 11108,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "72108ad200b5fab04f68f3dcb9ac917ac4fd691093c972d6c27c50510b01cfee"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 105932,
+      "vertices": 11108,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "a7c513e515f627142e195c33c591df220f8e3b2eb87c98798b4c7ebc8e360d3a"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 90852,
+      "vertices": 11108,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "f653bcd985403a28fa1ac97dd5a873ef56f9ce415c1b1c4fbc88a95ff06d89f4"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 286484,
+      "vertices": 11108,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "b5dc85651664fe3e22285d6108547236d921b6f3e246457fafae03bbbcdbb561",
+      "repo_file": "assets/heritage/si3d_cuneopsis_pisciculus_cuneop/si3d_cuneopsis_pisciculus_cuneop_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_cuneopsis_pisciculus_cuneop/si3d_cuneopsis_pisciculus_cuneop_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 292568,
+      "vertices": 11108,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "184b891b01895e188ed050064c05861993d84a554c1511f08dec51ab2170365b",
+      "repo_file": "assets/heritage/si3d_cuneopsis_pisciculus_cuneop/si3d_cuneopsis_pisciculus_cuneop_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_cuneopsis_pisciculus_cuneop/si3d_cuneopsis_pisciculus_cuneop_web.glb"
+    }
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "asset_id": "ph_tex_gravel_floor_03",
+  "name": "Gravel Floor 03 PBR",
+  "name_ko": "Gravel Floor 03 PBR 재질",
+  "description": "Photoscanned CC0 PBR texture set from Poly Haven (gravel_floor_03).",
+  "description_ko": "",
+  "category": "pbr_material",
+  "subcategory": "floor",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Charlotte Baglioni",
+  "source_url": "https://polyhaven.com/a/gravel_floor_03",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/gravel_floor_03/gravel_floor_03_diff_2k.jpg",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Gravel Floor 03 PBR' by Charlotte Baglioni via Poly Haven (https://polyhaven.com/a/gravel_floor_03) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Gravel Floor 03 PBR' by Charlotte Baglioni via Poly Haven (https://polyhaven.com/a/gravel_floor_03) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 5,620,608 B (8,832 tris) -> WEB 1,268,704 B (8,832 tris, meshopt) / VR 1,168,144 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "90fb235d7c2d5f290123602b17d9916bdb9c09af6565eb03d44f26b1b9d6bee2",
+  "downloaded_at": "2026-12-26T13:50:46Z",
+  "verified_at": "2026-12-26T13:50:46Z",
+  "tags": [
+    "pbr",
+    "4k",
+    "gravel",
+    "driveway gravel",
+    "driveway stones",
+    "cc0",
+    "texture",
+    "gravelly ground",
+    "polyhaven",
+    "gravelly",
+    "rough",
+    "stones",
+    "driveway",
+    "driveway texture"
+  ],
+  "preview_image": "assets/pbr_material/ph_tex_gravel_floor_03/preview.png",
+  "turntable_image": "assets/pbr_material/ph_tex_gravel_floor_03/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/ph_tex_gravel_floor_03/ph_tex_gravel_floor_03_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_gravel_floor_03/ph_tex_gravel_floor_03_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1772068,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "521760fecd02e536691b5de97aa9739388bdb7ded2e89bd622cf4af16248828b"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 6274072,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "396b1f542d30ae50f7da11464927a99a7d69dda0fca69aca12b0975d241bbc5d"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 5620608,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "90fb235d7c2d5f290123602b17d9916bdb9c09af6565eb03d44f26b1b9d6bee2"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1168144,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "9cb60d32aa38f013cb9b509c53aada73193fa8540a353ce2b25273e1a1dba150",
+      "repo_file": "assets/pbr_material/ph_tex_gravel_floor_03/ph_tex_gravel_floor_03_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_gravel_floor_03/ph_tex_gravel_floor_03_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1268704,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "3ca95adfa133286b110f658c914552844f2c7b5f956a0868392e2a83b960afa6",
+      "repo_file": "assets/pbr_material/ph_tex_gravel_floor_03/ph_tex_gravel_floor_03_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_gravel_floor_03/ph_tex_gravel_floor_03_web.glb"
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_bylgides_annenkovae_bylgid",
+  "name": "Bylgides annenkovae",
+  "name_ko": "Bylgides annenkovae (스미소니언 포유류 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Bylgides annenkovae).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Bylgides annenkovae).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:527e5c84-cebb-49ce-90b9-b81f3e552bae/Bylgides_annenkovae-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Bylgides annenkovae' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Bylgides annenkovae' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 65790,
+    "triangles": 49856,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -6.7944,
+        0,
+        -5.7288
+      ],
+      "max": [
+        6.7944,
+        33.9315,
+        5.7288
+      ],
+      "size": [
+        13.5888,
+        33.9315,
+        11.4576
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 85.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 601,508 B (49,856 tris) -> WEB 1,394,888 B (43,790 tris, meshopt) / VR 1,394,424 B (43,794 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "3e0e69770b47c1b6a848904c1c7cff4025510b966977937adee245ed989101d1",
+  "downloaded_at": "2026-12-26T13:39:17Z",
+  "verified_at": "2026-12-26T13:39:17Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "포유류 표본"
+  ],
+  "preview_image": "assets/nature/si3d_bylgides_annenkovae_bylgid/preview.png",
+  "turntable_image": "assets/nature/si3d_bylgides_annenkovae_bylgid/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 8536,
+      "vertices": 81,
+      "triangles": 660,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "a4d08645571e79406fde2920e5848b3207d5d993b53a76a0445d18f44c158c35",
+      "repo_file": "assets/nature/si3d_bylgides_annenkovae_bylgid/si3d_bylgides_annenkovae_bylgid_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_bylgides_annenkovae_bylgid/si3d_bylgides_annenkovae_bylgid_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 401568,
+      "vertices": 65784,
+      "triangles": 49856,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "5110640730d459971e031895846c841833158f65dd2f7339c226b9aa93ae109c"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 359588,
+      "vertices": 65784,
+      "triangles": 49856,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "ca4c0eb186c8235d8627c9ac24a8e41ae41c8ddd5424d62b3738fb19faffa5d5"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 601508,
+      "vertices": 65790,
+      "triangles": 49856,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "3e0e69770b47c1b6a848904c1c7cff4025510b966977937adee245ed989101d1"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1394424,
+      "vertices": 61232,
+      "triangles": 43794,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "0ea9faf0fd410718f08132f00723daecb92ad36eb538f15bdfedb3713c7a7181",
+      "repo_file": "assets/nature/si3d_bylgides_annenkovae_bylgid/si3d_bylgides_annenkovae_bylgid_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_bylgides_annenkovae_bylgid/si3d_bylgides_annenkovae_bylgid_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1394888,
+      "vertices": 61238,
+      "triangles": 43790,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "f3fc0ae2ec1fef253df1c300693c57bda5757fc4d7519694f0ca46c5f4f90917",
+      "repo_file": "assets/nature/si3d_bylgides_annenkovae_bylgid/si3d_bylgides_annenkovae_bylgid_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_bylgides_annenkovae_bylgid/si3d_bylgides_annenkovae_bylgid_web.glb"
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_macaca_nemestrina_cranium_macaca",
+  "name": "Macaca nemestrina: Cranium",
+  "name_ko": "Macaca nemestrina: Cranium (스미소니언 박물관 두상 조각)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Macaca nemestrina: Cranium).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Macaca nemestrina: Cranium).",
+  "category": "heritage",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:0b773747-bc3f-4fed-8680-d47e6ab1d37c/USNM154367_cranium_-600_dec-150k-4096-high.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Macaca nemestrina: Cranium' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Macaca nemestrina: Cranium' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 136537,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 4096,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -50.5801,
+        0,
+        -81.7616
+      ],
+      "max": [
+        50.5801,
+        71.0966,
+        81.7616
+      ],
+      "size": [
+        101.1602,
+        71.0966,
+        163.5233
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 85.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 6,065,496 B (150,000 tris) -> WEB 3,361,524 B (89,916 tris, meshopt) / VR 1,695,480 B (47,206 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "2a84fed144c6a183fcc41d46b64ac131a46a143809e8324cf3128ebf2a4e62ce",
+  "downloaded_at": "2026-12-26T14:53:36Z",
+  "verified_at": "2026-12-26T14:53:36Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "heritage",
+    "박물관 두상 조각"
+  ],
+  "preview_image": "assets/heritage/si3d_macaca_nemestrina_cranium_macaca/preview.png",
+  "turntable_image": "assets/heritage/si3d_macaca_nemestrina_cranium_macaca/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 19868,
+      "vertices": 1074,
+      "triangles": 2724,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "5a301e24f06489751956dff96e1b0bad03d14ffa72982f03a7ee465ae2d7f926",
+      "repo_file": "assets/heritage/si3d_macaca_nemestrina_cranium_macaca/si3d_macaca_nemestrina_cranium_macaca_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_macaca_nemestrina_cranium_macaca/si3d_macaca_nemestrina_cranium_macaca_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 4069528,
+      "vertices": 136537,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "ad88ceb9784598a27309770ccb9e0567355a889e77b109f61219db391ae43892"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5828328,
+      "vertices": 136537,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "af07f61e4b9795206ae1f4be6764a81a0cb3a930d9f675620c4551da0955b393"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 6065496,
+      "vertices": 136537,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "original",
+      "checksum": "2a84fed144c6a183fcc41d46b64ac131a46a143809e8324cf3128ebf2a4e62ce"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1695480,
+      "vertices": 63702,
+      "triangles": 47206,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "a30e84ab0423c1cfb91c7be091b6c5d05a9532f18a8cfd625fa6cd6f8b3a71ca",
+      "repo_file": "assets/heritage/si3d_macaca_nemestrina_cranium_macaca/si3d_macaca_nemestrina_cranium_macaca_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_macaca_nemestrina_cranium_macaca/si3d_macaca_nemestrina_cranium_macaca_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 3361524,
+      "vertices": 99666,
+      "triangles": 89916,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "3c8220d842c3dd3bd747babc1951b504e403d2591d819451020cf447c02fafc0",
+      "repo_file": "assets/heritage/si3d_macaca_nemestrina_cranium_macaca/si3d_macaca_nemestrina_cranium_macaca_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_macaca_nemestrina_cranium_macaca/si3d_macaca_nemestrina_cranium_macaca_web.glb"
+    }
+  }
+}

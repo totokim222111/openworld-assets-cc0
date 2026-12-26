@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_lophoseris_danai_lophos",
+  "name": "Lophoseris danai",
+  "name_ko": "Lophoseris danai (스미소니언 조각상·유물)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Lophoseris danai).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Lophoseris danai).",
+  "category": "heritage",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "S",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:7944d09d-e810-4c78-bb7c-71ea2ac75008/Lophoseris_danai-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Lophoseris danai' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Lophoseris danai' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 14697,
+    "triangles": 19999,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0257,
+        0,
+        -0.0269
+      ],
+      "max": [
+        0.0257,
+        0.0595,
+        0.0269
+      ],
+      "size": [
+        0.0513,
+        0.0595,
+        0.0537
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 201,796 B (19,999 tris) -> WEB 480,464 B (19,999 tris, meshopt) / VR 462,332 B (19,999 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "9af88788fece6c6133b2fe01121c24ceb84ac422d75720da7bf8d90948b453e9",
+  "downloaded_at": "2026-12-26T13:17:22Z",
+  "verified_at": "2026-12-26T13:17:22Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "heritage",
+    "조각상·유물"
+  ],
+  "preview_image": "assets/heritage/si3d_lophoseris_danai_lophos/preview.png",
+  "turntable_image": "assets/heritage/si3d_lophoseris_danai_lophos/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 7076,
+      "vertices": 742,
+      "triangles": 1500,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "0c1d60bc8f1978d6c380cde56753876c87fe6c082c81657ff74f01bd175d1cac",
+      "repo_file": "assets/heritage/si3d_lophoseris_danai_lophos/si3d_lophoseris_danai_lophos_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_lophoseris_danai_lophos/si3d_lophoseris_danai_lophos_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 223740,
+      "vertices": 14697,
+      "triangles": 19999,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "09fa8b70a8ff4e0caa0fe552c6f2c65d55d9d8c8bdbc73369e7db2f68e2857b4"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 187956,
+      "vertices": 14697,
+      "triangles": 19999,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "73013f552b331eae45a413d5efe4514a932e589423a226a5c642cf5a80e689eb"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 201796,
+      "vertices": 14697,
+      "triangles": 19999,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "9af88788fece6c6133b2fe01121c24ceb84ac422d75720da7bf8d90948b453e9"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 462332,
+      "vertices": 14697,
+      "triangles": 19999,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "ec6e949ddda00e3ce2c549ddf1adfb75e1ad7aaeaa1be7ee0e4ed64c98c3e9b2",
+      "repo_file": "assets/heritage/si3d_lophoseris_danai_lophos/si3d_lophoseris_danai_lophos_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_lophoseris_danai_lophos/si3d_lophoseris_danai_lophos_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 480464,
+      "vertices": 14697,
+      "triangles": 19999,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "064b56bd934961a9227570240af22a08b4134ed16b53dc5f964476ea84a30020",
+      "repo_file": "assets/heritage/si3d_lophoseris_danai_lophos/si3d_lophoseris_danai_lophos_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_lophoseris_danai_lophos/si3d_lophoseris_danai_lophos_web.glb"
+    }
+  }
+}

@@ -1,0 +1,159 @@
+{
+  "asset_id": "ph_tex_ribbed_block_wall",
+  "name": "Ribbed Block Wall PBR",
+  "name_ko": "Ribbed Block Wall PBR 재질",
+  "description": "Photoscanned CC0 PBR texture set from Poly Haven (ribbed_block_wall).",
+  "description_ko": "",
+  "category": "pbr_material",
+  "subcategory": "wall",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Amal Kumar",
+  "source_url": "https://polyhaven.com/a/ribbed_block_wall",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/ribbed_block_wall/ribbed_block_wall_diff_2k.jpg",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Ribbed Block Wall PBR' by Amal Kumar via Poly Haven (https://polyhaven.com/a/ribbed_block_wall) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Ribbed Block Wall PBR' by Amal Kumar via Poly Haven (https://polyhaven.com/a/ribbed_block_wall) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 4,081,512 B (8,832 tris) -> WEB 685,924 B (8,832 tris, meshopt) / VR 606,492 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "41b171c2fb3f6041be4a1fd7e86af41b3b5883d26039b5d21d03e92fa7f58db2",
+  "downloaded_at": "2026-12-26T13:17:50Z",
+  "verified_at": "2026-12-26T13:17:50Z",
+  "tags": [
+    "concrete",
+    "exterior",
+    "cement",
+    "discolored",
+    "rough",
+    "wall",
+    "blocks",
+    "cc0",
+    "pbr",
+    "texture",
+    "ribbed",
+    "weathered",
+    "4k",
+    "uneven",
+    "polyhaven",
+    "mortar"
+  ],
+  "preview_image": "assets/pbr_material/ph_tex_ribbed_block_wall/preview.png",
+  "turntable_image": "assets/pbr_material/ph_tex_ribbed_block_wall/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/ph_tex_ribbed_block_wall/ph_tex_ribbed_block_wall_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_ribbed_block_wall/ph_tex_ribbed_block_wall_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1189288,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "4c61c00d71bab7d1251069b50384954761008c586a322c127897f35564019ca8"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 4734976,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "039472054cf034ef489357df8ef36da11b79dc59242195ae41b50fa3985c8f27"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 4081512,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "41b171c2fb3f6041be4a1fd7e86af41b3b5883d26039b5d21d03e92fa7f58db2"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 606492,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "942a8aeed7edc627b2eec3b2148bbb1f9a16f0a621617ea1251d57bc3368e8aa",
+      "repo_file": "assets/pbr_material/ph_tex_ribbed_block_wall/ph_tex_ribbed_block_wall_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_ribbed_block_wall/ph_tex_ribbed_block_wall_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 685924,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "4f93f1101643a2d1cc571b47af652bbf9481e05da52dd31abc93e293fe81ebbd",
+      "repo_file": "assets/pbr_material/ph_tex_ribbed_block_wall/ph_tex_ribbed_block_wall_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_ribbed_block_wall/ph_tex_ribbed_block_wall_web.glb"
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_macaca_nemestrina_mandible_macaca",
+  "name": "Macaca nemestrina: Mandible",
+  "name_ko": "Macaca nemestrina: Mandible (스미소니언 자연사 골격 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Macaca nemestrina: Mandible).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Macaca nemestrina: Mandible).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "S",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:1cc7bad4-3718-47ff-8d03-2bc91cb5b9d4/USNM305069_mandible_-100-150k-4096-high.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Macaca nemestrina: Mandible' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Macaca nemestrina: Mandible' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 107874,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 4096,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -35.1697,
+        0,
+        -45.0321
+      ],
+      "max": [
+        35.1697,
+        42.8908,
+        45.0321
+      ],
+      "size": [
+        70.3394,
+        42.8908,
+        90.0641
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 3,090,572 B (150,000 tris) -> WEB 945,392 B (34,994 tris, meshopt) / VR 480,156 B (14,810 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "f2fe44c53fefd6976e1d2d7e2b870d0c75eac9530e872789ca601ce75d290543",
+  "downloaded_at": "2026-12-26T14:39:25Z",
+  "verified_at": "2026-12-26T14:39:25Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사 골격 표본"
+  ],
+  "preview_image": "assets/nature/si3d_macaca_nemestrina_mandible_macaca/preview.png",
+  "turntable_image": "assets/nature/si3d_macaca_nemestrina_mandible_macaca/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 17576,
+      "vertices": 1175,
+      "triangles": 2856,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "503197e3a26d42d5cfb983a825c6fd479f73c04007119553685e92870f66d8fe",
+      "repo_file": "assets/nature/si3d_macaca_nemestrina_mandible_macaca/si3d_macaca_nemestrina_mandible_macaca_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_macaca_nemestrina_mandible_macaca/si3d_macaca_nemestrina_mandible_macaca_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1005080,
+      "vertices": 81395,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "09403dcafac20722b9921314b53a35f7b7627fea264670e84c7d7a7beddab826"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 3070724,
+      "vertices": 107873,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "f5924c12194856edfacbcdec875920d6e8f820ef9086d6bdb58130c1e48dea8a"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 3090572,
+      "vertices": 107874,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "original",
+      "checksum": "f2fe44c53fefd6976e1d2d7e2b870d0c75eac9530e872789ca601ce75d290543"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 480156,
+      "vertices": 19466,
+      "triangles": 14810,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "9cd8b0bb99402b623baafa9b4cfb8f6081fa40d37b4b6660677fb56e135d8f65",
+      "repo_file": "assets/nature/si3d_macaca_nemestrina_mandible_macaca/si3d_macaca_nemestrina_mandible_macaca_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_macaca_nemestrina_mandible_macaca/si3d_macaca_nemestrina_mandible_macaca_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 945392,
+      "vertices": 36726,
+      "triangles": 34994,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "d41cf8b5fb4015325c35facd6a61190950cf9e15e4d6c51531c54a8d33394762",
+      "repo_file": "assets/nature/si3d_macaca_nemestrina_mandible_macaca/si3d_macaca_nemestrina_mandible_macaca_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_macaca_nemestrina_mandible_macaca/si3d_macaca_nemestrina_mandible_macaca_web.glb"
+    }
+  }
+}

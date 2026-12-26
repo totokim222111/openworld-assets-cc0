@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_leptoseris_gardineri_leptos",
+  "name": "Leptoseris gardineri",
+  "name_ko": "Leptoseris gardineri (스미소니언 해양 생물)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Leptoseris gardineri).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Leptoseris gardineri).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:d8e61d2a-b986-4482-9733-fc1d5a6380b9/USNM_93447-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Leptoseris gardineri' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Leptoseris gardineri' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 13261,
+    "triangles": 20000,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0824,
+        0,
+        -0.0375
+      ],
+      "max": [
+        0.0824,
+        0.1458,
+        0.0375
+      ],
+      "size": [
+        0.1647,
+        0.1458,
+        0.075
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 169,712 B (20,000 tris) -> WEB 415,128 B (20,000 tris, meshopt) / VR 318,320 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "6bd40eaef9454a1f7b51fa3565f12a4612c7faba5e73c474c40b3e1f74e4f7a7",
+  "downloaded_at": "2026-12-26T14:37:31Z",
+  "verified_at": "2026-12-26T14:37:31Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "해양 생물"
+  ],
+  "preview_image": "assets/nature/si3d_leptoseris_gardineri_leptos/preview.png",
+  "turntable_image": "assets/nature/si3d_leptoseris_gardineri_leptos/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 3896,
+      "vertices": 297,
+      "triangles": 600,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "29ee871a8688922311ad51ee9e0ba31cf6ec98ef6e7fbdc99dd3ca2b5e1aab00",
+      "repo_file": "assets/nature/si3d_leptoseris_gardineri_leptos/si3d_leptoseris_gardineri_leptos_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_leptoseris_gardineri_leptos/si3d_leptoseris_gardineri_leptos_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 203916,
+      "vertices": 13261,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "ef94f9c1007b8d983d2cd6266e8446fe9726d0c90dc1e6096076fdffd99c0068"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 170968,
+      "vertices": 13261,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "93562303d70de20db95b6583235e28896b4a61fd90c8e757a77fc41285dcb620"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 169712,
+      "vertices": 13261,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "6bd40eaef9454a1f7b51fa3565f12a4612c7faba5e73c474c40b3e1f74e4f7a7"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 318320,
+      "vertices": 9006,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "b2c0dd414ff4ad2879fca7c895aed28e0d6858573f84fa9dcdf2daf2046e09a0",
+      "repo_file": "assets/nature/si3d_leptoseris_gardineri_leptos/si3d_leptoseris_gardineri_leptos_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_leptoseris_gardineri_leptos/si3d_leptoseris_gardineri_leptos_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 415128,
+      "vertices": 13261,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "d870f72a1ca17c452b4679c69b1d105608e16ad9176f3e365e587990b2eea2f0",
+      "repo_file": "assets/nature/si3d_leptoseris_gardineri_leptos/si3d_leptoseris_gardineri_leptos_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_leptoseris_gardineri_leptos/si3d_leptoseris_gardineri_leptos_web.glb"
+    }
+  }
+}

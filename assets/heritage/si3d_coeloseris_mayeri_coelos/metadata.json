@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_coeloseris_mayeri_coelos",
+  "name": "Coeloseris mayeri",
+  "name_ko": "Coeloseris mayeri (스미소니언 조각상·유물)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Coeloseris mayeri).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Coeloseris mayeri).",
+  "category": "heritage",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "S",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:c0c19280-636e-4b1f-b525-4b1c535f87b1/Coeloseris_mayeri-100k-ar.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Coeloseris mayeri' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Coeloseris mayeri' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 55826,
+    "triangles": 100000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0367,
+        0,
+        -0.0274
+      ],
+      "max": [
+        0.0367,
+        0.07,
+        0.0274
+      ],
+      "size": [
+        0.0733,
+        0.07,
+        0.0548
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,171,516 B (100,000 tris) -> WEB 2,611,380 B (90,000 tris, meshopt) / VR 1,001,288 B (35,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "70a50cba799cac02474cdc8a0de34e84759aae139b72e78cd48db2a057e2096a",
+  "downloaded_at": "2026-12-26T14:34:44Z",
+  "verified_at": "2026-12-26T14:34:44Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "heritage",
+    "조각상·유물"
+  ],
+  "preview_image": "assets/heritage/si3d_coeloseris_mayeri_coelos/preview.png",
+  "turntable_image": "assets/heritage/si3d_coeloseris_mayeri_coelos/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10808,
+      "vertices": 997,
+      "triangles": 1998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "57cb1a0d9e28f07d59082f0a30e3758a30815f70bc7886dc1b10eb0a3fa61586",
+      "repo_file": "assets/heritage/si3d_coeloseris_mayeri_coelos/si3d_coeloseris_mayeri_coelos_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_coeloseris_mayeri_coelos/si3d_coeloseris_mayeri_coelos_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1770992,
+      "vertices": 55826,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "0012c4bcc709749c63f5eb19aa61b0e9aa41c61d61b4f7a015b60281af6f6f4c"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2207252,
+      "vertices": 55826,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "5fd108f08fd7b4741f816af42bc7612db9351ac054421040412aff8d2896e009"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 2171516,
+      "vertices": 55826,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "70a50cba799cac02474cdc8a0de34e84759aae139b72e78cd48db2a057e2096a"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1001288,
+      "vertices": 22080,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "26065a011ffcbc12e3adce341ad8e76f93c9369bf14dff742ee75a15e8b3a054",
+      "repo_file": "assets/heritage/si3d_coeloseris_mayeri_coelos/si3d_coeloseris_mayeri_coelos_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_coeloseris_mayeri_coelos/si3d_coeloseris_mayeri_coelos_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 2611380,
+      "vertices": 50786,
+      "triangles": 90000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "936a97048fddadff283b4e60b8c0044bbf75f18bf26868153be88c047888877f",
+      "repo_file": "assets/heritage/si3d_coeloseris_mayeri_coelos/si3d_coeloseris_mayeri_coelos_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_coeloseris_mayeri_coelos/si3d_coeloseris_mayeri_coelos_web.glb"
+    }
+  }
+}

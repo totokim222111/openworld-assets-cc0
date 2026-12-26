@@ -1,0 +1,158 @@
+{
+  "asset_id": "acg_grate001",
+  "name": "Grate001 PBR Material",
+  "name_ko": "Grate001 PBR 재질 (4K CC0)",
+  "description": "Seamless CC0 PBR material set from ambientCG (Material; tags: 1, asphalt, cover, decal, detail, dirt, grate, street).",
+  "description_ko": "ambientCG 공개 CC0 PBR 텍스처 세트 (Material).",
+  "category": "pbr_material",
+  "subcategory": "material",
+  "asset_tier": "B",
+  "country": "DE",
+  "region": "Europe",
+  "location": "",
+  "provider": "ambientCG",
+  "author": "Lennart Demes (ambientCG)",
+  "source_url": "https://ambientcg.com/view?id=Grate001",
+  "original_download_url": "https://ambientcg.com/get?file=Grate001_2K-JPG.zip",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Grate001 PBR Material' by Lennart Demes (ambientCG) via ambientCG (https://ambientcg.com/view?id=Grate001) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Grate001 PBR Material' by Lennart Demes (ambientCG) via ambientCG (https://ambientcg.com/view?id=Grate001) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 24,294,329 B (8,832 tris) -> WEB 862,200 B (8,832 tris, meshopt) / VR 765,956 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "ae84d10fa03530c4fbd64e0767bd6ac14c642d2b232d5c40870ddc59d43ec950",
+  "downloaded_at": "2026-12-26T14:04:33Z",
+  "verified_at": "2026-12-26T14:04:33Z",
+  "tags": [
+    "grate",
+    "cover",
+    "ambientcg",
+    "texture",
+    "detail",
+    "4k",
+    "dirt",
+    "재질",
+    "pbr",
+    "1",
+    "cc0",
+    "street",
+    "텍스처",
+    "decal",
+    "asphalt"
+  ],
+  "preview_image": "assets/pbr_material/acg_grate001/preview.png",
+  "turntable_image": "assets/pbr_material/acg_grate001/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/acg_grate001/acg_grate001_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_grate001/acg_grate001_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1365564,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "3520d35ebaf7ba2842d4b5618c10db7d45ea997e08c90e311f0a22dc585fa841"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5062824,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "9bafe15a10477828a2b636184d82d9dc339196ff63b7efd0ae7749115ea49b10"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 24294329,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "ae84d10fa03530c4fbd64e0767bd6ac14c642d2b232d5c40870ddc59d43ec950"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 765956,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "da7c102e31a461801a32a6ffdfabf56c8783c42c23e34f7294a5f5bf793948e8",
+      "repo_file": "assets/pbr_material/acg_grate001/acg_grate001_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_grate001/acg_grate001_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 862200,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "ba4f5de9133b1b4a6d1e4b2a59aa695419ae5ce7388914139eb43adff3f07460",
+      "repo_file": "assets/pbr_material/acg_grate001/acg_grate001_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_grate001/acg_grate001_web.glb"
+    }
+  }
+}

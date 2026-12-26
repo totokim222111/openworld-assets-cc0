@@ -1,0 +1,161 @@
+{
+  "asset_id": "ph_tex_quarry_wall",
+  "name": "Quarry Wall PBR",
+  "name_ko": "Quarry Wall PBR 재질",
+  "description": "Photoscanned CC0 PBR texture set from Poly Haven (quarry_wall).",
+  "description_ko": "",
+  "category": "pbr_material",
+  "subcategory": "outdoor",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Dimitrios Savva",
+  "source_url": "https://polyhaven.com/a/quarry_wall",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/quarry_wall/quarry_wall_diff_2k.jpg",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Quarry Wall PBR' by Dimitrios Savva via Poly Haven (https://polyhaven.com/a/quarry_wall) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Quarry Wall PBR' by Dimitrios Savva via Poly Haven (https://polyhaven.com/a/quarry_wall) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 5,025,844 B (8,832 tris) -> WEB 964,232 B (8,832 tris, meshopt) / VR 833,012 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "dec18d6d98a98abb89673f4ca6f6969b0aa1148da6fff0c1bfbc5002a2ea99f3",
+  "downloaded_at": "2026-12-26T13:50:10Z",
+  "verified_at": "2026-12-26T13:50:10Z",
+  "tags": [
+    "pbr",
+    "4k",
+    "roughhewn",
+    "mining",
+    "quarry stone",
+    "stonework",
+    "quarry",
+    "rock face",
+    "cc0",
+    "rock",
+    "texture",
+    "wall",
+    "mining site",
+    "polyhaven",
+    "solid",
+    "quarrying",
+    "rough",
+    "exterior"
+  ],
+  "preview_image": "assets/pbr_material/ph_tex_quarry_wall/preview.png",
+  "turntable_image": "assets/pbr_material/ph_tex_quarry_wall/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/ph_tex_quarry_wall/ph_tex_quarry_wall_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_quarry_wall/ph_tex_quarry_wall_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1467596,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "9010f1d6f4a1e09067db3f4060323c26e0d0a34b68eb33b7cbd343913ec0e9a5"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5679312,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "8c77607b2f66162f26c1d75c8b60e8f7229808da1b2d82c24e05e0519b5bf7fa"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 5025844,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "dec18d6d98a98abb89673f4ca6f6969b0aa1148da6fff0c1bfbc5002a2ea99f3"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 833012,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "201bdfeb6b4c887a6c5ae07b0d395c3655fd1de7e3227c45a7bd93ae36917e35",
+      "repo_file": "assets/pbr_material/ph_tex_quarry_wall/ph_tex_quarry_wall_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_quarry_wall/ph_tex_quarry_wall_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 964232,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "ee1df3b5c5b989d40cfcfc77b59b0aaadb0401a174931d77e21cded72d76f268",
+      "repo_file": "assets/pbr_material/ph_tex_quarry_wall/ph_tex_quarry_wall_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_quarry_wall/ph_tex_quarry_wall_web.glb"
+    }
+  }
+}

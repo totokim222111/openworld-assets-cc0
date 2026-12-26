@@ -1,0 +1,160 @@
+{
+  "asset_id": "ph_tex_old_sandstone_02",
+  "name": "Old Sandstone 02 PBR",
+  "name_ko": "Old Sandstone 02 PBR 재질",
+  "description": "Photoscanned CC0 PBR texture set from Poly Haven (old_sandstone_02).",
+  "description_ko": "",
+  "category": "pbr_material",
+  "subcategory": "outdoor",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Dimitrios Savva",
+  "source_url": "https://polyhaven.com/a/old_sandstone_02",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/old_sandstone_02/old_sandstone_02_diff_2k.jpg",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Old Sandstone 02 PBR' by Dimitrios Savva via Poly Haven (https://polyhaven.com/a/old_sandstone_02) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Old Sandstone 02 PBR' by Dimitrios Savva via Poly Haven (https://polyhaven.com/a/old_sandstone_02) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 4,755,416 B (8,832 tris) -> WEB 851,920 B (8,832 tris, meshopt) / VR 728,556 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "d62c86cf99380000b625270ef23526ec05c07e552c0c7c61a256601963c17cfb",
+  "downloaded_at": "2026-12-26T13:47:50Z",
+  "verified_at": "2026-12-26T13:47:50Z",
+  "tags": [
+    "pbr",
+    "aged",
+    "4k",
+    "stone",
+    "timeworn",
+    "cc0",
+    "stonework",
+    "old",
+    "texture",
+    "wall",
+    "chipped",
+    "brown",
+    "polyhaven",
+    "worn",
+    "rough",
+    "weathered",
+    "sandstone"
+  ],
+  "preview_image": "assets/pbr_material/ph_tex_old_sandstone_02/preview.png",
+  "turntable_image": "assets/pbr_material/ph_tex_old_sandstone_02/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/ph_tex_old_sandstone_02/ph_tex_old_sandstone_02_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_old_sandstone_02/ph_tex_old_sandstone_02_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1355284,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "b9fe93c643d4be4618be715d5e89a780d5b73d2e7856e72a53a50d185a17b7bd"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5408880,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "d187dd3530a4f203fd41c3c728c80a30923cb37f35288e7add81f12a1cd8eac5"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 4755416,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "d62c86cf99380000b625270ef23526ec05c07e552c0c7c61a256601963c17cfb"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 728556,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "e5e5debeafd1787a0b781f60a779bb3a4b9b1da495a09b2405162fec8f1ad9b8",
+      "repo_file": "assets/pbr_material/ph_tex_old_sandstone_02/ph_tex_old_sandstone_02_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_old_sandstone_02/ph_tex_old_sandstone_02_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 851920,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "79ff6da3980552db59ab7a3f92cdb9be2c027701ebb3df7a5633f94e03ccd1b1",
+      "repo_file": "assets/pbr_material/ph_tex_old_sandstone_02/ph_tex_old_sandstone_02_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_old_sandstone_02/ph_tex_old_sandstone_02_web.glb"
+    }
+  }
+}

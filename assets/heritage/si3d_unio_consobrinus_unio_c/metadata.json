@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_unio_consobrinus_unio_c",
+  "name": "Unio consobrinus",
+  "name_ko": "Unio consobrinus (스미소니언 중국 고대 유물)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Unio consobrinus).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Unio consobrinus).",
+  "category": "heritage",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "S",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:f6a1e2ba-e0a2-41c7-8050-024facb8e9f3/Unio_consobrinus-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Unio consobrinus' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Unio consobrinus' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 11732,
+    "triangles": 20000,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0257,
+        0,
+        -0.0095
+      ],
+      "max": [
+        0.0257,
+        0.0436,
+        0.0095
+      ],
+      "size": [
+        0.0514,
+        0.0436,
+        0.0191
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 113,468 B (20,000 tris) -> WEB 326,848 B (20,000 tris, meshopt) / VR 318,504 B (20,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "b0943e1cfead6845ad46088d5c2e2de211eb7200dff0d972cbbd02a803b600f5",
+  "downloaded_at": "2026-12-26T13:37:48Z",
+  "verified_at": "2026-12-26T13:37:48Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "heritage",
+    "중국 고대 유물"
+  ],
+  "preview_image": "assets/heritage/si3d_unio_consobrinus_unio_c/preview.png",
+  "turntable_image": "assets/heritage/si3d_unio_consobrinus_unio_c/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 6620,
+      "vertices": 752,
+      "triangles": 1500,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "18e63ad4d6a4817f9ac98d154340d3c262f25fd3983b6a8c563a97d6dff51059",
+      "repo_file": "assets/heritage/si3d_unio_consobrinus_unio_c/si3d_unio_consobrinus_unio_c_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_unio_consobrinus_unio_c/si3d_unio_consobrinus_unio_c_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 128472,
+      "vertices": 11731,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "3951a3adaa1ee808fe216e48d758c0e0a330485bc1769631eb3a65dfa271faef"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 122060,
+      "vertices": 11731,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "75fc0b0e10be3539714b6ce23db8883b159994dc3b16e13fb621836af1e28449"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 113468,
+      "vertices": 11732,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "b0943e1cfead6845ad46088d5c2e2de211eb7200dff0d972cbbd02a803b600f5"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 318504,
+      "vertices": 11731,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "ef7058e2d951d8b4da9364136d1fd82e0269f4f9f3c035ee0a04126b6c45a3ff",
+      "repo_file": "assets/heritage/si3d_unio_consobrinus_unio_c/si3d_unio_consobrinus_unio_c_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_unio_consobrinus_unio_c/si3d_unio_consobrinus_unio_c_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 326848,
+      "vertices": 11731,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "0cf88521311a6fe03794820527be26dd482a918100ced55e4256539e467e5e8f",
+      "repo_file": "assets/heritage/si3d_unio_consobrinus_unio_c/si3d_unio_consobrinus_unio_c_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_unio_consobrinus_unio_c/si3d_unio_consobrinus_unio_c_web.glb"
+    }
+  }
+}

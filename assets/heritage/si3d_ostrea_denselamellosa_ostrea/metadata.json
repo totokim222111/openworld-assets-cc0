@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_ostrea_denselamellosa_ostrea",
+  "name": "Ostrea denselamellosa",
+  "name_ko": "Ostrea denselamellosa (스미소니언 일본 전통 유물)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Ostrea denselamellosa).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Ostrea denselamellosa).",
+  "category": "heritage",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "S",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:f47a926a-ba6d-4ccd-a1ab-f1fb54a794ca/Ostrea_denselamellosa-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Ostrea denselamellosa' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Ostrea denselamellosa' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 12790,
+    "triangles": 20000,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0417,
+        0,
+        -0.0127
+      ],
+      "max": [
+        0.0417,
+        0.054,
+        0.0127
+      ],
+      "size": [
+        0.0835,
+        0.054,
+        0.0254
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 147,672 B (20,000 tris) -> WEB 385,768 B (20,000 tris, meshopt) / VR 372,516 B (20,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "8c5e6899077b2ad45b0d7838723e5d3616892891453a200789b766d324bab308",
+  "downloaded_at": "2026-12-26T13:38:00Z",
+  "verified_at": "2026-12-26T13:38:00Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "heritage",
+    "일본 전통 유물"
+  ],
+  "preview_image": "assets/heritage/si3d_ostrea_denselamellosa_ostrea/preview.png",
+  "turntable_image": "assets/heritage/si3d_ostrea_denselamellosa_ostrea/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 6716,
+      "vertices": 742,
+      "triangles": 1500,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "55db390564918016e60f78a425aee47d29861ceaa4be26be30dfdf73249e28c7",
+      "repo_file": "assets/heritage/si3d_ostrea_denselamellosa_ostrea/si3d_ostrea_denselamellosa_ostrea_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_ostrea_denselamellosa_ostrea/si3d_ostrea_denselamellosa_ostrea_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 165112,
+      "vertices": 12790,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "374bf4186cefc3e6532b7dcdb4a3f213f911b34a42b1580ad6cc7919286af7b7"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 149668,
+      "vertices": 12790,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "e7d97e04bf77e55b92a24364e19df822bc57346a75ccbe44a2a81aab6eb26f42"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 147672,
+      "vertices": 12790,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "8c5e6899077b2ad45b0d7838723e5d3616892891453a200789b766d324bab308"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 372516,
+      "vertices": 12790,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "e4178c29930d7a2cbb65396edb8d8ddc3206f91e49884c8790e3e0027db3d631",
+      "repo_file": "assets/heritage/si3d_ostrea_denselamellosa_ostrea/si3d_ostrea_denselamellosa_ostrea_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_ostrea_denselamellosa_ostrea/si3d_ostrea_denselamellosa_ostrea_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 385768,
+      "vertices": 12790,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "30baceaad63d210984a95ba55ad54d1c1d3f1cd44f4571f93af1adc886ab11f6",
+      "repo_file": "assets/heritage/si3d_ostrea_denselamellosa_ostrea/si3d_ostrea_denselamellosa_ostrea_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_ostrea_denselamellosa_ostrea/si3d_ostrea_denselamellosa_ostrea_web.glb"
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_macaca_thibetana_cranium_macaca",
+  "name": "Macaca thibetana: Cranium",
+  "name_ko": "Macaca thibetana: Cranium (스미소니언 중국 고대 유물)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Macaca thibetana: Cranium).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Macaca thibetana: Cranium).",
+  "category": "heritage",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "S",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:5a3df101-daf6-453e-a031-91770e7de5a5/USNM241162_cranium_-500_dec-150k-4096-high.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Macaca thibetana: Cranium' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Macaca thibetana: Cranium' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 130240,
+    "triangles": 149999,
+    "materials": 1,
+    "texture_resolution": 4096,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -42.5409,
+        0,
+        -66.1555
+      ],
+      "max": [
+        42.5409,
+        65.0693,
+        66.1555
+      ],
+      "size": [
+        85.0819,
+        65.0693,
+        132.311
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 85.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 5,427,532 B (149,999 tris) -> WEB 3,100,696 B (89,957 tris, meshopt) / VR 1,455,748 B (40,462 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "77aa73beb3b5d6edfc11ada4513a13229b94f131826b81c57a20660b299d5e3a",
+  "downloaded_at": "2026-12-26T13:37:38Z",
+  "verified_at": "2026-12-26T13:37:38Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "heritage",
+    "중국 고대 유물"
+  ],
+  "preview_image": "assets/heritage/si3d_macaca_thibetana_cranium_macaca/preview.png",
+  "turntable_image": "assets/heritage/si3d_macaca_thibetana_cranium_macaca/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 20140,
+      "vertices": 1062,
+      "triangles": 2812,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "a60298bffdcb8ad261be9768881a08823a0bd11fb1403060bbf1c6590fccbaa3",
+      "repo_file": "assets/heritage/si3d_macaca_thibetana_cranium_macaca/si3d_macaca_thibetana_cranium_macaca_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_macaca_thibetana_cranium_macaca/si3d_macaca_thibetana_cranium_macaca_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 3582932,
+      "vertices": 130240,
+      "triangles": 149999,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "4dfe22b93758909062ed7abb453c3a13be1ae392cb973899451eea70ce069b8d"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5236616,
+      "vertices": 130240,
+      "triangles": 149999,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "e36713d552e69dd6f111bf0fef89eb0815d511c5c0620d025dbc7c09461c67f7"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 5427532,
+      "vertices": 130240,
+      "triangles": 149999,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "original",
+      "checksum": "77aa73beb3b5d6edfc11ada4513a13229b94f131826b81c57a20660b299d5e3a"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1455748,
+      "vertices": 54219,
+      "triangles": 40462,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "ac61bd6b7f49ca9584ea1df75bc66b41c302d86b3ed55dd2d55bed806642b1d8",
+      "repo_file": "assets/heritage/si3d_macaca_thibetana_cranium_macaca/si3d_macaca_thibetana_cranium_macaca_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_macaca_thibetana_cranium_macaca/si3d_macaca_thibetana_cranium_macaca_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 3100696,
+      "vertices": 94830,
+      "triangles": 89957,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "0309ae78de5fbab90427b725521d4504ec03cbf42e8efe380e448c86a2dddebe",
+      "repo_file": "assets/heritage/si3d_macaca_thibetana_cranium_macaca/si3d_macaca_thibetana_cranium_macaca_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_macaca_thibetana_cranium_macaca/si3d_macaca_thibetana_cranium_macaca_web.glb"
+    }
+  }
+}

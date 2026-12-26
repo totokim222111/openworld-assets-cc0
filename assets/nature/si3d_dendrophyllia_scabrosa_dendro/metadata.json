@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_dendrophyllia_scabrosa_dendro",
+  "name": "Dendrophyllia scabrosa",
+  "name_ko": "Dendrophyllia scabrosa (스미소니언 해양 생물)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Dendrophyllia scabrosa).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Dendrophyllia scabrosa).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:8522cdb0-c41d-48db-880c-a1d205112ba7/Dendrophyllia_scabrosa-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Dendrophyllia scabrosa' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Dendrophyllia scabrosa' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 12478,
+    "triangles": 20000,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0281,
+        0,
+        -0.0275
+      ],
+      "max": [
+        0.0281,
+        0.0565,
+        0.0275
+      ],
+      "size": [
+        0.0562,
+        0.0565,
+        0.0551
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 140,232 B (20,000 tris) -> WEB 359,760 B (20,000 tris, meshopt) / VR 269,384 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "e9d3fa286d663f65bddadb9ed7660b19e90945d5460a260f3fc7270d248b33af",
+  "downloaded_at": "2026-12-26T13:18:29Z",
+  "verified_at": "2026-12-26T13:18:29Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "해양 생물"
+  ],
+  "preview_image": "assets/nature/si3d_dendrophyllia_scabrosa_dendro/preview.png",
+  "turntable_image": "assets/nature/si3d_dendrophyllia_scabrosa_dendro/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 3672,
+      "vertices": 299,
+      "triangles": 594,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "3c1ec1310f37387892c31491cff7c8ea263847fd7532fe51dd3450a72e44c911",
+      "repo_file": "assets/nature/si3d_dendrophyllia_scabrosa_dendro/si3d_dendrophyllia_scabrosa_dendro_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_dendrophyllia_scabrosa_dendro/si3d_dendrophyllia_scabrosa_dendro_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 156336,
+      "vertices": 12478,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "7ac723deff177af56fddb77f03b408040ae7c7a5bfe3123a74e01346af7c1ead"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 142444,
+      "vertices": 12478,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "647f76946fe1ca86b9d5239adbc6858667056965f18e0ea179b1ea48c8c9b20c"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 140232,
+      "vertices": 12478,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "e9d3fa286d663f65bddadb9ed7660b19e90945d5460a260f3fc7270d248b33af"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 269384,
+      "vertices": 8415,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "7a727d720f346c300f550b8425022103aaed297562e4ff9479f11b98751e02de",
+      "repo_file": "assets/nature/si3d_dendrophyllia_scabrosa_dendro/si3d_dendrophyllia_scabrosa_dendro_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_dendrophyllia_scabrosa_dendro/si3d_dendrophyllia_scabrosa_dendro_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 359760,
+      "vertices": 12478,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "5f9a31d5fbe833229ae9b594bbb3dd317afb3a30a1de45bb4f83ee783115c0a7",
+      "repo_file": "assets/nature/si3d_dendrophyllia_scabrosa_dendro/si3d_dendrophyllia_scabrosa_dendro_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_dendrophyllia_scabrosa_dendro/si3d_dendrophyllia_scabrosa_dendro_web.glb"
+    }
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "asset_id": "acg_plastic008",
+  "name": "Plastic008 PBR Material",
+  "name_ko": "Plastic008 PBR 재질 (4K CC0)",
+  "description": "Seamless CC0 PBR material set from ambientCG (Material; tags: 8, blue, plastic, smooth).",
+  "description_ko": "ambientCG 공개 CC0 PBR 텍스처 세트 (Material).",
+  "category": "pbr_material",
+  "subcategory": "material",
+  "asset_tier": "B",
+  "country": "DE",
+  "region": "Europe",
+  "location": "",
+  "provider": "ambientCG",
+  "author": "Lennart Demes (ambientCG)",
+  "source_url": "https://ambientcg.com/view?id=Plastic008",
+  "original_download_url": "https://ambientcg.com/get?file=Plastic008_2K-JPG.zip",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Plastic008 PBR Material' by Lennart Demes (ambientCG) via ambientCG (https://ambientcg.com/view?id=Plastic008) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Plastic008 PBR Material' by Lennart Demes (ambientCG) via ambientCG (https://ambientcg.com/view?id=Plastic008) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 18,541,026 B (8,832 tris) -> WEB 362,416 B (8,832 tris, meshopt) / VR 367,820 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "a496d549fbf68c9fe9d6c133f0ee8be3202c34505b6bf2a170872335d7858b23",
+  "downloaded_at": "2026-12-26T15:27:36Z",
+  "verified_at": "2026-12-26T15:27:36Z",
+  "tags": [
+    "plastic",
+    "4k",
+    "ambientcg",
+    "pbr",
+    "texture",
+    "blue",
+    "텍스처",
+    "재질",
+    "cc0",
+    "smooth",
+    "8"
+  ],
+  "preview_image": "assets/pbr_material/acg_plastic008/preview.png",
+  "turntable_image": "assets/pbr_material/acg_plastic008/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/acg_plastic008/acg_plastic008_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_plastic008/acg_plastic008_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 865780,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "deab940b5180ff17aa684ef64bc7cca57aeef660ee30d0137c9131c91ca0c856"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 3379544,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "5c807a1b76a7cef8581c2aee30d1350979143e1f13934ed701ad0c35f52011cd"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 18541026,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "a496d549fbf68c9fe9d6c133f0ee8be3202c34505b6bf2a170872335d7858b23"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 367820,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "93313cbcec7fc7124446b76cd199409b8b703a580f0979d9a2a9d7d1dbfaa07f",
+      "repo_file": "assets/pbr_material/acg_plastic008/acg_plastic008_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_plastic008/acg_plastic008_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 362416,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "2f3a9766f9817fbcb537d8fc8daedb3047382c399d3820ac1da6c76f48d3d076",
+      "repo_file": "assets/pbr_material/acg_plastic008/acg_plastic008_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_plastic008/acg_plastic008_web.glb"
+    }
+  }
+}

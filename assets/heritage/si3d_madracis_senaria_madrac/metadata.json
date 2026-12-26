@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_madracis_senaria_madrac",
+  "name": "Madracis senaria",
+  "name_ko": "Madracis senaria (스미소니언 고대 용기 유물)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Madracis senaria).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Madracis senaria).",
+  "category": "heritage",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:3eed4f00-9ee1-4958-8694-6332d4a6990a/Madracis_senaria-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Madracis senaria' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Madracis senaria' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 16605,
+    "triangles": 20000,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0428,
+        0,
+        -0.0411
+      ],
+      "max": [
+        0.0428,
+        0.1113,
+        0.0411
+      ],
+      "size": [
+        0.0856,
+        0.1113,
+        0.0823
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 237,748 B (20,000 tris) -> WEB 547,684 B (20,000 tris, meshopt) / VR 526,552 B (20,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "0a607614373af3b7894438a2c37dff55d3fca0ff3e0d501abaf9ca6186647e54",
+  "downloaded_at": "2026-12-26T14:43:16Z",
+  "verified_at": "2026-12-26T14:43:16Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "heritage",
+    "고대 용기 유물"
+  ],
+  "preview_image": "assets/heritage/si3d_madracis_senaria_madrac/preview.png",
+  "turntable_image": "assets/heritage/si3d_madracis_senaria_madrac/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 7188,
+      "vertices": 743,
+      "triangles": 1496,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "2d90058d8592010b5477ebdc3d2f7c5974081bf43cf0542a287f48e8832495a7",
+      "repo_file": "assets/heritage/si3d_madracis_senaria_madrac/si3d_madracis_senaria_madrac_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_madracis_senaria_madrac/si3d_madracis_senaria_madrac_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 265256,
+      "vertices": 16605,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "889a3a60beab8d6699cb1776c7adca9c1e2666f089112436395cb3afe7f856f1"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 211140,
+      "vertices": 16605,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "e286c22f8f9d18a9535e989d20c3147765f6517ce0efbad9e271fa8c0665307a"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 237748,
+      "vertices": 16605,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "0a607614373af3b7894438a2c37dff55d3fca0ff3e0d501abaf9ca6186647e54"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 526552,
+      "vertices": 16605,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "d57c1d56b774043f51933f71afcf8a45ccd3cdb50783cb9d9127a5290d657d5f",
+      "repo_file": "assets/heritage/si3d_madracis_senaria_madrac/si3d_madracis_senaria_madrac_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_madracis_senaria_madrac/si3d_madracis_senaria_madrac_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 547684,
+      "vertices": 16605,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "146c915118924d9d57118a6844d3497ecbe8a8aaa360d07e471944c8d41242d9",
+      "repo_file": "assets/heritage/si3d_madracis_senaria_madrac/si3d_madracis_senaria_madrac_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_madracis_senaria_madrac/si3d_madracis_senaria_madrac_web.glb"
+    }
+  }
+}

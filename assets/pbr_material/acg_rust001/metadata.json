@@ -1,0 +1,153 @@
+{
+  "asset_id": "acg_rust001",
+  "name": "Rust001 PBR Material",
+  "name_ko": "Rust001 PBR 재질 (4K CC0)",
+  "description": "Seamless CC0 PBR material set from ambientCG (Material; tags: 1, decal, rust).",
+  "description_ko": "ambientCG 공개 CC0 PBR 텍스처 세트 (Material).",
+  "category": "pbr_material",
+  "subcategory": "material",
+  "asset_tier": "B",
+  "country": "DE",
+  "region": "Europe",
+  "location": "",
+  "provider": "ambientCG",
+  "author": "Lennart Demes (ambientCG)",
+  "source_url": "https://ambientcg.com/view?id=Rust001",
+  "original_download_url": "https://ambientcg.com/get?file=Rust001_2K-JPG.zip",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Rust001 PBR Material' by Lennart Demes (ambientCG) via ambientCG (https://ambientcg.com/view?id=Rust001) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Rust001 PBR Material' by Lennart Demes (ambientCG) via ambientCG (https://ambientcg.com/view?id=Rust001) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 6,957,732 B (8,832 tris) -> WEB 489,948 B (8,832 tris, meshopt) / VR 474,752 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "371ec310cab90799005b97803c0c80a43d65be6a45f1a83f403234a9e6aa7d1c",
+  "downloaded_at": "2026-12-26T15:35:58Z",
+  "verified_at": "2026-12-26T15:35:58Z",
+  "tags": [
+    "rust",
+    "4k",
+    "ambientcg",
+    "decal",
+    "pbr",
+    "texture",
+    "텍스처",
+    "재질",
+    "cc0",
+    "1"
+  ],
+  "preview_image": "assets/pbr_material/acg_rust001/preview.png",
+  "turntable_image": "assets/pbr_material/acg_rust001/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/acg_rust001/acg_rust001_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_rust001/acg_rust001_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 993312,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "50914adbea50fb8b27912f7225a3219dc4db6bfb2282ea3ec75516327daf59a8"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1731812,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "71fc51bbdd7a9c19485607a2de36e4bad80abe8e85c557a10508f6af328197e0"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 6957732,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "371ec310cab90799005b97803c0c80a43d65be6a45f1a83f403234a9e6aa7d1c"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 474752,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "958ea39bac136976d37893767d1967f80f03a7a0672c603fee25488ac0039d15",
+      "repo_file": "assets/pbr_material/acg_rust001/acg_rust001_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_rust001/acg_rust001_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 489948,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "9fd57aeb30f5bf44b00f2f2304b73e19ac515ea012732309089de6a8ba71f06e",
+      "repo_file": "assets/pbr_material/acg_rust001/acg_rust001_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_rust001/acg_rust001_web.glb"
+    }
+  }
+}

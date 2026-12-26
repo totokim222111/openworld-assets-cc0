@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_western_electric_tangent_galvanome_wester",
+  "name": "Western Electric tangent galvanometer",
+  "name_ko": "Western Electric tangent galvanometer (스미소니언 역사 건축물)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Western Electric tangent galvanometer).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Western Electric tangent galvanometer).",
+  "category": "architecture",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "S",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:b8360103-172b-4ab2-a6ac-ab7ee9786876/resources/tangent-galvanometer-150k-4096.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Western Electric tangent galvanometer' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Western Electric tangent galvanometer' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 89685,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 4096,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -2.7063,
+        0,
+        -2.8442
+      ],
+      "max": [
+        2.7063,
+        5.6773,
+        2.8442
+      ],
+      "size": [
+        5.4126,
+        5.6773,
+        5.6885
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 9,628,652 B (150,000 tris) -> WEB 2,060,148 B (80,000 tris, meshopt) / VR 702,236 B (29,996 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "847fdbdd15fe7e3eb87c3230ef51fea9f829c0a1ef4fbbd5af8da076c0b603d8",
+  "downloaded_at": "2026-12-26T13:30:12Z",
+  "verified_at": "2026-12-26T13:30:12Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "architecture",
+    "역사 건축물"
+  ],
+  "preview_image": "assets/architecture/si3d_western_electric_tangent_galvanome_wester/preview.png",
+  "turntable_image": "assets/architecture/si3d_western_electric_tangent_galvanome_wester/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 54336,
+      "vertices": 1475,
+      "triangles": 2984,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "9e1dcff356c470ea871497d3f70b845dbc94576e8d28072cd34f72386b809858",
+      "repo_file": "assets/architecture/si3d_western_electric_tangent_galvanome_wester/si3d_western_electric_tangent_galvanome_wester_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/architecture/si3d_western_electric_tangent_galvanome_wester/si3d_western_electric_tangent_galvanome_wester_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 7866080,
+      "vertices": 89685,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "f5caf66e387bd418b629e919d6ff5b1185ff83003df69afd9644a26ec5564c95"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 9628828,
+      "vertices": 89685,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "59c891847be4804a925bf5c38409ca3feadb33b3127d2479f3b2f80f1a3b3fb3"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 9628652,
+      "vertices": 89685,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "original",
+      "checksum": "847fdbdd15fe7e3eb87c3230ef51fea9f829c0a1ef4fbbd5af8da076c0b603d8"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 702236,
+      "vertices": 23759,
+      "triangles": 29996,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "b98e18f9f1a40288636ec29ea6a91bc8d5f2f8e272156b98f664cd8da23d78b0",
+      "repo_file": "assets/architecture/si3d_western_electric_tangent_galvanome_wester/si3d_western_electric_tangent_galvanome_wester_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/architecture/si3d_western_electric_tangent_galvanome_wester/si3d_western_electric_tangent_galvanome_wester_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 2060148,
+      "vertices": 53092,
+      "triangles": 80000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "8b35ad57efe7351010ec90d7155503702d4054e72f9381d8aa0e379440927a49",
+      "repo_file": "assets/architecture/si3d_western_electric_tangent_galvanome_wester/si3d_western_electric_tangent_galvanome_wester_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/architecture/si3d_western_electric_tangent_galvanome_wester/si3d_western_electric_tangent_galvanome_wester_web.glb"
+    }
+  }
+}

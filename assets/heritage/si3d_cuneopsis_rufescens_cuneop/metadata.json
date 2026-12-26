@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_cuneopsis_rufescens_cuneop",
+  "name": "Cuneopsis rufescens",
+  "name_ko": "Cuneopsis rufescens (스미소니언 중국 고대 유물)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Cuneopsis rufescens).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Cuneopsis rufescens).",
+  "category": "heritage",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "S",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:bb20aabe-91b6-40fd-9079-0da44b4fedd7/Cuneopsis_rufescens-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Cuneopsis rufescens' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Cuneopsis rufescens' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 11496,
+    "triangles": 19999,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0344,
+        0,
+        -0.0073
+      ],
+      "max": [
+        0.0344,
+        0.0288,
+        0.0073
+      ],
+      "size": [
+        0.0689,
+        0.0288,
+        0.0146
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 100,832 B (19,999 tris) -> WEB 305,492 B (19,999 tris, meshopt) / VR 298,120 B (19,999 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "be11be17c85c2c1447db5d11c38b19f737f384a062e0a8ffb484e45c703f917b",
+  "downloaded_at": "2026-12-26T13:37:46Z",
+  "verified_at": "2026-12-26T13:37:46Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "heritage",
+    "중국 고대 유물"
+  ],
+  "preview_image": "assets/heritage/si3d_cuneopsis_rufescens_cuneop/preview.png",
+  "turntable_image": "assets/heritage/si3d_cuneopsis_rufescens_cuneop/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 6536,
+      "vertices": 756,
+      "triangles": 1499,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "6083bf3e84f6c850331e0890bb983a89e75caa03993ece9902e7ba2958401de6",
+      "repo_file": "assets/heritage/si3d_cuneopsis_rufescens_cuneop/si3d_cuneopsis_rufescens_cuneop_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_cuneopsis_rufescens_cuneop/si3d_cuneopsis_rufescens_cuneop_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 116640,
+      "vertices": 11495,
+      "triangles": 19999,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "1d8ada3882ba6a655e828e99b20d1d8aba42c024cea07f04ac701ff4210b5167"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 113992,
+      "vertices": 11495,
+      "triangles": 19999,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "fcbe9120e73a8483f828c159253f104f49ae24ba01e1c1ff22bbd4c2d8bb6e8d"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 100832,
+      "vertices": 11496,
+      "triangles": 19999,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "be11be17c85c2c1447db5d11c38b19f737f384a062e0a8ffb484e45c703f917b"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 298120,
+      "vertices": 11495,
+      "triangles": 19999,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "a177077bdd4f3ccaa37f22405f1fd5f852636ec137841edff2248249bd6c9df2",
+      "repo_file": "assets/heritage/si3d_cuneopsis_rufescens_cuneop/si3d_cuneopsis_rufescens_cuneop_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_cuneopsis_rufescens_cuneop/si3d_cuneopsis_rufescens_cuneop_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 305492,
+      "vertices": 11495,
+      "triangles": 19999,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "a10acc804fa033eb3f51dbbb510b0be55ea6be34a9aef11e8273a7dcd7fe18af",
+      "repo_file": "assets/heritage/si3d_cuneopsis_rufescens_cuneop/si3d_cuneopsis_rufescens_cuneop_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_cuneopsis_rufescens_cuneop/si3d_cuneopsis_rufescens_cuneop_web.glb"
+    }
+  }
+}

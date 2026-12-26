@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_chicoreus_saulii_chicor",
+  "name": "Chicoreus saulii",
+  "name_ko": "Chicoreus saulii (스미소니언 일본 전통 유물)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Chicoreus saulii).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Chicoreus saulii).",
+  "category": "heritage",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "S",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:8a8906bc-a6ae-4225-b7f0-4ec4cab8ddb1/Chicoreus_saulii-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Chicoreus saulii' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Chicoreus saulii' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 13910,
+    "triangles": 20000,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0487,
+        0,
+        -0.0259
+      ],
+      "max": [
+        0.0487,
+        0.0741,
+        0.0259
+      ],
+      "size": [
+        0.0974,
+        0.0741,
+        0.0519
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 163,640 B (20,000 tris) -> WEB 421,692 B (20,000 tris, meshopt) / VR 406,048 B (20,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "0ec56c10e01da61deb58f1ffcbb2e30f10af9faddbb6b5c3cbdb5fdbad091f74",
+  "downloaded_at": "2026-12-26T13:38:03Z",
+  "verified_at": "2026-12-26T13:38:03Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "heritage",
+    "일본 전통 유물"
+  ],
+  "preview_image": "assets/heritage/si3d_chicoreus_saulii_chicor/preview.png",
+  "turntable_image": "assets/heritage/si3d_chicoreus_saulii_chicor/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 6732,
+      "vertices": 752,
+      "triangles": 1500,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "7c4db8242420b21023766f1ede5c5008380ca6947969bb72c907dd33aeee58df",
+      "repo_file": "assets/heritage/si3d_chicoreus_saulii_chicor/si3d_chicoreus_saulii_chicor_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_chicoreus_saulii_chicor/si3d_chicoreus_saulii_chicor_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 181928,
+      "vertices": 13910,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "c14e3ce3b35bee5f7f18cc2b82221b0226d1bbb48e63fd69ce081793d5c696da"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 160324,
+      "vertices": 13910,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "dcf3d2dd6ef343100efac2082d28071073864bb30b949e84cea8bf5ce6131025"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 163640,
+      "vertices": 13910,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "0ec56c10e01da61deb58f1ffcbb2e30f10af9faddbb6b5c3cbdb5fdbad091f74"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 406048,
+      "vertices": 13910,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "df6f2d7284e1271fc7580aee12dbd19dc9a4d0bddbc1aae8b24530f7a5d192aa",
+      "repo_file": "assets/heritage/si3d_chicoreus_saulii_chicor/si3d_chicoreus_saulii_chicor_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_chicoreus_saulii_chicor/si3d_chicoreus_saulii_chicor_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 421692,
+      "vertices": 13910,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "fc082ba29e63006e4b50f9edf186192bac0f777aab1c976a1cd3ffa5a9973e56",
+      "repo_file": "assets/heritage/si3d_chicoreus_saulii_chicor/si3d_chicoreus_saulii_chicor_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_chicoreus_saulii_chicor/si3d_chicoreus_saulii_chicor_web.glb"
+    }
+  }
+}

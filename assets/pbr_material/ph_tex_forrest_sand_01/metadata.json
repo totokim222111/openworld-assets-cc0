@@ -1,0 +1,159 @@
+{
+  "asset_id": "ph_tex_forrest_sand_01",
+  "name": "Forest Sand 01 PBR",
+  "name_ko": "Forest Sand 01 PBR 재질",
+  "description": "Photoscanned CC0 PBR texture set from Poly Haven (forrest_sand_01).",
+  "description_ko": "",
+  "category": "pbr_material",
+  "subcategory": "terrain",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Rob Tuytel",
+  "source_url": "https://polyhaven.com/a/forrest_sand_01",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/forrest_sand_01/forrest_sand_01_diff_2k.jpg",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Forest Sand 01 PBR' by Rob Tuytel via Poly Haven (https://polyhaven.com/a/forrest_sand_01) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Forest Sand 01 PBR' by Rob Tuytel via Poly Haven (https://polyhaven.com/a/forrest_sand_01) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 5,979,048 B (8,832 tris) -> WEB 1,244,908 B (8,832 tris, meshopt) / VR 1,099,864 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "923465d758a2d2921b7e32737997d7fe4d11346456480b0a7a0feb3d0cbc7df2",
+  "downloaded_at": "2026-12-26T13:28:15Z",
+  "verified_at": "2026-12-26T13:28:15Z",
+  "tags": [
+    "plant debris",
+    "granular",
+    "needles",
+    "pine",
+    "forest",
+    "polyhaven",
+    "soil",
+    "sticks",
+    "cc0",
+    "sand",
+    "pbr",
+    "texture",
+    "plant litter",
+    "twigs",
+    "4k",
+    "organic matter"
+  ],
+  "preview_image": "assets/pbr_material/ph_tex_forrest_sand_01/preview.png",
+  "turntable_image": "assets/pbr_material/ph_tex_forrest_sand_01/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/ph_tex_forrest_sand_01/ph_tex_forrest_sand_01_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_forrest_sand_01/ph_tex_forrest_sand_01_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1748268,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "62bc8aaf062d3a475710e325cdae841baa137a7d0514313f127ca07d7e87ae7b"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 6632512,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "c20a2f105dd252826296aaea914ab37788aaf0ab701bac9dd71096bd525400d3"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 5979048,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "923465d758a2d2921b7e32737997d7fe4d11346456480b0a7a0feb3d0cbc7df2"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1099864,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "93a9d057d10b67041ff67e8f508fc171ae763c7c6f69e8e89da4d32ab7bdb985",
+      "repo_file": "assets/pbr_material/ph_tex_forrest_sand_01/ph_tex_forrest_sand_01_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_forrest_sand_01/ph_tex_forrest_sand_01_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1244908,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "b1dea61199e5c443f8d2d0e80f39dc9db9416fb9e49dc72410db98fbcd43a852",
+      "repo_file": "assets/pbr_material/ph_tex_forrest_sand_01/ph_tex_forrest_sand_01_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_forrest_sand_01/ph_tex_forrest_sand_01_web.glb"
+    }
+  }
+}

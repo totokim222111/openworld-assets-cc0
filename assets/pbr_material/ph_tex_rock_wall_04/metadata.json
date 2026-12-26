@@ -1,0 +1,159 @@
+{
+  "asset_id": "ph_tex_rock_wall_04",
+  "name": "Rock Wall 04 PBR",
+  "name_ko": "Rock Wall 04 PBR 재질",
+  "description": "Photoscanned CC0 PBR texture set from Poly Haven (rock_wall_04).",
+  "description_ko": "",
+  "category": "pbr_material",
+  "subcategory": "outdoor",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Dario Barresi, Charlotte Baglioni",
+  "source_url": "https://polyhaven.com/a/rock_wall_04",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rock_wall_04/rock_wall_04_diff_2k.jpg",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Rock Wall 04 PBR' by Dario Barresi, Charlotte Baglioni via Poly Haven (https://polyhaven.com/a/rock_wall_04) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Rock Wall 04 PBR' by Dario Barresi, Charlotte Baglioni via Poly Haven (https://polyhaven.com/a/rock_wall_04) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 4,795,656 B (8,832 tris) -> WEB 934,328 B (8,832 tris, meshopt) / VR 831,844 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "f1f5021fa47c439d33eea45c4657ecd47cc8b42aa2105c5ae12ae13cf4be2c71",
+  "downloaded_at": "2026-12-26T13:24:47Z",
+  "verified_at": "2026-12-26T13:24:47Z",
+  "tags": [
+    "worn",
+    "stones",
+    "old",
+    "brown",
+    "stone",
+    "rough",
+    "wall",
+    "rock",
+    "cc0",
+    "pbr",
+    "texture",
+    "dirty",
+    "weathered",
+    "rocks",
+    "4k",
+    "polyhaven"
+  ],
+  "preview_image": "assets/pbr_material/ph_tex_rock_wall_04/preview.png",
+  "turntable_image": "assets/pbr_material/ph_tex_rock_wall_04/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/ph_tex_rock_wall_04/ph_tex_rock_wall_04_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_rock_wall_04/ph_tex_rock_wall_04_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1437692,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "8dd2a4dbcc5709309ace6cec37679f9ae869990ec3c93152df440272f0e9d867"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5449120,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "191807dfc44ce8c8008a065db48f0abc89ba950366cec981cd0859d76a77a8ac"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 4795656,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "f1f5021fa47c439d33eea45c4657ecd47cc8b42aa2105c5ae12ae13cf4be2c71"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 831844,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "ac2b4904c0e360515200a44a6f1bd2da75a4947b61e6b41be1f4165d8d48dfdb",
+      "repo_file": "assets/pbr_material/ph_tex_rock_wall_04/ph_tex_rock_wall_04_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_rock_wall_04/ph_tex_rock_wall_04_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 934328,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "b64c33f6f313503e032c4e992a34762d866744f32f61f26e635f9f6342ef9504",
+      "repo_file": "assets/pbr_material/ph_tex_rock_wall_04/ph_tex_rock_wall_04_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_rock_wall_04/ph_tex_rock_wall_04_web.glb"
+    }
+  }
+}

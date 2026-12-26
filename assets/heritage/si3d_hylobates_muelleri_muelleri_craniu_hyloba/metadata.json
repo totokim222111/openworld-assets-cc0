@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_hylobates_muelleri_muelleri_craniu_hyloba",
+  "name": "Hylobates muelleri muelleri: Cranium",
+  "name_ko": "Hylobates muelleri muelleri: Cranium (스미소니언 박물관 두상 조각)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Hylobates muelleri muelleri: Cranium).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Hylobates muelleri muelleri: Cranium).",
+  "category": "heritage",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:3421fe16-380e-47cd-83df-807faf24d0a9/USNM154370_cranium_-600-150k-4096-high.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Hylobates muelleri muelleri: Cranium' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Hylobates muelleri muelleri: Cranium' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 120159,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 4096,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -35.3796,
+        0,
+        -49.3591
+      ],
+      "max": [
+        35.3796,
+        57.4605,
+        49.3591
+      ],
+      "size": [
+        70.7591,
+        57.4605,
+        98.7181
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 4,584,600 B (150,000 tris) -> WEB 2,758,248 B (89,984 tris, meshopt) / VR 1,211,300 B (34,987 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "d52ea46d526e6a852179329da140db0ef9969c3817f0e551626be74b411e0c14",
+  "downloaded_at": "2026-12-26T14:55:49Z",
+  "verified_at": "2026-12-26T14:55:49Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "heritage",
+    "박물관 두상 조각"
+  ],
+  "preview_image": "assets/heritage/si3d_hylobates_muelleri_muelleri_craniu_hyloba/preview.png",
+  "turntable_image": "assets/heritage/si3d_hylobates_muelleri_muelleri_craniu_hyloba/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 19916,
+      "vertices": 1017,
+      "triangles": 2996,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "e2dfdc5d41e699786be0b63737f142c34768192ac881789339dde3e18adaced7",
+      "repo_file": "assets/heritage/si3d_hylobates_muelleri_muelleri_craniu_hyloba/si3d_hylobates_muelleri_muelleri_craniu_hyloba_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_hylobates_muelleri_muelleri_craniu_hyloba/si3d_hylobates_muelleri_muelleri_craniu_hyloba_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 3031384,
+      "vertices": 120159,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "4b4587e4c4829c794c7e972c58995848dc23b1f97a3f119475dd30d3c72dddec"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 4464848,
+      "vertices": 120159,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "83b4486ce91890d0c5d0c3b16bdc31c54b2e722fc136ca41888943e38f22d347"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 4584600,
+      "vertices": 120159,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "original",
+      "checksum": "d52ea46d526e6a852179329da140db0ef9969c3817f0e551626be74b411e0c14"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1211300,
+      "vertices": 43885,
+      "triangles": 34987,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "4b7327340b02acd60caa3ea58fa8eef9fc71f1e10a48fa9f5e05482e6dc695cf",
+      "repo_file": "assets/heritage/si3d_hylobates_muelleri_muelleri_craniu_hyloba/si3d_hylobates_muelleri_muelleri_craniu_hyloba_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_hylobates_muelleri_muelleri_craniu_hyloba/si3d_hylobates_muelleri_muelleri_craniu_hyloba_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 2758248,
+      "vertices": 86596,
+      "triangles": 89984,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "b7a1f1310d89c19530c61fe614e8696a322d85e7173ff4aab15089b79dd40424",
+      "repo_file": "assets/heritage/si3d_hylobates_muelleri_muelleri_craniu_hyloba/si3d_hylobates_muelleri_muelleri_craniu_hyloba_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_hylobates_muelleri_muelleri_craniu_hyloba/si3d_hylobates_muelleri_muelleri_craniu_hyloba_web.glb"
+    }
+  }
+}

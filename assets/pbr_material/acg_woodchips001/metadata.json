@@ -1,0 +1,156 @@
+{
+  "asset_id": "acg_woodchips001",
+  "name": "WoodChips001 PBR Material",
+  "name_ko": "WoodChips001 PBR 재질 (4K CC0)",
+  "description": "Seamless CC0 PBR material set from ambientCG (Material; tags: 1, chips, floor, ground, playground, wood).",
+  "description_ko": "ambientCG 공개 CC0 PBR 텍스처 세트 (Material).",
+  "category": "pbr_material",
+  "subcategory": "material",
+  "asset_tier": "B",
+  "country": "DE",
+  "region": "Europe",
+  "location": "",
+  "provider": "ambientCG",
+  "author": "Lennart Demes (ambientCG)",
+  "source_url": "https://ambientcg.com/view?id=WoodChips001",
+  "original_download_url": "https://ambientcg.com/get?file=WoodChips001_2K-JPG.zip",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'WoodChips001 PBR Material' by Lennart Demes (ambientCG) via ambientCG (https://ambientcg.com/view?id=WoodChips001) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'WoodChips001 PBR Material' by Lennart Demes (ambientCG) via ambientCG (https://ambientcg.com/view?id=WoodChips001) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 29,935,772 B (8,832 tris) -> WEB 1,511,788 B (8,832 tris, meshopt) / VR 1,334,768 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "0ee9ddd65ee069971fafeeeee9eee534e26bc6358b51f25b38ded89635e24960",
+  "downloaded_at": "2026-12-26T13:58:18Z",
+  "verified_at": "2026-12-26T13:58:18Z",
+  "tags": [
+    "ambientcg",
+    "ground",
+    "texture",
+    "4k",
+    "재질",
+    "텍스처",
+    "pbr",
+    "1",
+    "cc0",
+    "floor",
+    "chips",
+    "wood",
+    "playground"
+  ],
+  "preview_image": "assets/pbr_material/acg_woodchips001/preview.png",
+  "turntable_image": "assets/pbr_material/acg_woodchips001/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/acg_woodchips001/acg_woodchips001_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_woodchips001/acg_woodchips001_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2015148,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "b1efaf1e26666786e01cffffbbd6695d5d74766848c54a1c828944bdfd6f8507"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 6801792,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "143ce2f283086208bc5e171d789c1e959a329127ab38e85fb7aa44adf647aec0"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 29935772,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "0ee9ddd65ee069971fafeeeee9eee534e26bc6358b51f25b38ded89635e24960"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1334768,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "da56d009d3e14f31a23229707bdc9b591f35fa24bb2a2e6fe15b5b4080a1e33e",
+      "repo_file": "assets/pbr_material/acg_woodchips001/acg_woodchips001_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_woodchips001/acg_woodchips001_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1511788,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "225598392ea51eddc13363e082d7e02c78bf8dd3d0ebd88a932f16ab83a5c7fb",
+      "repo_file": "assets/pbr_material/acg_woodchips001/acg_woodchips001_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_woodchips001/acg_woodchips001_web.glb"
+    }
+  }
+}

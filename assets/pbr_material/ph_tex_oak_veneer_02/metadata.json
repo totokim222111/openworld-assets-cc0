@@ -1,0 +1,159 @@
+{
+  "asset_id": "ph_tex_oak_veneer_02",
+  "name": "Oak Veneer 02 PBR",
+  "name_ko": "Oak Veneer 02 PBR 재질",
+  "description": "Photoscanned CC0 PBR texture set from Poly Haven (oak_veneer_02).",
+  "description_ko": "",
+  "category": "pbr_material",
+  "subcategory": "wood",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Jenelle van Heerden",
+  "source_url": "https://polyhaven.com/a/oak_veneer_02",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/oak_veneer_02/oak_veneer_02_diff_2k.jpg",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Oak Veneer 02 PBR' by Jenelle van Heerden via Poly Haven (https://polyhaven.com/a/oak_veneer_02) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Oak Veneer 02 PBR' by Jenelle van Heerden via Poly Haven (https://polyhaven.com/a/oak_veneer_02) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 3,442,916 B (8,832 tris) -> WEB 655,652 B (8,832 tris, meshopt) / VR 576,728 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "6404520b2b14d0a1a7a70ba98680b350f4b89d283802fefb58756cd2949a4bc9",
+  "downloaded_at": "2026-12-26T13:16:13Z",
+  "verified_at": "2026-12-26T13:16:13Z",
+  "tags": [
+    "light wood",
+    "natural wood grain",
+    "veneer wood",
+    "natural wood",
+    "oak",
+    "cc0",
+    "raw wood",
+    "pbr",
+    "wood",
+    "texture",
+    "natural grain",
+    "grain",
+    "wood grain",
+    "veneer",
+    "4k",
+    "polyhaven"
+  ],
+  "preview_image": "assets/pbr_material/ph_tex_oak_veneer_02/preview.png",
+  "turntable_image": "assets/pbr_material/ph_tex_oak_veneer_02/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/ph_tex_oak_veneer_02/ph_tex_oak_veneer_02_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_oak_veneer_02/ph_tex_oak_veneer_02_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1159016,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "149be5c4bf06e7f8c8fbac74fe7764941929d521780e51c46f1148f15b204123"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 4096384,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "3b60b22a0cf10b06a0666c5d7a0f39572a5e66842a4ba528bd74c23de2cab6bb"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 3442916,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "6404520b2b14d0a1a7a70ba98680b350f4b89d283802fefb58756cd2949a4bc9"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 576728,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "d3d73913a04d9198977b0c3de9cc17ca06c8fec106ca9a1970755c23abd6c7db",
+      "repo_file": "assets/pbr_material/ph_tex_oak_veneer_02/ph_tex_oak_veneer_02_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_oak_veneer_02/ph_tex_oak_veneer_02_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 655652,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "c9b8959c925b40a539e83ab1d4b1f8099f6a130e5350f0008b56287ba37bbac3",
+      "repo_file": "assets/pbr_material/ph_tex_oak_veneer_02/ph_tex_oak_veneer_02_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_oak_veneer_02/ph_tex_oak_veneer_02_web.glb"
+    }
+  }
+}

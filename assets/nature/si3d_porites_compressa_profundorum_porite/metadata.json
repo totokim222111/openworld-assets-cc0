@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_porites_compressa_profundorum_porite",
+  "name": "Porites compressa profundorum",
+  "name_ko": "Porites compressa profundorum (스미소니언 어류 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Porites compressa profundorum).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Porites compressa profundorum).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:f5420444-4d34-44f2-a465-b413fbe23fa4/Porites_compressa_profundorum-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Porites compressa profundorum' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Porites compressa profundorum' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 12043,
+    "triangles": 20000,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0437,
+        0,
+        -0.0132
+      ],
+      "max": [
+        0.0437,
+        0.0305,
+        0.0132
+      ],
+      "size": [
+        0.0874,
+        0.0305,
+        0.0264
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 135,024 B (20,000 tris) -> WEB 357,772 B (20,000 tris, meshopt) / VR 261,864 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "c1e3c37d4cc1dddd886b0d94ebff0c318505ed2eb05f360142bca2362c661337",
+  "downloaded_at": "2026-12-26T13:32:21Z",
+  "verified_at": "2026-12-26T13:32:21Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "어류 표본"
+  ],
+  "preview_image": "assets/nature/si3d_porites_compressa_profundorum_porite/preview.png",
+  "turntable_image": "assets/nature/si3d_porites_compressa_profundorum_porite/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 3496,
+      "vertices": 302,
+      "triangles": 600,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d44aaedd827ff70fcff9c39c77b50e8598aacb545a0ef6bea7b73636fe980051",
+      "repo_file": "assets/nature/si3d_porites_compressa_profundorum_porite/si3d_porites_compressa_profundorum_porite_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_porites_compressa_profundorum_porite/si3d_porites_compressa_profundorum_porite_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 160900,
+      "vertices": 12043,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "2a3b83a69fb9d0a8a27f31c1ead688dbcde2d061bb33e185a7821255857d7cab"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 140904,
+      "vertices": 12043,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "5dec75808eee17c6a43e9bf80ec6167874672a0f08ed172309f77747b84f7d15"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 135024,
+      "vertices": 12043,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "c1e3c37d4cc1dddd886b0d94ebff0c318505ed2eb05f360142bca2362c661337"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 261864,
+      "vertices": 7879,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "8d6e181d895e5707dad4f23db370bc81e67bf052b46ef830d9446aa8fff56a5b",
+      "repo_file": "assets/nature/si3d_porites_compressa_profundorum_porite/si3d_porites_compressa_profundorum_porite_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_porites_compressa_profundorum_porite/si3d_porites_compressa_profundorum_porite_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 357772,
+      "vertices": 12043,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "eafa2e015683bf35025427446099efbd6c6e68bd3d35b52881701d54402828be",
+      "repo_file": "assets/nature/si3d_porites_compressa_profundorum_porite/si3d_porites_compressa_profundorum_porite_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_porites_compressa_profundorum_porite/si3d_porites_compressa_profundorum_porite_web.glb"
+    }
+  }
+}

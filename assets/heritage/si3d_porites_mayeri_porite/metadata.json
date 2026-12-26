@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_porites_mayeri_porite",
+  "name": "Porites mayeri",
+  "name_ko": "Porites mayeri (스미소니언 조각상·유물)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Porites mayeri).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Porites mayeri).",
+  "category": "heritage",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "S",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:f4d730a9-f779-4f89-a82c-970458773600/Porites_mayeri-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Porites mayeri' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Porites mayeri' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 14298,
+    "triangles": 19999,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0629,
+        0,
+        -0.0717
+      ],
+      "max": [
+        0.0629,
+        0.0988,
+        0.0717
+      ],
+      "size": [
+        0.1259,
+        0.0988,
+        0.1434
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 195,760 B (19,999 tris) -> WEB 473,268 B (19,999 tris, meshopt) / VR 454,788 B (19,999 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "912c816ea8365f7aa2ab14e649a9476adc4e162df5e56d69281fff080e15be95",
+  "downloaded_at": "2026-12-26T14:34:48Z",
+  "verified_at": "2026-12-26T14:34:48Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "heritage",
+    "조각상·유물"
+  ],
+  "preview_image": "assets/heritage/si3d_porites_mayeri_porite/preview.png",
+  "turntable_image": "assets/heritage/si3d_porites_mayeri_porite/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 6932,
+      "vertices": 749,
+      "triangles": 1498,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "17f5d8899c4c330daef5f60d5a77a336393b9f137ff909a977ebc6b9d896d45c",
+      "repo_file": "assets/heritage/si3d_porites_mayeri_porite/si3d_porites_mayeri_porite_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_porites_mayeri_porite/si3d_porites_mayeri_porite_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 224228,
+      "vertices": 14298,
+      "triangles": 19999,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "4dd18f7bce7c5d93a7e897a0f4f1b864bb9d2a5481257c9d55e5bae28d153aa4"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 184792,
+      "vertices": 14298,
+      "triangles": 19999,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "65b29559e2350f2d1246c6646f8f43433d385331c181b9e7308f171a6aa22134"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 195760,
+      "vertices": 14298,
+      "triangles": 19999,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "912c816ea8365f7aa2ab14e649a9476adc4e162df5e56d69281fff080e15be95"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 454788,
+      "vertices": 14298,
+      "triangles": 19999,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "896f4c251631011cdc07df60afe953e1e683a2b60ef40c5984fce16a2e73758a",
+      "repo_file": "assets/heritage/si3d_porites_mayeri_porite/si3d_porites_mayeri_porite_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_porites_mayeri_porite/si3d_porites_mayeri_porite_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 473268,
+      "vertices": 14298,
+      "triangles": 19999,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "2f7e31cdd246fdf0c58ee08e3613eeb80136162279b277c308118715f8f78680",
+      "repo_file": "assets/heritage/si3d_porites_mayeri_porite/si3d_porites_mayeri_porite_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_porites_mayeri_porite/si3d_porites_mayeri_porite_web.glb"
+    }
+  }
+}

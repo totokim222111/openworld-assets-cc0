@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_leptastrea_hawaiiensis_leptas",
+  "name": "Leptastrea hawaiiensis",
+  "name_ko": "Leptastrea hawaiiensis (스미소니언 어류 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Leptastrea hawaiiensis).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Leptastrea hawaiiensis).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:8eee746f-bc32-48c7-ac20-e6f9f6751130/Leptastrea_hawaiiensis-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Leptastrea hawaiiensis' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Leptastrea hawaiiensis' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 15048,
+    "triangles": 20000,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0277,
+        0,
+        -0.0225
+      ],
+      "max": [
+        0.0277,
+        0.0918,
+        0.0225
+      ],
+      "size": [
+        0.0553,
+        0.0918,
+        0.045
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 207,024 B (20,000 tris) -> WEB 469,648 B (20,000 tris, meshopt) / VR 362,344 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "78f1f692697bac804b683a254734772fdb33263024b70039b3b7860557923f6e",
+  "downloaded_at": "2026-12-26T13:32:26Z",
+  "verified_at": "2026-12-26T13:32:26Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "어류 표본"
+  ],
+  "preview_image": "assets/nature/si3d_leptastrea_hawaiiensis_leptas/preview.png",
+  "turntable_image": "assets/nature/si3d_leptastrea_hawaiiensis_leptas/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 3616,
+      "vertices": 302,
+      "triangles": 600,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "f0415420b2ddbb17fbf176e74f4a03c503b71f08e6044f0a04f37cc1440580a3",
+      "repo_file": "assets/nature/si3d_leptastrea_hawaiiensis_leptas/si3d_leptastrea_hawaiiensis_leptas_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_leptastrea_hawaiiensis_leptas/si3d_leptastrea_hawaiiensis_leptas_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 229944,
+      "vertices": 15046,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "4b7a970de9ea305202771488e838c0ffa88b876d79e4b8e189dc120df6fc5723"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 190440,
+      "vertices": 15046,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "83d71f0c6d2203846745892f9e69e0ab3752f6a767b74d60603bf8f494376bfe"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 207024,
+      "vertices": 15048,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "78f1f692697bac804b683a254734772fdb33263024b70039b3b7860557923f6e"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 362344,
+      "vertices": 10318,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "6b9319931bd9ad51a7f95dc7dcefa68d7c0145b5d6dd6ecccea95d0808e4b4f0",
+      "repo_file": "assets/nature/si3d_leptastrea_hawaiiensis_leptas/si3d_leptastrea_hawaiiensis_leptas_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_leptastrea_hawaiiensis_leptas/si3d_leptastrea_hawaiiensis_leptas_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 469648,
+      "vertices": 15046,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "bb33997fe265c2621456e7c04c12025f8388d6cc15457c675749bfc71e607a6c",
+      "repo_file": "assets/nature/si3d_leptastrea_hawaiiensis_leptas/si3d_leptastrea_hawaiiensis_leptas_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_leptastrea_hawaiiensis_leptas/si3d_leptastrea_hawaiiensis_leptas_web.glb"
+    }
+  }
+}

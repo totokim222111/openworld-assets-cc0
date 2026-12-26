@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_polyodontes_texanus_middle_polyod",
+  "name": "Polyodontes texanus: Middle",
+  "name_ko": "Polyodontes texanus: Middle (스미소니언 우주선·항공)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Polyodontes texanus: Middle).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Polyodontes texanus: Middle).",
+  "category": "vehicle",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "S",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:00341b51-950c-4002-848d-416670981602/Polyodontes_texanus-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Polyodontes texanus: Middle' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Polyodontes texanus: Middle' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 20064,
+    "triangles": 20000,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -14.4907,
+        0,
+        -8.0953
+      ],
+      "max": [
+        14.4907,
+        41.5364,
+        8.0953
+      ],
+      "size": [
+        28.9814,
+        41.5364,
+        16.1907
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 234,364 B (20,000 tris) -> WEB 553,516 B (20,000 tris, meshopt) / VR 518,692 B (18,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "faa00f8d42e6109a05735a111a5ed06eb47b803fc25ffb58e7a7e191627688a9",
+  "downloaded_at": "2026-12-26T14:34:16Z",
+  "verified_at": "2026-12-26T14:34:16Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "vehicle",
+    "우주선·항공"
+  ],
+  "preview_image": "assets/vehicle/si3d_polyodontes_texanus_middle_polyod/preview.png",
+  "turntable_image": "assets/vehicle/si3d_polyodontes_texanus_middle_polyod/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 5552,
+      "vertices": 355,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d6d2df549500d368138d8adf42ebf08d098dbf1e80c72f407f0fda9aac3a969b",
+      "repo_file": "assets/vehicle/si3d_polyodontes_texanus_middle_polyod/si3d_polyodontes_texanus_middle_polyod_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/vehicle/si3d_polyodontes_texanus_middle_polyod/si3d_polyodontes_texanus_middle_polyod_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 220660,
+      "vertices": 20064,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "4d512fe5927e8d8d6c03d6e5de79bb27a922b5a304952a1bb67791f521cdaf32"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 184512,
+      "vertices": 20064,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "2fc26c446bc8cdc095de996254c400b71b17a495fdd20e812b45c1cc4f041ff6"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 234364,
+      "vertices": 20064,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "faa00f8d42e6109a05735a111a5ed06eb47b803fc25ffb58e7a7e191627688a9"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 518692,
+      "vertices": 18965,
+      "triangles": 18000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "a37f38a6c9e0ee2e03c02d23139e9c3328aa41876837f79eb5a5d5c7500d2916",
+      "repo_file": "assets/vehicle/si3d_polyodontes_texanus_middle_polyod/si3d_polyodontes_texanus_middle_polyod_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/vehicle/si3d_polyodontes_texanus_middle_polyod/si3d_polyodontes_texanus_middle_polyod_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 553516,
+      "vertices": 20064,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "b58c3b95b423204c9c8ae94aa621ac587bc3a579309a5681928cefecdd0635ee",
+      "repo_file": "assets/vehicle/si3d_polyodontes_texanus_middle_polyod/si3d_polyodontes_texanus_middle_polyod_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/vehicle/si3d_polyodontes_texanus_middle_polyod/si3d_polyodontes_texanus_middle_polyod_web.glb"
+    }
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "asset_id": "ph_tex_pebbles",
+  "name": "Pebbles PBR",
+  "name_ko": "Pebbles PBR 재질",
+  "description": "Photoscanned CC0 PBR texture set from Poly Haven (pebbles).",
+  "description_ko": "",
+  "category": "pbr_material",
+  "subcategory": "outdoor",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Rob Tuytel",
+  "source_url": "https://polyhaven.com/a/pebbles",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/pebbles/pebbles_diff_2k.jpg",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Pebbles PBR' by Rob Tuytel via Poly Haven (https://polyhaven.com/a/pebbles) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Pebbles PBR' by Rob Tuytel via Poly Haven (https://polyhaven.com/a/pebbles) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 5,949,212 B (8,832 tris) -> WEB 1,350,132 B (8,832 tris, meshopt) / VR 1,194,904 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "f780fdc5ef8a7be4850b1cc354035c47402fcd19daefe3314f206f705f0591ff",
+  "downloaded_at": "2026-12-26T13:52:11Z",
+  "verified_at": "2026-12-26T13:52:11Z",
+  "tags": [
+    "pebble",
+    "pbr",
+    "4k",
+    "gravel",
+    "driveway gravel",
+    "pebbles",
+    "cc0",
+    "stony",
+    "texture",
+    "gravelly ground",
+    "polyhaven",
+    "gravelly",
+    "pebbly",
+    "gritty texture"
+  ],
+  "preview_image": "assets/pbr_material/ph_tex_pebbles/preview.png",
+  "turntable_image": "assets/pbr_material/ph_tex_pebbles/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/ph_tex_pebbles/ph_tex_pebbles_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_pebbles/ph_tex_pebbles_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1853492,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "ed8bd3eca337c78cdb19c9278c0797e06c20f40f719fee3277bb924fe5826330"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 6602672,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "88213eccd97ab323ad13f21ec1f5b5eb37683c0b6fc3c136abb6801bfae5f060"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 5949212,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "f780fdc5ef8a7be4850b1cc354035c47402fcd19daefe3314f206f705f0591ff"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1194904,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "e3c3e35ff3c82e566271109bc1a58c683b32dc7ba4028f4e37988024c234592d",
+      "repo_file": "assets/pbr_material/ph_tex_pebbles/ph_tex_pebbles_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_pebbles/ph_tex_pebbles_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1350132,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "4e33fa35e875eae70eb0d656c772f2ffa30c295b9a4e3edd9665cef5268e7b6a",
+      "repo_file": "assets/pbr_material/ph_tex_pebbles/ph_tex_pebbles_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_pebbles/ph_tex_pebbles_web.glb"
+    }
+  }
+}

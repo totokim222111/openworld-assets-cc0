@@ -1,0 +1,160 @@
+{
+  "asset_id": "ph_tex_flower_scattered_dirt",
+  "name": "Flower Scattered Dirt PBR",
+  "name_ko": "Flower Scattered Dirt PBR 재질",
+  "description": "Photoscanned CC0 PBR texture set from Poly Haven (flower_scattered_dirt).",
+  "description_ko": "",
+  "category": "pbr_material",
+  "subcategory": "floor",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Dimitrios Savva",
+  "source_url": "https://polyhaven.com/a/flower_scattered_dirt",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/flower_scattered_dirt/flower_scattered_dirt_diff_2k.jpg",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Flower Scattered Dirt PBR' by Dimitrios Savva via Poly Haven (https://polyhaven.com/a/flower_scattered_dirt) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Flower Scattered Dirt PBR' by Dimitrios Savva via Poly Haven (https://polyhaven.com/a/flower_scattered_dirt) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 5,212,816 B (8,832 tris) -> WEB 1,043,832 B (8,832 tris, meshopt) / VR 920,756 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "b2e75e88044eb59a96c9815378bc07c2f9124e2e1e081c972f3d24b0a482edb2",
+  "downloaded_at": "2026-12-26T13:52:59Z",
+  "verified_at": "2026-12-26T13:52:59Z",
+  "tags": [
+    "sand",
+    "pbr",
+    "flowers",
+    "4k",
+    "petals",
+    "soil",
+    "cc0",
+    "ground",
+    "texture",
+    "jacaranda",
+    "scattered petals",
+    "polyhaven",
+    "scattered flowers",
+    "dirty",
+    "earth",
+    "scattered",
+    "dirt"
+  ],
+  "preview_image": "assets/pbr_material/ph_tex_flower_scattered_dirt/preview.png",
+  "turntable_image": "assets/pbr_material/ph_tex_flower_scattered_dirt/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/ph_tex_flower_scattered_dirt/ph_tex_flower_scattered_dirt_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_flower_scattered_dirt/ph_tex_flower_scattered_dirt_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1547196,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "dc5ff63455d77e35d17b3f127a325717b1a3ae0b095674a33c6906d39f1319cb"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5866280,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "3ca3e9c90131a234f591feb5c54765e2e386e4edf839fe9bb642518d978c5cb6"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 5212816,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "b2e75e88044eb59a96c9815378bc07c2f9124e2e1e081c972f3d24b0a482edb2"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 920756,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "276dfc8fb63f9ea1da64cb1a5170799b446d1332f1cf6fd2d44bb9961b3f38b0",
+      "repo_file": "assets/pbr_material/ph_tex_flower_scattered_dirt/ph_tex_flower_scattered_dirt_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_flower_scattered_dirt/ph_tex_flower_scattered_dirt_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1043832,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "27e0bdd64664db2a8e49eca06c5dc70e91fc9209daf420ee782687dcc1e0fae9",
+      "repo_file": "assets/pbr_material/ph_tex_flower_scattered_dirt/ph_tex_flower_scattered_dirt_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_flower_scattered_dirt/ph_tex_flower_scattered_dirt_web.glb"
+    }
+  }
+}

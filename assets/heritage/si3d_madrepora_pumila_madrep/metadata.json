@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_madrepora_pumila_madrep",
+  "name": "Madrepora pumila",
+  "name_ko": "Madrepora pumila (스미소니언 일본 전통 유물)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Madrepora pumila).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Madrepora pumila).",
+  "category": "heritage",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "S",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:4e2510c3-ba78-47e2-8d94-343edd413b59/Madrepora_pumila-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Madrepora pumila' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Madrepora pumila' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 13910,
+    "triangles": 20000,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0327,
+        0,
+        -0.0298
+      ],
+      "max": [
+        0.0327,
+        0.0922,
+        0.0298
+      ],
+      "size": [
+        0.0654,
+        0.0922,
+        0.0596
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 148,652 B (20,000 tris) -> WEB 390,560 B (20,000 tris, meshopt) / VR 378,932 B (20,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "1ffa27cd119aa5d61b120c49353ccf0955b9a276946eaa0379b8c517b0d1b79b",
+  "downloaded_at": "2026-12-26T13:38:10Z",
+  "verified_at": "2026-12-26T13:38:10Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "heritage",
+    "일본 전통 유물"
+  ],
+  "preview_image": "assets/heritage/si3d_madrepora_pumila_madrep/preview.png",
+  "turntable_image": "assets/heritage/si3d_madrepora_pumila_madrep/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 6744,
+      "vertices": 752,
+      "triangles": 1500,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "8632a7a1e69e1f24086f097e37cd04dc6f1177f583803bbde3eca72e19c418e9",
+      "repo_file": "assets/heritage/si3d_madrepora_pumila_madrep/si3d_madrepora_pumila_madrep_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_madrepora_pumila_madrep/si3d_madrepora_pumila_madrep_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 153088,
+      "vertices": 13910,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "171a5ff4f006f3614e55dbb8c0e7fb9866df032dab9ff045987a63ac9bbfdc55"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 143204,
+      "vertices": 13910,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "3c960da1991e22412abc731a4d3daca0792a94e72a5dec065e47aca2e535b320"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 148652,
+      "vertices": 13910,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "1ffa27cd119aa5d61b120c49353ccf0955b9a276946eaa0379b8c517b0d1b79b"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 378932,
+      "vertices": 13910,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "3bc46c65b7ec470e47a53d0160732d866ec2a6de4fa0e709ea29b6af95d15bda",
+      "repo_file": "assets/heritage/si3d_madrepora_pumila_madrep/si3d_madrepora_pumila_madrep_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_madrepora_pumila_madrep/si3d_madrepora_pumila_madrep_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 390560,
+      "vertices": 13910,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "aa61466c6fd12038fa16f527b84df6845503e2fcec3104b04536f59e238fc891",
+      "repo_file": "assets/heritage/si3d_madrepora_pumila_madrep/si3d_madrepora_pumila_madrep_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_madrepora_pumila_madrep/si3d_madrepora_pumila_madrep_web.glb"
+    }
+  }
+}

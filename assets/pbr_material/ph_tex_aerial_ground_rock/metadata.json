@@ -1,0 +1,153 @@
+{
+  "asset_id": "ph_tex_aerial_ground_rock",
+  "name": "Aerial Ground Rock PBR",
+  "name_ko": "Aerial Ground Rock PBR 재질",
+  "description": "Photoscanned CC0 PBR texture set from Poly Haven (aerial_ground_rock).",
+  "description_ko": "",
+  "category": "pbr_material",
+  "subcategory": "terrain",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Rob Tuytel",
+  "source_url": "https://polyhaven.com/a/aerial_ground_rock",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/aerial_ground_rock/aerial_ground_rock_diff_2k.jpg",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Aerial Ground Rock PBR' by Rob Tuytel via Poly Haven (https://polyhaven.com/a/aerial_ground_rock) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Aerial Ground Rock PBR' by Rob Tuytel via Poly Haven (https://polyhaven.com/a/aerial_ground_rock) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 5,320,512 B (8,832 tris) -> WEB 1,011,264 B (8,832 tris, meshopt) / VR 863,500 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "5684e324b1015a66f2a7c50bddc585ef8c8c7b44c6ea7599e38235c6322bd1e4",
+  "downloaded_at": "2026-12-26T13:27:27Z",
+  "verified_at": "2026-12-26T13:27:27Z",
+  "tags": [
+    "stones",
+    "dry",
+    "cc0",
+    "mud",
+    "pbr",
+    "dirt",
+    "texture",
+    "rocks",
+    "4k",
+    "polyhaven"
+  ],
+  "preview_image": "assets/pbr_material/ph_tex_aerial_ground_rock/preview.png",
+  "turntable_image": "assets/pbr_material/ph_tex_aerial_ground_rock/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/ph_tex_aerial_ground_rock/ph_tex_aerial_ground_rock_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_aerial_ground_rock/ph_tex_aerial_ground_rock_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1514628,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "5b8d9f210be568b0bc7ba673bb4343420686b6bed47d43bf14ebae22b3086f42"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5973976,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "4d5911cd04fb9d45bd9f01e11be37b9b983d31e27c991d60341aefdf9480a60a"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 5320512,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "5684e324b1015a66f2a7c50bddc585ef8c8c7b44c6ea7599e38235c6322bd1e4"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 863500,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "c06b7c5c9f719b3f510603473e1803b74c026283b98a6cf78fed0ebfb5694b6c",
+      "repo_file": "assets/pbr_material/ph_tex_aerial_ground_rock/ph_tex_aerial_ground_rock_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_aerial_ground_rock/ph_tex_aerial_ground_rock_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1011264,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "22fe195d2725a3fa3093398add859c7abdb2d8ed967ac18f74a54c78b4b34462",
+      "repo_file": "assets/pbr_material/ph_tex_aerial_ground_rock/ph_tex_aerial_ground_rock_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_aerial_ground_rock/ph_tex_aerial_ground_rock_web.glb"
+    }
+  }
+}

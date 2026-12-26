@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_cebus_olivaceus_mandible_cebus_",
+  "name": "Cebus olivaceus: Mandible",
+  "name_ko": "Cebus olivaceus: Mandible (스미소니언 자연사 골격 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Cebus olivaceus: Mandible).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Cebus olivaceus: Mandible).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "S",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:c1a5485d-458f-45d1-b3e9-68d0f9df0755/USNM449466_mandible_-200-150k-4096-high.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Cebus olivaceus: Mandible' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Cebus olivaceus: Mandible' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 92129,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 4096,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -26.8537,
+        0,
+        -31.447
+      ],
+      "max": [
+        26.8537,
+        35.1842,
+        31.447
+      ],
+      "size": [
+        53.7073,
+        35.1842,
+        62.894
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,530,752 B (150,000 tris) -> WEB 730,648 B (35,000 tris, meshopt) / VR 313,692 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "2f5323dc9c6c570aab7aa2a4914abc126e48a18ba78c083e590797d2cd8557fb",
+  "downloaded_at": "2026-12-26T14:39:04Z",
+  "verified_at": "2026-12-26T14:39:04Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사 골격 표본"
+  ],
+  "preview_image": "assets/nature/si3d_cebus_olivaceus_mandible_cebus_/preview.png",
+  "turntable_image": "assets/nature/si3d_cebus_olivaceus_mandible_cebus_/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 13396,
+      "vertices": 1369,
+      "triangles": 2964,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "8ba7193182227edfb64ca27d088fba4a47ac4c3978cbc96c841e5088998f73f6",
+      "repo_file": "assets/nature/si3d_cebus_olivaceus_mandible_cebus_/si3d_cebus_olivaceus_mandible_cebus__collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_cebus_olivaceus_mandible_cebus_/si3d_cebus_olivaceus_mandible_cebus__collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 652912,
+      "vertices": 66603,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "ae5fde33c03b5bd9e9a64b9986d99abeec211990f641f9a0d0069d10b9f6c78b"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1611408,
+      "vertices": 92100,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "87c760f31602bea87df61633fa1e47231a090f768148db182cad3c4199567ea7"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1530752,
+      "vertices": 92129,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "original",
+      "checksum": "2f5323dc9c6c570aab7aa2a4914abc126e48a18ba78c083e590797d2cd8557fb"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 313692,
+      "vertices": 12044,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "7d7ed6ba339fb45001866316ed77befc84275d2d7d113e0d2665b3984188a295",
+      "repo_file": "assets/nature/si3d_cebus_olivaceus_mandible_cebus_/si3d_cebus_olivaceus_mandible_cebus__vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_cebus_olivaceus_mandible_cebus_/si3d_cebus_olivaceus_mandible_cebus__vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 730648,
+      "vertices": 29296,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "509220937bf91f6216526552ab1d3ecddeaa55193f64e07c7a0d1ce0f00018f9",
+      "repo_file": "assets/nature/si3d_cebus_olivaceus_mandible_cebus_/si3d_cebus_olivaceus_mandible_cebus__web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_cebus_olivaceus_mandible_cebus_/si3d_cebus_olivaceus_mandible_cebus__web.glb"
+    }
+  }
+}

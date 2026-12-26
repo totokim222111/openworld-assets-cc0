@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_semnopithecus_entellus_cranium_semnop",
+  "name": "Semnopithecus entellus: Cranium",
+  "name_ko": "Semnopithecus entellus: Cranium (스미소니언 두개골 화석)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Semnopithecus entellus: Cranium).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Semnopithecus entellus: Cranium).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:a04ac447-8ec6-49bc-83ff-22c9fdc58e7b/USNM269058_cranium_-600_dec-150k-1024-low.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Semnopithecus entellus: Cranium' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Semnopithecus entellus: Cranium' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 137953,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -48.2355,
+        0,
+        -60.3284
+      ],
+      "max": [
+        48.2355,
+        64.3459,
+        60.3284
+      ],
+      "size": [
+        96.4709,
+        64.3459,
+        120.6568
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 97.0,
+    "game_ready_score": 85.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,433,764 B (150,000 tris) -> WEB 1,770,044 B (51,394 tris, meshopt) / VR 1,531,104 B (51,392 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "a4b5da1831dea2b08aa0c003c98d96ed9ed348f501ec146e77fd67b3dcfdf961",
+  "downloaded_at": "2026-12-26T14:47:18Z",
+  "verified_at": "2026-12-26T14:47:18Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "두개골 화석"
+  ],
+  "preview_image": "assets/nature/si3d_semnopithecus_entellus_cranium_semnop/preview.png",
+  "turntable_image": "assets/nature/si3d_semnopithecus_entellus_cranium_semnop/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 22276,
+      "vertices": 969,
+      "triangles": 2942,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "f60b6d1fff020fe35f59fa8569d96723225ea71f054ba25884d8869da145fc2f",
+      "repo_file": "assets/nature/si3d_semnopithecus_entellus_cranium_semnop/si3d_semnopithecus_entellus_cranium_semnop_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_semnopithecus_entellus_cranium_semnop/si3d_semnopithecus_entellus_cranium_semnop_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 950464,
+      "vertices": 108674,
+      "triangles": 99978,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "09b5929b5ed40a40988a4f5775724107595a0532e41646281b9925d97de03033"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1174320,
+      "vertices": 137947,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "c1d90081f23682b4f8b517e04d33b8392b9d0fa94e28ff74c28d026eed95fbd5"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1433764,
+      "vertices": 137953,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "a4b5da1831dea2b08aa0c003c98d96ed9ed348f501ec146e77fd67b3dcfdf961"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1531104,
+      "vertices": 69305,
+      "triangles": 51392,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "80c0008250c7e51704209026fac1d718ab25b35ca57f1d08232a5c9d072a6b9e",
+      "repo_file": "assets/nature/si3d_semnopithecus_entellus_cranium_semnop/si3d_semnopithecus_entellus_cranium_semnop_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_semnopithecus_entellus_cranium_semnop/si3d_semnopithecus_entellus_cranium_semnop_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1770044,
+      "vertices": 69318,
+      "triangles": 51394,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "1593d5ee6e10cae576b733b6a9e5329f7a0b50a68ebb475dd2df575ee55fb7c2",
+      "repo_file": "assets/nature/si3d_semnopithecus_entellus_cranium_semnop/si3d_semnopithecus_entellus_cranium_semnop_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_semnopithecus_entellus_cranium_semnop/si3d_semnopithecus_entellus_cranium_semnop_web.glb"
+    }
+  }
+}

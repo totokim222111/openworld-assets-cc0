@@ -1,0 +1,157 @@
+{
+  "asset_id": "acg_travertine010",
+  "name": "Travertine010 PBR Material",
+  "name_ko": "Travertine010 PBR 재질 (4K CC0)",
+  "description": "Seamless CC0 PBR material set from ambientCG (Material; tags: 10, bright, marble, orange, red, stone, travertine).",
+  "description_ko": "ambientCG 공개 CC0 PBR 텍스처 세트 (Material).",
+  "category": "pbr_material",
+  "subcategory": "material",
+  "asset_tier": "B",
+  "country": "DE",
+  "region": "Europe",
+  "location": "",
+  "provider": "ambientCG",
+  "author": "Lennart Demes (ambientCG)",
+  "source_url": "https://ambientcg.com/view?id=Travertine010",
+  "original_download_url": "https://ambientcg.com/get?file=Travertine010_2K-JPG.zip",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Travertine010 PBR Material' by Lennart Demes (ambientCG) via ambientCG (https://ambientcg.com/view?id=Travertine010) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Travertine010 PBR Material' by Lennart Demes (ambientCG) via ambientCG (https://ambientcg.com/view?id=Travertine010) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 11,220,853 B (8,832 tris) -> WEB 586,312 B (8,832 tris, meshopt) / VR 538,308 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "c63944b829051d01342f0947075170136652b36015384fe67415f9dc83d60e1b",
+  "downloaded_at": "2026-12-26T15:18:34Z",
+  "verified_at": "2026-12-26T15:18:34Z",
+  "tags": [
+    "orange",
+    "cc0",
+    "stone",
+    "4k",
+    "bright",
+    "ambientcg",
+    "pbr",
+    "marble",
+    "texture",
+    "텍스처",
+    "10",
+    "재질",
+    "red",
+    "travertine"
+  ],
+  "preview_image": "assets/pbr_material/acg_travertine010/preview.png",
+  "turntable_image": "assets/pbr_material/acg_travertine010/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/acg_travertine010/acg_travertine010_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_travertine010/acg_travertine010_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1089676,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "7b40af3a32bbdd9f458b6c2ce0c88ffef79a298c074896fb7a13db42d470961b"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 3751896,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "0f225949df7713409904841fca34e17862d08fd86769602c636a38e3894ef8ab"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 11220853,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "c63944b829051d01342f0947075170136652b36015384fe67415f9dc83d60e1b"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 538308,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "dd72b16d50bae5a22d5de6f8f449425987dd06347e51be3b625cf46f2a93c41c",
+      "repo_file": "assets/pbr_material/acg_travertine010/acg_travertine010_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_travertine010/acg_travertine010_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 586312,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "a89c6ff4e4c98f5ccd2bf7a71c67d1484d0e21b6434f2e4f4aa7c6a7675326c1",
+      "repo_file": "assets/pbr_material/acg_travertine010/acg_travertine010_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_travertine010/acg_travertine010_web.glb"
+    }
+  }
+}

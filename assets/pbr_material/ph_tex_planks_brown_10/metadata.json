@@ -1,0 +1,157 @@
+{
+  "asset_id": "ph_tex_planks_brown_10",
+  "name": "Planks Brown 10 PBR Material",
+  "name_ko": "Planks Brown 10 PBR 텍스처",
+  "description": "4K/8K scanned CC0 PBR material from Poly Haven (wood, wall, man made, outdoor).",
+  "description_ko": "Poly Haven 스캔 CC0 4K PBR 재질 (wood, wall, man made, outdoor).",
+  "category": "pbr_material",
+  "subcategory": "wood",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Rob Tuytel",
+  "source_url": "https://polyhaven.com/a/planks_brown_10",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/planks_brown_10/planks_brown_10_diff_2k.jpg",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Planks Brown 10 PBR Material' by Rob Tuytel via Poly Haven (https://polyhaven.com/a/planks_brown_10) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Planks Brown 10 PBR Material' by Rob Tuytel via Poly Haven (https://polyhaven.com/a/planks_brown_10) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 3,763,504 B (8,832 tris) -> WEB 803,784 B (8,832 tris, meshopt) / VR 700,620 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "dc9b770de7633f3ebcca7f157932f19fdcc9e3105e68355b1ce4bdd20058cbbb",
+  "downloaded_at": "2026-12-26T13:19:26Z",
+  "verified_at": "2026-12-26T13:19:26Z",
+  "tags": [
+    "wood",
+    "old",
+    "rough",
+    "polyhaven",
+    "cc0",
+    "4k",
+    "outdoor",
+    "man made",
+    "discolored",
+    "wall",
+    "planks",
+    "pbr",
+    "texture",
+    "weathered"
+  ],
+  "preview_image": "assets/pbr_material/ph_tex_planks_brown_10/preview.png",
+  "turntable_image": "assets/pbr_material/ph_tex_planks_brown_10/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/ph_tex_planks_brown_10/ph_tex_planks_brown_10_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_planks_brown_10/ph_tex_planks_brown_10_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1307148,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "4e492efab0aa02742f89b5070517505c620af5b069b23b446084bf8044797dac"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 4416976,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "6e32cb975112c64900cdf63c96a3fe8fb4e7f533038629565c072a920ba5cf97"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 3763504,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "dc9b770de7633f3ebcca7f157932f19fdcc9e3105e68355b1ce4bdd20058cbbb"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 700620,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "09ccb55adc109d2b35e903c6df80f2078f9c42476f7daee7d887f23bfc9fb5fb",
+      "repo_file": "assets/pbr_material/ph_tex_planks_brown_10/ph_tex_planks_brown_10_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_planks_brown_10/ph_tex_planks_brown_10_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 803784,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "a9e4ea4db19f78528912429df48ec83f27767c6babd57b73cfe6e23223048694",
+      "repo_file": "assets/pbr_material/ph_tex_planks_brown_10/ph_tex_planks_brown_10_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_planks_brown_10/ph_tex_planks_brown_10_web.glb"
+    }
+  }
+}

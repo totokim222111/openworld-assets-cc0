@@ -1,0 +1,163 @@
+{
+  "asset_id": "ph_tex_muddy_tracks",
+  "name": "Muddy Tracks PBR",
+  "name_ko": "Muddy Tracks PBR 재질",
+  "description": "Photoscanned CC0 PBR texture set from Poly Haven (muddy_tracks).",
+  "description_ko": "",
+  "category": "pbr_material",
+  "subcategory": "floor",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Amal Kumar",
+  "source_url": "https://polyhaven.com/a/muddy_tracks",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/muddy_tracks/muddy_tracks_diff_2k.jpg",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Muddy Tracks PBR' by Amal Kumar via Poly Haven (https://polyhaven.com/a/muddy_tracks) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Muddy Tracks PBR' by Amal Kumar via Poly Haven (https://polyhaven.com/a/muddy_tracks) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 5,342,668 B (8,832 tris) -> WEB 1,142,900 B (8,832 tris, meshopt) / VR 985,488 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "08f512a253fa1e2b4175546bb7f64d343d6abe87b3941e53a13cd0b35b215f9b",
+  "downloaded_at": "2026-12-26T13:49:02Z",
+  "verified_at": "2026-12-26T13:49:02Z",
+  "tags": [
+    "pbr",
+    "organic",
+    "dirty",
+    "earth",
+    "loose earth",
+    "tracks",
+    "mud",
+    "muddy terrain",
+    "muddy surface",
+    "moist ground",
+    "4k",
+    "earthy",
+    "wet",
+    "tire tracks",
+    "off-road",
+    "cc0",
+    "texture",
+    "polyhaven",
+    "soil",
+    "outdoor"
+  ],
+  "preview_image": "assets/pbr_material/ph_tex_muddy_tracks/preview.png",
+  "turntable_image": "assets/pbr_material/ph_tex_muddy_tracks/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/ph_tex_muddy_tracks/ph_tex_muddy_tracks_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_muddy_tracks/ph_tex_muddy_tracks_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1646260,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "955a237520cd8288d4ba0313d37b6a6957b59b5c6801a8e848fba5ec6007e29a"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5996136,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "54e6b093468f6e029cb4255a4ef55706e39d0f6db18b2b97d30c434769494938"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 5342668,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "08f512a253fa1e2b4175546bb7f64d343d6abe87b3941e53a13cd0b35b215f9b"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 985488,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "ab792ec4d8a1bcd483bd5bd2d937cf02475fafc4eb252e8bcc0b3e7ee1709e43",
+      "repo_file": "assets/pbr_material/ph_tex_muddy_tracks/ph_tex_muddy_tracks_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_muddy_tracks/ph_tex_muddy_tracks_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1142900,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "591901590102cd60f699112eadaa532bc5a09ea790bc938502c653381065dc8c",
+      "repo_file": "assets/pbr_material/ph_tex_muddy_tracks/ph_tex_muddy_tracks_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_muddy_tracks/ph_tex_muddy_tracks_web.glb"
+    }
+  }
+}

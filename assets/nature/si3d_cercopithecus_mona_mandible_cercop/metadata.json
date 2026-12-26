@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_cercopithecus_mona_mandible_cercop",
+  "name": "Cercopithecus mona: Mandible",
+  "name_ko": "Cercopithecus mona: Mandible (스미소니언 자연사 골격 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Cercopithecus mona: Mandible).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Cercopithecus mona: Mandible).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "S",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:7e4573f6-7360-454f-83c8-3e6d0397a5b0/USNM481007_mandible_-100-150k-4096-high.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Cercopithecus mona: Mandible' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Cercopithecus mona: Mandible' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 79569,
+    "triangles": 127314,
+    "materials": 1,
+    "texture_resolution": 4096,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -25.1401,
+        0,
+        -30.7986
+      ],
+      "max": [
+        25.1401,
+        30.432,
+        30.7986
+      ],
+      "size": [
+        50.2801,
+        30.432,
+        61.5972
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,086,652 B (127,314 tris) -> WEB 700,444 B (35,000 tris, meshopt) / VR 298,548 B (11,998 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "983ab7aaccbaa617921a8dd51415bfe74daffac6201f0e7c183e269b0709aa91",
+  "downloaded_at": "2026-12-26T14:39:54Z",
+  "verified_at": "2026-12-26T14:39:54Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사 골격 표본"
+  ],
+  "preview_image": "assets/nature/si3d_cercopithecus_mona_mandible_cercop/preview.png",
+  "turntable_image": "assets/nature/si3d_cercopithecus_mona_mandible_cercop/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 11988,
+      "vertices": 1170,
+      "triangles": 2508,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "fef35918d22cffee36b2b63608dce566382b9d4d5d13657ef287c6297002b42b",
+      "repo_file": "assets/nature/si3d_cercopithecus_mona_mandible_cercop/si3d_cercopithecus_mona_mandible_cercop_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_cercopithecus_mona_mandible_cercop/si3d_cercopithecus_mona_mandible_cercop_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 566604,
+      "vertices": 65432,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "13a400434b6852b58bfb166a063d096420c4ba29c852c740301ef33bd21ccb49"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1124672,
+      "vertices": 79567,
+      "triangles": 127310,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "0997237850f7e432b128ee7e2be31d37b500020faebf94d65650a2e54a67a817"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1086652,
+      "vertices": 79569,
+      "triangles": 127314,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "original",
+      "checksum": "983ab7aaccbaa617921a8dd51415bfe74daffac6201f0e7c183e269b0709aa91"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 298548,
+      "vertices": 11583,
+      "triangles": 11998,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "5a671b81e684c5f6ef6cda9913599db2ce0a4676bf15a513b14c09415dc9fa53",
+      "repo_file": "assets/nature/si3d_cercopithecus_mona_mandible_cercop/si3d_cercopithecus_mona_mandible_cercop_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_cercopithecus_mona_mandible_cercop/si3d_cercopithecus_mona_mandible_cercop_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 700444,
+      "vertices": 28736,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "da1d229a5b12e88731608d74428800f94413cdf66b9dba07757f55555cea2744",
+      "repo_file": "assets/nature/si3d_cercopithecus_mona_mandible_cercop/si3d_cercopithecus_mona_mandible_cercop_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_cercopithecus_mona_mandible_cercop/si3d_cercopithecus_mona_mandible_cercop_web.glb"
+    }
+  }
+}

@@ -1,0 +1,159 @@
+{
+  "asset_id": "ph_tex_road_damaged_clean",
+  "name": "Road Damaged Clean PBR",
+  "name_ko": "Road Damaged Clean PBR 재질",
+  "description": "Photoscanned CC0 PBR texture set from Poly Haven (road_damaged_clean).",
+  "description_ko": "",
+  "category": "pbr_material",
+  "subcategory": "asphalt",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Dimitrios Savva",
+  "source_url": "https://polyhaven.com/a/road_damaged_clean",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/road_damaged_clean/road_damaged_clean_diff_2k.jpg",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Road Damaged Clean PBR' by Dimitrios Savva via Poly Haven (https://polyhaven.com/a/road_damaged_clean) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Road Damaged Clean PBR' by Dimitrios Savva via Poly Haven (https://polyhaven.com/a/road_damaged_clean) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 5,015,132 B (8,832 tris) -> WEB 936,984 B (8,832 tris, meshopt) / VR 784,812 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "2c8f17303cf9cb5a20f6699029a9edc2de5397ce7a67c9f12883fa3b23568269",
+  "downloaded_at": "2026-12-26T13:17:19Z",
+  "verified_at": "2026-12-26T13:17:19Z",
+  "tags": [
+    "asphalt",
+    "granular",
+    "pitted",
+    "tar",
+    "polyhaven",
+    "rough",
+    "cc0",
+    "pbr",
+    "dusty",
+    "texture",
+    "dirty",
+    "weathered",
+    "road",
+    "bumpy",
+    "4k",
+    "asphalt road"
+  ],
+  "preview_image": "assets/pbr_material/ph_tex_road_damaged_clean/preview.png",
+  "turntable_image": "assets/pbr_material/ph_tex_road_damaged_clean/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/ph_tex_road_damaged_clean/ph_tex_road_damaged_clean_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_road_damaged_clean/ph_tex_road_damaged_clean_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1440348,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "f9f4a4699667d3993450175336ac7f1f8ed65277e7b5df084ee14514be0fb502"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5668600,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "15c976a3df74f174dc6a93a0805a23c56c542ec489a5ef9d3dcd0b268df3a65a"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 5015132,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "2c8f17303cf9cb5a20f6699029a9edc2de5397ce7a67c9f12883fa3b23568269"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 784812,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "25628ec850654efae482aede5affba8c46b5075f668b5f6c03147219c5ce370c",
+      "repo_file": "assets/pbr_material/ph_tex_road_damaged_clean/ph_tex_road_damaged_clean_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_road_damaged_clean/ph_tex_road_damaged_clean_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 936984,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "6cb8c84b5ffd1216d90d23dd1ae3229c91fe7e7cf977d16c5995ce89b5cb09a5",
+      "repo_file": "assets/pbr_material/ph_tex_road_damaged_clean/ph_tex_road_damaged_clean_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_road_damaged_clean/ph_tex_road_damaged_clean_web.glb"
+    }
+  }
+}

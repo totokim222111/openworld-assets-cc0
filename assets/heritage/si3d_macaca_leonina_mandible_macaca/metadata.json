@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_macaca_leonina_mandible_macaca",
+  "name": "Macaca leonina: Mandible",
+  "name_ko": "Macaca leonina: Mandible (스미소니언 박물관 두상 조각)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Macaca leonina: Mandible).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Macaca leonina: Mandible).",
+  "category": "heritage",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:25e11054-9809-47b4-9293-2ea814d0053a/USNM124022_mandible_-400-150k-4096-high.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Macaca leonina: Mandible' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Macaca leonina: Mandible' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 107815,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 4096,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -32.1375,
+        0,
+        -38.493
+      ],
+      "max": [
+        32.1375,
+        43.8571,
+        38.493
+      ],
+      "size": [
+        64.2749,
+        43.8571,
+        76.9861
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 3,027,816 B (150,000 tris) -> WEB 2,137,616 B (89,999 tris, meshopt) / VR 937,080 B (34,998 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "4ebd94ed14c992fe74fc992e813dccffa38e7086ac4d442f013fc1041758a59a",
+  "downloaded_at": "2026-12-26T14:55:07Z",
+  "verified_at": "2026-12-26T14:55:07Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "heritage",
+    "박물관 두상 조각"
+  ],
+  "preview_image": "assets/heritage/si3d_macaca_leonina_mandible_macaca/preview.png",
+  "turntable_image": "assets/heritage/si3d_macaca_leonina_mandible_macaca/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 18064,
+      "vertices": 1194,
+      "triangles": 2865,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "2dd6995beefa3ca94408dac5cbd17f5be64f0f6d06565c55af76539013de3abb",
+      "repo_file": "assets/heritage/si3d_macaca_leonina_mandible_macaca/si3d_macaca_leonina_mandible_macaca_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_macaca_leonina_mandible_macaca/si3d_macaca_leonina_mandible_macaca_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1915036,
+      "vertices": 107815,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "d5a929c62bd83703f17674afef9917246cbbb404b7fbba9c208a653bcffc5f1d"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 3008584,
+      "vertices": 107815,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "5d51d993dad75b311319b47618c7b3b5526d21400910f0478ed278cff1d187d9"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 3027816,
+      "vertices": 107815,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "original",
+      "checksum": "4ebd94ed14c992fe74fc992e813dccffa38e7086ac4d442f013fc1041758a59a"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 937080,
+      "vertices": 36585,
+      "triangles": 34998,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "a14e580c155eb81123b2335e4e06ae146dcd33bde457327cecc41cddede797ec",
+      "repo_file": "assets/heritage/si3d_macaca_leonina_mandible_macaca/si3d_macaca_leonina_mandible_macaca_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_macaca_leonina_mandible_macaca/si3d_macaca_leonina_mandible_macaca_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 2137616,
+      "vertices": 75560,
+      "triangles": 89999,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "52b225d7b56a935857c4f676c06403fa5a067436770d849444e6d7db979693fa",
+      "repo_file": "assets/heritage/si3d_macaca_leonina_mandible_macaca/si3d_macaca_leonina_mandible_macaca_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_macaca_leonina_mandible_macaca/si3d_macaca_leonina_mandible_macaca_web.glb"
+    }
+  }
+}

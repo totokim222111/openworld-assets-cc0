@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_madracis_formosa_madrac",
+  "name": "Madracis formosa",
+  "name_ko": "Madracis formosa (스미소니언 조각상·유물)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Madracis formosa).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Madracis formosa).",
+  "category": "heritage",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "S",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:78c14966-ff41-4a1d-98f4-359931135112/Madracis_formosa-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Madracis formosa' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Madracis formosa' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 15408,
+    "triangles": 20000,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.1165,
+        0,
+        -0.0317
+      ],
+      "max": [
+        0.1165,
+        0.1392,
+        0.0317
+      ],
+      "size": [
+        0.2329,
+        0.1392,
+        0.0635
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 185,416 B (20,000 tris) -> WEB 456,604 B (20,000 tris, meshopt) / VR 440,468 B (20,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "3b0e43eb4b0ce8dfca0533e3fa1223410794349d063cf428e0d8858d36ecd0a3",
+  "downloaded_at": "2026-12-26T13:17:16Z",
+  "verified_at": "2026-12-26T13:17:16Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "heritage",
+    "조각상·유물"
+  ],
+  "preview_image": "assets/heritage/si3d_madracis_formosa_madrac/preview.png",
+  "turntable_image": "assets/heritage/si3d_madracis_formosa_madrac/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 6812,
+      "vertices": 723,
+      "triangles": 1500,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "28412c4dcc8569dae104c61fbefb706458107b27a278129735346092311763a8",
+      "repo_file": "assets/heritage/si3d_madracis_formosa_madrac/si3d_madracis_formosa_madrac_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_madracis_formosa_madrac/si3d_madracis_formosa_madrac_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 196216,
+      "vertices": 15408,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "fc9e2df9cef270350563fbaaa095b736aad0d8a6337fe03298cc38604551057b"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 169912,
+      "vertices": 15408,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "2d1ce7c62fe37e97d37eab393eb39c8a9dfb851afa49fca5cd9328f8b6ec1153"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 185416,
+      "vertices": 15408,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "3b0e43eb4b0ce8dfca0533e3fa1223410794349d063cf428e0d8858d36ecd0a3"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 440468,
+      "vertices": 15408,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "fce571b1b833e6a840fbd3881d473b4c3db76f807497a5da261f607507a0eb3a",
+      "repo_file": "assets/heritage/si3d_madracis_formosa_madrac/si3d_madracis_formosa_madrac_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_madracis_formosa_madrac/si3d_madracis_formosa_madrac_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 456604,
+      "vertices": 15408,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "1de817379643e61805598893fca51f948f9610b6b921dea139e379e8cbaeb4eb",
+      "repo_file": "assets/heritage/si3d_madracis_formosa_madrac/si3d_madracis_formosa_madrac_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_madracis_formosa_madrac/si3d_madracis_formosa_madrac_web.glb"
+    }
+  }
+}

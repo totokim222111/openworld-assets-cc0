@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_nomascus_concolor_cranium_nomasc",
+  "name": "Nomascus concolor: Cranium",
+  "name_ko": "Nomascus concolor: Cranium (스미소니언 두개골 화석)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Nomascus concolor: Cranium).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Nomascus concolor: Cranium).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:eb20fb0a-66ac-4eb9-a402-b53ad80b12dd/USNM464992_cranium_-600_dec-150k-4096-high.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Nomascus concolor: Cranium' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Nomascus concolor: Cranium' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 125820,
+    "triangles": 149999,
+    "materials": 1,
+    "texture_resolution": 4096,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -36.1491,
+        0,
+        -55.6555
+      ],
+      "max": [
+        36.1491,
+        68.7855,
+        55.6555
+      ],
+      "size": [
+        72.2981,
+        68.7855,
+        111.311
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 85.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 5,063,052 B (149,999 tris) -> WEB 1,323,164 B (36,358 tris, meshopt) / VR 1,091,468 B (36,303 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "70ced89d100c80727211bd6e248b9681263611dfa5d2d7ead76248ca62e34bb7",
+  "downloaded_at": "2026-12-26T14:46:36Z",
+  "verified_at": "2026-12-26T14:46:36Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "두개골 화석"
+  ],
+  "preview_image": "assets/nature/si3d_nomascus_concolor_cranium_nomasc/preview.png",
+  "turntable_image": "assets/nature/si3d_nomascus_concolor_cranium_nomasc/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 21308,
+      "vertices": 1020,
+      "triangles": 2902,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "915f4d1f0db4bed037a301ff769d7cda98e377f5b06e0d8e81051e8e0ee1ade0",
+      "repo_file": "assets/nature/si3d_nomascus_concolor_cranium_nomasc/si3d_nomascus_concolor_cranium_nomasc_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_nomascus_concolor_cranium_nomasc/si3d_nomascus_concolor_cranium_nomasc_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1560892,
+      "vertices": 97782,
+      "triangles": 99974,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "227800ba7ac72f9c9bbb86699636776d8c14073b0c32b60ea63de8b2639f33a6"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 4901212,
+      "vertices": 125820,
+      "triangles": 149999,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "5273ef605c812afda708448c3f9f216932eb7890a2c6ab54ebfa4e7b174afe1c"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 5063052,
+      "vertices": 125820,
+      "triangles": 149999,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "original",
+      "checksum": "70ced89d100c80727211bd6e248b9681263611dfa5d2d7ead76248ca62e34bb7"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1091468,
+      "vertices": 48283,
+      "triangles": 36303,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "b0c2c6b1a1f8985ff14751c2027ef095acec394cc6ae801a749551ba48e680ad",
+      "repo_file": "assets/nature/si3d_nomascus_concolor_cranium_nomasc/si3d_nomascus_concolor_cranium_nomasc_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_nomascus_concolor_cranium_nomasc/si3d_nomascus_concolor_cranium_nomasc_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1323164,
+      "vertices": 48339,
+      "triangles": 36358,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "74f8453ab3f107bf31b9e1c7f3b70112911a266cf246a70679eadf2d3dd4db08",
+      "repo_file": "assets/nature/si3d_nomascus_concolor_cranium_nomasc/si3d_nomascus_concolor_cranium_nomasc_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_nomascus_concolor_cranium_nomasc/si3d_nomascus_concolor_cranium_nomasc_web.glb"
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_allenopithecus_nigroviridis_mandib_alleno",
+  "name": "Allenopithecus nigroviridis: Mandible",
+  "name_ko": "Allenopithecus nigroviridis: Mandible (스미소니언 자연사 골격 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Allenopithecus nigroviridis: Mandible).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Allenopithecus nigroviridis: Mandible).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "S",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:14800bdd-6a3e-4596-a423-e2cdfaafa62c/USNM395131_mandible_-300-150k-4096-high.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Allenopithecus nigroviridis: Mandible' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Allenopithecus nigroviridis: Mandible' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 96174,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 4096,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -26.0065,
+        0,
+        -34.41
+      ],
+      "max": [
+        26.0065,
+        35.0296,
+        34.41
+      ],
+      "size": [
+        52.0129,
+        35.0296,
+        68.8199
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,918,836 B (150,000 tris) -> WEB 769,256 B (35,000 tris, meshopt) / VR 331,332 B (11,996 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "b56814f07c38e55ca205e0dcb363a1bd7cbc416ef34879f1275c6f7aa43bee1d",
+  "downloaded_at": "2026-12-26T14:40:06Z",
+  "verified_at": "2026-12-26T14:40:06Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사 골격 표본"
+  ],
+  "preview_image": "assets/nature/si3d_allenopithecus_nigroviridis_mandib_alleno/preview.png",
+  "turntable_image": "assets/nature/si3d_allenopithecus_nigroviridis_mandib_alleno/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 14648,
+      "vertices": 1311,
+      "triangles": 2922,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "19c8aaf7e47a79a8ccb330a2f566c31c52d79addcfa933aaf7c75db280da7bc5",
+      "repo_file": "assets/nature/si3d_allenopithecus_nigroviridis_mandib_alleno/si3d_allenopithecus_nigroviridis_mandib_alleno_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_allenopithecus_nigroviridis_mandib_alleno/si3d_allenopithecus_nigroviridis_mandib_alleno_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 726476,
+      "vertices": 70408,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "27873751af4ac19143a6e4d7ac4926da08e67473c2c5f123683abb0f8e6c106f"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1976372,
+      "vertices": 96174,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "2cfe521ba56e318f7bd991af032a53852735f4c6521ef673294a0418bcb77f0a"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1918836,
+      "vertices": 96174,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "original",
+      "checksum": "b56814f07c38e55ca205e0dcb363a1bd7cbc416ef34879f1275c6f7aa43bee1d"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 331332,
+      "vertices": 12955,
+      "triangles": 11996,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "cf4fe3ed22e47082fac45876c1b9b3d16d972036ac4547095164193ad995d61f",
+      "repo_file": "assets/nature/si3d_allenopithecus_nigroviridis_mandib_alleno/si3d_allenopithecus_nigroviridis_mandib_alleno_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_allenopithecus_nigroviridis_mandib_alleno/si3d_allenopithecus_nigroviridis_mandib_alleno_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 769256,
+      "vertices": 30786,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "8209da73b21682a72dfac94a58d5cfb72eaad77dc2a26b4e69a184d6e4c5fb46",
+      "repo_file": "assets/nature/si3d_allenopithecus_nigroviridis_mandib_alleno/si3d_allenopithecus_nigroviridis_mandib_alleno_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_allenopithecus_nigroviridis_mandib_alleno/si3d_allenopithecus_nigroviridis_mandib_alleno_web.glb"
+    }
+  }
+}

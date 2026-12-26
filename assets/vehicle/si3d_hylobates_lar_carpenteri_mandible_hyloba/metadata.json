@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_hylobates_lar_carpenteri_mandible_hyloba",
+  "name": "Hylobates lar carpenteri: Mandible",
+  "name_ko": "Hylobates lar carpenteri: Mandible (스미소니언 화성 탐사 장비)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Hylobates lar carpenteri: Mandible).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Hylobates lar carpenteri: Mandible).",
+  "category": "vehicle",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "S",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:41f923eb-f8f0-48bd-98c6-b0e81d8cafd6/USNM307756_mandible_-600-150k-4096-high.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Hylobates lar carpenteri: Mandible' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Hylobates lar carpenteri: Mandible' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 98086,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 4096,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -26.8166,
+        0,
+        -32.4018
+      ],
+      "max": [
+        26.8166,
+        31.9331,
+        32.4018
+      ],
+      "size": [
+        53.6331,
+        31.9331,
+        64.8036
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,242,228 B (150,000 tris) -> WEB 1,034,040 B (45,000 tris, meshopt) / VR 470,116 B (17,990 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "c0ea8030ad346f0e62aad7cacfe470c66476320447957bc6973c57116d5b67fb",
+  "downloaded_at": "2026-12-26T13:40:47Z",
+  "verified_at": "2026-12-26T13:40:47Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "vehicle",
+    "화성 탐사 장비"
+  ],
+  "preview_image": "assets/vehicle/si3d_hylobates_lar_carpenteri_mandible_hyloba/preview.png",
+  "turntable_image": "assets/vehicle/si3d_hylobates_lar_carpenteri_mandible_hyloba/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 14880,
+      "vertices": 1318,
+      "triangles": 2916,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "715183704086bdd4ca0b600afdd75834e8675f7b8adfd5dc5cb7914da0e74ecd",
+      "repo_file": "assets/vehicle/si3d_hylobates_lar_carpenteri_mandible_hyloba/si3d_hylobates_lar_carpenteri_mandible_hyloba_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/vehicle/si3d_hylobates_lar_carpenteri_mandible_hyloba/si3d_hylobates_lar_carpenteri_mandible_hyloba_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 980976,
+      "vertices": 82402,
+      "triangles": 120000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "e9b562e31fcdd460bd0c4036015b709d38639b2bd7470fa1556e10cd87999c7f"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1289744,
+      "vertices": 98086,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "f3a3ec736e1937674790dd45f0b8d493631beee24f217ffbaa24d84ad7d625b3"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1242228,
+      "vertices": 98086,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "original",
+      "checksum": "c0ea8030ad346f0e62aad7cacfe470c66476320447957bc6973c57116d5b67fb"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 470116,
+      "vertices": 18014,
+      "triangles": 17990,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "4e5d0a3b2bb4be3d33de2150a5b0260d7866202b94895e2ce5e6160358c83afc",
+      "repo_file": "assets/vehicle/si3d_hylobates_lar_carpenteri_mandible_hyloba/si3d_hylobates_lar_carpenteri_mandible_hyloba_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/vehicle/si3d_hylobates_lar_carpenteri_mandible_hyloba/si3d_hylobates_lar_carpenteri_mandible_hyloba_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1034040,
+      "vertices": 38731,
+      "triangles": 45000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "b90a36479c8e37841897dfb7bde1250e1721961570fb3f3260ea8fdb9de9a368",
+      "repo_file": "assets/vehicle/si3d_hylobates_lar_carpenteri_mandible_hyloba/si3d_hylobates_lar_carpenteri_mandible_hyloba_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/vehicle/si3d_hylobates_lar_carpenteri_mandible_hyloba/si3d_hylobates_lar_carpenteri_mandible_hyloba_web.glb"
+    }
+  }
+}

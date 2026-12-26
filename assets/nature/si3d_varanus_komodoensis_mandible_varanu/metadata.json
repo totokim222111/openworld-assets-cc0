@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_varanus_komodoensis_mandible_varanu",
+  "name": "Varanus komodoensis: Mandible",
+  "name_ko": "Varanus komodoensis: Mandible (스미소니언 자연사 골격 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Varanus komodoensis: Mandible).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Varanus komodoensis: Mandible).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "S",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:c299f857-a868-4975-b8f4-12d6cef4d97a/USNM101444_mandible_-400-150k-4096-high.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Varanus komodoensis: Mandible' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Varanus komodoensis: Mandible' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 114951,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 4096,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -50.2255,
+        0,
+        -110.5528
+      ],
+      "max": [
+        50.2255,
+        47.4521,
+        110.5528
+      ],
+      "size": [
+        100.451,
+        47.4521,
+        221.1056
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 4,078,280 B (150,000 tris) -> WEB 1,111,244 B (34,998 tris, meshopt) / VR 477,664 B (12,616 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "1aaed4a678dfdfe3ad4aea63ec8b9cf7436f720a18bcb57b0949f8a2bd0dcd07",
+  "downloaded_at": "2026-12-26T13:20:15Z",
+  "verified_at": "2026-12-26T13:20:15Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사 골격 표본"
+  ],
+  "preview_image": "assets/nature/si3d_varanus_komodoensis_mandible_varanu/preview.png",
+  "turntable_image": "assets/nature/si3d_varanus_komodoensis_mandible_varanu/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 17396,
+      "vertices": 1519,
+      "triangles": 2900,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "90d11894ed7b3c83e556d41de3dd3b55756ad5a66a2b07d48d92760bf10a9d81",
+      "repo_file": "assets/nature/si3d_varanus_komodoensis_mandible_varanu/si3d_varanus_komodoensis_mandible_varanu_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_varanus_komodoensis_mandible_varanu/si3d_varanus_komodoensis_mandible_varanu_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1300872,
+      "vertices": 87530,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "b36af440acd52e800aadcabc718b23d7e6cc8d7a057ccae43c4f3e3cf257b0de"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 4032028,
+      "vertices": 114951,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "bc407becc60325aa6e5e15193423ad08ec49da0ebd7c577166cf30eb2a253c28"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 4078280,
+      "vertices": 114951,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "original",
+      "checksum": "1aaed4a678dfdfe3ad4aea63ec8b9cf7436f720a18bcb57b0949f8a2bd0dcd07"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 477664,
+      "vertices": 18251,
+      "triangles": 12616,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "c2430941e932ef280261c09ce3fb0ce48a28b247277318ecbda848cb37c86e0e",
+      "repo_file": "assets/nature/si3d_varanus_komodoensis_mandible_varanu/si3d_varanus_komodoensis_mandible_varanu_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_varanus_komodoensis_mandible_varanu/si3d_varanus_komodoensis_mandible_varanu_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1111244,
+      "vertices": 40169,
+      "triangles": 34998,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "eb3c47848677c9bb6df5fc1f9f757b0d0188ae6011145dbb6d80f418435b5c7c",
+      "repo_file": "assets/nature/si3d_varanus_komodoensis_mandible_varanu/si3d_varanus_komodoensis_mandible_varanu_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_varanus_komodoensis_mandible_varanu/si3d_varanus_komodoensis_mandible_varanu_web.glb"
+    }
+  }
+}

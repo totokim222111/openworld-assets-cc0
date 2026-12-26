@@ -1,0 +1,159 @@
+{
+  "asset_id": "ph_tex_cliff_side",
+  "name": "Cliff Side PBR",
+  "name_ko": "Cliff Side PBR 재질",
+  "description": "Photoscanned CC0 PBR texture set from Poly Haven (cliff_side).",
+  "description_ko": "",
+  "category": "pbr_material",
+  "subcategory": "outdoor",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "James Ray Cock, Jenelle van Heerden, Dario Barresi",
+  "source_url": "https://polyhaven.com/a/cliff_side",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/cliff_side/cliff_side_diff_2k.jpg",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Cliff Side PBR' by James Ray Cock, Jenelle van Heerden, Dario Barresi via Poly Haven (https://polyhaven.com/a/cliff_side) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Cliff Side PBR' by James Ray Cock, Jenelle van Heerden, Dario Barresi via Poly Haven (https://polyhaven.com/a/cliff_side) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 4,662,868 B (8,832 tris) -> WEB 861,896 B (8,832 tris, meshopt) / VR 750,516 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "ce20363662a98c92a5611aa5fdd1f76a1aabddf29d607439a4772e0952fe60d2",
+  "downloaded_at": "2026-12-26T13:23:14Z",
+  "verified_at": "2026-12-26T13:23:14Z",
+  "tags": [
+    "canyon",
+    "terrain",
+    "sediment",
+    "mountain",
+    "orange",
+    "boulder",
+    "landscape",
+    "cc0",
+    "pbr",
+    "texture",
+    "rugged",
+    "4k",
+    "cliff",
+    "rock face",
+    "polyhaven",
+    "eroded"
+  ],
+  "preview_image": "assets/pbr_material/ph_tex_cliff_side/preview.png",
+  "turntable_image": "assets/pbr_material/ph_tex_cliff_side/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/ph_tex_cliff_side/ph_tex_cliff_side_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_cliff_side/ph_tex_cliff_side_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1365260,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "f3358d9b54034f330c297547752bff50eedd1e57521ef7fbc723a2e750ea4dff"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5316328,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "e7b5bdd471ed8e3893535cc8a3f6b5ab9e3f8317e4c32455d743e55fe881bcdc"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 4662868,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "ce20363662a98c92a5611aa5fdd1f76a1aabddf29d607439a4772e0952fe60d2"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 750516,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "e50ddb8c40b4c62197b07115285b7ec26857e333963f71d719a046d6072e22f2",
+      "repo_file": "assets/pbr_material/ph_tex_cliff_side/ph_tex_cliff_side_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_cliff_side/ph_tex_cliff_side_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 861896,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "187686529024ff0cd97a31db3ee8d343278b74814c890c11e48de0d135995697",
+      "repo_file": "assets/pbr_material/ph_tex_cliff_side/ph_tex_cliff_side_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_cliff_side/ph_tex_cliff_side_web.glb"
+    }
+  }
+}

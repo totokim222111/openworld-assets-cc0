@@ -1,0 +1,162 @@
+{
+  "asset_id": "ph_tex_gravel_road",
+  "name": "Gravel Road PBR",
+  "name_ko": "Gravel Road PBR 재질",
+  "description": "Photoscanned CC0 PBR texture set from Poly Haven (gravel_road).",
+  "description_ko": "",
+  "category": "pbr_material",
+  "subcategory": "outdoor",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Amal Kumar",
+  "source_url": "https://polyhaven.com/a/gravel_road",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/gravel_road/gravel_road_diff_2k.jpg",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Gravel Road PBR' by Amal Kumar via Poly Haven (https://polyhaven.com/a/gravel_road) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Gravel Road PBR' by Amal Kumar via Poly Haven (https://polyhaven.com/a/gravel_road) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 4,334,324 B (8,832 tris) -> WEB 738,824 B (8,832 tris, meshopt) / VR 642,228 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "c8e534afab67eb2681230f392b3fa10ae02c2779f2ac98bac0ec0beb5acf3807",
+  "downloaded_at": "2026-12-26T13:30:15Z",
+  "verified_at": "2026-12-26T13:30:15Z",
+  "tags": [
+    "worn",
+    "pebbly",
+    "stone",
+    "driveway gravel",
+    "4k",
+    "polyhaven",
+    "gravelly texture",
+    "gritty texture",
+    "old",
+    "cc0",
+    "driveway",
+    "aged",
+    "gravelly",
+    "gravel",
+    "rough",
+    "gravelly ground",
+    "pbr",
+    "texture",
+    "road"
+  ],
+  "preview_image": "assets/pbr_material/ph_tex_gravel_road/preview.png",
+  "turntable_image": "assets/pbr_material/ph_tex_gravel_road/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/ph_tex_gravel_road/ph_tex_gravel_road_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_gravel_road/ph_tex_gravel_road_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1242188,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "9f3efad56c2ecd6685821b7f7cbc6ffbe246594af6dc3140bb5584035f03189c"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 4987792,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "095f95973a89d526c0f9f9d728c1378ff0e46aedb7881c820b66d1446322db1b"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 4334324,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "c8e534afab67eb2681230f392b3fa10ae02c2779f2ac98bac0ec0beb5acf3807"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 642228,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "eb8fbf019af22e46fc7f2c7011ebddbe107e83ec54afc3106fecbd0807d7e422",
+      "repo_file": "assets/pbr_material/ph_tex_gravel_road/ph_tex_gravel_road_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_gravel_road/ph_tex_gravel_road_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 738824,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "cd6bca1ec7ab38574e63aa3abf0ed7d9c29d416f8a7b7b7424132906ecb3d251",
+      "repo_file": "assets/pbr_material/ph_tex_gravel_road/ph_tex_gravel_road_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_gravel_road/ph_tex_gravel_road_web.glb"
+    }
+  }
+}

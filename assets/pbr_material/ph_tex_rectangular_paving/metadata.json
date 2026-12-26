@@ -1,0 +1,158 @@
+{
+  "asset_id": "ph_tex_rectangular_paving",
+  "name": "Rectangular Paving PBR",
+  "name_ko": "Rectangular Paving PBR 재질",
+  "description": "Photoscanned CC0 PBR texture set from Poly Haven (rectangular_paving).",
+  "description_ko": "",
+  "category": "pbr_material",
+  "subcategory": "floor",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Dimitrios Savva",
+  "source_url": "https://polyhaven.com/a/rectangular_paving",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rectangular_paving/rectangular_paving_diff_2k.jpg",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Rectangular Paving PBR' by Dimitrios Savva via Poly Haven (https://polyhaven.com/a/rectangular_paving) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Rectangular Paving PBR' by Dimitrios Savva via Poly Haven (https://polyhaven.com/a/rectangular_paving) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 4,002,852 B (8,832 tris) -> WEB 507,636 B (8,832 tris, meshopt) / VR 453,136 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "d484707146e1da15be563bff98066553854048d842c643a7f9079acf2b87883b",
+  "downloaded_at": "2026-12-26T13:48:55Z",
+  "verified_at": "2026-12-26T13:48:55Z",
+  "tags": [
+    "pbr",
+    "decorative paving",
+    "4k",
+    "driveway stones",
+    "stone paving",
+    "outdoor flooring",
+    "cc0",
+    "exterior flooring",
+    "multicoloured",
+    "texture",
+    "polyhaven",
+    "paving",
+    "outdoor walkway",
+    "coarse",
+    "driveway texture"
+  ],
+  "preview_image": "assets/pbr_material/ph_tex_rectangular_paving/preview.png",
+  "turntable_image": "assets/pbr_material/ph_tex_rectangular_paving/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/ph_tex_rectangular_paving/ph_tex_rectangular_paving_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_rectangular_paving/ph_tex_rectangular_paving_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1011000,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "201e971979e016150c8b3de29aa2485eba5b6b5e1ef07732b73e3eb7afb71987"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 4656320,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "1de19c9c6943c5b4750998931950f8484a3a7af04d5fb5b058ae8b5e58c0253b"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 4002852,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "d484707146e1da15be563bff98066553854048d842c643a7f9079acf2b87883b"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 453136,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "6937e9ee8133e7aca1f6eb31dde9fc14d987f7089816400b8d699180cf3097ad",
+      "repo_file": "assets/pbr_material/ph_tex_rectangular_paving/ph_tex_rectangular_paving_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_rectangular_paving/ph_tex_rectangular_paving_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 507636,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "5914e1c1894ea73bdaf36064b1a0fe1e6bcd6aa47bc7434215e9d812c0131e1b",
+      "repo_file": "assets/pbr_material/ph_tex_rectangular_paving/ph_tex_rectangular_paving_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_rectangular_paving/ph_tex_rectangular_paving_web.glb"
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_albertocetus_meffordorum_albert",
+  "name": "Albertocetus meffordorum",
+  "name_ko": "Albertocetus meffordorum (스미소니언 고래 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Albertocetus meffordorum).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Albertocetus meffordorum).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "S",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:19a6f17f-7a14-479e-a143-9f02e5c6b139/Albertocetus_meffordorum-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Albertocetus meffordorum' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Albertocetus meffordorum' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 15090,
+    "triangles": 20000,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.1301,
+        0,
+        -0.0673
+      ],
+      "max": [
+        0.1301,
+        0.1835,
+        0.0673
+      ],
+      "size": [
+        0.2602,
+        0.1835,
+        0.1345
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 194,948 B (20,000 tris) -> WEB 452,624 B (20,000 tris, meshopt) / VR 348,612 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "fd95ec1db24c051ad69f4e96d00b27e0db761b9172fa59ad1bed427cf4e3a889",
+  "downloaded_at": "2026-12-26T13:18:39Z",
+  "verified_at": "2026-12-26T13:18:39Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "고래 표본"
+  ],
+  "preview_image": "assets/nature/si3d_albertocetus_meffordorum_albert/preview.png",
+  "turntable_image": "assets/nature/si3d_albertocetus_meffordorum_albert/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 3716,
+      "vertices": 296,
+      "triangles": 600,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "afa7c5284d10c8a25ffd8907aa41ea19d825b9e8e2751efac05d408eb8030e95",
+      "repo_file": "assets/nature/si3d_albertocetus_meffordorum_albert/si3d_albertocetus_meffordorum_albert_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_albertocetus_meffordorum_albert/si3d_albertocetus_meffordorum_albert_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 210396,
+      "vertices": 15090,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "71e26c9ea4a856a9233751230a6a742332c820c71e40db55ea9d26b70c7bc5ea"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 178692,
+      "vertices": 15090,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "f03632dc1535b582c1a642eff17e160e8344589b03943c811188e971d50caac5"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 194948,
+      "vertices": 15090,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "fd95ec1db24c051ad69f4e96d00b27e0db761b9172fa59ad1bed427cf4e3a889"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 348612,
+      "vertices": 10509,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "2a40b446b552695b184b91ac9d722f7dd6f8065c63caca9c9209ee3a9cb386af",
+      "repo_file": "assets/nature/si3d_albertocetus_meffordorum_albert/si3d_albertocetus_meffordorum_albert_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_albertocetus_meffordorum_albert/si3d_albertocetus_meffordorum_albert_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 452624,
+      "vertices": 15090,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "10c0d406137dbbc7a89177ed2679f0b23b25a3713cfa830750965c166dd71bbb",
+      "repo_file": "assets/nature/si3d_albertocetus_meffordorum_albert/si3d_albertocetus_meffordorum_albert_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_albertocetus_meffordorum_albert/si3d_albertocetus_meffordorum_albert_web.glb"
+    }
+  }
+}

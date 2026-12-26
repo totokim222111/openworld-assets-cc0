@@ -1,0 +1,156 @@
+{
+  "asset_id": "ph_tex_asbestos_sheet",
+  "name": "Asbestos Sheet PBR",
+  "name_ko": "Asbestos Sheet PBR 재질",
+  "description": "Photoscanned CC0 PBR texture set from Poly Haven (asbestos_sheet).",
+  "description_ko": "",
+  "category": "pbr_material",
+  "subcategory": "wall",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Amal Kumar",
+  "source_url": "https://polyhaven.com/a/asbestos_sheet",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/asbestos_sheet/asbestos_sheet_diff_2k.jpg",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Asbestos Sheet PBR' by Amal Kumar via Poly Haven (https://polyhaven.com/a/asbestos_sheet) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Asbestos Sheet PBR' by Amal Kumar via Poly Haven (https://polyhaven.com/a/asbestos_sheet) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 3,738,540 B (8,832 tris) -> WEB 527,336 B (8,832 tris, meshopt) / VR 479,892 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "07ed13fb92080e68c1a6b06e8131923b90841d03838f2c550653f6f8f132e65e",
+  "downloaded_at": "2026-12-26T13:53:04Z",
+  "verified_at": "2026-12-26T13:53:04Z",
+  "tags": [
+    "sheet",
+    "asbestos",
+    "pbr",
+    "4k",
+    "cc0",
+    "corrugated",
+    "fireresistant",
+    "texture",
+    "material",
+    "polyhaven",
+    "dirty",
+    "industrial",
+    "corrugation"
+  ],
+  "preview_image": "assets/pbr_material/ph_tex_asbestos_sheet/preview.png",
+  "turntable_image": "assets/pbr_material/ph_tex_asbestos_sheet/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/ph_tex_asbestos_sheet/ph_tex_asbestos_sheet_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_asbestos_sheet/ph_tex_asbestos_sheet_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1030696,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "1b0332ee6f34e0d63a9772a3315ff926915d9a342b44569dc969252b385f2edc"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 4392008,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "49f3835defa89193d6417270fcc604d28ce2d3a2883ea2a296f066bc05739129"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 3738540,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "07ed13fb92080e68c1a6b06e8131923b90841d03838f2c550653f6f8f132e65e"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 479892,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "ca68e924ea345a0fc3cca88766fc65b8ef31bc6b2a687ed197e29bdace63cf47",
+      "repo_file": "assets/pbr_material/ph_tex_asbestos_sheet/ph_tex_asbestos_sheet_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_asbestos_sheet/ph_tex_asbestos_sheet_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 527336,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "50c7d1a570f9166efb9b4dc08e48d1846805f1c0734ffea4a836ed8b8f6015ea",
+      "repo_file": "assets/pbr_material/ph_tex_asbestos_sheet/ph_tex_asbestos_sheet_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_asbestos_sheet/ph_tex_asbestos_sheet_web.glb"
+    }
+  }
+}

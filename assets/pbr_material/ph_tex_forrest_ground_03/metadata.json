@@ -1,0 +1,159 @@
+{
+  "asset_id": "ph_tex_forrest_ground_03",
+  "name": "Forest Ground 03 PBR",
+  "name_ko": "Forest Ground 03 PBR 재질",
+  "description": "Photoscanned CC0 PBR texture set from Poly Haven (forrest_ground_03).",
+  "description_ko": "",
+  "category": "pbr_material",
+  "subcategory": "terrain",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Rob Tuytel",
+  "source_url": "https://polyhaven.com/a/forrest_ground_03",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/forrest_ground_03/forrest_ground_03_diff_2k.jpg",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Forest Ground 03 PBR' by Rob Tuytel via Poly Haven (https://polyhaven.com/a/forrest_ground_03) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Forest Ground 03 PBR' by Rob Tuytel via Poly Haven (https://polyhaven.com/a/forrest_ground_03) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 6,642,312 B (8,832 tris) -> WEB 1,529,692 B (8,832 tris, meshopt) / VR 1,350,404 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "8ee1eb391df1539a5115b5df7902a7cc6ae61f530c9095f29bc3293925a20222",
+  "downloaded_at": "2026-12-26T13:25:31Z",
+  "verified_at": "2026-12-26T13:25:31Z",
+  "tags": [
+    "plant debris",
+    "leaf litter",
+    "dry grass",
+    "needles",
+    "pine",
+    "forest",
+    "fallen leaves",
+    "ground cover",
+    "cc0",
+    "pbr",
+    "texture",
+    "fallen pine needles",
+    "twigs",
+    "dirt soil",
+    "4k",
+    "polyhaven"
+  ],
+  "preview_image": "assets/pbr_material/ph_tex_forrest_ground_03/preview.png",
+  "turntable_image": "assets/pbr_material/ph_tex_forrest_ground_03/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/ph_tex_forrest_ground_03/ph_tex_forrest_ground_03_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_forrest_ground_03/ph_tex_forrest_ground_03_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2033052,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "4556d40a5e17b3d6682a83f0bb8eb6f165803274769757e2fed74c2dcdadc8fa"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 7295776,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "605ba4048432bfe7f80681568358ea1edd475795b967b9775afda5f0a6d2ae50"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 6642312,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "8ee1eb391df1539a5115b5df7902a7cc6ae61f530c9095f29bc3293925a20222"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1350404,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "b8ab35221ebc0337fcf358a776f4b043b21d1a0d890d843eced93e94371911a7",
+      "repo_file": "assets/pbr_material/ph_tex_forrest_ground_03/ph_tex_forrest_ground_03_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_forrest_ground_03/ph_tex_forrest_ground_03_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1529692,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "81bdaeffe244b657c8ce9e96cbe52055c3a51ae412dcc2b058349a0d6cfbe5e8",
+      "repo_file": "assets/pbr_material/ph_tex_forrest_ground_03/ph_tex_forrest_ground_03_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_forrest_ground_03/ph_tex_forrest_ground_03_web.glb"
+    }
+  }
+}

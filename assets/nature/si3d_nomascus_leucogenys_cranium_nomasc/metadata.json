@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_nomascus_leucogenys_cranium_nomasc",
+  "name": "Nomascus leucogenys: Cranium",
+  "name_ko": "Nomascus leucogenys: Cranium (스미소니언 두개골 화석)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Nomascus leucogenys: Cranium).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Nomascus leucogenys: Cranium).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:13ce2014-1f70-4a77-aaf7-936d3bda50a0/USNM240490_cranium_-500_dec-150k-4096-high.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Nomascus leucogenys: Cranium' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Nomascus leucogenys: Cranium' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 119748,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 4096,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -34.7248,
+        0,
+        -54.16
+      ],
+      "max": [
+        34.7248,
+        66.7851,
+        54.16
+      ],
+      "size": [
+        69.4496,
+        66.7851,
+        108.32
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 4,563,916 B (150,000 tris) -> WEB 1,195,116 B (34,984 tris, meshopt) / VR 864,628 B (27,888 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "bf1f8af475660194719a831b14991e9675212d1795746bf7db58092fe446ced9",
+  "downloaded_at": "2026-12-26T14:48:22Z",
+  "verified_at": "2026-12-26T14:48:22Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "두개골 화석"
+  ],
+  "preview_image": "assets/nature/si3d_nomascus_leucogenys_cranium_nomasc/preview.png",
+  "turntable_image": "assets/nature/si3d_nomascus_leucogenys_cranium_nomasc/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 17260,
+      "vertices": 1101,
+      "triangles": 2766,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "cd92f68e21c265214f874e08b16991ff63d1a8ebd33f0db200469017c503def0",
+      "repo_file": "assets/nature/si3d_nomascus_leucogenys_cranium_nomasc/si3d_nomascus_leucogenys_cranium_nomasc_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_nomascus_leucogenys_cranium_nomasc/si3d_nomascus_leucogenys_cranium_nomasc_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1400064,
+      "vertices": 92509,
+      "triangles": 99984,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "72bf95adb03d0efc1bb89ce12987dfdcbb9a4f77a601a5f628728e15abd68ac7"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 4450812,
+      "vertices": 119748,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "75f1d8f3f2e31bd2126ca27a7d62d1d876c1d75239766248ecd919026cc7e0f8"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 4563916,
+      "vertices": 119748,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "original",
+      "checksum": "bf1f8af475660194719a831b14991e9675212d1795746bf7db58092fe446ced9"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 864628,
+      "vertices": 37212,
+      "triangles": 27888,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "08e212f3b08b8a8c71476598563ecf6e18e45c87a289a7cb56acd219867a2f5f",
+      "repo_file": "assets/nature/si3d_nomascus_leucogenys_cranium_nomasc/si3d_nomascus_leucogenys_cranium_nomasc_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_nomascus_leucogenys_cranium_nomasc/si3d_nomascus_leucogenys_cranium_nomasc_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1195116,
+      "vertices": 43506,
+      "triangles": 34984,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "71077506b796120550a86ee2ff5a7540b07abbb3604659947b3dd54404f43596",
+      "repo_file": "assets/nature/si3d_nomascus_leucogenys_cranium_nomasc/si3d_nomascus_leucogenys_cranium_nomasc_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_nomascus_leucogenys_cranium_nomasc/si3d_nomascus_leucogenys_cranium_nomasc_web.glb"
+    }
+  }
+}

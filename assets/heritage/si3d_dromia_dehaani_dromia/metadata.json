@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_dromia_dehaani_dromia",
+  "name": "Dromia dehaani",
+  "name_ko": "Dromia dehaani (스미소니언 일본 전통 유물)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Dromia dehaani).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Dromia dehaani).",
+  "category": "heritage",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "S",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:6e994d9f-feb7-4ce0-9639-ee1f36f92ebd/Dromia_dehaani-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Dromia dehaani' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Dromia dehaani' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 18065,
+    "triangles": 19999,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0453,
+        0,
+        -0.0569
+      ],
+      "max": [
+        0.0453,
+        0.0533,
+        0.0569
+      ],
+      "size": [
+        0.0906,
+        0.0533,
+        0.1138
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 256,024 B (19,999 tris) -> WEB 580,648 B (19,999 tris, meshopt) / VR 559,312 B (19,999 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "02ba2008e30ed3bf9cced9428ab27bf41c7fc32750561e80d5f6c9e3a9dd2f1c",
+  "downloaded_at": "2026-12-26T13:38:22Z",
+  "verified_at": "2026-12-26T13:38:22Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "heritage",
+    "일본 전통 유물"
+  ],
+  "preview_image": "assets/heritage/si3d_dromia_dehaani_dromia/preview.png",
+  "turntable_image": "assets/heritage/si3d_dromia_dehaani_dromia/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 7316,
+      "vertices": 734,
+      "triangles": 1492,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4e168af035df60c96571b2160d757f72247a7ed7f9e7fd3a9a2e44aacef61159",
+      "repo_file": "assets/heritage/si3d_dromia_dehaani_dromia/si3d_dromia_dehaani_dromia_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_dromia_dehaani_dromia/si3d_dromia_dehaani_dromia_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 277772,
+      "vertices": 18065,
+      "triangles": 19999,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "ba7b27e5fa529bd6069498cb4952682bb40f255ccbab326925726602ab8a264c"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 220576,
+      "vertices": 18065,
+      "triangles": 19999,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "1a15a0205cb81cff5eef48b5ac0e02524f2777d31e9e440d9542a0a5b289c0a8"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 256024,
+      "vertices": 18065,
+      "triangles": 19999,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "02ba2008e30ed3bf9cced9428ab27bf41c7fc32750561e80d5f6c9e3a9dd2f1c"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 559312,
+      "vertices": 18065,
+      "triangles": 19999,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "7e481a83bfde0b220bb31ffdf6c40e81eed30fa49df3e3bd088b1131bac943c2",
+      "repo_file": "assets/heritage/si3d_dromia_dehaani_dromia/si3d_dromia_dehaani_dromia_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_dromia_dehaani_dromia/si3d_dromia_dehaani_dromia_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 580648,
+      "vertices": 18065,
+      "triangles": 19999,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "dee95f3664c4ebac2117530b48476d5ef924bc315677e886dbd9adae81cc6e50",
+      "repo_file": "assets/heritage/si3d_dromia_dehaani_dromia/si3d_dromia_dehaani_dromia_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_dromia_dehaani_dromia/si3d_dromia_dehaani_dromia_web.glb"
+    }
+  }
+}

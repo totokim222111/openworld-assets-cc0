@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_caelatura_caelatura_aegypticea_caelat",
+  "name": "Caelatura (Caelatura) aegypticea",
+  "name_ko": "Caelatura (Caelatura) aegypticea (스미소니언 고대 이집트 유물)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Caelatura (Caelatura) aegypticea).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Caelatura (Caelatura) aegypticea).",
+  "category": "heritage",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "S",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:919e0e5f-88f4-4132-8346-39f06e77e476/Caelatura_-Caelatura-_aegypticea-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Caelatura (Caelatura) aegypticea' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Caelatura (Caelatura) aegypticea' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 10896,
+    "triangles": 20000,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0237,
+        0,
+        -0.0059
+      ],
+      "max": [
+        0.0237,
+        0.0349,
+        0.0059
+      ],
+      "size": [
+        0.0474,
+        0.0349,
+        0.0119
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 85,644 B (20,000 tris) -> WEB 283,652 B (20,000 tris, meshopt) / VR 277,860 B (20,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "23149f5b40d2c53f51beb463e2dcabc60ef53fb5d644d00ec29c7d6b3189d95b",
+  "downloaded_at": "2026-12-26T13:36:23Z",
+  "verified_at": "2026-12-26T13:36:23Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "heritage",
+    "고대 이집트 유물"
+  ],
+  "preview_image": "assets/heritage/si3d_caelatura_caelatura_aegypticea_caelat/preview.png",
+  "turntable_image": "assets/heritage/si3d_caelatura_caelatura_aegypticea_caelat/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 6484,
+      "vertices": 752,
+      "triangles": 1500,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "e8721312aa87182520e0cd820ae4ccc946d2dd4a56ca5a9909635e0f04ef0761",
+      "repo_file": "assets/heritage/si3d_caelatura_caelatura_aegypticea_caelat/si3d_caelatura_caelatura_aegypticea_caelat_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_caelatura_caelatura_aegypticea_caelat/si3d_caelatura_caelatura_aegypticea_caelat_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 101868,
+      "vertices": 10896,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "65fb5b49374ff945b58ffb8f52bbeaf0e8096bed8d213944cc90bd37926cd53e"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 100516,
+      "vertices": 10896,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "df1c9448e7960135bc007ab2b872890043f2523d0da3b9beb4451f813951e255"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 85644,
+      "vertices": 10896,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "23149f5b40d2c53f51beb463e2dcabc60ef53fb5d644d00ec29c7d6b3189d95b"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 277860,
+      "vertices": 10896,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "6be1f5f79680166f0597c7804bd43c18ae58ec7ccf1369a329a12f02376889b3",
+      "repo_file": "assets/heritage/si3d_caelatura_caelatura_aegypticea_caelat/si3d_caelatura_caelatura_aegypticea_caelat_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_caelatura_caelatura_aegypticea_caelat/si3d_caelatura_caelatura_aegypticea_caelat_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 283652,
+      "vertices": 10896,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "6dda83db7f6da956ca341824e6dcb4f52a92ff5d8cbc3caac90f5ee03f89c892",
+      "repo_file": "assets/heritage/si3d_caelatura_caelatura_aegypticea_caelat/si3d_caelatura_caelatura_aegypticea_caelat_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_caelatura_caelatura_aegypticea_caelat/si3d_caelatura_caelatura_aegypticea_caelat_web.glb"
+    }
+  }
+}

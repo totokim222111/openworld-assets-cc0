@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_hylobates_moloch_mandible_hyloba",
+  "name": "Hylobates moloch: Mandible",
+  "name_ko": "Hylobates moloch: Mandible (스미소니언 자연사 골격 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Hylobates moloch: Mandible).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Hylobates moloch: Mandible).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "S",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:012b3118-7818-4856-9c28-2118d9f689c3/USNM156296_mandible_-200-150k-4096-high.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Hylobates moloch: Mandible' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Hylobates moloch: Mandible' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 69488,
+    "triangles": 110201,
+    "materials": 1,
+    "texture_resolution": 4096,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -23.5683,
+        0,
+        -27.6036
+      ],
+      "max": [
+        23.5683,
+        23.6761,
+        27.6036
+      ],
+      "size": [
+        47.1366,
+        23.6761,
+        55.2072
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,036,140 B (110,201 tris) -> WEB 691,448 B (34,997 tris, meshopt) / VR 294,524 B (11,993 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "d1a6355d1ca18f7c20972b546f65c93cb120b2ff7ff90219eaacc8791c41479a",
+  "downloaded_at": "2026-12-26T14:39:14Z",
+  "verified_at": "2026-12-26T14:39:14Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사 골격 표본"
+  ],
+  "preview_image": "assets/nature/si3d_hylobates_moloch_mandible_hyloba/preview.png",
+  "turntable_image": "assets/nature/si3d_hylobates_moloch_mandible_hyloba/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10656,
+      "vertices": 1021,
+      "triangles": 2182,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "38be3b9a9be68af4339963c25258208b74a17490a2c834f82a306226fc18d115",
+      "repo_file": "assets/nature/si3d_hylobates_moloch_mandible_hyloba/si3d_hylobates_moloch_mandible_hyloba_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_hylobates_moloch_mandible_hyloba/si3d_hylobates_moloch_mandible_hyloba_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 552708,
+      "vertices": 64263,
+      "triangles": 99999,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "9faa522995ec7b42983a9423ab5bb7c9331733f5afc3f7a41d546e547ada5971"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1065804,
+      "vertices": 69488,
+      "triangles": 110201,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "81d1509b1e570202c300771fdeb60369bd714f5994d3877ad1b7595da2bbc61a"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1036140,
+      "vertices": 69488,
+      "triangles": 110201,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "original",
+      "checksum": "d1a6355d1ca18f7c20972b546f65c93cb120b2ff7ff90219eaacc8791c41479a"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 294524,
+      "vertices": 11401,
+      "triangles": 11993,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "6faafdbb3930d107127a4939c6f7d0007e68fd5c68bf618ce7795d9563095e15",
+      "repo_file": "assets/nature/si3d_hylobates_moloch_mandible_hyloba/si3d_hylobates_moloch_mandible_hyloba_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_hylobates_moloch_mandible_hyloba/si3d_hylobates_moloch_mandible_hyloba_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 691448,
+      "vertices": 28117,
+      "triangles": 34997,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "13b426b4f2cca233eeaa5afd9776e1c6a73f885c9cb628c0dbf10bd794864769",
+      "repo_file": "assets/nature/si3d_hylobates_moloch_mandible_hyloba/si3d_hylobates_moloch_mandible_hyloba_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_hylobates_moloch_mandible_hyloba/si3d_hylobates_moloch_mandible_hyloba_web.glb"
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_plazaster_borealis_plazas",
+  "name": "Plazaster borealis",
+  "name_ko": "Plazaster borealis (스미소니언 일본 전통 유물)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Plazaster borealis).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Plazaster borealis).",
+  "category": "heritage",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "S",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:5cdc3533-1afc-4314-9df6-e8d7d9cace0d/Plazaster_borealis-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Plazaster borealis' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Plazaster borealis' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 15519,
+    "triangles": 20000,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.06,
+        0,
+        -0.0142
+      ],
+      "max": [
+        0.06,
+        0.0963,
+        0.0142
+      ],
+      "size": [
+        0.12,
+        0.0963,
+        0.0285
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 214,400 B (20,000 tris) -> WEB 507,204 B (20,000 tris, meshopt) / VR 485,816 B (20,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "7c76145623c3b8a30c9c756d3918188b839c168fa6dcf85c6c7ece46cac6c8aa",
+  "downloaded_at": "2026-12-26T13:37:57Z",
+  "verified_at": "2026-12-26T13:37:57Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "heritage",
+    "일본 전통 유물"
+  ],
+  "preview_image": "assets/heritage/si3d_plazaster_borealis_plazas/preview.png",
+  "turntable_image": "assets/heritage/si3d_plazaster_borealis_plazas/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 6772,
+      "vertices": 718,
+      "triangles": 1494,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c1870d5122609a5142712e2f8f3814d13f3c91f1134d9038f2a9a8117b73d84a",
+      "repo_file": "assets/heritage/si3d_plazaster_borealis_plazas/si3d_plazaster_borealis_plazas_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_plazaster_borealis_plazas/si3d_plazaster_borealis_plazas_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 243296,
+      "vertices": 15519,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "5c6dfdf37a38971c1b759a160c0096f956b72e4cd8a4f56b51f64f6e7bcd2bac"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 197316,
+      "vertices": 15519,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "06a8fc6bf565e1d283bc98884091d77054f087bb0993b2b4af4e4a7f9d227d26"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 214400,
+      "vertices": 15519,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "7c76145623c3b8a30c9c756d3918188b839c168fa6dcf85c6c7ece46cac6c8aa"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 485816,
+      "vertices": 15519,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "04924520e36a1ae2a965a7e93e8e2f79c40246520d2931e91d4f18808c4f7bc3",
+      "repo_file": "assets/heritage/si3d_plazaster_borealis_plazas/si3d_plazaster_borealis_plazas_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_plazaster_borealis_plazas/si3d_plazaster_borealis_plazas_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 507204,
+      "vertices": 15519,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "b3a441db0ff8e38d8c0a7cf843c32ff6de877a19a0a482a05653740fa4524eab",
+      "repo_file": "assets/heritage/si3d_plazaster_borealis_plazas/si3d_plazaster_borealis_plazas_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_plazaster_borealis_plazas/si3d_plazaster_borealis_plazas_web.glb"
+    }
+  }
+}

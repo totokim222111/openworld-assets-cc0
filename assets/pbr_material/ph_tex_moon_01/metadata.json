@@ -1,0 +1,157 @@
+{
+  "asset_id": "ph_tex_moon_01",
+  "name": "Moon 01 PBR",
+  "name_ko": "Moon 01 PBR 재질",
+  "description": "Photoscanned CC0 PBR texture set from Poly Haven (moon_01).",
+  "description_ko": "",
+  "category": "pbr_material",
+  "subcategory": "outdoor",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Greg Zaal, Rico Cilliers, Jenelle van Heerden, Dario Barresi",
+  "source_url": "https://polyhaven.com/a/moon_01",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/moon_01/moon_01_diff_2k.jpg",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Moon 01 PBR' by Greg Zaal, Rico Cilliers, Jenelle van Heerden, Dario Barresi via Poly Haven (https://polyhaven.com/a/moon_01) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Moon 01 PBR' by Greg Zaal, Rico Cilliers, Jenelle van Heerden, Dario Barresi via Poly Haven (https://polyhaven.com/a/moon_01) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 3,414,208 B (8,832 tris) -> WEB 816,684 B (8,832 tris, meshopt) / VR 750,936 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "6a53cf4a6ff66201bcf071dfe23759467eff93cd20ca7243ce6600b23873ea87",
+  "downloaded_at": "2026-12-26T13:29:52Z",
+  "verified_at": "2026-12-26T13:29:52Z",
+  "tags": [
+    "exterior",
+    "extraterrestrial",
+    "rough",
+    "cc0",
+    "space",
+    "dirt",
+    "regolith",
+    "lunar",
+    "pbr",
+    "texture",
+    "4k",
+    "uneven",
+    "polyhaven",
+    "coarse"
+  ],
+  "preview_image": "assets/pbr_material/ph_tex_moon_01/preview.png",
+  "turntable_image": "assets/pbr_material/ph_tex_moon_01/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/ph_tex_moon_01/ph_tex_moon_01_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_moon_01/ph_tex_moon_01_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1320048,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "a85c2aeab524a4524046232a2981d15d3e55cc11d1274ec968245fc77d23228d"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 4067672,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "729c7342058ca5451a55f23e825d913eeaed24bab534d07b13d1fd6080003a89"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 3414208,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "6a53cf4a6ff66201bcf071dfe23759467eff93cd20ca7243ce6600b23873ea87"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 750936,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "73fc1557721c98a676fcc1130c58bed09770babedc9b7052323d138fd596bf90",
+      "repo_file": "assets/pbr_material/ph_tex_moon_01/ph_tex_moon_01_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_moon_01/ph_tex_moon_01_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 816684,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "12ff1a9c907ac5ac4175a8108e0b7162359c79dfda57f1a742657798b17ec7c0",
+      "repo_file": "assets/pbr_material/ph_tex_moon_01/ph_tex_moon_01_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_moon_01/ph_tex_moon_01_web.glb"
+    }
+  }
+}

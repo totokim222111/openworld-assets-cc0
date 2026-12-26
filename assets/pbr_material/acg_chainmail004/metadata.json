@@ -1,0 +1,157 @@
+{
+  "asset_id": "acg_chainmail004",
+  "name": "Chainmail004 PBR Material",
+  "name_ko": "Chainmail004 PBR 재질 (4K CC0)",
+  "description": "Seamless CC0 PBR material set from ambientCG (Material; tags: 4, chainmail, clothing, fabric, knight, medieval, metal).",
+  "description_ko": "ambientCG 공개 CC0 PBR 텍스처 세트 (Material).",
+  "category": "pbr_material",
+  "subcategory": "material",
+  "asset_tier": "B",
+  "country": "DE",
+  "region": "Europe",
+  "location": "",
+  "provider": "ambientCG",
+  "author": "Lennart Demes (ambientCG)",
+  "source_url": "https://ambientcg.com/view?id=Chainmail004",
+  "original_download_url": "https://ambientcg.com/get?file=Chainmail004_2K-JPG.zip",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Chainmail004 PBR Material' by Lennart Demes (ambientCG) via ambientCG (https://ambientcg.com/view?id=Chainmail004) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Chainmail004 PBR Material' by Lennart Demes (ambientCG) via ambientCG (https://ambientcg.com/view?id=Chainmail004) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 23,331,141 B (8,832 tris) -> WEB 743,696 B (8,832 tris, meshopt) / VR 666,580 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "8af19064c4a59409ebd044463b37a5ebf3f53fe57e4cc9af3a10f5eee9e5cf92",
+  "downloaded_at": "2026-12-26T13:35:09Z",
+  "verified_at": "2026-12-26T13:35:09Z",
+  "tags": [
+    "metal",
+    "medieval",
+    "텍스처",
+    "chainmail",
+    "cc0",
+    "knight",
+    "pbr",
+    "ambientcg",
+    "texture",
+    "4",
+    "fabric",
+    "재질",
+    "clothing",
+    "4k"
+  ],
+  "preview_image": "assets/pbr_material/acg_chainmail004/preview.png",
+  "turntable_image": "assets/pbr_material/acg_chainmail004/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/acg_chainmail004/acg_chainmail004_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_chainmail004/acg_chainmail004_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1247060,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "56ae5c183e0666c918fbeef815ff897c885f5f870293df4d09a43872d8d93a22"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 4511536,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "3f8fd105701f64ebd61980ff59c993fa941cab980ec1b990a55c5de3cc7c7731"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 23331141,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "8af19064c4a59409ebd044463b37a5ebf3f53fe57e4cc9af3a10f5eee9e5cf92"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 666580,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "fdd2383a1998cd1e00b61cc6e52284f8cb6879b9f81cebbe1c1c4ad246bd6238",
+      "repo_file": "assets/pbr_material/acg_chainmail004/acg_chainmail004_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_chainmail004/acg_chainmail004_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 743696,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "7ff3c4dc6ee6036923684012721dc658f7c2b0a2b53e843dfef6a3c350243b9f",
+      "repo_file": "assets/pbr_material/acg_chainmail004/acg_chainmail004_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_chainmail004/acg_chainmail004_web.glb"
+    }
+  }
+}

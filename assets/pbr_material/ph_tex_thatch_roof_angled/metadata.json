@@ -1,0 +1,163 @@
+{
+  "asset_id": "ph_tex_thatch_roof_angled",
+  "name": "Thatch Roof Angled PBR",
+  "name_ko": "Thatch Roof Angled PBR 재질",
+  "description": "Photoscanned CC0 PBR texture set from Poly Haven (thatch_roof_angled).",
+  "description_ko": "",
+  "category": "pbr_material",
+  "subcategory": "outdoor",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Rob Tuytel, Dimitrios Savva",
+  "source_url": "https://polyhaven.com/a/thatch_roof_angled",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/thatch_roof_angled/thatch_roof_angled_diff_2k.jpg",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Thatch Roof Angled PBR' by Rob Tuytel, Dimitrios Savva via Poly Haven (https://polyhaven.com/a/thatch_roof_angled) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Thatch Roof Angled PBR' by Rob Tuytel, Dimitrios Savva via Poly Haven (https://polyhaven.com/a/thatch_roof_angled) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 5,063,600 B (8,832 tris) -> WEB 1,120,124 B (8,832 tris, meshopt) / VR 981,876 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "4712f89f910b8ea2551c7753025743aa971737991deda46a1aae310e34ba0547",
+  "downloaded_at": "2026-12-26T13:23:56Z",
+  "verified_at": "2026-12-26T13:23:56Z",
+  "tags": [
+    "grass",
+    "house",
+    "4k",
+    "polyhaven",
+    "structure",
+    "hay",
+    "reed",
+    "roof",
+    "village",
+    "cc0",
+    "weathered",
+    "roofing",
+    "structural",
+    "rough",
+    "thatch",
+    "medieval",
+    "pbr",
+    "texture",
+    "straw",
+    "hut"
+  ],
+  "preview_image": "assets/pbr_material/ph_tex_thatch_roof_angled/preview.png",
+  "turntable_image": "assets/pbr_material/ph_tex_thatch_roof_angled/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/ph_tex_thatch_roof_angled/ph_tex_thatch_roof_angled_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_thatch_roof_angled/ph_tex_thatch_roof_angled_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1623484,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "ae2e80eb7d9b519aaa94bebc7d1edc1cd9d7537df71675d114193d6a7164e915"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5717064,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "c3f74b4a2c71bb5bf0743f49ca6c252f7cb18b17b1e9720de31208b57f289a68"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 5063600,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "4712f89f910b8ea2551c7753025743aa971737991deda46a1aae310e34ba0547"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 981876,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "b402a3c255d98246f31652a01c57f8718632be6638c60a45ae44a7e09e1a96a9",
+      "repo_file": "assets/pbr_material/ph_tex_thatch_roof_angled/ph_tex_thatch_roof_angled_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_thatch_roof_angled/ph_tex_thatch_roof_angled_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1120124,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "07c1d933ee3224633937e3bb19804c4e90e25129e8167cc62eec32c4982dd8e0",
+      "repo_file": "assets/pbr_material/ph_tex_thatch_roof_angled/ph_tex_thatch_roof_angled_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_thatch_roof_angled/ph_tex_thatch_roof_angled_web.glb"
+    }
+  }
+}

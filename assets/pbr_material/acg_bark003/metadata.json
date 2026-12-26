@@ -1,0 +1,156 @@
+{
+  "asset_id": "acg_bark003",
+  "name": "Bark003 PBR Material",
+  "name_ko": "Bark003 PBR 재질 (4K CC0)",
+  "description": "Seamless CC0 PBR material set from ambientCG (Material; tags: 3, bark, dark, smooth, tree, wood).",
+  "description_ko": "ambientCG 공개 CC0 PBR 텍스처 세트 (Material).",
+  "category": "pbr_material",
+  "subcategory": "material",
+  "asset_tier": "B",
+  "country": "DE",
+  "region": "Europe",
+  "location": "",
+  "provider": "ambientCG",
+  "author": "Lennart Demes (ambientCG)",
+  "source_url": "https://ambientcg.com/view?id=Bark003",
+  "original_download_url": "https://ambientcg.com/get?file=Bark003_2K-JPG.zip",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Bark003 PBR Material' by Lennart Demes (ambientCG) via ambientCG (https://ambientcg.com/view?id=Bark003) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Bark003 PBR Material' by Lennart Demes (ambientCG) via ambientCG (https://ambientcg.com/view?id=Bark003) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 29,711,192 B (8,832 tris) -> WEB 1,321,492 B (8,832 tris, meshopt) / VR 1,151,256 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "8a46c556a103194f314bd3e6414746fba7b65a7964cb99e47f8cc65360a9318d",
+  "downloaded_at": "2026-12-26T15:21:21Z",
+  "verified_at": "2026-12-26T15:21:21Z",
+  "tags": [
+    "cc0",
+    "3",
+    "4k",
+    "ambientcg",
+    "tree",
+    "pbr",
+    "texture",
+    "텍스처",
+    "wood",
+    "bark",
+    "smooth",
+    "재질",
+    "dark"
+  ],
+  "preview_image": "assets/pbr_material/acg_bark003/preview.png",
+  "turntable_image": "assets/pbr_material/acg_bark003/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/acg_bark003/acg_bark003_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_bark003/acg_bark003_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1824852,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "b5d6e76ae73ee7a8329757f6ba7b67061a96f799a4c9b11b2f2f476f81883ed5"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 6359608,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "7f99c5c48dc6cd77c43bcf43e8fa46d15ec579057ce62060beb2366686d15fc0"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 29711192,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "8a46c556a103194f314bd3e6414746fba7b65a7964cb99e47f8cc65360a9318d"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1151256,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "0e4d3de34e18fefa4dbe3ff985beeb5178ee2fa9aa09e779bce0d3855df2031f",
+      "repo_file": "assets/pbr_material/acg_bark003/acg_bark003_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_bark003/acg_bark003_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1321492,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "ea54b4ec527a162df07dc91fcab7122ba811e6ff5e39c7cd6f6535a135827520",
+      "repo_file": "assets/pbr_material/acg_bark003/acg_bark003_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_bark003/acg_bark003_web.glb"
+    }
+  }
+}

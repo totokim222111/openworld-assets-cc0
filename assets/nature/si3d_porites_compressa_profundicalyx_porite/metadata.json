@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_porites_compressa_profundicalyx_porite",
+  "name": "Porites compressa profundicalyx",
+  "name_ko": "Porites compressa profundicalyx (스미소니언 어류 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Porites compressa profundicalyx).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Porites compressa profundicalyx).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:d2e0d4e6-8a03-4e78-be43-e36fc68c4716/Porites_compressa_profundicalyx-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Porites compressa profundicalyx' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Porites compressa profundicalyx' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 13491,
+    "triangles": 20000,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0711,
+        0,
+        -0.0389
+      ],
+      "max": [
+        0.0711,
+        0.068,
+        0.0389
+      ],
+      "size": [
+        0.1422,
+        0.068,
+        0.0778
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 184,496 B (20,000 tris) -> WEB 436,504 B (20,000 tris, meshopt) / VR 337,440 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "79e91ab6d22cacf18950c1973d2e576e157358a1a68acd318d19657008d908ed",
+  "downloaded_at": "2026-12-26T13:32:19Z",
+  "verified_at": "2026-12-26T13:32:19Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "어류 표본"
+  ],
+  "preview_image": "assets/nature/si3d_porites_compressa_profundicalyx_porite/preview.png",
+  "turntable_image": "assets/nature/si3d_porites_compressa_profundicalyx_porite/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 3544,
+      "vertices": 297,
+      "triangles": 600,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "645d067ecb165226a4e362d2d7338af5eaeec0ba7aa1623eb25c373b3dfae961",
+      "repo_file": "assets/nature/si3d_porites_compressa_profundicalyx_porite/si3d_porites_compressa_profundicalyx_porite_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_porites_compressa_profundicalyx_porite/si3d_porites_compressa_profundicalyx_porite_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 223964,
+      "vertices": 13491,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "78e6ad2312d37981010d37e7febb759415754a2b0777e4e51810dbdafd3bcce5"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 180808,
+      "vertices": 13491,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "27705f91b2e250346c47e0f9ba574f8c31bd3c7574fdde683ac45a1cfcb10679"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 184496,
+      "vertices": 13491,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "79e91ab6d22cacf18950c1973d2e576e157358a1a68acd318d19657008d908ed"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 337440,
+      "vertices": 9232,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "257bec1b5b9e68b17c69b5fa3f8dbc20295a1fec9662a5b35e16c837c7694e50",
+      "repo_file": "assets/nature/si3d_porites_compressa_profundicalyx_porite/si3d_porites_compressa_profundicalyx_porite_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_porites_compressa_profundicalyx_porite/si3d_porites_compressa_profundicalyx_porite_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 436504,
+      "vertices": 13491,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "cf925b330d90d5fd4f6dbc92945cf87f322e4a71da7ffed1948764dcc16f26e0",
+      "repo_file": "assets/nature/si3d_porites_compressa_profundicalyx_porite/si3d_porites_compressa_profundicalyx_porite_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_porites_compressa_profundicalyx_porite/si3d_porites_compressa_profundicalyx_porite_web.glb"
+    }
+  }
+}

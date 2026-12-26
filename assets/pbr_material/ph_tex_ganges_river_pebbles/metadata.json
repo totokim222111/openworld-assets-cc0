@@ -1,0 +1,162 @@
+{
+  "asset_id": "ph_tex_ganges_river_pebbles",
+  "name": "Ganges River Pebbles PBR Material",
+  "name_ko": "Ganges River Pebbles PBR 텍스처",
+  "description": "4K/8K scanned CC0 PBR material from Poly Haven (natural, rock, outdoor, terrain).",
+  "description_ko": "Poly Haven 스캔 CC0 4K PBR 재질 (natural, rock, outdoor, terrain).",
+  "category": "pbr_material",
+  "subcategory": "natural",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Amal Kumar",
+  "source_url": "https://polyhaven.com/a/ganges_river_pebbles",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/ganges_river_pebbles/ganges_river_pebbles_diff_2k.jpg",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Ganges River Pebbles PBR Material' by Amal Kumar via Poly Haven (https://polyhaven.com/a/ganges_river_pebbles) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Ganges River Pebbles PBR Material' by Amal Kumar via Poly Haven (https://polyhaven.com/a/ganges_river_pebbles) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 5,155,924 B (8,832 tris) -> WEB 1,011,016 B (8,832 tris, meshopt) / VR 891,196 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "c56365e83e2396ab60c4a01c18830910559ae322fc85fcbb94e7f16e0bb8f3ab",
+  "downloaded_at": "2026-12-26T13:19:57Z",
+  "verified_at": "2026-12-26T13:19:57Z",
+  "tags": [
+    "cc0",
+    "polyhaven",
+    "rock",
+    "4k",
+    "terrain",
+    "pbr",
+    "texture",
+    "uneven",
+    "pebble",
+    "pebbly",
+    "scattered pebbles",
+    "rocky",
+    "outdoor",
+    "bumpy",
+    "scattered",
+    "natural",
+    "rough",
+    "pebbles",
+    "river"
+  ],
+  "preview_image": "assets/pbr_material/ph_tex_ganges_river_pebbles/preview.png",
+  "turntable_image": "assets/pbr_material/ph_tex_ganges_river_pebbles/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/ph_tex_ganges_river_pebbles/ph_tex_ganges_river_pebbles_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_ganges_river_pebbles/ph_tex_ganges_river_pebbles_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1514380,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "1b635a20cceb6f225ff7a4d24031eacd640476e47f45e662fbd715e70fa1ffe5"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5809384,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "d6256d678331f69b1cc4281af71128679a0b69d5b81d44f9a20c686948d6452d"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 5155924,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "c56365e83e2396ab60c4a01c18830910559ae322fc85fcbb94e7f16e0bb8f3ab"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 891196,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "b0b072bd59d86bf35db740b1b5a18cacb1a97aececaee93c01cd90c9cf4b085c",
+      "repo_file": "assets/pbr_material/ph_tex_ganges_river_pebbles/ph_tex_ganges_river_pebbles_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_ganges_river_pebbles/ph_tex_ganges_river_pebbles_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1011016,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "24aff1740b2025b14f7b9692b6c5a8ee2506e70b409f42623801c9e973efcabc",
+      "repo_file": "assets/pbr_material/ph_tex_ganges_river_pebbles/ph_tex_ganges_river_pebbles_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_ganges_river_pebbles/ph_tex_ganges_river_pebbles_web.glb"
+    }
+  }
+}

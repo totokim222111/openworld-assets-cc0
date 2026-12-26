@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_parthenope_valida_parthe",
+  "name": "Parthenope valida",
+  "name_ko": "Parthenope valida (스미소니언 일본 전통 유물)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Parthenope valida).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Parthenope valida).",
+  "category": "heritage",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "S",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:bd15a856-a8b9-459d-aedf-741c3d13e381/Parthenope_valida-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Parthenope valida' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Parthenope valida' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 14504,
+    "triangles": 20000,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0494,
+        0,
+        -0.0405
+      ],
+      "max": [
+        0.0494,
+        0.0341,
+        0.0405
+      ],
+      "size": [
+        0.0989,
+        0.0341,
+        0.081
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 183,072 B (20,000 tris) -> WEB 449,640 B (20,000 tris, meshopt) / VR 431,060 B (20,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "5fe32b4a586238bcb4c387eb3fafa0034e5f74a9e1ee82e51e06e8e24f7681b6",
+  "downloaded_at": "2026-12-26T13:38:25Z",
+  "verified_at": "2026-12-26T13:38:25Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "heritage",
+    "일본 전통 유물"
+  ],
+  "preview_image": "assets/heritage/si3d_parthenope_valida_parthe/preview.png",
+  "turntable_image": "assets/heritage/si3d_parthenope_valida_parthe/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 7420,
+      "vertices": 745,
+      "triangles": 1498,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "71b3ec54268fd2a0935327d9e9a576d2bc1d82f804339006df1c36cb66ecc2a5",
+      "repo_file": "assets/heritage/si3d_parthenope_valida_parthe/si3d_parthenope_valida_parthe_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_parthenope_valida_parthe/si3d_parthenope_valida_parthe_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 201736,
+      "vertices": 14504,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "2e1a8a75064f580b84e11bab49e49ad1de6fdce3269ae6a1918090b8ba93f690"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 173320,
+      "vertices": 14504,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "1a00c21640af2279e39cea997190350d931ca61d4a32611d056c5e0531533bdf"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 183072,
+      "vertices": 14504,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "5fe32b4a586238bcb4c387eb3fafa0034e5f74a9e1ee82e51e06e8e24f7681b6"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 431060,
+      "vertices": 14504,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "b6b7725660d0bf231fb7fa688b983612905a6498a8ab92113f5d7c6033d6bc96",
+      "repo_file": "assets/heritage/si3d_parthenope_valida_parthe/si3d_parthenope_valida_parthe_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_parthenope_valida_parthe/si3d_parthenope_valida_parthe_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 449640,
+      "vertices": 14504,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "18e8aff456363e9d9c12aad7396441aa35d4f13ec4200383fd4f50f70e9ccd82",
+      "repo_file": "assets/heritage/si3d_parthenope_valida_parthe/si3d_parthenope_valida_parthe_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_parthenope_valida_parthe/si3d_parthenope_valida_parthe_web.glb"
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_simias_concolor_mandible_simias",
+  "name": "Simias concolor: Mandible",
+  "name_ko": "Simias concolor: Mandible (스미소니언 박물관 두상 조각)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Simias concolor: Mandible).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Simias concolor: Mandible).",
+  "category": "heritage",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:f5ff40c7-74f2-4307-aa91-9702772c8eeb/USNM121663_mandible_-100-150k-4096-high.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Simias concolor: Mandible' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Simias concolor: Mandible' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 103812,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 4096,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -29.2102,
+        0,
+        -35.6012
+      ],
+      "max": [
+        29.2102,
+        48.8329,
+        35.6012
+      ],
+      "size": [
+        58.4205,
+        48.8329,
+        71.2024
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,854,068 B (150,000 tris) -> WEB 2,043,612 B (90,000 tris, meshopt) / VR 897,160 B (34,998 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "9a9a98fc5638c4b4d357b39c6b78a12b67ed6fe7bec96814d5a6198cd73c3b8f",
+  "downloaded_at": "2026-12-26T14:52:20Z",
+  "verified_at": "2026-12-26T14:52:20Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "heritage",
+    "박물관 두상 조각"
+  ],
+  "preview_image": "assets/heritage/si3d_simias_concolor_mandible_simias/preview.png",
+  "turntable_image": "assets/heritage/si3d_simias_concolor_mandible_simias/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 16800,
+      "vertices": 1306,
+      "triangles": 2914,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "1c38f91e4d3e20b0f09691d436caf9edc4308ade5369f6adaa9c8b8d0f3fc61d",
+      "repo_file": "assets/heritage/si3d_simias_concolor_mandible_simias/si3d_simias_concolor_mandible_simias_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_simias_concolor_mandible_simias/si3d_simias_concolor_mandible_simias_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1848904,
+      "vertices": 103812,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "a0846c02f0ae74ddd5f9343c6953e8d9af4720e1887d36db8c6633aa60cc5886"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2861428,
+      "vertices": 103812,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "7ee1ca721c79850928a2664200851f7ea463eb81929f6ca8ddb04833a3c5957d"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 2854068,
+      "vertices": 103812,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "original",
+      "checksum": "9a9a98fc5638c4b4d357b39c6b78a12b67ed6fe7bec96814d5a6198cd73c3b8f"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 897160,
+      "vertices": 34717,
+      "triangles": 34998,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "ea276c3baf1e3e87303932568d35147f337e0b5207d0a3da41b51e62dbdcad4f",
+      "repo_file": "assets/heritage/si3d_simias_concolor_mandible_simias/si3d_simias_concolor_mandible_simias_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_simias_concolor_mandible_simias/si3d_simias_concolor_mandible_simias_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 2043612,
+      "vertices": 72065,
+      "triangles": 90000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "66586be65905bde7cbbd2947b579c4233e1b8cdf50651f47a92ebaf8d8d515cf",
+      "repo_file": "assets/heritage/si3d_simias_concolor_mandible_simias/si3d_simias_concolor_mandible_simias_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_simias_concolor_mandible_simias/si3d_simias_concolor_mandible_simias_web.glb"
+    }
+  }
+}

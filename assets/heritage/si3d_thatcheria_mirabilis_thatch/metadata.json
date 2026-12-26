@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_thatcheria_mirabilis_thatch",
+  "name": "Thatcheria mirabilis",
+  "name_ko": "Thatcheria mirabilis (스미소니언 일본 전통 유물)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Thatcheria mirabilis).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Thatcheria mirabilis).",
+  "category": "heritage",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "S",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:0d7216fc-e4a1-4a98-8f01-1dd1b1b83849/Thatcheria_mirabilis-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Thatcheria mirabilis' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Thatcheria mirabilis' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 11947,
+    "triangles": 20000,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0176,
+        0,
+        -0.0174
+      ],
+      "max": [
+        0.0176,
+        0.0632,
+        0.0174
+      ],
+      "size": [
+        0.0352,
+        0.0632,
+        0.0349
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 104,652 B (20,000 tris) -> WEB 314,044 B (20,000 tris, meshopt) / VR 309,196 B (20,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "3c12ba35c2bbf9249668fb965ee3032dec0f567fa3bae62569fdd46c020f47ed",
+  "downloaded_at": "2026-12-26T13:38:28Z",
+  "verified_at": "2026-12-26T13:38:28Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "heritage",
+    "일본 전통 유물"
+  ],
+  "preview_image": "assets/heritage/si3d_thatcheria_mirabilis_thatch/preview.png",
+  "turntable_image": "assets/heritage/si3d_thatcheria_mirabilis_thatch/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 6676,
+      "vertices": 752,
+      "triangles": 1500,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "cfb1b9e8dda7d69855afb0da1a5d01998811eb4f0fc02a1da29407b86ea6bb4a",
+      "repo_file": "assets/heritage/si3d_thatcheria_mirabilis_thatch/si3d_thatcheria_mirabilis_thatch_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_thatcheria_mirabilis_thatch/si3d_thatcheria_mirabilis_thatch_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 109916,
+      "vertices": 11947,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "a770780a60101f27ac0e3f8f9165aeb7226600ca30d28229b1d8dbff0caab5a9"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 110396,
+      "vertices": 11947,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "6932f07ddf2f616e1902f599caaddcc85f33a5e731b265aa4dc0ff4586963102"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 104652,
+      "vertices": 11947,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "3c12ba35c2bbf9249668fb965ee3032dec0f567fa3bae62569fdd46c020f47ed"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 309196,
+      "vertices": 11947,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "e8b49861ebf29df5f6de8b0c8185a9fd370a4bdaac8f04618b5a52401b1b9287",
+      "repo_file": "assets/heritage/si3d_thatcheria_mirabilis_thatch/si3d_thatcheria_mirabilis_thatch_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_thatcheria_mirabilis_thatch/si3d_thatcheria_mirabilis_thatch_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 314044,
+      "vertices": 11947,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "f1ae5be4d6cb57512076e0379888d67a514cf9d4d279e5ef54b9b270477e149b",
+      "repo_file": "assets/heritage/si3d_thatcheria_mirabilis_thatch/si3d_thatcheria_mirabilis_thatch_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_thatcheria_mirabilis_thatch/si3d_thatcheria_mirabilis_thatch_web.glb"
+    }
+  }
+}

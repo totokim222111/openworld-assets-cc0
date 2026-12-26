@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_pilsbryoconcha_lemeslei_pilsbr",
+  "name": "Pilsbryoconcha lemeslei",
+  "name_ko": "Pilsbryoconcha lemeslei (스미소니언 화성 탐사 장비)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Pilsbryoconcha lemeslei).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Pilsbryoconcha lemeslei).",
+  "category": "vehicle",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "S",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:7c5edb9d-7127-4c45-a1ee-e03e12ce8ecf/Pilsbryoconcha_lemeslei-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Pilsbryoconcha lemeslei' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Pilsbryoconcha lemeslei' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 11491,
+    "triangles": 20000,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0403,
+        0,
+        -0.0046
+      ],
+      "max": [
+        0.0403,
+        0.029,
+        0.0046
+      ],
+      "size": [
+        0.0805,
+        0.029,
+        0.0092
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 99,100 B (20,000 tris) -> WEB 300,136 B (20,000 tris, meshopt) / VR 273,076 B (18,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "47768979daf1b0e2f7a935f50901be482e4a48023e156db5704554700c89a239",
+  "downloaded_at": "2026-12-26T13:40:52Z",
+  "verified_at": "2026-12-26T13:40:52Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "vehicle",
+    "화성 탐사 장비"
+  ],
+  "preview_image": "assets/vehicle/si3d_pilsbryoconcha_lemeslei_pilsbr/preview.png",
+  "turntable_image": "assets/vehicle/si3d_pilsbryoconcha_lemeslei_pilsbr/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 4132,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4257eff28ec802205ce0b5d5b065ad5fb7b597c0b3975af4ddcec97c4f92f8a4",
+      "repo_file": "assets/vehicle/si3d_pilsbryoconcha_lemeslei_pilsbr/si3d_pilsbryoconcha_lemeslei_pilsbr_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/vehicle/si3d_pilsbryoconcha_lemeslei_pilsbr/si3d_pilsbryoconcha_lemeslei_pilsbr_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 113588,
+      "vertices": 11491,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "f69eaf5e39bd50cfc5d79fae495b78fab482b889f953f1edbeb1222cb595070d"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 109464,
+      "vertices": 11491,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "773e7b6081feb6528801b9d10387794bb76b65e85b23f144bad67b58e867394c"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 99100,
+      "vertices": 11491,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "47768979daf1b0e2f7a935f50901be482e4a48023e156db5704554700c89a239"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 273076,
+      "vertices": 10482,
+      "triangles": 18000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "073b374fdbfd8a8bdd1caf5e72449d9e08e0f76cb8390df0f0378684f273b352",
+      "repo_file": "assets/vehicle/si3d_pilsbryoconcha_lemeslei_pilsbr/si3d_pilsbryoconcha_lemeslei_pilsbr_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/vehicle/si3d_pilsbryoconcha_lemeslei_pilsbr/si3d_pilsbryoconcha_lemeslei_pilsbr_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 300136,
+      "vertices": 11491,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "c668f99463613e3277068688f62ed53533d7c92af3742fa28e4f2f12ed26db22",
+      "repo_file": "assets/vehicle/si3d_pilsbryoconcha_lemeslei_pilsbr/si3d_pilsbryoconcha_lemeslei_pilsbr_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/vehicle/si3d_pilsbryoconcha_lemeslei_pilsbr/si3d_pilsbryoconcha_lemeslei_pilsbr_web.glb"
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_desmophyllum_dianthus_desmop",
+  "name": "Desmophyllum dianthus",
+  "name_ko": "Desmophyllum dianthus (스미소니언 어류 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Desmophyllum dianthus).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Desmophyllum dianthus).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:bd86b7a5-e167-449d-904a-03e951b5fd29/Desmophyllum_dianthus-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Desmophyllum dianthus' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Desmophyllum dianthus' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 13872,
+    "triangles": 20000,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0289,
+        0,
+        -0.0353
+      ],
+      "max": [
+        0.0289,
+        0.0755,
+        0.0353
+      ],
+      "size": [
+        0.0577,
+        0.0755,
+        0.0707
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 177,880 B (20,000 tris) -> WEB 424,444 B (20,000 tris, meshopt) / VR 328,400 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "4f3d91bfc1b034b89e096acb75c9a12dfa2f86ed06cac07f0883a5b3e2ff92d7",
+  "downloaded_at": "2026-12-26T13:32:28Z",
+  "verified_at": "2026-12-26T13:32:28Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "어류 표본"
+  ],
+  "preview_image": "assets/nature/si3d_desmophyllum_dianthus_desmop/preview.png",
+  "turntable_image": "assets/nature/si3d_desmophyllum_dianthus_desmop/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 3716,
+      "vertices": 297,
+      "triangles": 598,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "95559bfd0a734339f4e995cc9d59d865da2c1cc44ba3febfc67eeb89f8901153",
+      "repo_file": "assets/nature/si3d_desmophyllum_dianthus_desmop/si3d_desmophyllum_dianthus_desmop_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_desmophyllum_dianthus_desmop/si3d_desmophyllum_dianthus_desmop_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 198952,
+      "vertices": 13872,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "23d265c22acaa141892d7169bc5e004aa31248d9d0769727c0e565faf8f5be91"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 173272,
+      "vertices": 13872,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "a1a08357bf1671e43a47341af5fc33eb668e44fb1070a9342723b0d90c52fe6a"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 177880,
+      "vertices": 13872,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "4f3d91bfc1b034b89e096acb75c9a12dfa2f86ed06cac07f0883a5b3e2ff92d7"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 328400,
+      "vertices": 9684,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "e36e7a82f9ac3cd3e64514f7554f6e270b98943b04154ec47eed57cd104d4d71",
+      "repo_file": "assets/nature/si3d_desmophyllum_dianthus_desmop/si3d_desmophyllum_dianthus_desmop_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_desmophyllum_dianthus_desmop/si3d_desmophyllum_dianthus_desmop_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 424444,
+      "vertices": 13872,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "8720df9bb1d32f72d85d2d3fadaef12d16597b7252094a7a544a01f0fe6cefe5",
+      "repo_file": "assets/nature/si3d_desmophyllum_dianthus_desmop/si3d_desmophyllum_dianthus_desmop_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_desmophyllum_dianthus_desmop/si3d_desmophyllum_dianthus_desmop_web.glb"
+    }
+  }
+}

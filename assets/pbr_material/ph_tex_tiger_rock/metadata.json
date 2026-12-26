@@ -1,0 +1,159 @@
+{
+  "asset_id": "ph_tex_tiger_rock",
+  "name": "Tiger Rock PBR",
+  "name_ko": "Tiger Rock PBR 재질",
+  "description": "Photoscanned CC0 PBR texture set from Poly Haven (tiger_rock).",
+  "description_ko": "",
+  "category": "pbr_material",
+  "subcategory": "collection: namaqualand",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Dario Barresi",
+  "source_url": "https://polyhaven.com/a/tiger_rock",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/tiger_rock/tiger_rock_diff_2k.jpg",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Tiger Rock PBR' by Dario Barresi via Poly Haven (https://polyhaven.com/a/tiger_rock) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Tiger Rock PBR' by Dario Barresi via Poly Haven (https://polyhaven.com/a/tiger_rock) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 5,372,404 B (8,832 tris) -> WEB 1,090,928 B (8,832 tris, meshopt) / VR 975,852 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "16382a43d3dd05531ba803e2e5355d581d1314f53155d028d2500f607620b52f",
+  "downloaded_at": "2026-12-26T13:31:28Z",
+  "verified_at": "2026-12-26T13:31:28Z",
+  "tags": [
+    "mountain",
+    "boulder",
+    "landscape",
+    "cc0",
+    "pbr",
+    "cave",
+    "texture",
+    "granite",
+    "weathered",
+    "solid rock",
+    "rugged",
+    "4k",
+    "cliff",
+    "rock face",
+    "polyhaven",
+    "solid"
+  ],
+  "preview_image": "assets/pbr_material/ph_tex_tiger_rock/preview.png",
+  "turntable_image": "assets/pbr_material/ph_tex_tiger_rock/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/ph_tex_tiger_rock/ph_tex_tiger_rock_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_tiger_rock/ph_tex_tiger_rock_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1594292,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "ea8c4c1799f99d3fe2d6b855f7bcaa2684a3852b86166608d185a765be766dfc"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 6025872,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "a442e11640d6a3c4c84f614e85515971d3cbbb69ad6005cbfb42d497521f28c1"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 5372404,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "16382a43d3dd05531ba803e2e5355d581d1314f53155d028d2500f607620b52f"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 975852,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "9b6d406c56c3a095c859f94de8ef2421cdb96e7ae4bc86519a2ceb1ec305ec6f",
+      "repo_file": "assets/pbr_material/ph_tex_tiger_rock/ph_tex_tiger_rock_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_tiger_rock/ph_tex_tiger_rock_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1090928,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "3b9cc38ff76f55836f7acd9199c8e962a391ae18cdc0aca854d897e4cb7dfb7f",
+      "repo_file": "assets/pbr_material/ph_tex_tiger_rock/ph_tex_tiger_rock_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_tiger_rock/ph_tex_tiger_rock_web.glb"
+    }
+  }
+}

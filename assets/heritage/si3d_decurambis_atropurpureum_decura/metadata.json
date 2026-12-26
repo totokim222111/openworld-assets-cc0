@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_decurambis_atropurpureum_decura",
+  "name": "Decurambis atropurpureum",
+  "name_ko": "Decurambis atropurpureum (스미소니언 박물관 조각상)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Decurambis atropurpureum).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Decurambis atropurpureum).",
+  "category": "heritage",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:0fe54878-4eba-43cb-bf8d-b0c471bf1f15/Decurambis_atropurpureum-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Decurambis atropurpureum' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Decurambis atropurpureum' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 11641,
+    "triangles": 20000,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0319,
+        0,
+        -0.0198
+      ],
+      "max": [
+        0.0319,
+        0.0273,
+        0.0198
+      ],
+      "size": [
+        0.0637,
+        0.0273,
+        0.0395
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 112,116 B (20,000 tris) -> WEB 326,616 B (20,000 tris, meshopt) / VR 318,256 B (20,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "a74fe9de088b077fe8e82be641b7c40b978ef2db541c96a8c83029c19d58cc2b",
+  "downloaded_at": "2026-12-26T13:30:22Z",
+  "verified_at": "2026-12-26T13:30:22Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "heritage",
+    "박물관 조각상"
+  ],
+  "preview_image": "assets/heritage/si3d_decurambis_atropurpureum_decura/preview.png",
+  "turntable_image": "assets/heritage/si3d_decurambis_atropurpureum_decura/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 6616,
+      "vertices": 752,
+      "triangles": 1500,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "653d93b289fa03377cdee7c19dd4f58497c15e6a7090be59ac27ff056e311c4f",
+      "repo_file": "assets/heritage/si3d_decurambis_atropurpureum_decura/si3d_decurambis_atropurpureum_decura_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_decurambis_atropurpureum_decura/si3d_decurambis_atropurpureum_decura_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 129428,
+      "vertices": 11641,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "08487945d712bd0ae1290b80a8e3866b5e131c15012bf2264997b7010f664704"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 120472,
+      "vertices": 11641,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "604a9c1ddb21c6b513f369df4501ac606f3a3865c65e08d430c1dcfc327a4759"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 112116,
+      "vertices": 11641,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "a74fe9de088b077fe8e82be641b7c40b978ef2db541c96a8c83029c19d58cc2b"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 318256,
+      "vertices": 11641,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "a7099befca9f89009689401c71e5e777d590c48296aa8552594feb30babfe03f",
+      "repo_file": "assets/heritage/si3d_decurambis_atropurpureum_decura/si3d_decurambis_atropurpureum_decura_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_decurambis_atropurpureum_decura/si3d_decurambis_atropurpureum_decura_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 326616,
+      "vertices": 11641,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "96b9ce8548ada6fc4115ac4b5e0f768e12bc3098653b9567e1c2b15ea085c1a4",
+      "repo_file": "assets/heritage/si3d_decurambis_atropurpureum_decura/si3d_decurambis_atropurpureum_decura_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_decurambis_atropurpureum_decura/si3d_decurambis_atropurpureum_decura_web.glb"
+    }
+  }
+}

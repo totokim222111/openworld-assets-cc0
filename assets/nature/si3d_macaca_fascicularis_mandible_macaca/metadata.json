@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_macaca_fascicularis_mandible_macaca",
+  "name": "Macaca fascicularis: Mandible",
+  "name_ko": "Macaca fascicularis: Mandible (스미소니언 자연사 골격 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Macaca fascicularis: Mandible).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Macaca fascicularis: Mandible).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "S",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:9a9206b6-6f4a-4dbb-af43-aa586075e5d3/USNM573504_mandible_-100-150k-4096-high.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Macaca fascicularis: Mandible' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Macaca fascicularis: Mandible' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 103978,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 4096,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -31.1331,
+        0,
+        -45.9053
+      ],
+      "max": [
+        31.1331,
+        43.8459,
+        45.9053
+      ],
+      "size": [
+        62.2663,
+        43.8459,
+        91.8107
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,550,596 B (150,000 tris) -> WEB 866,792 B (35,000 tris, meshopt) / VR 382,644 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "b6ad6db52bbe61668bec428f9800d1869f3bfaac7ab8ca90b59d01694070b0f7",
+  "downloaded_at": "2026-12-26T14:40:50Z",
+  "verified_at": "2026-12-26T14:40:50Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사 골격 표본"
+  ],
+  "preview_image": "assets/nature/si3d_macaca_fascicularis_mandible_macaca/preview.png",
+  "turntable_image": "assets/nature/si3d_macaca_fascicularis_mandible_macaca/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 16152,
+      "vertices": 1225,
+      "triangles": 2882,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "186a67289f3eee0573c5cf1b691511d3da8f3304f7e134bf733111e30f8167b8",
+      "repo_file": "assets/nature/si3d_macaca_fascicularis_mandible_macaca/si3d_macaca_fascicularis_mandible_macaca_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_macaca_fascicularis_mandible_macaca/si3d_macaca_fascicularis_mandible_macaca_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 843172,
+      "vertices": 77694,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "72767f340d898abf578d217faadc985837ff75cb0253810db1f7840160189a19"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2559872,
+      "vertices": 103978,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "8bbc372ddbaf872f323b2776353becc90fd9cf4559cf9612acb76aaf4c57aea0"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 2550596,
+      "vertices": 103978,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "original",
+      "checksum": "b6ad6db52bbe61668bec428f9800d1869f3bfaac7ab8ca90b59d01694070b0f7"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 382644,
+      "vertices": 15499,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "5668dd1ea1eac6522a9db6e12c33d312f0eacdefae451af7f3208f798a8a11e2",
+      "repo_file": "assets/nature/si3d_macaca_fascicularis_mandible_macaca/si3d_macaca_fascicularis_mandible_macaca_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_macaca_fascicularis_mandible_macaca/si3d_macaca_fascicularis_mandible_macaca_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 866792,
+      "vertices": 34858,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "c1c39f158867157215e2fb3fb1236b9219bbbd97455d07add63b8525475e270d",
+      "repo_file": "assets/nature/si3d_macaca_fascicularis_mandible_macaca/si3d_macaca_fascicularis_mandible_macaca_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_macaca_fascicularis_mandible_macaca/si3d_macaca_fascicularis_mandible_macaca_web.glb"
+    }
+  }
+}

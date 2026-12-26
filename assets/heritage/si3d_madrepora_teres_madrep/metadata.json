@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_madrepora_teres_madrep",
+  "name": "Madrepora teres",
+  "name_ko": "Madrepora teres (스미소니언 일본 전통 유물)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Madrepora teres).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Madrepora teres).",
+  "category": "heritage",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "S",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:1e58783e-e27b-4001-a643-692b5a1a73a0/Madrepora_teres-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Madrepora teres' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Madrepora teres' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 12880,
+    "triangles": 20000,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0522,
+        0,
+        -0.0263
+      ],
+      "max": [
+        0.0522,
+        0.1349,
+        0.0263
+      ],
+      "size": [
+        0.1044,
+        0.1349,
+        0.0526
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 143,068 B (20,000 tris) -> WEB 378,068 B (20,000 tris, meshopt) / VR 365,556 B (20,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "478ce15faeebe8c861c1aee9edfef0e75bd01a9624ca35d9307567b5bbf127c6",
+  "downloaded_at": "2026-12-26T13:38:13Z",
+  "verified_at": "2026-12-26T13:38:13Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "heritage",
+    "일본 전통 유물"
+  ],
+  "preview_image": "assets/heritage/si3d_madrepora_teres_madrep/preview.png",
+  "turntable_image": "assets/heritage/si3d_madrepora_teres_madrep/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 6648,
+      "vertices": 750,
+      "triangles": 1500,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "fdfef8354ffcb6c45c5ee593b8e00ba6896ef3ae7edb74c0ff7d8f5b9a4c3333",
+      "repo_file": "assets/heritage/si3d_madrepora_teres_madrep/si3d_madrepora_teres_madrep_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_madrepora_teres_madrep/si3d_madrepora_teres_madrep_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 161404,
+      "vertices": 12880,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "815359e52e10ca4f907bcfcc3dfd32fd4cea77e8859ab17340bedbd6350a352b"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 144468,
+      "vertices": 12880,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "e59f6970ee17653f564ebb380c04ec72363d0ed044ab7f792338f8cb6e6a3e0b"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 143068,
+      "vertices": 12880,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "478ce15faeebe8c861c1aee9edfef0e75bd01a9624ca35d9307567b5bbf127c6"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 365556,
+      "vertices": 12880,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "e7ee5ebd9b0553e537466798f0e52faccb55a8e5e5b601e8e7e0a6f8464bbacd",
+      "repo_file": "assets/heritage/si3d_madrepora_teres_madrep/si3d_madrepora_teres_madrep_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_madrepora_teres_madrep/si3d_madrepora_teres_madrep_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 378068,
+      "vertices": 12880,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "83220e31dc7dd3babedc05404766cce0e09747e5efa08f4b03794873653185ef",
+      "repo_file": "assets/heritage/si3d_madrepora_teres_madrep/si3d_madrepora_teres_madrep_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_madrepora_teres_madrep/si3d_madrepora_teres_madrep_web.glb"
+    }
+  }
+}

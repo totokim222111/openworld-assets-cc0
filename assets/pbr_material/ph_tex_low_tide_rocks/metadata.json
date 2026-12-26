@@ -1,0 +1,161 @@
+{
+  "asset_id": "ph_tex_low_tide_rocks",
+  "name": "Low Tide Rocks PBR",
+  "name_ko": "Low Tide Rocks PBR 재질",
+  "description": "Photoscanned CC0 PBR texture set from Poly Haven (low_tide_rocks).",
+  "description_ko": "",
+  "category": "pbr_material",
+  "subcategory": "floor",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Dimitrios Savva",
+  "source_url": "https://polyhaven.com/a/low_tide_rocks",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/low_tide_rocks/low_tide_rocks_diff_2k.jpg",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Low Tide Rocks PBR' by Dimitrios Savva via Poly Haven (https://polyhaven.com/a/low_tide_rocks) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Low Tide Rocks PBR' by Dimitrios Savva via Poly Haven (https://polyhaven.com/a/low_tide_rocks) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 6,508,684 B (8,832 tris) -> WEB 1,749,228 B (8,832 tris, meshopt) / VR 1,559,620 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "65fd75f530ac0ad38bf1c7fe7dab566e022469821013c632daddc88a85fd0c0a",
+  "downloaded_at": "2026-12-26T13:51:32Z",
+  "verified_at": "2026-12-26T13:51:32Z",
+  "tags": [
+    "rocks",
+    "small stones",
+    "sand",
+    "pbr",
+    "4k",
+    "pebbles",
+    "cc0",
+    "granular",
+    "river sediment",
+    "low tide",
+    "scattered rocks",
+    "texture",
+    "scattered pebbles",
+    "polyhaven",
+    "pebbly",
+    "riverbank",
+    "wet ground",
+    "wet"
+  ],
+  "preview_image": "assets/pbr_material/ph_tex_low_tide_rocks/preview.png",
+  "turntable_image": "assets/pbr_material/ph_tex_low_tide_rocks/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/ph_tex_low_tide_rocks/ph_tex_low_tide_rocks_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_low_tide_rocks/ph_tex_low_tide_rocks_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2252588,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "d1d1c61c457ea6c346c877bc9db0424e7e113173dd0032ffbb59baa712c2db05"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 7162152,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "e6efee63572a5a568d6065e7a01ca9247f559fd96b363b8003d06d4d07bcfff1"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 6508684,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "65fd75f530ac0ad38bf1c7fe7dab566e022469821013c632daddc88a85fd0c0a"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1559620,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "7629c5c113976f435f6f72038b7be93e6812dcdf1c86e5b66e41c6fa4757ff8b",
+      "repo_file": "assets/pbr_material/ph_tex_low_tide_rocks/ph_tex_low_tide_rocks_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_low_tide_rocks/ph_tex_low_tide_rocks_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1749228,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "a1f721b16f0188464de2bed9159602373680678474ae6b2e39edf074e0446c11",
+      "repo_file": "assets/pbr_material/ph_tex_low_tide_rocks/ph_tex_low_tide_rocks_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_low_tide_rocks/ph_tex_low_tide_rocks_web.glb"
+    }
+  }
+}

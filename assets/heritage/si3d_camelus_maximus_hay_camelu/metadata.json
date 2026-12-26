@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_camelus_maximus_hay_camelu",
+  "name": "Camelus maximus Hay",
+  "name_ko": "Camelus maximus Hay (스미소니언 갑옷·무구)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Camelus maximus Hay).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Camelus maximus Hay).",
+  "category": "heritage",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "S",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:2a80ccab-d658-4cc4-adf0-2d0e56c7ddba/Camelus_maximus_Hay-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Camelus maximus Hay' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Camelus maximus Hay' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 11533,
+    "triangles": 20000,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0717,
+        0,
+        -0.0249
+      ],
+      "max": [
+        0.0717,
+        0.1129,
+        0.0249
+      ],
+      "size": [
+        0.1434,
+        0.1129,
+        0.0498
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 126,672 B (20,000 tris) -> WEB 349,360 B (20,000 tris, meshopt) / VR 336,896 B (20,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "bd30131a96a96c9e33917427d878e216bf46f2c7cb16b43811367c50a77a66fc",
+  "downloaded_at": "2026-12-26T14:37:11Z",
+  "verified_at": "2026-12-26T14:37:11Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "heritage",
+    "갑옷·무구"
+  ],
+  "preview_image": "assets/heritage/si3d_camelus_maximus_hay_camelu/preview.png",
+  "turntable_image": "assets/heritage/si3d_camelus_maximus_hay_camelu/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 6724,
+      "vertices": 752,
+      "triangles": 1500,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "164bc71c823673f47a277cc2223571cbb05bd88ea4e032e439da38dc87169229",
+      "repo_file": "assets/heritage/si3d_camelus_maximus_hay_camelu/si3d_camelus_maximus_hay_camelu_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_camelus_maximus_hay_camelu/si3d_camelus_maximus_hay_camelu_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 150920,
+      "vertices": 11533,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "3bc8d2c35b828a2dceafbc42a027df8ac443e16afae59aa8f325c88502dd2f22"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 134972,
+      "vertices": 11533,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "d527dd7e4f5f6db951be5c30707491b6c3d5fb60ac14288f82f58ba6ae127206"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 126672,
+      "vertices": 11533,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "bd30131a96a96c9e33917427d878e216bf46f2c7cb16b43811367c50a77a66fc"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 336896,
+      "vertices": 11533,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "2c847e4d36b77a45b12b70a23884feae8c3fdcf051cdc3c5fe2ae3f35fb39a7e",
+      "repo_file": "assets/heritage/si3d_camelus_maximus_hay_camelu/si3d_camelus_maximus_hay_camelu_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_camelus_maximus_hay_camelu/si3d_camelus_maximus_hay_camelu_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 349360,
+      "vertices": 11533,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "5a459dfb8e64652a176ee80c05ba170b047a50b5d8d22419f5170ad660e940bf",
+      "repo_file": "assets/heritage/si3d_camelus_maximus_hay_camelu/si3d_camelus_maximus_hay_camelu_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_camelus_maximus_hay_camelu/si3d_camelus_maximus_hay_camelu_web.glb"
+    }
+  }
+}

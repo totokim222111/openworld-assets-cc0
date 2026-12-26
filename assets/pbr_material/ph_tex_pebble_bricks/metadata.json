@@ -1,0 +1,159 @@
+{
+  "asset_id": "ph_tex_pebble_bricks",
+  "name": "Pebble Bricks PBR",
+  "name_ko": "Pebble Bricks PBR 재질",
+  "description": "Photoscanned CC0 PBR texture set from Poly Haven (pebble_bricks).",
+  "description_ko": "",
+  "category": "pbr_material",
+  "subcategory": "floor",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Dimitrios Savva",
+  "source_url": "https://polyhaven.com/a/pebble_bricks",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/pebble_bricks/pebble_bricks_diff_2k.jpg",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Pebble Bricks PBR' by Dimitrios Savva via Poly Haven (https://polyhaven.com/a/pebble_bricks) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Pebble Bricks PBR' by Dimitrios Savva via Poly Haven (https://polyhaven.com/a/pebble_bricks) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 6,097,280 B (8,832 tris) -> WEB 1,472,180 B (8,832 tris, meshopt) / VR 1,277,616 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "46326b31e437e344459f7a5b0000c380c20b644688e99e2ea0567ebd50e68714",
+  "downloaded_at": "2026-12-26T13:16:47Z",
+  "verified_at": "2026-12-26T13:16:47Z",
+  "tags": [
+    "herringbone pattern",
+    "brick",
+    "4k",
+    "embedded pebble",
+    "rough",
+    "cc0",
+    "bricks",
+    "pbr",
+    "texture",
+    "herringbone brick",
+    "weathered",
+    "herringbone",
+    "interlocking pattern",
+    "uneven",
+    "polyhaven",
+    "coarse"
+  ],
+  "preview_image": "assets/pbr_material/ph_tex_pebble_bricks/preview.png",
+  "turntable_image": "assets/pbr_material/ph_tex_pebble_bricks/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/ph_tex_pebble_bricks/ph_tex_pebble_bricks_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_pebble_bricks/ph_tex_pebble_bricks_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1975540,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "6a75c67c31fd7e03cb3f3f125ccd9298e7d8e14a0f719ba8626c3e76e8a60dd6"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 6750744,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "ff0f6c515deca2236e95b57f2250d5cf149b426c0e4480599001111e428c87b3"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 6097280,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "46326b31e437e344459f7a5b0000c380c20b644688e99e2ea0567ebd50e68714"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1277616,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "3a1f3efd9fd3e645b65adc660c09628e7a0dfbecd6cbdfc6c2db39c31c42fb50",
+      "repo_file": "assets/pbr_material/ph_tex_pebble_bricks/ph_tex_pebble_bricks_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_pebble_bricks/ph_tex_pebble_bricks_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1472180,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "f83635c7df98000e5f4392ebae0723f4d9c1db8f564b5a84a73d658e4c9695c0",
+      "repo_file": "assets/pbr_material/ph_tex_pebble_bricks/ph_tex_pebble_bricks_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_pebble_bricks/ph_tex_pebble_bricks_web.glb"
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_panulirus_longipes_panuli",
+  "name": "Panulirus longipes",
+  "name_ko": "Panulirus longipes (스미소니언 일본 전통 유물)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Panulirus longipes).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Panulirus longipes).",
+  "category": "heritage",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "S",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:baa516b6-ecff-480d-b93e-591dd7ce49c2/USNM_105728-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Panulirus longipes' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Panulirus longipes' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 16741,
+    "triangles": 20000,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.251,
+        0,
+        -0.0973
+      ],
+      "max": [
+        0.251,
+        0.5119,
+        0.0973
+      ],
+      "size": [
+        0.502,
+        0.5119,
+        0.1945
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 209,112 B (20,000 tris) -> WEB 496,544 B (19,856 tris, meshopt) / VR 477,436 B (19,856 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "6b7d8e1d9d764ef332efa85d34e96a4ec0881ab63080e0a2a455297d8cdb4a3e",
+  "downloaded_at": "2026-12-26T13:38:19Z",
+  "verified_at": "2026-12-26T13:38:19Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "heritage",
+    "일본 전통 유물"
+  ],
+  "preview_image": "assets/heritage/si3d_panulirus_longipes_panuli/preview.png",
+  "turntable_image": "assets/heritage/si3d_panulirus_longipes_panuli/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 8012,
+      "vertices": 862,
+      "triangles": 1464,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "15e4e4404506f08f56529545242d74b95600484513f9d752fcf42012607ebdb5",
+      "repo_file": "assets/heritage/si3d_panulirus_longipes_panuli/si3d_panulirus_longipes_panuli_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_panulirus_longipes_panuli/si3d_panulirus_longipes_panuli_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 232284,
+      "vertices": 16749,
+      "triangles": 19856,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "6cea93e70cc1df99d8f744d28847c6c7b467d77b7673044d7e878051b1905d17"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 193868,
+      "vertices": 16749,
+      "triangles": 19856,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "1470397a54a647093feaa72aee9dcf885a130fa161b195bd7153aa4b5c72f6e8"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 209112,
+      "vertices": 16741,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "6b7d8e1d9d764ef332efa85d34e96a4ec0881ab63080e0a2a455297d8cdb4a3e"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 477436,
+      "vertices": 16749,
+      "triangles": 19856,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "6fd9ee6cd9aa8a0d44d3bed4b4359f25e1d240d6a0fba3263893185da1345d12",
+      "repo_file": "assets/heritage/si3d_panulirus_longipes_panuli/si3d_panulirus_longipes_panuli_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_panulirus_longipes_panuli/si3d_panulirus_longipes_panuli_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 496544,
+      "vertices": 16749,
+      "triangles": 19856,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "bfef1d4c3641eeb6effb5f63eb5d3bf8aa4d854eea90a2b64d35cdbfb741c520",
+      "repo_file": "assets/heritage/si3d_panulirus_longipes_panuli/si3d_panulirus_longipes_panuli_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_panulirus_longipes_panuli/si3d_panulirus_longipes_panuli_web.glb"
+    }
+  }
+}

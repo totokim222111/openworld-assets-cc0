@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_stephanocyathus_diadema_stepha",
+  "name": "Stephanocyathus diadema",
+  "name_ko": "Stephanocyathus diadema (스미소니언 고대 용기 유물)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Stephanocyathus diadema).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Stephanocyathus diadema).",
+  "category": "heritage",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:ac456d1f-71a3-449e-80d1-528c9e6d5e2e/Stephanocyathus_diadema-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Stephanocyathus diadema' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Stephanocyathus diadema' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 14780,
+    "triangles": 20000,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0309,
+        0,
+        -0.0246
+      ],
+      "max": [
+        0.0309,
+        0.0589,
+        0.0246
+      ],
+      "size": [
+        0.0618,
+        0.0589,
+        0.0491
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 193,972 B (20,000 tris) -> WEB 471,848 B (20,000 tris, meshopt) / VR 453,740 B (20,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "bec59ad9466213603791448d3c10eff4fd72ff0d913e3d9631961aeb996ac415",
+  "downloaded_at": "2026-12-26T14:43:12Z",
+  "verified_at": "2026-12-26T14:43:12Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "heritage",
+    "고대 용기 유물"
+  ],
+  "preview_image": "assets/heritage/si3d_stephanocyathus_diadema_stepha/preview.png",
+  "turntable_image": "assets/heritage/si3d_stephanocyathus_diadema_stepha/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 7200,
+      "vertices": 751,
+      "triangles": 1498,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "0922a2dce3afa824081dfdf598152b144ebdd791a896d6f17b0e3d6d09670ab2",
+      "repo_file": "assets/heritage/si3d_stephanocyathus_diadema_stepha/si3d_stephanocyathus_diadema_stepha_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_stephanocyathus_diadema_stepha/si3d_stephanocyathus_diadema_stepha_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 215324,
+      "vertices": 14780,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "04bd0029160ec8210613d18502064f1c5cba2d93386f7cd0990f25212df633c7"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 183012,
+      "vertices": 14780,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "985365f73855e3b00360ef5f876653c60ff85134348c9d914bd8bb28b72c6894"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 193972,
+      "vertices": 14780,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "bec59ad9466213603791448d3c10eff4fd72ff0d913e3d9631961aeb996ac415"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 453740,
+      "vertices": 14780,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "6366e6d3ca6e0c75efc5db201331defac59e267d279cc1ebcb1126e03e1c7b6c",
+      "repo_file": "assets/heritage/si3d_stephanocyathus_diadema_stepha/si3d_stephanocyathus_diadema_stepha_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_stephanocyathus_diadema_stepha/si3d_stephanocyathus_diadema_stepha_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 471848,
+      "vertices": 14780,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "ba7f69bfcdca1ba387a052fc291399740a308a32217a1a303c988056c2c2c124",
+      "repo_file": "assets/heritage/si3d_stephanocyathus_diadema_stepha/si3d_stephanocyathus_diadema_stepha_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_stephanocyathus_diadema_stepha/si3d_stephanocyathus_diadema_stepha_web.glb"
+    }
+  }
+}

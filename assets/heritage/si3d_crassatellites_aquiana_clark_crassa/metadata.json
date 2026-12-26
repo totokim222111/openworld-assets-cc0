@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_crassatellites_aquiana_clark_crassa",
+  "name": "Crassatellites aquiana Clark",
+  "name_ko": "Crassatellites aquiana Clark (스미소니언 조각상·유물)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Crassatellites aquiana Clark).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Crassatellites aquiana Clark).",
+  "category": "heritage",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "S",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:542743f3-aa39-4269-98c4-2493d384c55f/Crassatellites_aquiana_Clark-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Crassatellites aquiana Clark' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Crassatellites aquiana Clark' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 11220,
+    "triangles": 20000,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0197,
+        0,
+        -0.0099
+      ],
+      "max": [
+        0.0197,
+        0.0398,
+        0.0099
+      ],
+      "size": [
+        0.0394,
+        0.0398,
+        0.0197
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 113,920 B (20,000 tris) -> WEB 332,888 B (20,000 tris, meshopt) / VR 323,316 B (20,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "135c8ecb17d89d19be0a4daee2d599ed6479555fd189d5df92798935de224a72",
+  "downloaded_at": "2026-12-26T14:34:35Z",
+  "verified_at": "2026-12-26T14:34:35Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "heritage",
+    "조각상·유물"
+  ],
+  "preview_image": "assets/heritage/si3d_crassatellites_aquiana_clark_crassa/preview.png",
+  "turntable_image": "assets/heritage/si3d_crassatellites_aquiana_clark_crassa/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 6716,
+      "vertices": 752,
+      "triangles": 1500,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "8f417bb185df52169765dae28ab0c197df64f10e55e64ebae1b6cfc49a7f9e71",
+      "repo_file": "assets/heritage/si3d_crassatellites_aquiana_clark_crassa/si3d_crassatellites_aquiana_clark_crassa_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_crassatellites_aquiana_clark_crassa/si3d_crassatellites_aquiana_clark_crassa_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 135036,
+      "vertices": 11220,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "21ffb61f324314a975438ed4c336dc6c6820066bd0ebbb6142e8e3a44f97d3e9"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 124596,
+      "vertices": 11220,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "cb6205b40d876080f13eb24c5ab80db0aa654be486c14f625602500dce1997d9"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 113920,
+      "vertices": 11220,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "135c8ecb17d89d19be0a4daee2d599ed6479555fd189d5df92798935de224a72"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 323316,
+      "vertices": 11220,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "c689764594a4301078a4ebb7af7dddc6f2405a92f242b71cde509d62c479ce7c",
+      "repo_file": "assets/heritage/si3d_crassatellites_aquiana_clark_crassa/si3d_crassatellites_aquiana_clark_crassa_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_crassatellites_aquiana_clark_crassa/si3d_crassatellites_aquiana_clark_crassa_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 332888,
+      "vertices": 11220,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "bd8903a01d9da177a5bcbc28260a142aca9da673b1bb791e77fd04ac5586e848",
+      "repo_file": "assets/heritage/si3d_crassatellites_aquiana_clark_crassa/si3d_crassatellites_aquiana_clark_crassa_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_crassatellites_aquiana_clark_crassa/si3d_crassatellites_aquiana_clark_crassa_web.glb"
+    }
+  }
+}

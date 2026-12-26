@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_nitia_teretiuscula_nitia_",
+  "name": "Nitia teretiuscula",
+  "name_ko": "Nitia teretiuscula (스미소니언 고대 이집트 유물)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Nitia teretiuscula).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Nitia teretiuscula).",
+  "category": "heritage",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "S",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:11f3b26d-f34a-422b-8a03-e8046dc132fb/Nitia_teretiuscula-100k-ar.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Nitia teretiuscula' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Nitia teretiuscula' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 52519,
+    "triangles": 100000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0161,
+        0,
+        -0.0047
+      ],
+      "max": [
+        0.0161,
+        0.043,
+        0.0047
+      ],
+      "size": [
+        0.0323,
+        0.043,
+        0.0093
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 598,164 B (100,000 tris) -> WEB 1,235,292 B (90,000 tris, meshopt) / VR 523,540 B (35,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "50bd663d839ad0943aa31b13cbd57c09f4ab84ccb662ac41bf4b6b9c429a42ef",
+  "downloaded_at": "2026-12-26T13:36:21Z",
+  "verified_at": "2026-12-26T13:36:21Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "heritage",
+    "고대 이집트 유물"
+  ],
+  "preview_image": "assets/heritage/si3d_nitia_teretiuscula_nitia_/preview.png",
+  "turntable_image": "assets/heritage/si3d_nitia_teretiuscula_nitia_/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 8172,
+      "vertices": 1002,
+      "triangles": 2000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4f7fb892a05cfbd0ca3b223ecb33a65890a68ad421fa254cbf4f3fd74c61a31d",
+      "repo_file": "assets/heritage/si3d_nitia_teretiuscula_nitia_/si3d_nitia_teretiuscula_nitia__collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_nitia_teretiuscula_nitia_/si3d_nitia_teretiuscula_nitia__collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 526744,
+      "vertices": 52519,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "a3a89c63cf1630d2fcaf43bc5b450847683a909887e54bf373c41c5665b18c8d"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 676768,
+      "vertices": 52519,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "740945d2115cfe15a71295a6f194d714bf3a6c3a673f03e97ac1307d3a6fb112"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 598164,
+      "vertices": 52519,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "50bd663d839ad0943aa31b13cbd57c09f4ab84ccb662ac41bf4b6b9c429a42ef"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 523540,
+      "vertices": 19783,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "cb73b9e3a488fb0953deebb763e1d00f027e05cf3e55c4aba2760944a512f59f",
+      "repo_file": "assets/heritage/si3d_nitia_teretiuscula_nitia_/si3d_nitia_teretiuscula_nitia__vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_nitia_teretiuscula_nitia_/si3d_nitia_teretiuscula_nitia__vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1235292,
+      "vertices": 47517,
+      "triangles": 90000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "05b91c150fcfdfb4907481be15f1f58160a3eb7f8f26d093cee13079bb1ee650",
+      "repo_file": "assets/heritage/si3d_nitia_teretiuscula_nitia_/si3d_nitia_teretiuscula_nitia__web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_nitia_teretiuscula_nitia_/si3d_nitia_teretiuscula_nitia__web.glb"
+    }
+  }
+}

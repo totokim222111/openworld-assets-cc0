@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_presbytis_natunae_cranium_presby",
+  "name": "Presbytis natunae: Cranium",
+  "name_ko": "Presbytis natunae: Cranium (스미소니언 박물관 두상 조각)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Presbytis natunae: Cranium).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Presbytis natunae: Cranium).",
+  "category": "heritage",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:632ae88d-f0de-4c18-ae84-db424e824db7/USNM104847_cranium_-600-150k-4096-high.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Presbytis natunae: Cranium' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Presbytis natunae: Cranium' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 118530,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 4096,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -30.2229,
+        0,
+        -44.4074
+      ],
+      "max": [
+        30.2229,
+        51.116,
+        44.4074
+      ],
+      "size": [
+        60.4458,
+        51.116,
+        88.8147
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 4,589,128 B (150,000 tris) -> WEB 2,736,060 B (89,979 tris, meshopt) / VR 1,192,584 B (34,989 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "bd57025c8df9b9a55240e7c45b143d701738ad935f51e3be5ed1ee14cc018572",
+  "downloaded_at": "2026-12-26T14:51:05Z",
+  "verified_at": "2026-12-26T14:51:05Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "heritage",
+    "박물관 두상 조각"
+  ],
+  "preview_image": "assets/heritage/si3d_presbytis_natunae_cranium_presby/preview.png",
+  "turntable_image": "assets/heritage/si3d_presbytis_natunae_cranium_presby/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 20900,
+      "vertices": 1019,
+      "triangles": 2997,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "fd4b7df5bf1ee87e351a9f9e21cbbc71e2038ed021f07f5a613da476b642f98d",
+      "repo_file": "assets/heritage/si3d_presbytis_natunae_cranium_presby/si3d_presbytis_natunae_cranium_presby_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_presbytis_natunae_cranium_presby/si3d_presbytis_natunae_cranium_presby_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 3026024,
+      "vertices": 118530,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "655ec15889b9d6f3c7d193ad61daab614ce1c5cad56761691ed28efdaec929f0"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 4481428,
+      "vertices": 118530,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "9237badbb3560edd981e3dd901ad0f48791e15fe3f8d956125985c72c83dba00"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 4589128,
+      "vertices": 118530,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "original",
+      "checksum": "bd57025c8df9b9a55240e7c45b143d701738ad935f51e3be5ed1ee14cc018572"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1192584,
+      "vertices": 42871,
+      "triangles": 34989,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "ca8fb088b32ab7048203865b43073df6400d6ecce32b7aaebe2d4cd345fac6df",
+      "repo_file": "assets/heritage/si3d_presbytis_natunae_cranium_presby/si3d_presbytis_natunae_cranium_presby_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_presbytis_natunae_cranium_presby/si3d_presbytis_natunae_cranium_presby_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 2736060,
+      "vertices": 84937,
+      "triangles": 89979,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "27f1a3c87041f3ac0d33e46b33b609d125b91d23877805322ac0bdba8a6f893b",
+      "repo_file": "assets/heritage/si3d_presbytis_natunae_cranium_presby/si3d_presbytis_natunae_cranium_presby_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_presbytis_natunae_cranium_presby/si3d_presbytis_natunae_cranium_presby_web.glb"
+    }
+  }
+}

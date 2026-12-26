@@ -1,0 +1,155 @@
+{
+  "asset_id": "acg_terrazzo019s",
+  "name": "Terrazzo019S PBR Material",
+  "name_ko": "Terrazzo019S PBR 재질 (4K CC0)",
+  "description": "Seamless CC0 PBR material set from ambientCG (Material; tags: 19, beige, floor, stone, terrazzo).",
+  "description_ko": "ambientCG 공개 CC0 PBR 텍스처 세트 (Material).",
+  "category": "pbr_material",
+  "subcategory": "material",
+  "asset_tier": "B",
+  "country": "DE",
+  "region": "Europe",
+  "location": "",
+  "provider": "ambientCG",
+  "author": "Lennart Demes (ambientCG)",
+  "source_url": "https://ambientcg.com/view?id=Terrazzo019S",
+  "original_download_url": "https://ambientcg.com/get?file=Terrazzo019S_2K-JPG.zip",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Terrazzo019S PBR Material' by Lennart Demes (ambientCG) via ambientCG (https://ambientcg.com/view?id=Terrazzo019S) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Terrazzo019S PBR Material' by Lennart Demes (ambientCG) via ambientCG (https://ambientcg.com/view?id=Terrazzo019S) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 16,715,408 B (8,832 tris) -> WEB 568,796 B (8,832 tris, meshopt) / VR 519,260 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "73c5b7a1f9900e3cf51ce1bca85479a09ef9b9d7b37b1b684507c67ae0cfd663",
+  "downloaded_at": "2026-12-26T15:10:33Z",
+  "verified_at": "2026-12-26T15:10:33Z",
+  "tags": [
+    "floor",
+    "stone",
+    "4k",
+    "ambientcg",
+    "19",
+    "pbr",
+    "texture",
+    "텍스처",
+    "재질",
+    "cc0",
+    "beige",
+    "terrazzo"
+  ],
+  "preview_image": "assets/pbr_material/acg_terrazzo019s/preview.png",
+  "turntable_image": "assets/pbr_material/acg_terrazzo019s/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/acg_terrazzo019s/acg_terrazzo019s_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_terrazzo019s/acg_terrazzo019s_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1072160,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "69977d0984e94d4f9c22ee7bd40fa7b2acf80f662d2cee18c5f2feb3ad81723b"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 4365368,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "6aca32c9ce0011269162418301e1042c72eb08ed3e989510ccf7e703323209a5"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 16715408,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "73c5b7a1f9900e3cf51ce1bca85479a09ef9b9d7b37b1b684507c67ae0cfd663"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 519260,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "4b6a8c59f1055a28788b15c4104953859575a7ad3d4a5e902fed8b946ab59eae",
+      "repo_file": "assets/pbr_material/acg_terrazzo019s/acg_terrazzo019s_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_terrazzo019s/acg_terrazzo019s_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 568796,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "a88bdb15b7eabae8f8367a9a504ec78a882878e5bb5edfc2bee91b4639de1a0a",
+      "repo_file": "assets/pbr_material/acg_terrazzo019s/acg_terrazzo019s_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_terrazzo019s/acg_terrazzo019s_web.glb"
+    }
+  }
+}

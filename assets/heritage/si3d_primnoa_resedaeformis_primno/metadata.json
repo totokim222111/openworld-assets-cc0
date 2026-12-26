@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_primnoa_resedaeformis_primno",
+  "name": "Primnoa resedaeformis",
+  "name_ko": "Primnoa resedaeformis (스미소니언 고대 용기 유물)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Primnoa resedaeformis).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Primnoa resedaeformis).",
+  "category": "heritage",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:6fffe797-4ee4-42a0-9812-b30f0e7ea832/Primnoa_resedaeformis-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Primnoa resedaeformis' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Primnoa resedaeformis' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 19452,
+    "triangles": 20000,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -2.0164,
+        0,
+        -1.8325
+      ],
+      "max": [
+        2.0164,
+        0.7963,
+        1.8325
+      ],
+      "size": [
+        4.0328,
+        0.7963,
+        3.6651
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 236,404 B (20,000 tris) -> WEB 555,272 B (20,000 tris, meshopt) / VR 537,864 B (20,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "886e5f71341e9f1b92f6fc52ac22bb0f953c975ef7f31405b4f56e5da17ff857",
+  "downloaded_at": "2026-12-26T14:43:09Z",
+  "verified_at": "2026-12-26T14:43:09Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "heritage",
+    "고대 용기 유물"
+  ],
+  "preview_image": "assets/heritage/si3d_primnoa_resedaeformis_primno/preview.png",
+  "turntable_image": "assets/heritage/si3d_primnoa_resedaeformis_primno/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 8204,
+      "vertices": 756,
+      "triangles": 1486,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "321aa439f3e9646dd3b5dc5ce42942cc7afa360f4bfce6007d76d13efc51e3d8",
+      "repo_file": "assets/heritage/si3d_primnoa_resedaeformis_primno/si3d_primnoa_resedaeformis_primno_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_primnoa_resedaeformis_primno/si3d_primnoa_resedaeformis_primno_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 236764,
+      "vertices": 19452,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "705e4e1a2f9328cec41acfcc46f6d44230a7654a2ddbda5539d8acea1930ebc7"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 197968,
+      "vertices": 19452,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "dc4125440f93f82b63bdc2d97df0e4fabb1126a8bfb28da125c55fa7f8133222"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 236404,
+      "vertices": 19452,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "886e5f71341e9f1b92f6fc52ac22bb0f953c975ef7f31405b4f56e5da17ff857"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 537864,
+      "vertices": 19452,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "d6ee62b3004a3e6da808adecf2191984a9cc93e009e6751e7abcbfc75a3bbfd9",
+      "repo_file": "assets/heritage/si3d_primnoa_resedaeformis_primno/si3d_primnoa_resedaeformis_primno_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_primnoa_resedaeformis_primno/si3d_primnoa_resedaeformis_primno_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 555272,
+      "vertices": 19452,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "6eeae461b36caf82d409910604ae239f7be660b232fa334372d79479779c4161",
+      "repo_file": "assets/heritage/si3d_primnoa_resedaeformis_primno/si3d_primnoa_resedaeformis_primno_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_primnoa_resedaeformis_primno/si3d_primnoa_resedaeformis_primno_web.glb"
+    }
+  }
+}

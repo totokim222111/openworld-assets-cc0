@@ -1,0 +1,159 @@
+{
+  "asset_id": "ph_tex_dry_ground_rocks",
+  "name": "Dry Ground Rocks PBR",
+  "name_ko": "Dry Ground Rocks PBR 재질",
+  "description": "Photoscanned CC0 PBR texture set from Poly Haven (dry_ground_rocks).",
+  "description_ko": "",
+  "category": "pbr_material",
+  "subcategory": "terrain",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Rob Tuytel",
+  "source_url": "https://polyhaven.com/a/dry_ground_rocks",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/dry_ground_rocks/dry_ground_rocks_diff_2k.jpg",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Dry Ground Rocks PBR' by Rob Tuytel via Poly Haven (https://polyhaven.com/a/dry_ground_rocks) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Dry Ground Rocks PBR' by Rob Tuytel via Poly Haven (https://polyhaven.com/a/dry_ground_rocks) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 6,304,432 B (8,832 tris) -> WEB 1,518,396 B (8,832 tris, meshopt) / VR 1,316,848 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "c24bfb4e740c5206312d3b65d979b2b106b12fbb0d7d15dce6591b4c8b2264e6",
+  "downloaded_at": "2026-12-26T13:22:51Z",
+  "verified_at": "2026-12-26T13:22:51Z",
+  "tags": [
+    "stones",
+    "dry",
+    "soil",
+    "rough",
+    "mud",
+    "cc0",
+    "dirt",
+    "pbr",
+    "cracked",
+    "texture",
+    "ground",
+    "rocks",
+    "stony",
+    "4k",
+    "polyhaven",
+    "parched"
+  ],
+  "preview_image": "assets/pbr_material/ph_tex_dry_ground_rocks/preview.png",
+  "turntable_image": "assets/pbr_material/ph_tex_dry_ground_rocks/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/ph_tex_dry_ground_rocks/ph_tex_dry_ground_rocks_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_dry_ground_rocks/ph_tex_dry_ground_rocks_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2021756,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "6361a7495adacea386f499c52e8ab55b8bfcd054a91fe1deb38a32cf4d48014b"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 6957904,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "29388741c700aef9b242c27414d107ee9bc49dd5696218f1a0e30449a1455d24"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 6304432,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "c24bfb4e740c5206312d3b65d979b2b106b12fbb0d7d15dce6591b4c8b2264e6"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1316848,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "4a18f3c634122964c354918fe8442efda24d488bff65ade613c328f14aab8aeb",
+      "repo_file": "assets/pbr_material/ph_tex_dry_ground_rocks/ph_tex_dry_ground_rocks_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_dry_ground_rocks/ph_tex_dry_ground_rocks_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1518396,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "f1fafe3023141fed80b92ee904ffffd336557319587f70d924059f2463ee294d",
+      "repo_file": "assets/pbr_material/ph_tex_dry_ground_rocks/ph_tex_dry_ground_rocks_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_dry_ground_rocks/ph_tex_dry_ground_rocks_web.glb"
+    }
+  }
+}

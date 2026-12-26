@@ -1,0 +1,154 @@
+{
+  "asset_id": "acg_plaster005",
+  "name": "Plaster005 PBR Material",
+  "name_ko": "Plaster005 PBR 재질 (4K CC0)",
+  "description": "Seamless CC0 PBR material set from ambientCG (Material; tags: 5, plaster, wall, white).",
+  "description_ko": "ambientCG 공개 CC0 PBR 텍스처 세트 (Material).",
+  "category": "pbr_material",
+  "subcategory": "material",
+  "asset_tier": "B",
+  "country": "DE",
+  "region": "Europe",
+  "location": "",
+  "provider": "ambientCG",
+  "author": "Lennart Demes (ambientCG)",
+  "source_url": "https://ambientcg.com/view?id=Plaster005",
+  "original_download_url": "https://ambientcg.com/get?file=Plaster005_2K-JPG.zip",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Plaster005 PBR Material' by Lennart Demes (ambientCG) via ambientCG (https://ambientcg.com/view?id=Plaster005) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Plaster005 PBR Material' by Lennart Demes (ambientCG) via ambientCG (https://ambientcg.com/view?id=Plaster005) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 27,788,422 B (8,832 tris) -> WEB 899,804 B (8,832 tris, meshopt) / VR 781,700 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "90d3f6d869c40909abddc83e716291e6a9569d67b92034ae09292399a908bea0",
+  "downloaded_at": "2026-12-26T15:18:29Z",
+  "verified_at": "2026-12-26T15:18:29Z",
+  "tags": [
+    "white",
+    "4k",
+    "wall",
+    "ambientcg",
+    "pbr",
+    "5",
+    "texture",
+    "텍스처",
+    "plaster",
+    "재질",
+    "cc0"
+  ],
+  "preview_image": "assets/pbr_material/acg_plaster005/preview.png",
+  "turntable_image": "assets/pbr_material/acg_plaster005/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/acg_plaster005/acg_plaster005_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_plaster005/acg_plaster005_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1403168,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "2570124fc5625ace26c371c0fa74f028b1709f36e892a3fd3387647b4a231f42"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5538152,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "724aab907424006aa34eb4a814c90f363956d00ec67d49e78cc46b52a1cad9f6"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 27788422,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "90d3f6d869c40909abddc83e716291e6a9569d67b92034ae09292399a908bea0"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 781700,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "f6a421425befd1baf7176e14114073484f5b7e2e523517ddcba0dc1f39f1ee1a",
+      "repo_file": "assets/pbr_material/acg_plaster005/acg_plaster005_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_plaster005/acg_plaster005_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 899804,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "03999c2a78c24abcd39de506544fa0a4728dc2180d977f410b162980a7b607e4",
+      "repo_file": "assets/pbr_material/acg_plaster005/acg_plaster005_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_plaster005/acg_plaster005_web.glb"
+    }
+  }
+}

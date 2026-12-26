@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_sapajus_apella_mandible_sapaju",
+  "name": "Sapajus apella: Mandible",
+  "name_ko": "Sapajus apella: Mandible (스미소니언 화성 탐사 장비)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Sapajus apella: Mandible).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Sapajus apella: Mandible).",
+  "category": "vehicle",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "S",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:36f1ad53-a04d-44d4-b29d-3cd8284213a5/USNM296638_mandible_-200-150k-4096-high.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Sapajus apella: Mandible' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Sapajus apella: Mandible' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 93201,
+    "triangles": 149999,
+    "materials": 1,
+    "texture_resolution": 4096,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -26.3017,
+        0,
+        -27.0462
+      ],
+      "max": [
+        26.3017,
+        35.0645,
+        27.0462
+      ],
+      "size": [
+        52.6033,
+        35.0645,
+        54.0924
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,547,284 B (149,999 tris) -> WEB 1,066,276 B (44,997 tris, meshopt) / VR 470,780 B (17,998 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "e4a1c1048c0f912627060e7e6db79d4ccdbc998f20554af4d9ea723a141e5463",
+  "downloaded_at": "2026-12-26T13:41:05Z",
+  "verified_at": "2026-12-26T13:41:05Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "vehicle",
+    "화성 탐사 장비"
+  ],
+  "preview_image": "assets/vehicle/si3d_sapajus_apella_mandible_sapaju/preview.png",
+  "turntable_image": "assets/vehicle/si3d_sapajus_apella_mandible_sapaju/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 14172,
+      "vertices": 1318,
+      "triangles": 2951,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "3d78474b6f2ac10f7aace97d9785bdad01d93418cc8d3810714b75b2aa3a6d7d",
+      "repo_file": "assets/vehicle/si3d_sapajus_apella_mandible_sapaju/si3d_sapajus_apella_mandible_sapaju_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/vehicle/si3d_sapajus_apella_mandible_sapaju/si3d_sapajus_apella_mandible_sapaju_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1123724,
+      "vertices": 77993,
+      "triangles": 119999,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "15f0574bf0cdc7b9552be75e2b115d03914c31598f3e7c91c45cb2bab7203ff1"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1622048,
+      "vertices": 93189,
+      "triangles": 149999,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "64f9123448d85974040113fc85a4103ef8bb10e0e69ed0787bcbbcf4147817c1"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1547284,
+      "vertices": 93201,
+      "triangles": 149999,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "original",
+      "checksum": "e4a1c1048c0f912627060e7e6db79d4ccdbc998f20554af4d9ea723a141e5463"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 470780,
+      "vertices": 16913,
+      "triangles": 17998,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "88073cf41a38e303f5729a4415ea4de61228802d58c96e799c09aead455ba8f4",
+      "repo_file": "assets/vehicle/si3d_sapajus_apella_mandible_sapaju/si3d_sapajus_apella_mandible_sapaju_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/vehicle/si3d_sapajus_apella_mandible_sapaju/si3d_sapajus_apella_mandible_sapaju_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1066276,
+      "vertices": 36482,
+      "triangles": 44997,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "65d05be17bb62ae2bf564c39a0a432f313d45b8e9b4df8587a841d43a6a72ac3",
+      "repo_file": "assets/vehicle/si3d_sapajus_apella_mandible_sapaju/si3d_sapajus_apella_mandible_sapaju_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/vehicle/si3d_sapajus_apella_mandible_sapaju/si3d_sapajus_apella_mandible_sapaju_web.glb"
+    }
+  }
+}

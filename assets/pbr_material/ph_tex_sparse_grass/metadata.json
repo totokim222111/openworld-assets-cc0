@@ -1,0 +1,163 @@
+{
+  "asset_id": "ph_tex_sparse_grass",
+  "name": "Sparse Grass PBR",
+  "name_ko": "Sparse Grass PBR 재질",
+  "description": "Photoscanned CC0 PBR texture set from Poly Haven (sparse_grass).",
+  "description_ko": "",
+  "category": "pbr_material",
+  "subcategory": "floor",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Amal Kumar",
+  "source_url": "https://polyhaven.com/a/sparse_grass",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/sparse_grass/sparse_grass_diff_2k.jpg",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Sparse Grass PBR' by Amal Kumar via Poly Haven (https://polyhaven.com/a/sparse_grass) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Sparse Grass PBR' by Amal Kumar via Poly Haven (https://polyhaven.com/a/sparse_grass) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 5,566,560 B (8,832 tris) -> WEB 1,188,976 B (8,832 tris, meshopt) / VR 1,045,368 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "47b449a7ac0b2fb054c015d3ab20ed351e333e50acaca70b92b464ae4235a459",
+  "downloaded_at": "2026-12-26T13:23:23Z",
+  "verified_at": "2026-12-26T13:23:23Z",
+  "tags": [
+    "grass",
+    "plants",
+    "flora",
+    "landscape",
+    "soil",
+    "sparse",
+    "environment",
+    "4k",
+    "polyhaven",
+    "vegetation",
+    "cc0",
+    "ground",
+    "nature",
+    "growth",
+    "root",
+    "dirt",
+    "greenery",
+    "pbr",
+    "texture",
+    "roots"
+  ],
+  "preview_image": "assets/pbr_material/ph_tex_sparse_grass/preview.png",
+  "turntable_image": "assets/pbr_material/ph_tex_sparse_grass/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/ph_tex_sparse_grass/ph_tex_sparse_grass_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_sparse_grass/ph_tex_sparse_grass_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1692340,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "46068b3cc9a91c27d243de732e4e3d5140ccf4ca19fcaf5af58f51ade3b6a75d"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 6220024,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "320399f8d69e74784b436d0de7baabdf541997cecdb9d261913d7b5d66b15c1f"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 5566560,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "47b449a7ac0b2fb054c015d3ab20ed351e333e50acaca70b92b464ae4235a459"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1045368,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "f048db504585568cbcc05fd24fbe9c104f022ac7160be3a244640c3307ebb292",
+      "repo_file": "assets/pbr_material/ph_tex_sparse_grass/ph_tex_sparse_grass_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_sparse_grass/ph_tex_sparse_grass_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1188976,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "65c173be5c7939e0d21ae0b295a4692f1cf87280e963a7cb4fb48163619d54ed",
+      "repo_file": "assets/pbr_material/ph_tex_sparse_grass/ph_tex_sparse_grass_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_sparse_grass/ph_tex_sparse_grass_web.glb"
+    }
+  }
+}

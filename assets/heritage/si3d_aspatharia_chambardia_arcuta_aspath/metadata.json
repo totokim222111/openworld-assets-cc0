@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_aspatharia_chambardia_arcuta_aspath",
+  "name": "Aspatharia (Chambardia) arcuta",
+  "name_ko": "Aspatharia (Chambardia) arcuta (스미소니언 고대 이집트 유물)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Aspatharia (Chambardia) arcuta).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Aspatharia (Chambardia) arcuta).",
+  "category": "heritage",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "S",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:772237fa-e6e1-4cbf-ba08-5e0c5be53e4d/Aspatharia_-Chambardia-_arcuta-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Aspatharia (Chambardia) arcuta' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Aspatharia (Chambardia) arcuta' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 11086,
+    "triangles": 20000,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0425,
+        0,
+        -0.0093
+      ],
+      "max": [
+        0.0425,
+        0.0574,
+        0.0093
+      ],
+      "size": [
+        0.085,
+        0.0574,
+        0.0186
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 92,332 B (20,000 tris) -> WEB 296,360 B (20,000 tris, meshopt) / VR 289,180 B (20,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "eb16bc09add664cfb560bd77ea4c03894dd8ef783b32ed6552b88fd609f0cef5",
+  "downloaded_at": "2026-12-26T13:36:16Z",
+  "verified_at": "2026-12-26T13:36:16Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "heritage",
+    "고대 이집트 유물"
+  ],
+  "preview_image": "assets/heritage/si3d_aspatharia_chambardia_arcuta_aspath/preview.png",
+  "turntable_image": "assets/heritage/si3d_aspatharia_chambardia_arcuta_aspath/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 6500,
+      "vertices": 752,
+      "triangles": 1500,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c3cc58f1204239c888f1c83a5795c124902f008a8608149efb0af68d034c2718",
+      "repo_file": "assets/heritage/si3d_aspatharia_chambardia_arcuta_aspath/si3d_aspatharia_chambardia_arcuta_aspath_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_aspatharia_chambardia_arcuta_aspath/si3d_aspatharia_chambardia_arcuta_aspath_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 110384,
+      "vertices": 11086,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "34001fe2447b693a1bb83a1b8c13dc41c1255816c0e8ac85ef4d6c4262a5e0be"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 107156,
+      "vertices": 11086,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "53ea62b8ac9a514e9d10ea56f547e792861e8d94d33769441eff1ea93273a18e"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 92332,
+      "vertices": 11086,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "eb16bc09add664cfb560bd77ea4c03894dd8ef783b32ed6552b88fd609f0cef5"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 289180,
+      "vertices": 11086,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "71a08503294a88b13f27d09f05b748938083ba64da48dfb393c72ad1eb87f868",
+      "repo_file": "assets/heritage/si3d_aspatharia_chambardia_arcuta_aspath/si3d_aspatharia_chambardia_arcuta_aspath_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_aspatharia_chambardia_arcuta_aspath/si3d_aspatharia_chambardia_arcuta_aspath_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 296360,
+      "vertices": 11086,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "8a98f3a5446038980610476fbbb71a13487d5f09c025e24c3713748a1375b573",
+      "repo_file": "assets/heritage/si3d_aspatharia_chambardia_arcuta_aspath/si3d_aspatharia_chambardia_arcuta_aspath_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_aspatharia_chambardia_arcuta_aspath/si3d_aspatharia_chambardia_arcuta_aspath_web.glb"
+    }
+  }
+}

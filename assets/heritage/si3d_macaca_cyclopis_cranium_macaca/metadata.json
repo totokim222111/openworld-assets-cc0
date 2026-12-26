@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_macaca_cyclopis_cranium_macaca",
+  "name": "Macaca cyclopis: Cranium",
+  "name_ko": "Macaca cyclopis: Cranium (스미소니언 중국 고대 유물)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Macaca cyclopis: Cranium).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Macaca cyclopis: Cranium).",
+  "category": "heritage",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "S",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:5fa823d1-d5f3-4dcc-9655-f40a65134f35/USNM358616_cranium_-600_dec-150k-4096-high.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Macaca cyclopis: Cranium' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Macaca cyclopis: Cranium' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 116566,
+    "triangles": 149999,
+    "materials": 1,
+    "texture_resolution": 4096,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -35.0653,
+        0,
+        -53.825
+      ],
+      "max": [
+        35.0653,
+        58.487,
+        53.825
+      ],
+      "size": [
+        70.1305,
+        58.487,
+        107.65
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 4,462,240 B (149,999 tris) -> WEB 2,665,760 B (89,977 tris, meshopt) / VR 1,170,980 B (34,979 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "56dbdf94092344705b2cf541d1097b976fc4dc6a2bc8a00ce4a6d8b4bb52a4e2",
+  "downloaded_at": "2026-12-26T13:37:02Z",
+  "verified_at": "2026-12-26T13:37:02Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "heritage",
+    "중국 고대 유물"
+  ],
+  "preview_image": "assets/heritage/si3d_macaca_cyclopis_cranium_macaca/preview.png",
+  "turntable_image": "assets/heritage/si3d_macaca_cyclopis_cranium_macaca/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 20060,
+      "vertices": 1074,
+      "triangles": 2974,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "0f491bf6f18c40786515e006f7860c80cc3053a62a4fa83d35f7afdbf5b79031",
+      "repo_file": "assets/heritage/si3d_macaca_cyclopis_cranium_macaca/si3d_macaca_cyclopis_cranium_macaca_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_macaca_cyclopis_cranium_macaca/si3d_macaca_cyclopis_cranium_macaca_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2944584,
+      "vertices": 116566,
+      "triangles": 149999,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "b31e05e1486e45add3fcb05803cfa48b1b60170ca8ee181729abfa4cfe4af544"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 4369568,
+      "vertices": 116566,
+      "triangles": 149999,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "9a64c05b5f4e7d05f40bd15966ee2ea37f8e5efa991441105bf9b0d1aebf76c1"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 4462240,
+      "vertices": 116566,
+      "triangles": 149999,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "original",
+      "checksum": "56dbdf94092344705b2cf541d1097b976fc4dc6a2bc8a00ce4a6d8b4bb52a4e2"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1170980,
+      "vertices": 42239,
+      "triangles": 34979,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "598dbdc61f6c5c5c1618979a356bd34e2ab10b91effd5ab7cac5e5802c8dbd8a",
+      "repo_file": "assets/heritage/si3d_macaca_cyclopis_cranium_macaca/si3d_macaca_cyclopis_cranium_macaca_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_macaca_cyclopis_cranium_macaca/si3d_macaca_cyclopis_cranium_macaca_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 2665760,
+      "vertices": 83502,
+      "triangles": 89977,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "40bd0821c3f08b3bbfdf99acf6cfb854b6b4ede3ec051a04acde9c6a246887bf",
+      "repo_file": "assets/heritage/si3d_macaca_cyclopis_cranium_macaca/si3d_macaca_cyclopis_cranium_macaca_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_macaca_cyclopis_cranium_macaca/si3d_macaca_cyclopis_cranium_macaca_web.glb"
+    }
+  }
+}

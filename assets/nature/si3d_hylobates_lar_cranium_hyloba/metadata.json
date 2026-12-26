@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_hylobates_lar_cranium_hyloba",
+  "name": "Hylobates lar: Cranium",
+  "name_ko": "Hylobates lar: Cranium (스미소니언 두개골 화석)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Hylobates lar: Cranium).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Hylobates lar: Cranium).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:c390d8d4-5190-43ec-b641-793853543373/USNM253508_cranium_-700-150k-4096-high.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Hylobates lar: Cranium' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Hylobates lar: Cranium' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 111792,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 4096,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -33.1148,
+        0,
+        -46.3613
+      ],
+      "max": [
+        33.1148,
+        59.0474,
+        46.3613
+      ],
+      "size": [
+        66.2296,
+        59.0474,
+        92.7225
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 4,354,520 B (150,000 tris) -> WEB 1,240,020 B (34,988 tris, meshopt) / VR 773,140 B (21,640 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "0ed9c30bd85cd0463008b0eaaf2d68d6e562a5d8b9c89b534f2ba31fba6e8504",
+  "downloaded_at": "2026-12-26T14:46:21Z",
+  "verified_at": "2026-12-26T14:46:21Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "두개골 화석"
+  ],
+  "preview_image": "assets/nature/si3d_hylobates_lar_cranium_hyloba/preview.png",
+  "turntable_image": "assets/nature/si3d_hylobates_lar_cranium_hyloba/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 17852,
+      "vertices": 1093,
+      "triangles": 2864,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "1672120561b6c25301bcbbcdfd463d871a4acba541af1d96b965192966327697",
+      "repo_file": "assets/nature/si3d_hylobates_lar_cranium_hyloba/si3d_hylobates_lar_cranium_hyloba_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_hylobates_lar_cranium_hyloba/si3d_hylobates_lar_cranium_hyloba_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1398040,
+      "vertices": 85017,
+      "triangles": 99990,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "4ced860f808116174b6ecf88d545eaceda49e2d25d5399c155068f8caa2e9b12"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 4292024,
+      "vertices": 111792,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "0d09ac4a963771bef24708d41ece3d2075cee8fb86a42065a7bd1a668fef28ed"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 4354520,
+      "vertices": 111792,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "original",
+      "checksum": "0ed9c30bd85cd0463008b0eaaf2d68d6e562a5d8b9c89b534f2ba31fba6e8504"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 773140,
+      "vertices": 28403,
+      "triangles": 21640,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "a1b9291f563abf6cbd61833dae4c389d44bf8495a66d31ff5c54bd36b240f49d",
+      "repo_file": "assets/nature/si3d_hylobates_lar_cranium_hyloba/si3d_hylobates_lar_cranium_hyloba_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_hylobates_lar_cranium_hyloba/si3d_hylobates_lar_cranium_hyloba_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1240020,
+      "vertices": 39773,
+      "triangles": 34988,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "8244046335913063611efa1e9c06e6c3efccb78b2414c8e6f4cdf222186a9697",
+      "repo_file": "assets/nature/si3d_hylobates_lar_cranium_hyloba/si3d_hylobates_lar_cranium_hyloba_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_hylobates_lar_cranium_hyloba/si3d_hylobates_lar_cranium_hyloba_web.glb"
+    }
+  }
+}

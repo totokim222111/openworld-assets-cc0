@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_hylobates_lar_carpenteri_cranium_hyloba",
+  "name": "Hylobates lar carpenteri: Cranium",
+  "name_ko": "Hylobates lar carpenteri: Cranium (스미소니언 화성 탐사 장비)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Hylobates lar carpenteri: Cranium).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Hylobates lar carpenteri: Cranium).",
+  "category": "vehicle",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "S",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:c8de112f-ff6c-4762-a3d9-9a255c2f159f/USNM307756_cranium_-700-150k-4096-high.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Hylobates lar carpenteri: Cranium' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Hylobates lar carpenteri: Cranium' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 117689,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 4096,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -34.1028,
+        0,
+        -48.3101
+      ],
+      "max": [
+        34.1028,
+        72.0862,
+        48.3101
+      ],
+      "size": [
+        68.2055,
+        72.0862,
+        96.6201
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 4,569,632 B (150,000 tris) -> WEB 2,051,696 B (44,982 tris, meshopt) / VR 1,042,496 B (26,860 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "a0fd8e1634ba11198e1be43bb6f89b0e384cb53a6605a613c12ccc572054f603",
+  "downloaded_at": "2026-12-26T13:40:37Z",
+  "verified_at": "2026-12-26T13:40:37Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "vehicle",
+    "화성 탐사 장비"
+  ],
+  "preview_image": "assets/vehicle/si3d_hylobates_lar_carpenteri_cranium_hyloba/preview.png",
+  "turntable_image": "assets/vehicle/si3d_hylobates_lar_carpenteri_cranium_hyloba/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 19104,
+      "vertices": 1093,
+      "triangles": 2790,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "399ee9949d20ebfaa93cd82d3c12c382e0b3a190ac7c217688b965c38a66abd5",
+      "repo_file": "assets/vehicle/si3d_hylobates_lar_carpenteri_cranium_hyloba/si3d_hylobates_lar_carpenteri_cranium_hyloba_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/vehicle/si3d_hylobates_lar_carpenteri_cranium_hyloba/si3d_hylobates_lar_carpenteri_cranium_hyloba_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2966908,
+      "vertices": 101818,
+      "triangles": 119996,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "b99c999dae4ab724edba8c927607700fbbe159b8252b38b84a0797f0be297e86"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 4468648,
+      "vertices": 117689,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "e33596a54e81f0ca57ec78a41e542ed432e3add24a8b4d7db12bad61025fb814"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 4569632,
+      "vertices": 117689,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "original",
+      "checksum": "a0fd8e1634ba11198e1be43bb6f89b0e384cb53a6605a613c12ccc572054f603"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1042496,
+      "vertices": 35375,
+      "triangles": 26860,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "a17aacd0271e0bd6fec046af9230f650ef59600ff964ae9ae686ae82040e12b0",
+      "repo_file": "assets/vehicle/si3d_hylobates_lar_carpenteri_cranium_hyloba/si3d_hylobates_lar_carpenteri_cranium_hyloba_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/vehicle/si3d_hylobates_lar_carpenteri_cranium_hyloba/si3d_hylobates_lar_carpenteri_cranium_hyloba_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 2051696,
+      "vertices": 50934,
+      "triangles": 44982,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "76b5247a85c6bc2caa047b486d19c1dff3843dceba99388e35790999e4b2fba7",
+      "repo_file": "assets/vehicle/si3d_hylobates_lar_carpenteri_cranium_hyloba/si3d_hylobates_lar_carpenteri_cranium_hyloba_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/vehicle/si3d_hylobates_lar_carpenteri_cranium_hyloba/si3d_hylobates_lar_carpenteri_cranium_hyloba_web.glb"
+    }
+  }
+}

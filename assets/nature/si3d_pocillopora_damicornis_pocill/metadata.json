@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_pocillopora_damicornis_pocill",
+  "name": "Pocillopora damicornis",
+  "name_ko": "Pocillopora damicornis (스미소니언 해양 생물)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Pocillopora damicornis).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Pocillopora damicornis).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:ae26ad01-e7be-4664-8a3a-b8bffd42a186/USNM_46926-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Pocillopora damicornis' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Pocillopora damicornis' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 16091,
+    "triangles": 20000,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0491,
+        0,
+        -0.0322
+      ],
+      "max": [
+        0.0491,
+        0.1058,
+        0.0322
+      ],
+      "size": [
+        0.0982,
+        0.1058,
+        0.0645
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 220,560 B (20,000 tris) -> WEB 501,948 B (19,998 tris, meshopt) / VR 402,032 B (11,998 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "9d69ad048df353741d47edad38b27b0dee5ac528f3364594c30e324f97a8e946",
+  "downloaded_at": "2026-12-26T14:37:40Z",
+  "verified_at": "2026-12-26T14:37:40Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "해양 생물"
+  ],
+  "preview_image": "assets/nature/si3d_pocillopora_damicornis_pocill/preview.png",
+  "turntable_image": "assets/nature/si3d_pocillopora_damicornis_pocill/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 3972,
+      "vertices": 300,
+      "triangles": 598,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b2c16ed3efa02147396cd1e3f3637186df164ac9bb9dca28447e68375a2ef5a3",
+      "repo_file": "assets/nature/si3d_pocillopora_damicornis_pocill/si3d_pocillopora_damicornis_pocill_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_pocillopora_damicornis_pocill/si3d_pocillopora_damicornis_pocill_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 248860,
+      "vertices": 16089,
+      "triangles": 19998,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "b6ef3025d24e64d75168b48346f014f501a17513987d8acfbc9581089ae2f624"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 201288,
+      "vertices": 16089,
+      "triangles": 19998,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "900dff18e676334dd7448e72a494b96995f4617ce1a1082741ccfc83119e1c06"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 220560,
+      "vertices": 16091,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "9d69ad048df353741d47edad38b27b0dee5ac528f3364594c30e324f97a8e946"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 402032,
+      "vertices": 11504,
+      "triangles": 11998,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "49348a8f53629f665fcddd6e800f5b8bbdf37fee6a31fde1f839970b51670104",
+      "repo_file": "assets/nature/si3d_pocillopora_damicornis_pocill/si3d_pocillopora_damicornis_pocill_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_pocillopora_damicornis_pocill/si3d_pocillopora_damicornis_pocill_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 501948,
+      "vertices": 16089,
+      "triangles": 19998,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "2281ef8b1668063bf8a60a859ff39a2162e67a79cbd64a64f7839d4e7ad9918a",
+      "repo_file": "assets/nature/si3d_pocillopora_damicornis_pocill/si3d_pocillopora_damicornis_pocill_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_pocillopora_damicornis_pocill/si3d_pocillopora_damicornis_pocill_web.glb"
+    }
+  }
+}

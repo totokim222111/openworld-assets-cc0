@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_pavona_cactus_pavona",
+  "name": "Pavona cactus",
+  "name_ko": "Pavona cactus (스미소니언 해양 생물)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Pavona cactus).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Pavona cactus).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:1b481481-8f5d-492e-8b52-23a6fe2d9cd9/Pavona_cactus-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Pavona cactus' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Pavona cactus' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 16008,
+    "triangles": 19999,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0759,
+        0,
+        -0.0453
+      ],
+      "max": [
+        0.0759,
+        0.1232,
+        0.0453
+      ],
+      "size": [
+        0.1519,
+        0.1232,
+        0.0906
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 211,508 B (19,999 tris) -> WEB 490,208 B (19,999 tris, meshopt) / VR 380,748 B (11,999 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "bc436f27a6ae5c5c42f18897867b4e1edc2d4744761c7e5d6b0d6c0071ea1b7d",
+  "downloaded_at": "2026-12-26T14:37:44Z",
+  "verified_at": "2026-12-26T14:37:44Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "해양 생물"
+  ],
+  "preview_image": "assets/nature/si3d_pavona_cactus_pavona/preview.png",
+  "turntable_image": "assets/nature/si3d_pavona_cactus_pavona/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 4272,
+      "vertices": 284,
+      "triangles": 575,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "615c508b36230678f84727b3d4147f3173eb78c623cea61cbabd063f857e25a0",
+      "repo_file": "assets/nature/si3d_pavona_cactus_pavona/si3d_pavona_cactus_pavona_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_pavona_cactus_pavona/si3d_pavona_cactus_pavona_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 233148,
+      "vertices": 16008,
+      "triangles": 19999,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "0253e7be20767bc56526c34a61da00a22813a9c8a2a74e13cf9832ea654f5751"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 195092,
+      "vertices": 16008,
+      "triangles": 19999,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "6337afd26e0aa3f450afeb71b47e69df693b13d00358f943c25e0c6c1b74a905"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 211508,
+      "vertices": 16008,
+      "triangles": 19999,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "bc436f27a6ae5c5c42f18897867b4e1edc2d4744761c7e5d6b0d6c0071ea1b7d"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 380748,
+      "vertices": 11223,
+      "triangles": 11999,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "d5c67e1e67548de5cf5c25eacabb05d61b9e33ad50c7e1301f31ae7a7c1c14fb",
+      "repo_file": "assets/nature/si3d_pavona_cactus_pavona/si3d_pavona_cactus_pavona_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_pavona_cactus_pavona/si3d_pavona_cactus_pavona_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 490208,
+      "vertices": 16008,
+      "triangles": 19999,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "f8a2e2da9c8b465114dafaaba1830607875bfdbce3d6ccadb3425bbf77181246",
+      "repo_file": "assets/nature/si3d_pavona_cactus_pavona/si3d_pavona_cactus_pavona_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_pavona_cactus_pavona/si3d_pavona_cactus_pavona_web.glb"
+    }
+  }
+}

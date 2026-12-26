@@ -1,0 +1,158 @@
+{
+  "asset_id": "ph_tex_snow_01",
+  "name": "Snow 01 PBR Material",
+  "name_ko": "Snow 01 PBR 텍스처",
+  "description": "4K/8K scanned CC0 PBR material from Poly Haven (terrain, natural, outdoor, snow).",
+  "description_ko": "Poly Haven 스캔 CC0 4K PBR 재질 (terrain, natural, outdoor, snow).",
+  "category": "pbr_material",
+  "subcategory": "terrain",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Rob Tuytel",
+  "source_url": "https://polyhaven.com/a/snow_01",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/snow_01/snow_01_diff_2k.jpg",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Snow 01 PBR Material' by Rob Tuytel via Poly Haven (https://polyhaven.com/a/snow_01) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Snow 01 PBR Material' by Rob Tuytel via Poly Haven (https://polyhaven.com/a/snow_01) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 4,801,384 B (8,832 tris) -> WEB 962,304 B (8,832 tris, meshopt) / VR 864,236 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "03c298313c4f3c3d2d23c82dc4ab71e120f952a72cf030b6d4b08ff7a247737c",
+  "downloaded_at": "2026-12-26T13:20:19Z",
+  "verified_at": "2026-12-26T13:20:19Z",
+  "tags": [
+    "rough",
+    "snowfield",
+    "polyhaven",
+    "cc0",
+    "outdoor",
+    "powdery",
+    "footprints",
+    "uneven",
+    "snow",
+    "4k",
+    "terrain",
+    "pbr",
+    "trail",
+    "natural",
+    "texture"
+  ],
+  "preview_image": "assets/pbr_material/ph_tex_snow_01/preview.png",
+  "turntable_image": "assets/pbr_material/ph_tex_snow_01/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/ph_tex_snow_01/ph_tex_snow_01_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_snow_01/ph_tex_snow_01_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1465668,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "98f7157d5aa08354eb5a420323b0a5da1e85bc3d6ccd18f85428048723b1331b"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5454848,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "b0aed690f59bb54836a4a36fde7b8bf8d4090d9c0c6b688882ab195a4a7e05fd"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 4801384,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "03c298313c4f3c3d2d23c82dc4ab71e120f952a72cf030b6d4b08ff7a247737c"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 864236,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "0f314c2c8d259fede7d39ed86e29316204d9b2c90990219f25e8fb6fea618b27",
+      "repo_file": "assets/pbr_material/ph_tex_snow_01/ph_tex_snow_01_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_snow_01/ph_tex_snow_01_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 962304,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "4b1dcc28a95e7c3c41467d88a8946c29e17ad769124382417687159d351bb562",
+      "repo_file": "assets/pbr_material/ph_tex_snow_01/ph_tex_snow_01_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_snow_01/ph_tex_snow_01_web.glb"
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_eulemur_rufus_mandible_eulemu",
+  "name": "Eulemur rufus: Mandible",
+  "name_ko": "Eulemur rufus: Mandible (스미소니언 박물관 두상 조각)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Eulemur rufus: Mandible).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Eulemur rufus: Mandible).",
+  "category": "heritage",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:30717504-def1-487b-9a43-03a80d799c9a/USNM63338_mandible_-100-150k-4096-high.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Eulemur rufus: Mandible' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Eulemur rufus: Mandible' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 63036,
+    "triangles": 105360,
+    "materials": 1,
+    "texture_resolution": 4096,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -20.4247,
+        0,
+        -30.5559
+      ],
+      "max": [
+        20.4247,
+        24.4925,
+        30.5559
+      ],
+      "size": [
+        40.8494,
+        24.4925,
+        61.1118
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,070,268 B (105,360 tris) -> WEB 1,431,628 B (90,000 tris, meshopt) / VR 661,024 B (35,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "f0c90c35f9aa339f37b6f6b090d059fe2b73df56f6952bd21c2819c015ef3fc2",
+  "downloaded_at": "2026-12-26T13:31:00Z",
+  "verified_at": "2026-12-26T13:31:00Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "heritage",
+    "박물관 두상 조각"
+  ],
+  "preview_image": "assets/heritage/si3d_eulemur_rufus_mandible_eulemu/preview.png",
+  "turntable_image": "assets/heritage/si3d_eulemur_rufus_mandible_eulemu/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 9196,
+      "vertices": 993,
+      "triangles": 2090,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "165d64ecf061218d89de4dfff7d59e290d0f9601b23cfc3c971857c86177c99d",
+      "repo_file": "assets/heritage/si3d_eulemur_rufus_mandible_eulemu/si3d_eulemur_rufus_mandible_eulemu_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_eulemur_rufus_mandible_eulemu/si3d_eulemur_rufus_mandible_eulemu_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 918744,
+      "vertices": 63032,
+      "triangles": 105360,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "bba5d7edf1c43690668e48d30204a4e4456df4e8908ce7d5c6fa6bbf83da1d28"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1119132,
+      "vertices": 63032,
+      "triangles": 105360,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "08156eb361552a864a2ebeb0202e620f7665b0f1fb3307a9bf175a73f30fbc41"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1070268,
+      "vertices": 63036,
+      "triangles": 105360,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "original",
+      "checksum": "f0c90c35f9aa339f37b6f6b090d059fe2b73df56f6952bd21c2819c015ef3fc2"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 661024,
+      "vertices": 26316,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "d2e9efc614bd5f27a629e3ff46a4a92312a2ecb3d20a14a517bb0da9348f259b",
+      "repo_file": "assets/heritage/si3d_eulemur_rufus_mandible_eulemu/si3d_eulemur_rufus_mandible_eulemu_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_eulemur_rufus_mandible_eulemu/si3d_eulemur_rufus_mandible_eulemu_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1431628,
+      "vertices": 55296,
+      "triangles": 90000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "2474941055830f89249d6562d747f3c56cb08a772ee1ba98763cb9bb99f651fe",
+      "repo_file": "assets/heritage/si3d_eulemur_rufus_mandible_eulemu/si3d_eulemur_rufus_mandible_eulemu_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_eulemur_rufus_mandible_eulemu/si3d_eulemur_rufus_mandible_eulemu_web.glb"
+    }
+  }
+}

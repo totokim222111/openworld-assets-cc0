@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_propithecus_deckenii_cranium_propit",
+  "name": "Propithecus deckenii: Cranium",
+  "name_ko": "Propithecus deckenii: Cranium (스미소니언 고생물 뼈 화석)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Propithecus deckenii: Cranium).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Propithecus deckenii: Cranium).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:306c5849-feab-425a-86dc-ec1aed717d65/USNM016308_cranium_-600-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Propithecus deckenii: Cranium' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Propithecus deckenii: Cranium' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 22268,
+    "triangles": 20000,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -28.9739,
+        0,
+        -38.8413
+      ],
+      "max": [
+        28.9739,
+        40.3089,
+        38.8413
+      ],
+      "size": [
+        57.9479,
+        40.3089,
+        77.6827
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 254,860 B (20,000 tris) -> WEB 570,860 B (20,000 tris, meshopt) / VR 462,700 B (12,382 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "4699b9685738e89f607dccf76cdc44786a4956e626685b724c456f63dbf494c8",
+  "downloaded_at": "2026-12-26T13:34:04Z",
+  "verified_at": "2026-12-26T13:34:04Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "고생물 뼈 화석"
+  ],
+  "preview_image": "assets/nature/si3d_propithecus_deckenii_cranium_propit/preview.png",
+  "turntable_image": "assets/nature/si3d_propithecus_deckenii_cranium_propit/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 5584,
+      "vertices": 162,
+      "triangles": 566,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b8687ef94fd6fd3fc9c9011a4edaed922343f90b4d03a68b4cc6fdbe1948b024",
+      "repo_file": "assets/nature/si3d_propithecus_deckenii_cranium_propit/si3d_propithecus_deckenii_cranium_propit_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_propithecus_deckenii_cranium_propit/si3d_propithecus_deckenii_cranium_propit_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 212164,
+      "vertices": 22268,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "ee486df6983014fd9930fa4de848eab7b1aef7df2d0ac2e5c329ca975e942e8b"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 185768,
+      "vertices": 22268,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "9e366a6b7f224efdc8203385c49ab1c3be8effa14ef2743bb04dbe2a679202d2"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 254860,
+      "vertices": 22268,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "4699b9685738e89f607dccf76cdc44786a4956e626685b724c456f63dbf494c8"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 462700,
+      "vertices": 16853,
+      "triangles": 12382,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "6ae8aa2a1066dd446c31426c1512b1d437aa96d94097c77b550f4bef07b6a6ef",
+      "repo_file": "assets/nature/si3d_propithecus_deckenii_cranium_propit/si3d_propithecus_deckenii_cranium_propit_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_propithecus_deckenii_cranium_propit/si3d_propithecus_deckenii_cranium_propit_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 570860,
+      "vertices": 22268,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "c4d368457d092de3cd38547e1de475116acd83015728dbd6452720e2f42eb066",
+      "repo_file": "assets/nature/si3d_propithecus_deckenii_cranium_propit/si3d_propithecus_deckenii_cranium_propit_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_propithecus_deckenii_cranium_propit/si3d_propithecus_deckenii_cranium_propit_web.glb"
+    }
+  }
+}

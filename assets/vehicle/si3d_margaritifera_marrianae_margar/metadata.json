@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_margaritifera_marrianae_margar",
+  "name": "Margaritifera marrianae",
+  "name_ko": "Margaritifera marrianae (스미소니언 화성 탐사 장비)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Margaritifera marrianae).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Margaritifera marrianae).",
+  "category": "vehicle",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "S",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:9d73a122-4b46-4fba-a733-8b768a13185c/Margaritifera_marrianae-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Margaritifera marrianae' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Margaritifera marrianae' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 11389,
+    "triangles": 20000,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0259,
+        0,
+        -0.045
+      ],
+      "max": [
+        0.0259,
+        0.0193,
+        0.045
+      ],
+      "size": [
+        0.0518,
+        0.0193,
+        0.09
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 103,284 B (20,000 tris) -> WEB 315,540 B (20,000 tris, meshopt) / VR 287,792 B (18,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "f6ebc7bb0f0f363c9c48ab231f54fc18ac4349cddc1a95342cb936daf5f053d6",
+  "downloaded_at": "2026-12-26T13:40:22Z",
+  "verified_at": "2026-12-26T13:40:22Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "vehicle",
+    "화성 탐사 장비"
+  ],
+  "preview_image": "assets/vehicle/si3d_margaritifera_marrianae_margar/preview.png",
+  "turntable_image": "assets/vehicle/si3d_margaritifera_marrianae_margar/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 4120,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "48c2b796c7fd5fbb7dabcee0cc7c3029475867ea1d61f3a9a527dbb30828c7a3",
+      "repo_file": "assets/vehicle/si3d_margaritifera_marrianae_margar/si3d_margaritifera_marrianae_margar_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/vehicle/si3d_margaritifera_marrianae_margar/si3d_margaritifera_marrianae_margar_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 122416,
+      "vertices": 11389,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "cf79f677912d5b8e7637fc0e077df654e590229831f7f21ba9513fa7ebe5f4a2"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 116060,
+      "vertices": 11389,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "b9ac3ab2df7cf93eaf5c3e2e6d6d091977ce56e3c3d3438084ecc7e4fde95b0d"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 103284,
+      "vertices": 11389,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "f6ebc7bb0f0f363c9c48ab231f54fc18ac4349cddc1a95342cb936daf5f053d6"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 287792,
+      "vertices": 10385,
+      "triangles": 18000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "76cdcda830df2688da79a76a5cc24c387901b98fc6a4e51f131a041665fe3305",
+      "repo_file": "assets/vehicle/si3d_margaritifera_marrianae_margar/si3d_margaritifera_marrianae_margar_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/vehicle/si3d_margaritifera_marrianae_margar/si3d_margaritifera_marrianae_margar_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 315540,
+      "vertices": 11389,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "9da2ed95c315dffb3484cdbd819b5d6463848789760cf64aad04a30f77b07851",
+      "repo_file": "assets/vehicle/si3d_margaritifera_marrianae_margar/si3d_margaritifera_marrianae_margar_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/vehicle/si3d_margaritifera_marrianae_margar/si3d_margaritifera_marrianae_margar_web.glb"
+    }
+  }
+}

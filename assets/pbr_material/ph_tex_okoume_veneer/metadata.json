@@ -1,0 +1,158 @@
+{
+  "asset_id": "ph_tex_okoume_veneer",
+  "name": "Okoume Veneer PBR",
+  "name_ko": "Okoume Veneer PBR 재질",
+  "description": "Photoscanned CC0 PBR texture set from Poly Haven (okoume_veneer).",
+  "description_ko": "",
+  "category": "pbr_material",
+  "subcategory": "wood",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Jenelle van Heerden",
+  "source_url": "https://polyhaven.com/a/okoume_veneer",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/okoume_veneer/okoume_veneer_diff_2k.jpg",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Okoume Veneer PBR' by Jenelle van Heerden via Poly Haven (https://polyhaven.com/a/okoume_veneer) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Okoume Veneer PBR' by Jenelle van Heerden via Poly Haven (https://polyhaven.com/a/okoume_veneer) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 3,413,880 B (8,832 tris) -> WEB 638,364 B (8,832 tris, meshopt) / VR 567,472 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "8be41616846e4462683a043218914e92fa6d68cf8632780172df35761d70fbdb",
+  "downloaded_at": "2026-12-26T13:18:05Z",
+  "verified_at": "2026-12-26T13:18:05Z",
+  "tags": [
+    "natural wood grain",
+    "raw",
+    "light",
+    "okoume",
+    "4k",
+    "cc0",
+    "pbr",
+    "blonde",
+    "texture",
+    "natural grain",
+    "wood grain",
+    "grain",
+    "veneer",
+    "smooth surface",
+    "polyhaven"
+  ],
+  "preview_image": "assets/pbr_material/ph_tex_okoume_veneer/preview.png",
+  "turntable_image": "assets/pbr_material/ph_tex_okoume_veneer/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/ph_tex_okoume_veneer/ph_tex_okoume_veneer_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_okoume_veneer/ph_tex_okoume_veneer_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1141728,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "2194c959e0815272282caca4e8eeb0bbf9cf0b2f74623c3be26b9248ccae95be"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 4067344,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "8487b273b7c35ab20b85f5ba2965a48681ef41dc77ff85383a01d446a68e9322"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 3413880,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "8be41616846e4462683a043218914e92fa6d68cf8632780172df35761d70fbdb"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 567472,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "32b34bd10da61aa9d1cef068cc2d1d282b1043aea0907c8a2f2d39db06b88695",
+      "repo_file": "assets/pbr_material/ph_tex_okoume_veneer/ph_tex_okoume_veneer_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_okoume_veneer/ph_tex_okoume_veneer_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 638364,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "918d2601e57974cc1439cad84495f70d2072d674e761432166d0b7e60fdb40f6",
+      "repo_file": "assets/pbr_material/ph_tex_okoume_veneer/ph_tex_okoume_veneer_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_okoume_veneer/ph_tex_okoume_veneer_web.glb"
+    }
+  }
+}

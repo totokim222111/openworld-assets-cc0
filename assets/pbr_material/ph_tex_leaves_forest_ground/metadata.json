@@ -1,0 +1,158 @@
+{
+  "asset_id": "ph_tex_leaves_forest_ground",
+  "name": "Leaves Forest Ground PBR",
+  "name_ko": "Leaves Forest Ground PBR 재질",
+  "description": "Photoscanned CC0 PBR texture set from Poly Haven (leaves_forest_ground).",
+  "description_ko": "",
+  "category": "pbr_material",
+  "subcategory": "outdoor",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Dario Barresi, Dimitrios Savva",
+  "source_url": "https://polyhaven.com/a/leaves_forest_ground",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/leaves_forest_ground/leaves_forest_ground_diff_2k.jpg",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Leaves Forest Ground PBR' by Dario Barresi, Dimitrios Savva via Poly Haven (https://polyhaven.com/a/leaves_forest_ground) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Leaves Forest Ground PBR' by Dario Barresi, Dimitrios Savva via Poly Haven (https://polyhaven.com/a/leaves_forest_ground) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 5,702,700 B (8,832 tris) -> WEB 1,266,316 B (8,832 tris, meshopt) / VR 1,119,560 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "4954dade75d01790fec7def14526eea28ea4b176da8d70b85c00356af601d162",
+  "downloaded_at": "2026-12-26T13:25:00Z",
+  "verified_at": "2026-12-26T13:25:00Z",
+  "tags": [
+    "leaves",
+    "green",
+    "brown",
+    "forest",
+    "4k",
+    "yellow",
+    "sticks",
+    "cc0",
+    "pbr",
+    "dirt",
+    "texture",
+    "twigs",
+    "nature",
+    "autumn",
+    "polyhaven"
+  ],
+  "preview_image": "assets/pbr_material/ph_tex_leaves_forest_ground/preview.png",
+  "turntable_image": "assets/pbr_material/ph_tex_leaves_forest_ground/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/ph_tex_leaves_forest_ground/ph_tex_leaves_forest_ground_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_leaves_forest_ground/ph_tex_leaves_forest_ground_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1769676,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "e6d33f099f3daac43f2eb3c2e73a50a6feae0cfcfc3a4208a60894d5b188c3a2"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 6356168,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "fdac866038c7efbbce65042c3e9523550ca3c68dc671e69bc8275c5b3951a391"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 5702700,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "4954dade75d01790fec7def14526eea28ea4b176da8d70b85c00356af601d162"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1119560,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "cf7b3126338b5459e46c65a0d93ad7cb27526fbeec022231dad0c39ea51efdcc",
+      "repo_file": "assets/pbr_material/ph_tex_leaves_forest_ground/ph_tex_leaves_forest_ground_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_leaves_forest_ground/ph_tex_leaves_forest_ground_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1266316,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "ad13ea0f2c61c3cebeb482597fcbaed794743951e980482136988fdc5935e0c3",
+      "repo_file": "assets/pbr_material/ph_tex_leaves_forest_ground/ph_tex_leaves_forest_ground_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_leaves_forest_ground/ph_tex_leaves_forest_ground_web.glb"
+    }
+  }
+}

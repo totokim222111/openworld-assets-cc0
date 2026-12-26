@@ -1,0 +1,152 @@
+{
+  "asset_id": "ph_tex_snow_field_aerial",
+  "name": "Snow Field Aerial PBR",
+  "name_ko": "Snow Field Aerial PBR 재질",
+  "description": "Photoscanned CC0 PBR texture set from Poly Haven (snow_field_aerial).",
+  "description_ko": "",
+  "category": "pbr_material",
+  "subcategory": "terrain",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Rob Tuytel",
+  "source_url": "https://polyhaven.com/a/snow_field_aerial",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/snow_field_aerial/snow_field_aerial_col_2k.jpg",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Snow Field Aerial PBR' by Rob Tuytel via Poly Haven (https://polyhaven.com/a/snow_field_aerial) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Snow Field Aerial PBR' by Rob Tuytel via Poly Haven (https://polyhaven.com/a/snow_field_aerial) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 5,626,596 B (8,832 tris) -> WEB 1,301,180 B (8,832 tris, meshopt) / VR 1,110,344 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "6b2310687e435b1510800944011635298d806f4540e5482660a43820a0b0f4e8",
+  "downloaded_at": "2026-12-26T13:22:27Z",
+  "verified_at": "2026-12-26T13:22:27Z",
+  "tags": [
+    "4k",
+    "cc0",
+    "mud",
+    "pbr",
+    "texture",
+    "field",
+    "snow",
+    "uneven",
+    "polyhaven"
+  ],
+  "preview_image": "assets/pbr_material/ph_tex_snow_field_aerial/preview.png",
+  "turntable_image": "assets/pbr_material/ph_tex_snow_field_aerial/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/ph_tex_snow_field_aerial/ph_tex_snow_field_aerial_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_snow_field_aerial/ph_tex_snow_field_aerial_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1804540,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "960d702e97c394110ff7666bfadb901c67e9728c271607db5788f47c6a41cec6"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 6280064,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "f2888c8fdd6061812f4c683b4c64002b46c7ac2c51a3530783a761eaf55b20f3"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 5626596,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "6b2310687e435b1510800944011635298d806f4540e5482660a43820a0b0f4e8"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1110344,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "e1fbd55b83ddf904cd06daf25787e63e56f61772511737136f0e6cc5271d10a1",
+      "repo_file": "assets/pbr_material/ph_tex_snow_field_aerial/ph_tex_snow_field_aerial_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_snow_field_aerial/ph_tex_snow_field_aerial_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1301180,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "27faa1aeaba7c68b32f66ecc2e0bdce99a44b8d94b5c5d3ca6a414f8f705b4eb",
+      "repo_file": "assets/pbr_material/ph_tex_snow_field_aerial/ph_tex_snow_field_aerial_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_snow_field_aerial/ph_tex_snow_field_aerial_web.glb"
+    }
+  }
+}

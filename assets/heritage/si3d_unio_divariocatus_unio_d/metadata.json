@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_unio_divariocatus_unio_d",
+  "name": "Unio divariocatus",
+  "name_ko": "Unio divariocatus (스미소니언 고대 이집트 유물)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Unio divariocatus).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Unio divariocatus).",
+  "category": "heritage",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "S",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:e8fa1a9c-b923-4c91-8533-f44ac6366744/Unio_divariocatus-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Unio divariocatus' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Unio divariocatus' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 11177,
+    "triangles": 20000,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0185,
+        0,
+        -0.0046
+      ],
+      "max": [
+        0.0185,
+        0.0349,
+        0.0046
+      ],
+      "size": [
+        0.037,
+        0.0349,
+        0.0091
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 97,388 B (20,000 tris) -> WEB 302,096 B (20,000 tris, meshopt) / VR 295,080 B (20,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "2bd76c37fdefebb80eb710a642cffd5454f8771af8fa5e71d3bb1a64498af437",
+  "downloaded_at": "2026-12-26T13:36:12Z",
+  "verified_at": "2026-12-26T13:36:12Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "heritage",
+    "고대 이집트 유물"
+  ],
+  "preview_image": "assets/heritage/si3d_unio_divariocatus_unio_d/preview.png",
+  "turntable_image": "assets/heritage/si3d_unio_divariocatus_unio_d/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 6572,
+      "vertices": 756,
+      "triangles": 1500,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "7dd2e76f66305e6e28e2ccb17d3310abd44ddb318eaae9f0e88ba90dbd9f6e02",
+      "repo_file": "assets/heritage/si3d_unio_divariocatus_unio_d/si3d_unio_divariocatus_unio_d_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_unio_divariocatus_unio_d/si3d_unio_divariocatus_unio_d_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 113404,
+      "vertices": 11177,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "c5462b7bfa639b892ac0a4d4908a9bfd31480ce1cb2188f9af7b1718841d266a"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 110720,
+      "vertices": 11177,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "ad18090c249a520b2171d422312bccdb84433b4f543d4415ef11b2eae9d21b24"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 97388,
+      "vertices": 11177,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "2bd76c37fdefebb80eb710a642cffd5454f8771af8fa5e71d3bb1a64498af437"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 295080,
+      "vertices": 11177,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "3a78a2b773ea9d18eb2ecb6ebe529c0cbab2506e44f3d24f860461dcaf868e2d",
+      "repo_file": "assets/heritage/si3d_unio_divariocatus_unio_d/si3d_unio_divariocatus_unio_d_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_unio_divariocatus_unio_d/si3d_unio_divariocatus_unio_d_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 302096,
+      "vertices": 11177,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "11f9ab412a81b0cbb95a722968b55e441aa3c532189219ef918ef0dfbe964089",
+      "repo_file": "assets/heritage/si3d_unio_divariocatus_unio_d/si3d_unio_divariocatus_unio_d_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_unio_divariocatus_unio_d/si3d_unio_divariocatus_unio_d_web.glb"
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_macaca_thibetana_mandible_macaca",
+  "name": "Macaca thibetana: Mandible",
+  "name_ko": "Macaca thibetana: Mandible (스미소니언 중국 고대 유물)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Macaca thibetana: Mandible).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Macaca thibetana: Mandible).",
+  "category": "heritage",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "S",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:9bc55c93-3b88-4068-88e6-dc2ee48a60dd/USNM241163_mandible_-200-150k-4096-high.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Macaca thibetana: Mandible' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Macaca thibetana: Mandible' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 130361,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 4096,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -45.5774,
+        0,
+        -55.9531
+      ],
+      "max": [
+        45.5774,
+        62.6096,
+        55.9531
+      ],
+      "size": [
+        91.1548,
+        62.6096,
+        111.9063
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 85.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 4,986,144 B (150,000 tris) -> WEB 2,909,684 B (89,970 tris, meshopt) / VR 1,347,844 B (38,620 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "79ff0ac22750eacb8cecd9160ffc124d2dc419d3efa5bd471455adb0dc5ea83b",
+  "downloaded_at": "2026-12-26T13:36:43Z",
+  "verified_at": "2026-12-26T13:36:43Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "heritage",
+    "중국 고대 유물"
+  ],
+  "preview_image": "assets/heritage/si3d_macaca_thibetana_mandible_macaca/preview.png",
+  "turntable_image": "assets/heritage/si3d_macaca_thibetana_mandible_macaca/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 20156,
+      "vertices": 930,
+      "triangles": 2664,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "93e57a0baa2a5a5cc8a044e3be5faa6c8f2b0d7602f2cc6751dd143ba612a2bc",
+      "repo_file": "assets/heritage/si3d_macaca_thibetana_mandible_macaca/si3d_macaca_thibetana_mandible_macaca_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_macaca_thibetana_mandible_macaca/si3d_macaca_thibetana_mandible_macaca_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 3190884,
+      "vertices": 130361,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "9466c1503e7f16b51d8aa2b85be086d47e99e1a3420420e63f853a6a7a166afb"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 4804676,
+      "vertices": 130361,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "12b45d55ecb58ae60d2ac4c3040a77ca2aad1a348fca4f8c3f9f4302fdd5b6ca"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 4986144,
+      "vertices": 130361,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "original",
+      "checksum": "79ff0ac22750eacb8cecd9160ffc124d2dc419d3efa5bd471455adb0dc5ea83b"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1347844,
+      "vertices": 51491,
+      "triangles": 38620,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "de0a8288ebdd6e3afd7a005b2b7c64e77e2e155eb59502afa762bf7885af4dda",
+      "repo_file": "assets/heritage/si3d_macaca_thibetana_mandible_macaca/si3d_macaca_thibetana_mandible_macaca_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_macaca_thibetana_mandible_macaca/si3d_macaca_thibetana_mandible_macaca_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 2909684,
+      "vertices": 94352,
+      "triangles": 89970,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "1b5afdeb58a21eb1c02a1537455442bc0f70dd39fbca7282d466f59c69394938",
+      "repo_file": "assets/heritage/si3d_macaca_thibetana_mandible_macaca/si3d_macaca_thibetana_mandible_macaca_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_macaca_thibetana_mandible_macaca/si3d_macaca_thibetana_mandible_macaca_web.glb"
+    }
+  }
+}

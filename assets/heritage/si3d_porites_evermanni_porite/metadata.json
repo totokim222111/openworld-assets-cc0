@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_porites_evermanni_porite",
+  "name": "Porites evermanni",
+  "name_ko": "Porites evermanni (스미소니언 조각상·유물)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Porites evermanni).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Porites evermanni).",
+  "category": "heritage",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "S",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:ec5c2bde-4069-4150-a85b-91bdd4851a8d/Porites_evermanni-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Porites evermanni' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Porites evermanni' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 12685,
+    "triangles": 20000,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0849,
+        0,
+        -0.0605
+      ],
+      "max": [
+        0.0849,
+        0.1765,
+        0.0605
+      ],
+      "size": [
+        0.1698,
+        0.1765,
+        0.121
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 156,364 B (20,000 tris) -> WEB 408,324 B (20,000 tris, meshopt) / VR 391,624 B (20,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "014e8f16d49ba2fdfb3d68b926288858ec93946ec0cc9c8e0ea9295ccc11ff9b",
+  "downloaded_at": "2026-12-26T13:17:14Z",
+  "verified_at": "2026-12-26T13:17:14Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "heritage",
+    "조각상·유물"
+  ],
+  "preview_image": "assets/heritage/si3d_porites_evermanni_porite/preview.png",
+  "turntable_image": "assets/heritage/si3d_porites_evermanni_porite/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 6760,
+      "vertices": 750,
+      "triangles": 1500,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c76b551207822927283da7f23e26252149d990f7ba3c29a5577add8b465dfe8f",
+      "repo_file": "assets/heritage/si3d_porites_evermanni_porite/si3d_porites_evermanni_porite_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_porites_evermanni_porite/si3d_porites_evermanni_porite_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 185592,
+      "vertices": 12685,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "f084ba1e02d65d1fd4643b6ba3bbd39ba641771689363b0dfd4cd6df40a7dcc7"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 157732,
+      "vertices": 12685,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "647e36d1a38f3acdbdcf0ee00eb3b62df65172fd65670b5ad6ccbb4c3e83395a"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 156364,
+      "vertices": 12685,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "014e8f16d49ba2fdfb3d68b926288858ec93946ec0cc9c8e0ea9295ccc11ff9b"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 391624,
+      "vertices": 12685,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "db356bc5a706e510dc46c5309e308fb0706ed898e8cbcc3b9f13986dd565b8c4",
+      "repo_file": "assets/heritage/si3d_porites_evermanni_porite/si3d_porites_evermanni_porite_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_porites_evermanni_porite/si3d_porites_evermanni_porite_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 408324,
+      "vertices": 12685,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "198f2e90b37468896d7186956035a2d7549fe3529a8c6b02a0acb09ed511e808",
+      "repo_file": "assets/heritage/si3d_porites_evermanni_porite/si3d_porites_evermanni_porite_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_porites_evermanni_porite/si3d_porites_evermanni_porite_web.glb"
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_nasalis_larvatus_mandible_nasali",
+  "name": "Nasalis larvatus: Mandible",
+  "name_ko": "Nasalis larvatus: Mandible (스미소니언 박물관 두상 조각)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Nasalis larvatus: Mandible).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Nasalis larvatus: Mandible).",
+  "category": "heritage",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:42b3a459-28bd-4102-8e89-080914af27ed/USNM142217_mandible_-400-150k-4096-high.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Nasalis larvatus: Mandible' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Nasalis larvatus: Mandible' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 128944,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 4096,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -39.0185,
+        0,
+        -45.6013
+      ],
+      "max": [
+        39.0185,
+        58.1519,
+        45.6013
+      ],
+      "size": [
+        78.0369,
+        58.1519,
+        91.2026
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 85.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 4,569,964 B (150,000 tris) -> WEB 2,794,716 B (89,972 tris, meshopt) / VR 1,255,056 B (36,698 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "78f8fdda0c7e59a108f366635c66aef34ca06a347a53caf1342fe25cc2f17311",
+  "downloaded_at": "2026-12-26T14:56:52Z",
+  "verified_at": "2026-12-26T14:56:52Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "heritage",
+    "박물관 두상 조각"
+  ],
+  "preview_image": "assets/heritage/si3d_nasalis_larvatus_mandible_nasali/preview.png",
+  "turntable_image": "assets/heritage/si3d_nasalis_larvatus_mandible_nasali/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 22404,
+      "vertices": 948,
+      "triangles": 2914,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "cfb877e7f101a67024d41a74e8d023dbc80eb1315c534d4512aa2b89956ca23b",
+      "repo_file": "assets/heritage/si3d_nasalis_larvatus_mandible_nasali/si3d_nasalis_larvatus_mandible_nasali_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_nasalis_larvatus_mandible_nasali/si3d_nasalis_larvatus_mandible_nasali_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2869980,
+      "vertices": 128944,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "2986430c24183dbfad5502c9c70134104d9187b221417ebba3f84f89d616a2c4"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 4396392,
+      "vertices": 128944,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "beff214b098c6d4ee9ce0dd946325385153c762f783e6a1ae1a115d10ca3a163"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 4569964,
+      "vertices": 128944,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "original",
+      "checksum": "78f8fdda0c7e59a108f366635c66aef34ca06a347a53caf1342fe25cc2f17311"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1255056,
+      "vertices": 48545,
+      "triangles": 36698,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "fef36ab8976be05aad56b024bae6d08ec2e914b46ebafef1c0f4542a7955250f",
+      "repo_file": "assets/heritage/si3d_nasalis_larvatus_mandible_nasali/si3d_nasalis_larvatus_mandible_nasali_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_nasalis_larvatus_mandible_nasali/si3d_nasalis_larvatus_mandible_nasali_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 2794716,
+      "vertices": 93223,
+      "triangles": 89972,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "4cd18d00aee5f34f9f3600ec7bf87b7a53868cdd0976eb58768c819301ca225e",
+      "repo_file": "assets/heritage/si3d_nasalis_larvatus_mandible_nasali/si3d_nasalis_larvatus_mandible_nasali_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_nasalis_larvatus_mandible_nasali/si3d_nasalis_larvatus_mandible_nasali_web.glb"
+    }
+  }
+}

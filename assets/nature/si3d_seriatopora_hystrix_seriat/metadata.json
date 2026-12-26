@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_seriatopora_hystrix_seriat",
+  "name": "Seriatopora hystrix",
+  "name_ko": "Seriatopora hystrix (스미소니언 자연사 화석)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Seriatopora hystrix).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Seriatopora hystrix).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "S",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:4313ff92-0816-476e-aa74-46f296f10074/p0-Part-100k-512.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Seriatopora hystrix' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Seriatopora hystrix' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 64464,
+    "triangles": 99766,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -62.3982,
+        0,
+        -90.5705
+      ],
+      "max": [
+        62.3982,
+        179.2393,
+        90.5705
+      ],
+      "size": [
+        124.7963,
+        179.2393,
+        181.141
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 735,580 B (99,766 tris) -> WEB 859,128 B (34,994 tris, meshopt) / VR 504,216 B (11,992 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "9f9016cde5dba8ca138ba083ce616caf1f9bf424429fcd9d9af7bd112b61be8a",
+  "downloaded_at": "2026-12-26T14:36:47Z",
+  "verified_at": "2026-12-26T14:36:47Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사 화석"
+  ],
+  "preview_image": "assets/nature/si3d_seriatopora_hystrix_seriat/preview.png",
+  "turntable_image": "assets/nature/si3d_seriatopora_hystrix_seriat/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 15684,
+      "vertices": 733,
+      "triangles": 1844,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "81cdc47fe6dc054738d0eb6bba29f318eecd292b37bff8feb3e773666de38f3d",
+      "repo_file": "assets/nature/si3d_seriatopora_hystrix_seriat/si3d_seriatopora_hystrix_seriat_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_seriatopora_hystrix_seriat/si3d_seriatopora_hystrix_seriat_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 635208,
+      "vertices": 63378,
+      "triangles": 98986,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "0aafc8c2d16bc2ef8b9da8254018262047ee56832a9e0bcf45f574971fa6caff"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 660728,
+      "vertices": 63378,
+      "triangles": 98986,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "7816045d1f64e29616e60a7fed13a87d1b42094a4230206a4411ef1e8074bbc4"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 735580,
+      "vertices": 64464,
+      "triangles": 99766,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "9f9016cde5dba8ca138ba083ce616caf1f9bf424429fcd9d9af7bd112b61be8a"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 504216,
+      "vertices": 12174,
+      "triangles": 11992,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "a6b6fa168cce68e042b99631b665303b3cf105cbfe7f5369c6350a7123dccd66",
+      "repo_file": "assets/nature/si3d_seriatopora_hystrix_seriat/si3d_seriatopora_hystrix_seriat_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_seriatopora_hystrix_seriat/si3d_seriatopora_hystrix_seriat_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 859128,
+      "vertices": 28165,
+      "triangles": 34994,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "f2ebae59b4e801e77e18cc9bd36b293edb8bc8b19bc1435e3c3229bf34b83a67",
+      "repo_file": "assets/nature/si3d_seriatopora_hystrix_seriat/si3d_seriatopora_hystrix_seriat_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_seriatopora_hystrix_seriat/si3d_seriatopora_hystrix_seriat_web.glb"
+    }
+  }
+}

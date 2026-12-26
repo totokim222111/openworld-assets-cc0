@@ -1,0 +1,156 @@
+{
+  "asset_id": "ph_tex_raked_dirt",
+  "name": "Raked Dirt PBR",
+  "name_ko": "Raked Dirt PBR 재질",
+  "description": "Photoscanned CC0 PBR texture set from Poly Haven (raked_dirt).",
+  "description_ko": "",
+  "category": "pbr_material",
+  "subcategory": "outdoor",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Dario Barresi, Dimitrios Savva",
+  "source_url": "https://polyhaven.com/a/raked_dirt",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/raked_dirt/raked_dirt_diff_2k.jpg",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Raked Dirt PBR' by Dario Barresi, Dimitrios Savva via Poly Haven (https://polyhaven.com/a/raked_dirt) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Raked Dirt PBR' by Dario Barresi, Dimitrios Savva via Poly Haven (https://polyhaven.com/a/raked_dirt) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 4,785,040 B (8,832 tris) -> WEB 909,160 B (8,832 tris, meshopt) / VR 795,524 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "9ef1ca7a0d78a5fa1f8da7335d9eb6733c353148b640b0522f8da1a09ee83f05",
+  "downloaded_at": "2026-12-26T13:49:50Z",
+  "verified_at": "2026-12-26T13:49:50Z",
+  "tags": [
+    "sand",
+    "pbr",
+    "4k",
+    "nature",
+    "leaves",
+    "cc0",
+    "ground",
+    "texture",
+    "polyhaven",
+    "brown",
+    "dirty",
+    "floor",
+    "dirt"
+  ],
+  "preview_image": "assets/pbr_material/ph_tex_raked_dirt/preview.png",
+  "turntable_image": "assets/pbr_material/ph_tex_raked_dirt/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/ph_tex_raked_dirt/ph_tex_raked_dirt_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_raked_dirt/ph_tex_raked_dirt_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1412524,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "68465a1e28ef66d841a7d46ecfecfe5b7c3a8c4440cdf140f840b46fa4d24fea"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5438504,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "c4557a9e7fa9f8bdad3967be608b3d0745a74c88be062e9f8c6ae298552a846e"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 4785040,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "9ef1ca7a0d78a5fa1f8da7335d9eb6733c353148b640b0522f8da1a09ee83f05"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 795524,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "1c4763d6453ce1b27a647856c039fceb119d2c67679ac21fb46203291b7a9e9f",
+      "repo_file": "assets/pbr_material/ph_tex_raked_dirt/ph_tex_raked_dirt_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_raked_dirt/ph_tex_raked_dirt_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 909160,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "ed9618143194827ea12264cbe7eedc4f57bd3ad5bcc085e336a13aeb2214154e",
+      "repo_file": "assets/pbr_material/ph_tex_raked_dirt/ph_tex_raked_dirt_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_raked_dirt/ph_tex_raked_dirt_web.glb"
+    }
+  }
+}

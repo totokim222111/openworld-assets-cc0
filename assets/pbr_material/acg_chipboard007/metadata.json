@@ -1,0 +1,157 @@
+{
+  "asset_id": "acg_chipboard007",
+  "name": "Chipboard007 PBR Material",
+  "name_ko": "Chipboard007 PBR 재질 (4K CC0)",
+  "description": "Seamless CC0 PBR material set from ambientCG (Material; tags: 7, board, brown, chip, chipboard, plywood, wood).",
+  "description_ko": "ambientCG 공개 CC0 PBR 텍스처 세트 (Material).",
+  "category": "pbr_material",
+  "subcategory": "material",
+  "asset_tier": "B",
+  "country": "DE",
+  "region": "Europe",
+  "location": "",
+  "provider": "ambientCG",
+  "author": "Lennart Demes (ambientCG)",
+  "source_url": "https://ambientcg.com/view?id=Chipboard007",
+  "original_download_url": "https://ambientcg.com/get?file=Chipboard007_2K-JPG.zip",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Chipboard007 PBR Material' by Lennart Demes (ambientCG) via ambientCG (https://ambientcg.com/view?id=Chipboard007) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Chipboard007 PBR Material' by Lennart Demes (ambientCG) via ambientCG (https://ambientcg.com/view?id=Chipboard007) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 29,051,919 B (8,832 tris) -> WEB 1,118,292 B (8,832 tris, meshopt) / VR 937,776 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "d1f8d96e610029020835dbef13f0f039a40fdcbb0ac7f33bf85cfe1c7132b813",
+  "downloaded_at": "2026-12-26T14:01:01Z",
+  "verified_at": "2026-12-26T14:01:01Z",
+  "tags": [
+    "brown",
+    "ambientcg",
+    "texture",
+    "4k",
+    "재질",
+    "텍스처",
+    "pbr",
+    "cc0",
+    "chipboard",
+    "plywood",
+    "chip",
+    "wood",
+    "board",
+    "7"
+  ],
+  "preview_image": "assets/pbr_material/acg_chipboard007/preview.png",
+  "turntable_image": "assets/pbr_material/acg_chipboard007/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/acg_chipboard007/acg_chipboard007_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_chipboard007/acg_chipboard007_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1621652,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "7ab5e7110e1aa18841c4804c7d5073b3dad45b83894a3519f25e0becaa43d73a"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 6063496,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "6b8ee5cc8278e00eeaf911a9e7b20632f9a979e30d23fe04e0ff1900bb3b6f43"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 29051919,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "d1f8d96e610029020835dbef13f0f039a40fdcbb0ac7f33bf85cfe1c7132b813"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 937776,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "f5f7bfa5181a994db0fafb064c6e43ac833746f0cc4314b8f0bdd36c025add7f",
+      "repo_file": "assets/pbr_material/acg_chipboard007/acg_chipboard007_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_chipboard007/acg_chipboard007_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1118292,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "9499460e8a7d55c6950a39b3ac0817d4606709ad9c8d21a14d6b8be3f7b39a18",
+      "repo_file": "assets/pbr_material/acg_chipboard007/acg_chipboard007_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_chipboard007/acg_chipboard007_web.glb"
+    }
+  }
+}

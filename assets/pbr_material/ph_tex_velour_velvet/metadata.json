@@ -1,0 +1,160 @@
+{
+  "asset_id": "ph_tex_velour_velvet",
+  "name": "Velour Velvet PBR",
+  "name_ko": "Velour Velvet PBR 재질",
+  "description": "Photoscanned CC0 PBR texture set from Poly Haven (velour_velvet).",
+  "description_ko": "",
+  "category": "pbr_material",
+  "subcategory": "fabric",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "colormass, Rico Cilliers",
+  "source_url": "https://polyhaven.com/a/velour_velvet",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/velour_velvet/velour_velvet_diff_2k.jpg",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Velour Velvet PBR' by colormass, Rico Cilliers via Poly Haven (https://polyhaven.com/a/velour_velvet) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Velour Velvet PBR' by colormass, Rico Cilliers via Poly Haven (https://polyhaven.com/a/velour_velvet) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 4,550,388 B (8,832 tris) -> WEB 1,002,520 B (8,832 tris, meshopt) / VR 855,580 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "9ab4b3a0459af957d10223bb57d635f21f4b714c3d3b169d62df4db68963b3ad",
+  "downloaded_at": "2026-12-26T13:22:12Z",
+  "verified_at": "2026-12-26T13:22:12Z",
+  "tags": [
+    "fashion",
+    "upholstery",
+    "red",
+    "plush",
+    "luxury",
+    "velvet",
+    "napped",
+    "patchey",
+    "velveteen",
+    "microsuede",
+    "royal",
+    "cc0",
+    "pbr",
+    "texture",
+    "soft",
+    "4k",
+    "polyhaven"
+  ],
+  "preview_image": "assets/pbr_material/ph_tex_velour_velvet/preview.png",
+  "turntable_image": "assets/pbr_material/ph_tex_velour_velvet/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/ph_tex_velour_velvet/ph_tex_velour_velvet_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_velour_velvet/ph_tex_velour_velvet_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1505884,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "610a275fbcb5b2bc06e66902d3b3500d24f99a126716c05252b150dd866a7f28"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5203856,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "b586f0a7e2045e72d14e04af57c03da1efa06d38d382eb9025b1658ef5a12516"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 4550388,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "9ab4b3a0459af957d10223bb57d635f21f4b714c3d3b169d62df4db68963b3ad"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 855580,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "115a718364ea7e29644749cde6bd404faf874049acbcc2f3b53ccd858c3c9d7d",
+      "repo_file": "assets/pbr_material/ph_tex_velour_velvet/ph_tex_velour_velvet_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_velour_velvet/ph_tex_velour_velvet_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1002520,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "e0b9b48f512ae0469cee8e7d746fd709feea537d24a31f854364acfe337b50ac",
+      "repo_file": "assets/pbr_material/ph_tex_velour_velvet/ph_tex_velour_velvet_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_velour_velvet/ph_tex_velour_velvet_web.glb"
+    }
+  }
+}

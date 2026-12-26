@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_gorilla_beringei_beringei_mandible_gorill",
+  "name": "Gorilla beringei beringei: Mandible",
+  "name_ko": "Gorilla beringei beringei: Mandible (스미소니언 화성 탐사 장비)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Gorilla beringei beringei: Mandible).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Gorilla beringei beringei: Mandible).",
+  "category": "vehicle",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "S",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:74486995-09b8-4c35-b279-7a328b96fad0/USNM397356_Mandible_-300-150k-4096-high.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Gorilla beringei beringei: Mandible' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Gorilla beringei beringei: Mandible' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 146346,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 4096,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -62.3206,
+        0,
+        -77.7785
+      ],
+      "max": [
+        62.3206,
+        107.3318,
+        77.7785
+      ],
+      "size": [
+        124.6412,
+        107.3318,
+        155.557
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 85.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 6,454,996 B (150,000 tris) -> WEB 2,979,092 B (58,354 tris, meshopt) / VR 1,992,600 B (58,326 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "56de804fe42f283ca77307cd9ae5c7ceac013a66b52e7874257f3bc6ea60cee3",
+  "downloaded_at": "2026-12-26T13:41:57Z",
+  "verified_at": "2026-12-26T13:41:57Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "vehicle",
+    "화성 탐사 장비"
+  ],
+  "preview_image": "assets/vehicle/si3d_gorilla_beringei_beringei_mandible_gorill/preview.png",
+  "turntable_image": "assets/vehicle/si3d_gorilla_beringei_beringei_mandible_gorill/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 22464,
+      "vertices": 911,
+      "triangles": 2822,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "e92a4c871fb9a37501a60dfa3a0a7bdb19347e40dc381f3487323d62d5887588",
+      "repo_file": "assets/vehicle/si3d_gorilla_beringei_beringei_mandible_gorill/si3d_gorilla_beringei_beringei_mandible_gorill_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/vehicle/si3d_gorilla_beringei_beringei_mandible_gorill/si3d_gorilla_beringei_beringei_mandible_gorill_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 4169756,
+      "vertices": 128831,
+      "triangles": 119968,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "22b4ce335958d23d58d76d7d6dd41bd9db375e7b1dde29846b577645339d1024"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 6149228,
+      "vertices": 146346,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "50f0518b15441c47855079e5b53c7df2a4f11db52e1b36384e7bfc9709cc1a01"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 6454996,
+      "vertices": 146346,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "original",
+      "checksum": "56de804fe42f283ca77307cd9ae5c7ceac013a66b52e7874257f3bc6ea60cee3"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1992600,
+      "vertices": 79127,
+      "triangles": 58326,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "30b8316ed3e97e5b84b0c32d42fd5a8158fe39664b3d81460d817f99adb86b0a",
+      "repo_file": "assets/vehicle/si3d_gorilla_beringei_beringei_mandible_gorill/si3d_gorilla_beringei_beringei_mandible_gorill_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/vehicle/si3d_gorilla_beringei_beringei_mandible_gorill/si3d_gorilla_beringei_beringei_mandible_gorill_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 2979092,
+      "vertices": 79160,
+      "triangles": 58354,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "b9a6596e3948eaaf45fb0036b1c5ce44ae797ff99d033835b002fa8908dcda52",
+      "repo_file": "assets/vehicle/si3d_gorilla_beringei_beringei_mandible_gorill/si3d_gorilla_beringei_beringei_mandible_gorill_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/vehicle/si3d_gorilla_beringei_beringei_mandible_gorill/si3d_gorilla_beringei_beringei_mandible_gorill_web.glb"
+    }
+  }
+}

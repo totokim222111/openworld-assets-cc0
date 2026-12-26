@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_lepidofimbria_oculata_anterior_lepido",
+  "name": "Lepidofimbria oculata: Anterior",
+  "name_ko": "Lepidofimbria oculata: Anterior (스미소니언 화성 탐사 장비)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Lepidofimbria oculata: Anterior).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Lepidofimbria oculata: Anterior).",
+  "category": "vehicle",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "S",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:11811a14-850b-4e09-81a1-4f1387bf67d2/Lepidofimbria_oculata-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Lepidofimbria oculata: Anterior' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Lepidofimbria oculata: Anterior' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 17757,
+    "triangles": 20000,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.769,
+        0,
+        -1.1928
+      ],
+      "max": [
+        0.769,
+        1.1139,
+        1.1928
+      ],
+      "size": [
+        1.5381,
+        1.1139,
+        2.3855
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 199,792 B (20,000 tris) -> WEB 496,416 B (20,000 tris, meshopt) / VR 459,872 B (18,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "2565bc63609978576f4b2173326a7267075d362e8ef74b801c6153b6bb03f939",
+  "downloaded_at": "2026-12-26T13:40:54Z",
+  "verified_at": "2026-12-26T13:40:54Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "vehicle",
+    "화성 탐사 장비"
+  ],
+  "preview_image": "assets/vehicle/si3d_lepidofimbria_oculata_anterior_lepido/preview.png",
+  "turntable_image": "assets/vehicle/si3d_lepidofimbria_oculata_anterior_lepido/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 5140,
+      "vertices": 375,
+      "triangles": 788,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "a17e06ff89befe5bacd09d963270373db355d995c16fb9f555256ac93376a581",
+      "repo_file": "assets/vehicle/si3d_lepidofimbria_oculata_anterior_lepido/si3d_lepidofimbria_oculata_anterior_lepido_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/vehicle/si3d_lepidofimbria_oculata_anterior_lepido/si3d_lepidofimbria_oculata_anterior_lepido_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 197224,
+      "vertices": 17757,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "86193d6764106498af9f2ac56a09af4d4baf05c479ed2d34c0997297d3c4f9c1"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 166228,
+      "vertices": 17757,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "050a2b9310441b5a07c310b32f45e051dc7e2522563a3c8f72648aefa793e021"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 199792,
+      "vertices": 17757,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "2565bc63609978576f4b2173326a7267075d362e8ef74b801c6153b6bb03f939"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 459872,
+      "vertices": 16668,
+      "triangles": 18000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "8cccf6c3114e8fd0f9303b964a7c6ab42f347000c0f66b48d31f16458a5d5c1d",
+      "repo_file": "assets/vehicle/si3d_lepidofimbria_oculata_anterior_lepido/si3d_lepidofimbria_oculata_anterior_lepido_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/vehicle/si3d_lepidofimbria_oculata_anterior_lepido/si3d_lepidofimbria_oculata_anterior_lepido_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 496416,
+      "vertices": 17757,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "659b221ea9d86d9a7e230b83ba15733ec25f1cbc591bb0bb7ef8d92fd164fc4e",
+      "repo_file": "assets/vehicle/si3d_lepidofimbria_oculata_anterior_lepido/si3d_lepidofimbria_oculata_anterior_lepido_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/vehicle/si3d_lepidofimbria_oculata_anterior_lepido/si3d_lepidofimbria_oculata_anterior_lepido_web.glb"
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_acuticosta_trisculcata_acutic",
+  "name": "Acuticosta trisculcata",
+  "name_ko": "Acuticosta trisculcata (스미소니언 중국 고대 유물)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Acuticosta trisculcata).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Acuticosta trisculcata).",
+  "category": "heritage",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "S",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:a412afc7-8881-40ab-8b2f-7821a3343bdd/Acuticosta_trisculcata-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Acuticosta trisculcata' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Acuticosta trisculcata' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 11031,
+    "triangles": 20000,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0133,
+        0,
+        -0.0046
+      ],
+      "max": [
+        0.0133,
+        0.0179,
+        0.0046
+      ],
+      "size": [
+        0.0266,
+        0.0179,
+        0.0093
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 96,520 B (20,000 tris) -> WEB 301,728 B (20,000 tris, meshopt) / VR 293,692 B (20,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "cd06035e1608c8e2a175ab7d55f22f9715e5e804e7cc5de80ac8a9f99bac5dcc",
+  "downloaded_at": "2026-12-26T13:37:51Z",
+  "verified_at": "2026-12-26T13:37:51Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "heritage",
+    "중국 고대 유물"
+  ],
+  "preview_image": "assets/heritage/si3d_acuticosta_trisculcata_acutic/preview.png",
+  "turntable_image": "assets/heritage/si3d_acuticosta_trisculcata_acutic/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 6524,
+      "vertices": 752,
+      "triangles": 1500,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b14e35b9a55001b99dacea63fd4fd314e126778fb071ef650870bff4d821f243",
+      "repo_file": "assets/heritage/si3d_acuticosta_trisculcata_acutic/si3d_acuticosta_trisculcata_acutic_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_acuticosta_trisculcata_acutic/si3d_acuticosta_trisculcata_acutic_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 115952,
+      "vertices": 11031,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "d6a504d6cacd84a5b1c980ed329e103e5ff5206b2b0200f98ea4bff23f44c212"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 111796,
+      "vertices": 11031,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "025a680878f13e8cca73e5a43eebbebc2cede5ad497f18853f6392ed978d5ffd"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 96520,
+      "vertices": 11031,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "cd06035e1608c8e2a175ab7d55f22f9715e5e804e7cc5de80ac8a9f99bac5dcc"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 293692,
+      "vertices": 11031,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "ce8649eae9c622cb9369e5a152ba63df2db7989cc9df0cc30472bfe170945f7c",
+      "repo_file": "assets/heritage/si3d_acuticosta_trisculcata_acutic/si3d_acuticosta_trisculcata_acutic_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_acuticosta_trisculcata_acutic/si3d_acuticosta_trisculcata_acutic_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 301728,
+      "vertices": 11031,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "88687ca7b9928b6b8ea0874dd2ce5f0f03ba0f853b6e46ed1c5e77def1a7b5b3",
+      "repo_file": "assets/heritage/si3d_acuticosta_trisculcata_acutic/si3d_acuticosta_trisculcata_acutic_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_acuticosta_trisculcata_acutic/si3d_acuticosta_trisculcata_acutic_web.glb"
+    }
+  }
+}

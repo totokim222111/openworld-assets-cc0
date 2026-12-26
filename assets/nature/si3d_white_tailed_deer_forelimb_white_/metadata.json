@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_white_tailed_deer_forelimb_white_",
+  "name": "White-tailed Deer: Forelimb",
+  "name_ko": "White-tailed Deer: Forelimb (스미소니언 두개골 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (White-tailed Deer: Forelimb).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (White-tailed Deer: Forelimb).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:9395b925-4132-468c-a974-745abec177b4/PALDEERFORELIMB-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'White-tailed Deer: Forelimb' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'White-tailed Deer: Forelimb' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 14716,
+    "triangles": 20000,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -36.2756,
+        0,
+        -71.1885
+      ],
+      "max": [
+        36.2756,
+        676.4968,
+        71.1885
+      ],
+      "size": [
+        72.5511,
+        676.4968,
+        142.3769
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 126,016 B (20,000 tris) -> WEB 361,864 B (20,000 tris, meshopt) / VR 268,492 B (11,998 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "90652638938b0b797e34b2449aadc3ad60b99eba0e68b612d60c887992a74bc6",
+  "downloaded_at": "2026-12-26T13:18:00Z",
+  "verified_at": "2026-12-26T13:18:00Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "두개골 표본"
+  ],
+  "preview_image": "assets/nature/si3d_white_tailed_deer_forelimb_white_/preview.png",
+  "turntable_image": "assets/nature/si3d_white_tailed_deer_forelimb_white_/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 3520,
+      "vertices": 298,
+      "triangles": 590,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "22a7a5df6098fe7cc826824a4835a3c60b59a60867a7a8e41855661791d24239",
+      "repo_file": "assets/nature/si3d_white_tailed_deer_forelimb_white_/si3d_white_tailed_deer_forelimb_white__collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_white_tailed_deer_forelimb_white_/si3d_white_tailed_deer_forelimb_white__collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 128116,
+      "vertices": 14716,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "c3c9158d97ad1a1e79d265732f2c87fb1a96f579d7ca4b5bcad3a89698521995"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 119164,
+      "vertices": 14716,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "b647369e2789c5a3066fedaf0d5860157bcc07cf2e28b71543dd9f0dcc4b962d"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 126016,
+      "vertices": 14716,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "90652638938b0b797e34b2449aadc3ad60b99eba0e68b612d60c887992a74bc6"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 268492,
+      "vertices": 10273,
+      "triangles": 11998,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "555b5f3313558962abdd5dc204fce7ac58b292f4023a8237a8143a17b57e0325",
+      "repo_file": "assets/nature/si3d_white_tailed_deer_forelimb_white_/si3d_white_tailed_deer_forelimb_white__vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_white_tailed_deer_forelimb_white_/si3d_white_tailed_deer_forelimb_white__vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 361864,
+      "vertices": 14716,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "0271dd11bfb949b9038569317fde684df9c54ba3c1241dd948a2ed23b7ca434b",
+      "repo_file": "assets/nature/si3d_white_tailed_deer_forelimb_white_/si3d_white_tailed_deer_forelimb_white__web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_white_tailed_deer_forelimb_white_/si3d_white_tailed_deer_forelimb_white__web.glb"
+    }
+  }
+}

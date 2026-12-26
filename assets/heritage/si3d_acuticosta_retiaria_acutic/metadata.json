@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_acuticosta_retiaria_acutic",
+  "name": "Acuticosta retiaria",
+  "name_ko": "Acuticosta retiaria (스미소니언 중국 고대 유물)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Acuticosta retiaria).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Acuticosta retiaria).",
+  "category": "heritage",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "S",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:17f9d5b5-78b0-4a8f-aa22-a835bb24ba1f/Acuticosta_retiaria-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Acuticosta retiaria' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Acuticosta retiaria' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 11067,
+    "triangles": 20000,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0138,
+        0,
+        -0.0046
+      ],
+      "max": [
+        0.0138,
+        0.033,
+        0.0046
+      ],
+      "size": [
+        0.0277,
+        0.033,
+        0.0091
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 91,732 B (20,000 tris) -> WEB 295,208 B (20,000 tris, meshopt) / VR 289,712 B (20,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "f82a9b773c35eba685334bb1bef50ba1b0d206744a2b2621ae30d8a6b24fcd01",
+  "downloaded_at": "2026-12-26T13:37:53Z",
+  "verified_at": "2026-12-26T13:37:53Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "heritage",
+    "중국 고대 유물"
+  ],
+  "preview_image": "assets/heritage/si3d_acuticosta_retiaria_acutic/preview.png",
+  "turntable_image": "assets/heritage/si3d_acuticosta_retiaria_acutic/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 6548,
+      "vertices": 752,
+      "triangles": 1500,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "9f4aec33456243b3c10f5faa62627c62f4822888618e67459847fb0d91b11c95",
+      "repo_file": "assets/heritage/si3d_acuticosta_retiaria_acutic/si3d_acuticosta_retiaria_acutic_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_acuticosta_retiaria_acutic/si3d_acuticosta_retiaria_acutic_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 106024,
+      "vertices": 11067,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "d7a81fb6a2b8d6cd46b80de5d14d21f154402ac647d61df89b3225f76c25cf3b"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 104800,
+      "vertices": 11067,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "82887a0225cdf1bb7afce1054ec9d607079bb1af75e3cc86ea5c1eb55f127ba5"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 91732,
+      "vertices": 11067,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "f82a9b773c35eba685334bb1bef50ba1b0d206744a2b2621ae30d8a6b24fcd01"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 289712,
+      "vertices": 11067,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "71a2265eedba3b32b52ce1f51847a3f7933205e3e19834ca97350577b29db1d3",
+      "repo_file": "assets/heritage/si3d_acuticosta_retiaria_acutic/si3d_acuticosta_retiaria_acutic_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_acuticosta_retiaria_acutic/si3d_acuticosta_retiaria_acutic_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 295208,
+      "vertices": 11067,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "8e07dc209b54258d848dccb0224d94abe036449d636159f9f1b82d9688dae8cb",
+      "repo_file": "assets/heritage/si3d_acuticosta_retiaria_acutic/si3d_acuticosta_retiaria_acutic_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_acuticosta_retiaria_acutic/si3d_acuticosta_retiaria_acutic_web.glb"
+    }
+  }
+}

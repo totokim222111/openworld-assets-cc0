@@ -1,0 +1,154 @@
+{
+  "asset_id": "acg_asphalt026b",
+  "name": "Asphalt026B PBR Material",
+  "name_ko": "Asphalt026B PBR 재질 (4K CC0)",
+  "description": "Seamless CC0 PBR material set from ambientCG (Material; tags: 26, asphalt, cracked, damaged).",
+  "description_ko": "ambientCG 공개 CC0 PBR 텍스처 세트 (Material).",
+  "category": "pbr_material",
+  "subcategory": "material",
+  "asset_tier": "B",
+  "country": "DE",
+  "region": "Europe",
+  "location": "",
+  "provider": "ambientCG",
+  "author": "Lennart Demes (ambientCG)",
+  "source_url": "https://ambientcg.com/view?id=Asphalt026B",
+  "original_download_url": "https://ambientcg.com/get?file=Asphalt026B_2K-JPG.zip",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Asphalt026B PBR Material' by Lennart Demes (ambientCG) via ambientCG (https://ambientcg.com/view?id=Asphalt026B) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Asphalt026B PBR Material' by Lennart Demes (ambientCG) via ambientCG (https://ambientcg.com/view?id=Asphalt026B) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 33,313,439 B (8,832 tris) -> WEB 1,101,396 B (8,832 tris, meshopt) / VR 938,660 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "185ba14ebc26eafc61df31359a8833f4cd81fa930a7ffbd235de2031f3b0baff",
+  "downloaded_at": "2026-12-26T15:29:40Z",
+  "verified_at": "2026-12-26T15:29:40Z",
+  "tags": [
+    "26",
+    "4k",
+    "ambientcg",
+    "asphalt",
+    "cracked",
+    "pbr",
+    "texture",
+    "텍스처",
+    "재질",
+    "cc0",
+    "damaged"
+  ],
+  "preview_image": "assets/pbr_material/acg_asphalt026b/preview.png",
+  "turntable_image": "assets/pbr_material/acg_asphalt026b/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/acg_asphalt026b/acg_asphalt026b_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_asphalt026b/acg_asphalt026b_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1604756,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "c01ef8ab4fb6cc1a827b1e7ca0de4792177700a54222c20bfcea551d32931402"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 6177744,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "4325bbecfad9b5f3dacd2c5fc15abcaa451c57a9aaf1c94513571cb84ee672b9"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 33313439,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "185ba14ebc26eafc61df31359a8833f4cd81fa930a7ffbd235de2031f3b0baff"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 938660,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "e5e31c07db6ef3e6bcd9e0a701e9f0ac48772eede652bc4a00a8600a191cc955",
+      "repo_file": "assets/pbr_material/acg_asphalt026b/acg_asphalt026b_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_asphalt026b/acg_asphalt026b_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1101396,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "a2d0f005007941f02daa35b71441fa0d69211cedcd43b61cdb673057dcdd25c6",
+      "repo_file": "assets/pbr_material/acg_asphalt026b/acg_asphalt026b_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_asphalt026b/acg_asphalt026b_web.glb"
+    }
+  }
+}

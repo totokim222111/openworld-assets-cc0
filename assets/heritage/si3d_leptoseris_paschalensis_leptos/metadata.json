@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_leptoseris_paschalensis_leptos",
+  "name": "Leptoseris paschalensis",
+  "name_ko": "Leptoseris paschalensis (스미소니언 조각상·유물)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Leptoseris paschalensis).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Leptoseris paschalensis).",
+  "category": "heritage",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "S",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:a1adfcc9-770f-44f7-b362-e9731421edd3/Leptoseris_paschalensis-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Leptoseris paschalensis' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Leptoseris paschalensis' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 17504,
+    "triangles": 19999,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.1273,
+        0,
+        -0.051
+      ],
+      "max": [
+        0.1273,
+        0.2851,
+        0.051
+      ],
+      "size": [
+        0.2547,
+        0.2851,
+        0.1021
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 234,672 B (19,999 tris) -> WEB 544,240 B (19,999 tris, meshopt) / VR 524,668 B (19,999 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "0c66fd9bd2016e65046e3e6483d61cd705deb5cb84c2710f96cfbe90d85eb1f5",
+  "downloaded_at": "2026-12-26T13:17:25Z",
+  "verified_at": "2026-12-26T13:17:25Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "heritage",
+    "조각상·유물"
+  ],
+  "preview_image": "assets/heritage/si3d_leptoseris_paschalensis_leptos/preview.png",
+  "turntable_image": "assets/heritage/si3d_leptoseris_paschalensis_leptos/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 7164,
+      "vertices": 749,
+      "triangles": 1494,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "935b2f865713b36e0ed84a5025d3c3c3d4966a22a5e31da68f61a794c9a19f46",
+      "repo_file": "assets/heritage/si3d_leptoseris_paschalensis_leptos/si3d_leptoseris_paschalensis_leptos_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_leptoseris_paschalensis_leptos/si3d_leptoseris_paschalensis_leptos_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 249620,
+      "vertices": 17504,
+      "triangles": 19999,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "d60f825e53716abdd459c56b3f1aef32cb049101812a4d0c3305f06a49d1189e"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 201912,
+      "vertices": 17504,
+      "triangles": 19999,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "695eb9e49406c55059b242567c8727258dca82dc5991744db5e71cc72fa4c20c"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 234672,
+      "vertices": 17504,
+      "triangles": 19999,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "0c66fd9bd2016e65046e3e6483d61cd705deb5cb84c2710f96cfbe90d85eb1f5"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 524668,
+      "vertices": 17504,
+      "triangles": 19999,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "cf21867a344a361b0905336a5601c891cb8753f69d722591a31615619ca0c03b",
+      "repo_file": "assets/heritage/si3d_leptoseris_paschalensis_leptos/si3d_leptoseris_paschalensis_leptos_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_leptoseris_paschalensis_leptos/si3d_leptoseris_paschalensis_leptos_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 544240,
+      "vertices": 17504,
+      "triangles": 19999,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "b643fb225d3e6360a0e99e5f4fbaaf251a59b7426baa9f7809a056f0ab9ea8e9",
+      "repo_file": "assets/heritage/si3d_leptoseris_paschalensis_leptos/si3d_leptoseris_paschalensis_leptos_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_leptoseris_paschalensis_leptos/si3d_leptoseris_paschalensis_leptos_web.glb"
+    }
+  }
+}

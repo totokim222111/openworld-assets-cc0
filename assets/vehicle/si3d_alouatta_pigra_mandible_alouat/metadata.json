@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_alouatta_pigra_mandible_alouat",
+  "name": "Alouatta pigra: Mandible",
+  "name_ko": "Alouatta pigra: Mandible (스미소니언 화성 탐사 장비)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Alouatta pigra: Mandible).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Alouatta pigra: Mandible).",
+  "category": "vehicle",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "S",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:ee093e93-00d3-4eb9-8545-d5749c907453/USNM292172_mandible_-300-150k-4096-high.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Alouatta pigra: Mandible' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Alouatta pigra: Mandible' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 100556,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 4096,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -31.1644,
+        0,
+        -41.3047
+      ],
+      "max": [
+        31.1644,
+        65.0265,
+        41.3047
+      ],
+      "size": [
+        62.3289,
+        65.0265,
+        82.6093
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,743,112 B (150,000 tris) -> WEB 1,366,368 B (44,990 tris, meshopt) / VR 592,064 B (18,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "3d57d5c4bf8906503fd0b067cc63a3fd4e70e72f1934db72743aa26f70ad473c",
+  "downloaded_at": "2026-12-26T13:41:28Z",
+  "verified_at": "2026-12-26T13:41:28Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "vehicle",
+    "화성 탐사 장비"
+  ],
+  "preview_image": "assets/vehicle/si3d_alouatta_pigra_mandible_alouat/preview.png",
+  "turntable_image": "assets/vehicle/si3d_alouatta_pigra_mandible_alouat/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 16776,
+      "vertices": 1282,
+      "triangles": 2876,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "2065353b86c360f58354d898576cf8fd3cbd02dd6cd7ce587e158fa97421fb35",
+      "repo_file": "assets/vehicle/si3d_alouatta_pigra_mandible_alouat/si3d_alouatta_pigra_mandible_alouat_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/vehicle/si3d_alouatta_pigra_mandible_alouat/si3d_alouatta_pigra_mandible_alouat_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1713992,
+      "vertices": 85209,
+      "triangles": 120000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "52c6f7c82187026e3aa0bdc132a4fd79040ce70596982a15cb74eacce755ea9d"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2771408,
+      "vertices": 100551,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "5c05a7f1875369434dd68f2aae4c1be990f6a740f0b6921d8b75a182f5fa8ada"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 2743112,
+      "vertices": 100556,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "original",
+      "checksum": "3d57d5c4bf8906503fd0b067cc63a3fd4e70e72f1934db72743aa26f70ad473c"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 592064,
+      "vertices": 20087,
+      "triangles": 18000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "57cc198d1b3ee8dfec3cc11214854aee87f6339e3d2a2231bac24e6ebbef9b73",
+      "repo_file": "assets/vehicle/si3d_alouatta_pigra_mandible_alouat/si3d_alouatta_pigra_mandible_alouat_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/vehicle/si3d_alouatta_pigra_mandible_alouat/si3d_alouatta_pigra_mandible_alouat_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1366368,
+      "vertices": 41035,
+      "triangles": 44990,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "cd226ccac9c917d571852652da1e8e073dabff6976d7cc9d75b004874aba7fc3",
+      "repo_file": "assets/vehicle/si3d_alouatta_pigra_mandible_alouat/si3d_alouatta_pigra_mandible_alouat_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/vehicle/si3d_alouatta_pigra_mandible_alouat/si3d_alouatta_pigra_mandible_alouat_web.glb"
+    }
+  }
+}

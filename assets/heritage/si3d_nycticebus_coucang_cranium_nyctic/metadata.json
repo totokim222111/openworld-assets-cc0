@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_nycticebus_coucang_cranium_nyctic",
+  "name": "Nycticebus coucang: Cranium",
+  "name_ko": "Nycticebus coucang: Cranium (스미소니언 박물관 두상 조각)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Nycticebus coucang: Cranium).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Nycticebus coucang: Cranium).",
+  "category": "heritage",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:4c98b509-ad2c-40d3-ab3c-05b389eb1155/USNM141141_cranium_-400-150k-4096-high.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Nycticebus coucang: Cranium' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Nycticebus coucang: Cranium' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 90494,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 4096,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -19.8696,
+        0,
+        -28.5497
+      ],
+      "max": [
+        19.8696,
+        29.3287,
+        28.5497
+      ],
+      "size": [
+        39.7392,
+        29.3287,
+        57.0994
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,293,476 B (150,000 tris) -> WEB 1,767,696 B (89,999 tris, meshopt) / VR 746,124 B (34,997 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "fef9aff791429f40527d9c5ae647e43c614b1653a1785871ecc70880f8297470",
+  "downloaded_at": "2026-12-26T14:50:10Z",
+  "verified_at": "2026-12-26T14:50:10Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "heritage",
+    "박물관 두상 조각"
+  ],
+  "preview_image": "assets/heritage/si3d_nycticebus_coucang_cranium_nyctic/preview.png",
+  "turntable_image": "assets/heritage/si3d_nycticebus_coucang_cranium_nyctic/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 13536,
+      "vertices": 1347,
+      "triangles": 2962,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "7cdcf07812ae79c86f43c42a0de49a65f675ac66e53db4b93ba3a49e23779f8b",
+      "repo_file": "assets/heritage/si3d_nycticebus_coucang_cranium_nyctic/si3d_nycticebus_coucang_cranium_nyctic_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_nycticebus_coucang_cranium_nyctic/si3d_nycticebus_coucang_cranium_nyctic_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1609960,
+      "vertices": 90494,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "1b3434738b00c96076c876e6ea6bd18c03af5565a30ee28d9e02fc6192ddbf9d"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2384044,
+      "vertices": 90494,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "3226cee5ff2c9c1523b5d5bc5de4070605cf77c978ae06db097e19244330801b"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 2293476,
+      "vertices": 90494,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "original",
+      "checksum": "fef9aff791429f40527d9c5ae647e43c614b1653a1785871ecc70880f8297470"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 746124,
+      "vertices": 27781,
+      "triangles": 34997,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "f00c0625dcd3e3d2912d638ff226b11fb49a22b2f9c0dd36408f0f6399f42dbf",
+      "repo_file": "assets/heritage/si3d_nycticebus_coucang_cranium_nyctic/si3d_nycticebus_coucang_cranium_nyctic_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_nycticebus_coucang_cranium_nyctic/si3d_nycticebus_coucang_cranium_nyctic_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1767696,
+      "vertices": 59781,
+      "triangles": 89999,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "8692746144fa03d1ab471373093489a53ab8c64cc6c8bcabd52e1f436c7a65f2",
+      "repo_file": "assets/heritage/si3d_nycticebus_coucang_cranium_nyctic/si3d_nycticebus_coucang_cranium_nyctic_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_nycticebus_coucang_cranium_nyctic/si3d_nycticebus_coucang_cranium_nyctic_web.glb"
+    }
+  }
+}

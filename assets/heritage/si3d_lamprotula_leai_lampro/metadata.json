@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_lamprotula_leai_lampro",
+  "name": "Lamprotula leai",
+  "name_ko": "Lamprotula leai (스미소니언 중국 고대 유물)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Lamprotula leai).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Lamprotula leai).",
+  "category": "heritage",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "S",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:60098664-5d67-405d-bd48-ef7a0d9bfb4f/Lamprotula_leai-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Lamprotula leai' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Lamprotula leai' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 11355,
+    "triangles": 20000,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0184,
+        0,
+        -0.0072
+      ],
+      "max": [
+        0.0184,
+        0.0615,
+        0.0072
+      ],
+      "size": [
+        0.0368,
+        0.0615,
+        0.0144
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 109,744 B (20,000 tris) -> WEB 323,796 B (20,000 tris, meshopt) / VR 314,556 B (20,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "d2c6d392ed7c0bf8804cf1665d626f8f01252c14a09832cd76e51d0fa05a9637",
+  "downloaded_at": "2026-12-26T13:37:44Z",
+  "verified_at": "2026-12-26T13:37:44Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "heritage",
+    "중국 고대 유물"
+  ],
+  "preview_image": "assets/heritage/si3d_lamprotula_leai_lampro/preview.png",
+  "turntable_image": "assets/heritage/si3d_lamprotula_leai_lampro/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 6500,
+      "vertices": 752,
+      "triangles": 1500,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "88d81b57b3b3f1cbd3243634f0ba618b1980456b161c02f7cb851230128451db",
+      "repo_file": "assets/heritage/si3d_lamprotula_leai_lampro/si3d_lamprotula_leai_lampro_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_lamprotula_leai_lampro/si3d_lamprotula_leai_lampro_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 130188,
+      "vertices": 11355,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "159c5f23c19d657d8163149f43f8b65b72fc3a0ecdac9584ba105205074c079c"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 122692,
+      "vertices": 11355,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "0d93a2ce7c8acc15f1a67a9128dda321665eb1f8ef1549bd7f4a57c79d42c0ff"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 109744,
+      "vertices": 11355,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "d2c6d392ed7c0bf8804cf1665d626f8f01252c14a09832cd76e51d0fa05a9637"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 314556,
+      "vertices": 11355,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "7a2e31afcf33ab6028a7e30a3b9448b1d2a86320c4e5c10cb41bc043501ebcca",
+      "repo_file": "assets/heritage/si3d_lamprotula_leai_lampro/si3d_lamprotula_leai_lampro_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_lamprotula_leai_lampro/si3d_lamprotula_leai_lampro_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 323796,
+      "vertices": 11355,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "d177dad6895c66c3b49eb21abfcfbbb97945abe90799817a15a70bcdb7e58a13",
+      "repo_file": "assets/heritage/si3d_lamprotula_leai_lampro/si3d_lamprotula_leai_lampro_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_lamprotula_leai_lampro/si3d_lamprotula_leai_lampro_web.glb"
+    }
+  }
+}

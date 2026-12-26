@@ -1,0 +1,157 @@
+{
+  "asset_id": "acg_facade012",
+  "name": "Facade012 PBR Material",
+  "name_ko": "Facade012 PBR 재질 (4K CC0)",
+  "description": "Seamless CC0 PBR material set from ambientCG (Material; tags: 12, facade, night, skyscraper, wall, window, windows).",
+  "description_ko": "ambientCG 공개 CC0 PBR 텍스처 세트 (Material).",
+  "category": "pbr_material",
+  "subcategory": "material",
+  "asset_tier": "B",
+  "country": "DE",
+  "region": "Europe",
+  "location": "",
+  "provider": "ambientCG",
+  "author": "Lennart Demes (ambientCG)",
+  "source_url": "https://ambientcg.com/view?id=Facade012",
+  "original_download_url": "https://ambientcg.com/get?file=Facade012_2K-JPG.zip",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Facade012 PBR Material' by Lennart Demes (ambientCG) via ambientCG (https://ambientcg.com/view?id=Facade012) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Facade012 PBR Material' by Lennart Demes (ambientCG) via ambientCG (https://ambientcg.com/view?id=Facade012) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 25,585,496 B (8,832 tris) -> WEB 898,128 B (8,832 tris, meshopt) / VR 780,056 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "62530606e7a21c51eee37ae32d187666a07c4bd6847030938e4ab43cabfe722f",
+  "downloaded_at": "2026-12-26T15:34:46Z",
+  "verified_at": "2026-12-26T15:34:46Z",
+  "tags": [
+    "cc0",
+    "facade",
+    "windows",
+    "night",
+    "wall",
+    "ambientcg",
+    "4k",
+    "pbr",
+    "window",
+    "texture",
+    "텍스처",
+    "skyscraper",
+    "재질",
+    "12"
+  ],
+  "preview_image": "assets/pbr_material/acg_facade012/preview.png",
+  "turntable_image": "assets/pbr_material/acg_facade012/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/acg_facade012/acg_facade012_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_facade012/acg_facade012_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1401492,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "1370c8a72cc1084432c6e45a17819560442a66e56e4eee22fb31640cc43726d0"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 4645712,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "674213ebc53d81e73c31c22c7e84b1e7396b079acdf052d88bef2f80c4ffa1a0"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 25585496,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "62530606e7a21c51eee37ae32d187666a07c4bd6847030938e4ab43cabfe722f"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 780056,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "ebbfadea61c48ed050b96b5f79fe0cb10e001b07bc2d084b86d52f1ebdac444b",
+      "repo_file": "assets/pbr_material/acg_facade012/acg_facade012_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_facade012/acg_facade012_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 898128,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "4fd6fbfe786696f1d6aecaae5d98a87465859225e671db18aa29c2497ad881c7",
+      "repo_file": "assets/pbr_material/acg_facade012/acg_facade012_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_facade012/acg_facade012_web.glb"
+    }
+  }
+}

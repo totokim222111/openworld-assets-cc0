@@ -1,0 +1,159 @@
+{
+  "asset_id": "ph_tex_sandy_gravel",
+  "name": "Sandy Gravel PBR",
+  "name_ko": "Sandy Gravel PBR 재질",
+  "description": "Photoscanned CC0 PBR texture set from Poly Haven (sandy_gravel).",
+  "description_ko": "",
+  "category": "pbr_material",
+  "subcategory": "outdoor",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Charlotte Baglioni",
+  "source_url": "https://polyhaven.com/a/sandy_gravel",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/sandy_gravel/sandy_gravel_diff_2k.jpg",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Sandy Gravel PBR' by Charlotte Baglioni via Poly Haven (https://polyhaven.com/a/sandy_gravel) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Sandy Gravel PBR' by Charlotte Baglioni via Poly Haven (https://polyhaven.com/a/sandy_gravel) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 5,167,168 B (8,832 tris) -> WEB 961,008 B (8,832 tris, meshopt) / VR 839,428 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "501a5412658103aea07d9faf6b74c7c7c72cac1051eac03e03a6a45bf5892452",
+  "downloaded_at": "2026-12-26T13:25:46Z",
+  "verified_at": "2026-12-26T13:25:46Z",
+  "tags": [
+    "gravelly texture",
+    "stones",
+    "gravelly ground",
+    "gravelly",
+    "gravel",
+    "rough",
+    "gritty",
+    "sand",
+    "cc0",
+    "pbr",
+    "texture",
+    "sandy",
+    "weathered",
+    "4k",
+    "polyhaven",
+    "coarse"
+  ],
+  "preview_image": "assets/pbr_material/ph_tex_sandy_gravel/preview.png",
+  "turntable_image": "assets/pbr_material/ph_tex_sandy_gravel/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/ph_tex_sandy_gravel/ph_tex_sandy_gravel_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_sandy_gravel/ph_tex_sandy_gravel_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1464372,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "91d5d2d22611de33e210922753893f4d38df280195bd4025404793a77c819312"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5820640,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "3a3708013241d141dd7c9848a9665c5178bf9cc1b55565a232ce5d76cf77a624"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 5167168,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "501a5412658103aea07d9faf6b74c7c7c72cac1051eac03e03a6a45bf5892452"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 839428,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "0e6fec7d0a85ddeab2631c3658b7dd5378008dcde1c2047d9293e966b0bde37e",
+      "repo_file": "assets/pbr_material/ph_tex_sandy_gravel/ph_tex_sandy_gravel_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_sandy_gravel/ph_tex_sandy_gravel_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 961008,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "9bb0a6fcb00b9f2c4ad6c3489c8eacf0bfbb20557e10774d965cf143c5fa2fd7",
+      "repo_file": "assets/pbr_material/ph_tex_sandy_gravel/ph_tex_sandy_gravel_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_sandy_gravel/ph_tex_sandy_gravel_web.glb"
+    }
+  }
+}

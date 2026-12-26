@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_pan_troglodytes_troglodytes_mandib_pan_tr",
+  "name": "Pan troglodytes troglodytes: Mandible",
+  "name_ko": "Pan troglodytes troglodytes: Mandible (스미소니언 두개골 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Pan troglodytes troglodytes: Mandible).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Pan troglodytes troglodytes: Mandible).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:03786d37-6c69-4ef3-91fb-01da20cd7ea5/USNM174710_Mandible_-600-150k-4096-high.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Pan troglodytes troglodytes: Mandible' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Pan troglodytes troglodytes: Mandible' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 102598,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 4096,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -53.2886,
+        0,
+        -64.7598
+      ],
+      "max": [
+        53.2886,
+        90.9001,
+        64.7598
+      ],
+      "size": [
+        106.5772,
+        90.9001,
+        129.5196
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,145,144 B (150,000 tris) -> WEB 849,256 B (35,000 tris, meshopt) / VR 387,260 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "a8e2c039b583c082fa30e87ccec5eeb840727029c3df782277defd6856ddd21b",
+  "downloaded_at": "2026-12-26T14:37:01Z",
+  "verified_at": "2026-12-26T14:37:01Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "두개골 표본"
+  ],
+  "preview_image": "assets/nature/si3d_pan_troglodytes_troglodytes_mandib_pan_tr/preview.png",
+  "turntable_image": "assets/nature/si3d_pan_troglodytes_troglodytes_mandib_pan_tr/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 17836,
+      "vertices": 1421,
+      "triangles": 2966,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "e8c89c385e430ef6a469a5d4b6ac683d6735aa54f8c413371da08cde8044be2b",
+      "repo_file": "assets/nature/si3d_pan_troglodytes_troglodytes_mandib_pan_tr/si3d_pan_troglodytes_troglodytes_mandib_pan_tr_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_pan_troglodytes_troglodytes_mandib_pan_tr/si3d_pan_troglodytes_troglodytes_mandib_pan_tr_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 785388,
+      "vertices": 76317,
+      "triangles": 99998,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "a7f1b7fc6d769f7f9b29b43417318351ef7d503e19ec7d2ff568b7b73e9a1bc7"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2162468,
+      "vertices": 102598,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "58bfbdf661181bb15875ef8c2b8a04bbf94021ae52b23609c12317406c21c1ef"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 2145144,
+      "vertices": 102598,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "original",
+      "checksum": "a8e2c039b583c082fa30e87ccec5eeb840727029c3df782277defd6856ddd21b"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 387260,
+      "vertices": 15700,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "a3ac73677618530dea384650eb65cad5c7196b09ee1c67c3c59ba97078a37f01",
+      "repo_file": "assets/nature/si3d_pan_troglodytes_troglodytes_mandib_pan_tr/si3d_pan_troglodytes_troglodytes_mandib_pan_tr_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_pan_troglodytes_troglodytes_mandib_pan_tr/si3d_pan_troglodytes_troglodytes_mandib_pan_tr_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 849256,
+      "vertices": 34204,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "c7f10e3d831a33d3eddfb89bbc03d8d22f13fc460c0552a0cde528e0b48062d7",
+      "repo_file": "assets/nature/si3d_pan_troglodytes_troglodytes_mandib_pan_tr/si3d_pan_troglodytes_troglodytes_mandib_pan_tr_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_pan_troglodytes_troglodytes_mandib_pan_tr/si3d_pan_troglodytes_troglodytes_mandib_pan_tr_web.glb"
+    }
+  }
+}

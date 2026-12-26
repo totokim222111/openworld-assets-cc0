@@ -1,0 +1,154 @@
+{
+  "asset_id": "acg_pipe001",
+  "name": "Pipe001 PBR Material",
+  "name_ko": "Pipe001 PBR 재질 (4K CC0)",
+  "description": "Seamless CC0 PBR material set from ambientCG (Material; tags: 1, industry, metal, pipe).",
+  "description_ko": "ambientCG 공개 CC0 PBR 텍스처 세트 (Material).",
+  "category": "pbr_material",
+  "subcategory": "material",
+  "asset_tier": "B",
+  "country": "DE",
+  "region": "Europe",
+  "location": "",
+  "provider": "ambientCG",
+  "author": "Lennart Demes (ambientCG)",
+  "source_url": "https://ambientcg.com/view?id=Pipe001",
+  "original_download_url": "https://ambientcg.com/get?file=Pipe001_2K-JPG.zip",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Pipe001 PBR Material' by Lennart Demes (ambientCG) via ambientCG (https://ambientcg.com/view?id=Pipe001) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Pipe001 PBR Material' by Lennart Demes (ambientCG) via ambientCG (https://ambientcg.com/view?id=Pipe001) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 8,133,105 B (8,832 tris) -> WEB 474,516 B (8,832 tris, meshopt) / VR 458,560 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "4aaeea135679ce1597ac0e02ff87452e899e9341a4ea1a5c8397566137f4641c",
+  "downloaded_at": "2026-12-26T14:04:12Z",
+  "verified_at": "2026-12-26T14:04:12Z",
+  "tags": [
+    "ambientcg",
+    "industry",
+    "texture",
+    "4k",
+    "재질",
+    "텍스처",
+    "pbr",
+    "1",
+    "cc0",
+    "pipe",
+    "metal"
+  ],
+  "preview_image": "assets/pbr_material/acg_pipe001/preview.png",
+  "turntable_image": "assets/pbr_material/acg_pipe001/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/acg_pipe001/acg_pipe001_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_pipe001/acg_pipe001_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 977880,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "401c2dfb04196db3c0dedc9c206ca20e3d1a98242e32715d885275759f5e4e01"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2661272,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "e718bd326d247f69dd01902eb755612ecb74035560c51e216a057147d1354085"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 8133105,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "4aaeea135679ce1597ac0e02ff87452e899e9341a4ea1a5c8397566137f4641c"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 458560,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "ffaa72d3bfa832fd96f5d004949a3693f5e17370748e12279b29bd00b9f9dfec",
+      "repo_file": "assets/pbr_material/acg_pipe001/acg_pipe001_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_pipe001/acg_pipe001_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 474516,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "1dab6af320391a12dde76d673c04c6bc7d0cb6a593fa8344a264e72bf4393b4e",
+      "repo_file": "assets/pbr_material/acg_pipe001/acg_pipe001_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_pipe001/acg_pipe001_web.glb"
+    }
+  }
+}

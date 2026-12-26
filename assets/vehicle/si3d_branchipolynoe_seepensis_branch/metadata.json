@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_branchipolynoe_seepensis_branch",
+  "name": "Branchipolynoe seepensis",
+  "name_ko": "Branchipolynoe seepensis (스미소니언 화성 탐사 장비)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Branchipolynoe seepensis).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Branchipolynoe seepensis).",
+  "category": "vehicle",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "S",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:27e24f86-d089-4c85-b41b-6c856a1ea21d/Branchipolynoe_seepensis-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Branchipolynoe seepensis' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Branchipolynoe seepensis' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 30324,
+    "triangles": 23394,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -6.2056,
+        0,
+        -4.6088
+      ],
+      "max": [
+        6.2056,
+        30.4028,
+        4.6088
+      ],
+      "size": [
+        12.4113,
+        30.4028,
+        9.2175
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 329,616 B (23,394 tris) -> WEB 736,744 B (23,394 tris, meshopt) / VR 727,180 B (20,306 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "4a1a8ec296f7aba439b6d9abd8fcf8819b961f9ba0ede7437a1955cb9e17d80e",
+  "downloaded_at": "2026-12-26T13:40:51Z",
+  "verified_at": "2026-12-26T13:40:51Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "vehicle",
+    "화성 탐사 장비"
+  ],
+  "preview_image": "assets/vehicle/si3d_branchipolynoe_seepensis_branch/preview.png",
+  "turntable_image": "assets/vehicle/si3d_branchipolynoe_seepensis_branch/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 7924,
+      "vertices": 208,
+      "triangles": 772,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "7946a4ca55fec099d9b18e1596ebb7bf25fecb11bc90e088e036ba4663f039eb",
+      "repo_file": "assets/vehicle/si3d_branchipolynoe_seepensis_branch/si3d_branchipolynoe_seepensis_branch_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/vehicle/si3d_branchipolynoe_seepensis_branch/si3d_branchipolynoe_seepensis_branch_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 268384,
+      "vertices": 30324,
+      "triangles": 23394,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "17ef30dfc1328d5a6e41bdcb6129f01216e94d0bf0b3d73b1988f4bfe3b9c477"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 223460,
+      "vertices": 30324,
+      "triangles": 23394,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "ac5252f0bd8aad84dfdc85aaaef04d967d264dfa9dd58d3f817bef350c3db0fe"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 329616,
+      "vertices": 30324,
+      "triangles": 23394,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "4a1a8ec296f7aba439b6d9abd8fcf8819b961f9ba0ede7437a1955cb9e17d80e"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 727180,
+      "vertices": 28003,
+      "triangles": 20306,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "469ccd29a0117a4c58581f4ed8b23c37f92f716e351968db487f2f81a70d9b4d",
+      "repo_file": "assets/vehicle/si3d_branchipolynoe_seepensis_branch/si3d_branchipolynoe_seepensis_branch_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/vehicle/si3d_branchipolynoe_seepensis_branch/si3d_branchipolynoe_seepensis_branch_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 736744,
+      "vertices": 30324,
+      "triangles": 23394,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "dde52e8c17db73b6628596027fcb3503b066b3fec9470492851e150c055d557a",
+      "repo_file": "assets/vehicle/si3d_branchipolynoe_seepensis_branch/si3d_branchipolynoe_seepensis_branch_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/vehicle/si3d_branchipolynoe_seepensis_branch/si3d_branchipolynoe_seepensis_branch_web.glb"
+    }
+  }
+}

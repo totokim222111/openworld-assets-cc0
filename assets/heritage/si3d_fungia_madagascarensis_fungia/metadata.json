@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_fungia_madagascarensis_fungia",
+  "name": "Fungia madagascarensis",
+  "name_ko": "Fungia madagascarensis (스미소니언 조각상·유물)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Fungia madagascarensis).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Fungia madagascarensis).",
+  "category": "heritage",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "S",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:80acfeec-c4e5-4815-b37e-1f9a5f15b2c6/Fungia_madagascarensis-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Fungia madagascarensis' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Fungia madagascarensis' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 21867,
+    "triangles": 19999,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0901,
+        0,
+        -0.0592
+      ],
+      "max": [
+        0.0901,
+        0.1579,
+        0.0592
+      ],
+      "size": [
+        0.1803,
+        0.1579,
+        0.1183
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 311,248 B (19,999 tris) -> WEB 682,484 B (19,999 tris, meshopt) / VR 657,116 B (19,999 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "7caf5ac8457863be77237a6d47b76a685af617d81aa38c2dfa19300c9a986fc6",
+  "downloaded_at": "2026-12-26T13:17:27Z",
+  "verified_at": "2026-12-26T13:17:27Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "heritage",
+    "조각상·유물"
+  ],
+  "preview_image": "assets/heritage/si3d_fungia_madagascarensis_fungia/preview.png",
+  "turntable_image": "assets/heritage/si3d_fungia_madagascarensis_fungia/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 7360,
+      "vertices": 738,
+      "triangles": 1486,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "acc51b9707c7e15e3d9f09c8616e6bb65a3619d795c715cf0c3deb16d54aeec4",
+      "repo_file": "assets/heritage/si3d_fungia_madagascarensis_fungia/si3d_fungia_madagascarensis_fungia_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_fungia_madagascarensis_fungia/si3d_fungia_madagascarensis_fungia_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 317752,
+      "vertices": 21867,
+      "triangles": 19999,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "3b31f2a6f8b62f2b79b46d80ebd0594416ac770f732844dc4259e78da727855f"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 247496,
+      "vertices": 21867,
+      "triangles": 19999,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "341424253d71e3114e071d8dfef394256a20420f2970b47395551dfa670ab01f"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 311248,
+      "vertices": 21867,
+      "triangles": 19999,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "7caf5ac8457863be77237a6d47b76a685af617d81aa38c2dfa19300c9a986fc6"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 657116,
+      "vertices": 21867,
+      "triangles": 19999,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "7f0349a3416586e9afe646e7ddf1180e1cc4009b20daa27292f17c18ea0d2876",
+      "repo_file": "assets/heritage/si3d_fungia_madagascarensis_fungia/si3d_fungia_madagascarensis_fungia_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_fungia_madagascarensis_fungia/si3d_fungia_madagascarensis_fungia_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 682484,
+      "vertices": 21867,
+      "triangles": 19999,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "fcea9b9366e2abd2ea3136efc882c41b40655e2155d231ef3f7a4d4662cc6a11",
+      "repo_file": "assets/heritage/si3d_fungia_madagascarensis_fungia/si3d_fungia_madagascarensis_fungia_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_fungia_madagascarensis_fungia/si3d_fungia_madagascarensis_fungia_web.glb"
+    }
+  }
+}

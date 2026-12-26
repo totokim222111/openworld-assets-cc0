@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_acropora_valenciennesi_acropo",
+  "name": "Acropora valenciennesi",
+  "name_ko": "Acropora valenciennesi (스미소니언 해양 생물)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Acropora valenciennesi).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Acropora valenciennesi).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:ce579ce4-d647-47dc-a111-ccc931760d0b/USNM_47056-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Acropora valenciennesi' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Acropora valenciennesi' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 15897,
+    "triangles": 20000,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0663,
+        0,
+        -0.0302
+      ],
+      "max": [
+        0.0663,
+        0.0957,
+        0.0302
+      ],
+      "size": [
+        0.1325,
+        0.0957,
+        0.0605
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 200,880 B (20,000 tris) -> WEB 469,352 B (20,000 tris, meshopt) / VR 366,024 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "9dcc39a11b8ca3ab498e845440342e47c79b2f879bd887cbd021b382b828cee3",
+  "downloaded_at": "2026-12-26T14:37:34Z",
+  "verified_at": "2026-12-26T14:37:34Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "해양 생물"
+  ],
+  "preview_image": "assets/nature/si3d_acropora_valenciennesi_acropo/preview.png",
+  "turntable_image": "assets/nature/si3d_acropora_valenciennesi_acropo/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 3548,
+      "vertices": 295,
+      "triangles": 600,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "7b87da9c24de848fcb93be822478d085343512b309fef035fd13c056be6e7f44",
+      "repo_file": "assets/nature/si3d_acropora_valenciennesi_acropo/si3d_acropora_valenciennesi_acropo_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_acropora_valenciennesi_acropo/si3d_acropora_valenciennesi_acropo_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 219932,
+      "vertices": 15897,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "a7821763d274be59470aa58368cac7f78d10a5d586924633756c8271820c9efc"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 183908,
+      "vertices": 15897,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "9a68c77fa4cc722adb922f69c34badf7254123b6a195eb457483b040988c0056"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 200880,
+      "vertices": 15897,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "9dcc39a11b8ca3ab498e845440342e47c79b2f879bd887cbd021b382b828cee3"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 366024,
+      "vertices": 11226,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "73c2d20c4d85d33eba665150c7288274300bcef268af7b9da28f406826c17e23",
+      "repo_file": "assets/nature/si3d_acropora_valenciennesi_acropo/si3d_acropora_valenciennesi_acropo_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_acropora_valenciennesi_acropo/si3d_acropora_valenciennesi_acropo_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 469352,
+      "vertices": 15897,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "5d203cf82ec5a22164e55e3d049363aa9bbe206f7e7bbe628f54af35266598b4",
+      "repo_file": "assets/nature/si3d_acropora_valenciennesi_acropo/si3d_acropora_valenciennesi_acropo_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_acropora_valenciennesi_acropo/si3d_acropora_valenciennesi_acropo_web.glb"
+    }
+  }
+}

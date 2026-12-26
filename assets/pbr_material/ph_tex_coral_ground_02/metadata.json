@@ -1,0 +1,162 @@
+{
+  "asset_id": "ph_tex_coral_ground_02",
+  "name": "Coral Ground 02 PBR",
+  "name_ko": "Coral Ground 02 PBR 재질",
+  "description": "Photoscanned CC0 PBR texture set from Poly Haven (coral_ground_02).",
+  "description_ko": "",
+  "category": "pbr_material",
+  "subcategory": "terrain",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Rob Tuytel",
+  "source_url": "https://polyhaven.com/a/coral_ground_02",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/coral_ground_02/coral_ground_02_diff_2k.jpg",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Coral Ground 02 PBR' by Rob Tuytel via Poly Haven (https://polyhaven.com/a/coral_ground_02) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Coral Ground 02 PBR' by Rob Tuytel via Poly Haven (https://polyhaven.com/a/coral_ground_02) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 6,266,072 B (8,832 tris) -> WEB 1,631,660 B (8,832 tris, meshopt) / VR 1,431,580 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "b2abcba3b9db4c89f8d614aa210d741649c7874476ce561063b50a02ceab4ff4",
+  "downloaded_at": "2026-12-26T13:28:00Z",
+  "verified_at": "2026-12-26T13:28:00Z",
+  "tags": [
+    "stones",
+    "coastline",
+    "coral",
+    "costal",
+    "4k",
+    "reef",
+    "polyhaven",
+    "exposed seabed",
+    "cc0",
+    "sand",
+    "sandy",
+    "ground",
+    "debris",
+    "gravel",
+    "dirt",
+    "ocean",
+    "pbr",
+    "porous surface",
+    "texture"
+  ],
+  "preview_image": "assets/pbr_material/ph_tex_coral_ground_02/preview.png",
+  "turntable_image": "assets/pbr_material/ph_tex_coral_ground_02/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/ph_tex_coral_ground_02/ph_tex_coral_ground_02_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_coral_ground_02/ph_tex_coral_ground_02_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2135020,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "f17910ae4b8af09f7eafaff917b13eee948723f0e7aeea62abc9bc7da5fd6f22"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 6919536,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "ec404673f61c58b7a90a6511abc8a14844cf0e2f6af161f42f5442ed99a286e1"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 6266072,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "b2abcba3b9db4c89f8d614aa210d741649c7874476ce561063b50a02ceab4ff4"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1431580,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "700036bee7d2f2b21a017504b7737e5d34583d69e10c7f644c74148ee4c7e0fc",
+      "repo_file": "assets/pbr_material/ph_tex_coral_ground_02/ph_tex_coral_ground_02_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_coral_ground_02/ph_tex_coral_ground_02_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1631660,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "fd5294825ac73cb8042d9e8d2d89b3f462d1bb499779ba2a1a8b69cf60258239",
+      "repo_file": "assets/pbr_material/ph_tex_coral_ground_02/ph_tex_coral_ground_02_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_coral_ground_02/ph_tex_coral_ground_02_web.glb"
+    }
+  }
+}
