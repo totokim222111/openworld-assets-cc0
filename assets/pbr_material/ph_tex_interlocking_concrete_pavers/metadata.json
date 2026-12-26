@@ -1,0 +1,156 @@
+{
+  "asset_id": "ph_tex_interlocking_concrete_pavers",
+  "name": "Interlocking Concrete Pavers PBR",
+  "name_ko": "Interlocking Concrete Pavers PBR 재질",
+  "description": "Photoscanned CC0 PBR texture set from Poly Haven (interlocking_concrete_pavers).",
+  "description_ko": "",
+  "category": "pbr_material",
+  "subcategory": "floor",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Amal Kumar",
+  "source_url": "https://polyhaven.com/a/interlocking_concrete_pavers",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/interlocking_concrete_pavers/interlocking_concrete_pavers_diff_2k.jpg",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Interlocking Concrete Pavers PBR' by Amal Kumar via Poly Haven (https://polyhaven.com/a/interlocking_concrete_pavers) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Interlocking Concrete Pavers PBR' by Amal Kumar via Poly Haven (https://polyhaven.com/a/interlocking_concrete_pavers) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 4,791,700 B (8,832 tris) -> WEB 830,720 B (8,832 tris, meshopt) / VR 718,732 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "0361d4e9c04357faea4ae6b868af1ed850c6424b201bc0848ed0257e5922cb69",
+  "downloaded_at": "2026-12-26T07:01:35Z",
+  "verified_at": "2026-12-26T07:01:35Z",
+  "tags": [
+    "concrete pavers",
+    "patterned",
+    "4k",
+    "texture",
+    "pavers",
+    "cc0",
+    "rough",
+    "polyhaven",
+    "dirt",
+    "pbr",
+    "interlocking",
+    "concrete",
+    "geometric"
+  ],
+  "preview_image": "assets/pbr_material/ph_tex_interlocking_concrete_pavers/preview.png",
+  "turntable_image": "assets/pbr_material/ph_tex_interlocking_concrete_pavers/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/ph_tex_interlocking_concrete_pavers/ph_tex_interlocking_concrete_pavers_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_interlocking_concrete_pavers/ph_tex_interlocking_concrete_pavers_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1334084,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "3a554fa6b141fe04c927ee9c188301173fde7c6860f04d21a5e1790eeac1167f"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5445168,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "8a1c75fb34962aa7ee5f3bf71b2ed411858250f1275479f7abd60ceb361e8878"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 4791700,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "0361d4e9c04357faea4ae6b868af1ed850c6424b201bc0848ed0257e5922cb69"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 718732,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "7a832299d99a45bc0252c4af8fb8300dce260e31be2ee9b1c943fd1c385e7ffe",
+      "repo_file": "assets/pbr_material/ph_tex_interlocking_concrete_pavers/ph_tex_interlocking_concrete_pavers_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_interlocking_concrete_pavers/ph_tex_interlocking_concrete_pavers_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 830720,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "89a71133cb12aca354cca79364ca7d3e1d3374dca23908e6d3e76e744cf47a47",
+      "repo_file": "assets/pbr_material/ph_tex_interlocking_concrete_pavers/ph_tex_interlocking_concrete_pavers_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_interlocking_concrete_pavers/ph_tex_interlocking_concrete_pavers_web.glb"
+    }
+  }
+}

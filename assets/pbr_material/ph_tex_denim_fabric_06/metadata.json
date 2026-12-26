@@ -1,0 +1,157 @@
+{
+  "asset_id": "ph_tex_denim_fabric_06",
+  "name": "Denim Fabric 06 PBR",
+  "name_ko": "Denim Fabric 06 PBR 재질",
+  "description": "Photoscanned CC0 PBR texture set from Poly Haven (denim_fabric_06).",
+  "description_ko": "",
+  "category": "pbr_material",
+  "subcategory": "fabric",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Greg Zaal, Rico Cilliers",
+  "source_url": "https://polyhaven.com/a/denim_fabric_06",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/denim_fabric_06/denim_fabric_06_diff_2k.jpg",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Denim Fabric 06 PBR' by Greg Zaal, Rico Cilliers via Poly Haven (https://polyhaven.com/a/denim_fabric_06) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Denim Fabric 06 PBR' by Greg Zaal, Rico Cilliers via Poly Haven (https://polyhaven.com/a/denim_fabric_06) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 5,714,732 B (8,832 tris) -> WEB 1,234,044 B (8,832 tris, meshopt) / VR 1,066,352 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "50dbab6a88336cd3d347c690cc29245d30eaa5c50e34c9af447da390822a57e5",
+  "downloaded_at": "2026-12-26T06:45:08Z",
+  "verified_at": "2026-12-26T06:45:08Z",
+  "tags": [
+    "denim",
+    "weave",
+    "matte",
+    "4k",
+    "worn",
+    "texture",
+    "cc0",
+    "jeans",
+    "twill",
+    "durable",
+    "pbr",
+    "polyhaven",
+    "textile ",
+    "dark"
+  ],
+  "preview_image": "assets/pbr_material/ph_tex_denim_fabric_06/preview.png",
+  "turntable_image": "assets/pbr_material/ph_tex_denim_fabric_06/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/ph_tex_denim_fabric_06/ph_tex_denim_fabric_06_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_denim_fabric_06/ph_tex_denim_fabric_06_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1737404,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "1b919423cf0f188f372e9558d2c53cacf65c378d76565312d4852bdcb9e5a90e"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 6368200,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "37bf6458c866825faaf950a9d469450e6ffa5c2efea15ae8a27c88c12407edf1"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 5714732,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "50dbab6a88336cd3d347c690cc29245d30eaa5c50e34c9af447da390822a57e5"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1066352,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "e32650d9d40048cdd3fa2a18ab0d2cd315e58bb0d1515125036d4817f0d5164e",
+      "repo_file": "assets/pbr_material/ph_tex_denim_fabric_06/ph_tex_denim_fabric_06_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_denim_fabric_06/ph_tex_denim_fabric_06_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1234044,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "51c11a691c7c01287f547926c1e50e0ba6afad6271d4c2410698bd80f13c19aa",
+      "repo_file": "assets/pbr_material/ph_tex_denim_fabric_06/ph_tex_denim_fabric_06_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_denim_fabric_06/ph_tex_denim_fabric_06_web.glb"
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_pavonia_foliosa_pavoni",
+  "name": "Pavonia foliosa",
+  "name_ko": "Pavonia foliosa (스미소니언 조각상·유물)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Pavonia foliosa).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Pavonia foliosa).",
+  "category": "heritage",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "S",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:64178ff9-c321-4f13-98af-6c99c0248bd0/Pavonia_foliosa-100k-ar.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Pavonia foliosa' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Pavonia foliosa' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 59365,
+    "triangles": 99998,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0448,
+        0,
+        -0.0297
+      ],
+      "max": [
+        0.0448,
+        0.0881,
+        0.0297
+      ],
+      "size": [
+        0.0896,
+        0.0881,
+        0.0595
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,071,628 B (99,998 tris) -> WEB 2,582,740 B (90,000 tris, meshopt) / VR 995,020 B (34,999 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "19bfd6ea68bde2069e12d5762af9e83b6d4ca258d5279b419fc87f820b6ea873",
+  "downloaded_at": "2026-12-26T06:42:39Z",
+  "verified_at": "2026-12-26T06:42:39Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "heritage",
+    "조각상·유물"
+  ],
+  "preview_image": "assets/heritage/si3d_pavonia_foliosa_pavoni/preview.png",
+  "turntable_image": "assets/heritage/si3d_pavonia_foliosa_pavoni/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 9132,
+      "vertices": 946,
+      "triangles": 1995,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "f9be7c7bbe8069c87cc60de121c93259f252e1934874b4350d1046f968d45ca5",
+      "repo_file": "assets/heritage/si3d_pavonia_foliosa_pavoni/si3d_pavonia_foliosa_pavoni_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_pavonia_foliosa_pavoni/si3d_pavonia_foliosa_pavoni_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1704308,
+      "vertices": 59356,
+      "triangles": 99998,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "4058db49113dc89fc12febce85279c3256191495224f0c0bddd5ec0061f40862"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2094580,
+      "vertices": 59356,
+      "triangles": 99998,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "7209dd193e7ebea16c213793fb24b7a6b3586095e689d9139ae24dbb3e966264"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 2071628,
+      "vertices": 59365,
+      "triangles": 99998,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "19bfd6ea68bde2069e12d5762af9e83b6d4ca258d5279b419fc87f820b6ea873"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 995020,
+      "vertices": 25365,
+      "triangles": 34999,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "c57097c2948b8679c5c8014f6cacdfab028f68f4c10fab7ea625c5855a3b2161",
+      "repo_file": "assets/heritage/si3d_pavonia_foliosa_pavoni/si3d_pavonia_foliosa_pavoni_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_pavonia_foliosa_pavoni/si3d_pavonia_foliosa_pavoni_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 2582740,
+      "vertices": 54325,
+      "triangles": 90000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "5a782c7ac220a984a0e8ff67a50082a46da26aa2b16b7cc1601d989b8e5632fb",
+      "repo_file": "assets/heritage/si3d_pavonia_foliosa_pavoni/si3d_pavonia_foliosa_pavoni_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_pavonia_foliosa_pavoni/si3d_pavonia_foliosa_pavoni_web.glb"
+    }
+  }
+}

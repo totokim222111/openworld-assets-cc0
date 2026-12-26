@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_genus_indet_sp_indet_genus_",
+  "name": "Genus indet. sp indet.",
+  "name_ko": "Genus indet. sp indet. (스미소니언 조류 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Genus indet. sp indet.).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Genus indet. sp indet.).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:a015581b-0fdb-4f20-953d-c3c091465f1c/PAL276765-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Genus indet. sp indet.' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Genus indet. sp indet.' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 18658,
+    "triangles": 20000,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -121.304,
+        0,
+        -5.5958
+      ],
+      "max": [
+        121.304,
+        293.8307,
+        5.5958
+      ],
+      "size": [
+        242.6081,
+        293.8307,
+        11.1915
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 124,268 B (20,000 tris) -> WEB 419,512 B (20,000 tris, meshopt) / VR 285,196 B (11,995 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "d898d2c6e56c987480fe005d9a88d9bedcfde64e93d4feab728dcde05ca00cb6",
+  "downloaded_at": "2026-12-26T06:47:53Z",
+  "verified_at": "2026-12-26T06:47:53Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "조류 표본"
+  ],
+  "preview_image": "assets/nature/si3d_genus_indet_sp_indet_genus_/preview.png",
+  "turntable_image": "assets/nature/si3d_genus_indet_sp_indet_genus_/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 4008,
+      "vertices": 379,
+      "triangles": 600,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "5553df171d1582722fb2d67046be45449981b5f7876f3d70ffd074ff489fcf2a",
+      "repo_file": "assets/nature/si3d_genus_indet_sp_indet_genus_/si3d_genus_indet_sp_indet_genus__collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_genus_indet_sp_indet_genus_/si3d_genus_indet_sp_indet_genus__collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 124924,
+      "vertices": 20079,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "5e2e84ae3f96311e8b6574931eaed0ed3d4e5ca1de9416adadebcd783dc12615"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 125148,
+      "vertices": 20079,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "b9f0bd89b0d4926a507a722d20df5655f092856eb6db9e0e04e7790aacf5a72a"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 124268,
+      "vertices": 18658,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "d898d2c6e56c987480fe005d9a88d9bedcfde64e93d4feab728dcde05ca00cb6"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 285196,
+      "vertices": 12461,
+      "triangles": 11995,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "059108377a5ec6670fabe3de02a5488b381c5594a6552f6918af4a5f7a0b4c83",
+      "repo_file": "assets/nature/si3d_genus_indet_sp_indet_genus_/si3d_genus_indet_sp_indet_genus__vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_genus_indet_sp_indet_genus_/si3d_genus_indet_sp_indet_genus__vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 419512,
+      "vertices": 20079,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "c1e99e9e7085d74b3e9a41f349fd85baf09169aa08c915e52d3872839767efb6",
+      "repo_file": "assets/nature/si3d_genus_indet_sp_indet_genus_/si3d_genus_indet_sp_indet_genus__web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_genus_indet_sp_indet_genus_/si3d_genus_indet_sp_indet_genus__web.glb"
+    }
+  }
+}

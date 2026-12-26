@@ -1,0 +1,158 @@
+{
+  "asset_id": "ph_tex_seaworn_stone_tiles",
+  "name": "Seaworn Stone Tiles PBR",
+  "name_ko": "Seaworn Stone Tiles PBR 재질",
+  "description": "Photoscanned CC0 PBR texture set from Poly Haven (seaworn_stone_tiles).",
+  "description_ko": "",
+  "category": "pbr_material",
+  "subcategory": "sandstone",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Dimitrios Savva",
+  "source_url": "https://polyhaven.com/a/seaworn_stone_tiles",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/seaworn_stone_tiles/seaworn_stone_tiles_diff_2k.jpg",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Seaworn Stone Tiles PBR' by Dimitrios Savva via Poly Haven (https://polyhaven.com/a/seaworn_stone_tiles) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Seaworn Stone Tiles PBR' by Dimitrios Savva via Poly Haven (https://polyhaven.com/a/seaworn_stone_tiles) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 4,226,856 B (8,832 tris) -> WEB 728,432 B (8,832 tris, meshopt) / VR 645,100 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "61ca82f3bc26d620883e07e50cfff01a6e007d7f230a120f60e1331a2977e04d",
+  "downloaded_at": "2026-12-26T06:44:58Z",
+  "verified_at": "2026-12-26T06:44:58Z",
+  "tags": [
+    "4k",
+    "exterior",
+    "texture",
+    "stone",
+    "cc0",
+    "rough",
+    "timeworn",
+    "coarse",
+    "pbr",
+    "polyhaven",
+    "synthetic stone",
+    "cast stone blocks",
+    "wall",
+    "stone blocks",
+    "stonework"
+  ],
+  "preview_image": "assets/pbr_material/ph_tex_seaworn_stone_tiles/preview.png",
+  "turntable_image": "assets/pbr_material/ph_tex_seaworn_stone_tiles/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/ph_tex_seaworn_stone_tiles/ph_tex_seaworn_stone_tiles_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_seaworn_stone_tiles/ph_tex_seaworn_stone_tiles_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1231796,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "c984097b5bbff1f21707f379f01188991c55e3b30aba1294fb5cbabc544d2bc1"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 4880320,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "b5e9a2cf36200a5f4264c11aa685603845e223c13dd7877b55f0ef5d2a8092d2"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 4226856,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "61ca82f3bc26d620883e07e50cfff01a6e007d7f230a120f60e1331a2977e04d"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 645100,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "5724d0d9212a796f55707606abcd836b3f1e4067304303f8a6e9768725358a85",
+      "repo_file": "assets/pbr_material/ph_tex_seaworn_stone_tiles/ph_tex_seaworn_stone_tiles_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_seaworn_stone_tiles/ph_tex_seaworn_stone_tiles_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 728432,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "5e5c4df2ce0ab136745d610a0726e5d3dc5a5d1b29ca04a3693082f6ee81e076",
+      "repo_file": "assets/pbr_material/ph_tex_seaworn_stone_tiles/ph_tex_seaworn_stone_tiles_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_seaworn_stone_tiles/ph_tex_seaworn_stone_tiles_web.glb"
+    }
+  }
+}

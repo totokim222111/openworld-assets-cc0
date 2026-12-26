@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_lycaste_virginalis_bloom_lycast",
+  "name": "Lycaste virginalis: Bloom",
+  "name_ko": "Lycaste virginalis: Bloom (스미소니언 식물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Lycaste virginalis: Bloom).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Lycaste virginalis: Bloom).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:5ff6e90a-4ddb-4eea-a69c-40970f85fbcb/Lycaste_virginalis-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Lycaste virginalis: Bloom' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Lycaste virginalis: Bloom' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 14923,
+    "triangles": 20000,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.2873,
+        0,
+        -0.2879
+      ],
+      "max": [
+        0.2873,
+        0.5662,
+        0.2879
+      ],
+      "size": [
+        0.5747,
+        0.5662,
+        0.5757
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 191,032 B (20,000 tris) -> WEB 449,684 B (20,000 tris, meshopt) / VR 349,624 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "4da7e8c8aa8d83b070e11801b8fe6a9c3bd666c7bc9d6577d15b26f48316988e",
+  "downloaded_at": "2026-12-26T06:53:51Z",
+  "verified_at": "2026-12-26T06:53:51Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "식물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_lycaste_virginalis_bloom_lycast/preview.png",
+  "turntable_image": "assets/nature/si3d_lycaste_virginalis_bloom_lycast/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 5256,
+      "vertices": 278,
+      "triangles": 564,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "efa6106296d71be5ceb0a0f4880ac728759c655813bf3684c28bddd2e2fd4e5b",
+      "repo_file": "assets/nature/si3d_lycaste_virginalis_bloom_lycast/si3d_lycaste_virginalis_bloom_lycast_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_lycaste_virginalis_bloom_lycast/si3d_lycaste_virginalis_bloom_lycast_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 210144,
+      "vertices": 14923,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "8d5fbf8574614722038e8a41fb443523cba825a6962a82856b0f94988d624dc1"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 180632,
+      "vertices": 14923,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "239ab5105d5363597f22fbd1a1d39e549f31f751aafa2830ec0a37a4cc4c13e2"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 191032,
+      "vertices": 14923,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "4da7e8c8aa8d83b070e11801b8fe6a9c3bd666c7bc9d6577d15b26f48316988e"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 349624,
+      "vertices": 10536,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "d44e3e58f8a1d98e6500dc50e2afa7b9a247c7dc6882d54e4e6bb579ffbda94c",
+      "repo_file": "assets/nature/si3d_lycaste_virginalis_bloom_lycast/si3d_lycaste_virginalis_bloom_lycast_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_lycaste_virginalis_bloom_lycast/si3d_lycaste_virginalis_bloom_lycast_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 449684,
+      "vertices": 14923,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "1c944d0a85941fe24a6a13ec1ad248c2d14c2f7a6b752c1a02af2c159ec2c7b7",
+      "repo_file": "assets/nature/si3d_lycaste_virginalis_bloom_lycast/si3d_lycaste_virginalis_bloom_lycast_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_lycaste_virginalis_bloom_lycast/si3d_lycaste_virginalis_bloom_lycast_web.glb"
+    }
+  }
+}

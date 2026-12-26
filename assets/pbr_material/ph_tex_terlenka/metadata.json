@@ -1,0 +1,160 @@
+{
+  "asset_id": "ph_tex_terlenka",
+  "name": "Terlenka PBR",
+  "name_ko": "Terlenka PBR 재질",
+  "description": "Photoscanned CC0 PBR texture set from Poly Haven (terlenka).",
+  "description_ko": "",
+  "category": "pbr_material",
+  "subcategory": "fabric",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "colormass, Rico Cilliers",
+  "source_url": "https://polyhaven.com/a/terlenka",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/terlenka/terlenka_diff_2k.jpg",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Terlenka PBR' by colormass, Rico Cilliers via Poly Haven (https://polyhaven.com/a/terlenka) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Terlenka PBR' by colormass, Rico Cilliers via Poly Haven (https://polyhaven.com/a/terlenka) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 5,631,768 B (8,832 tris) -> WEB 1,067,096 B (8,832 tris, meshopt) / VR 898,688 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "212b4549b919ae5437927ac03a94bd69f0c1bd2d9c19c3b89486a73abebdf97a",
+  "downloaded_at": "2026-12-26T06:46:26Z",
+  "verified_at": "2026-12-26T06:46:26Z",
+  "tags": [
+    "fine",
+    "weave",
+    "fashion",
+    "texture",
+    "synthetic",
+    "apparel",
+    "cc0",
+    "flexible",
+    "polyester",
+    "woven",
+    "beige",
+    "pbr",
+    "polyhaven",
+    "textile ",
+    "4k",
+    "terlenka",
+    "cream"
+  ],
+  "preview_image": "assets/pbr_material/ph_tex_terlenka/preview.png",
+  "turntable_image": "assets/pbr_material/ph_tex_terlenka/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/ph_tex_terlenka/ph_tex_terlenka_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_terlenka/ph_tex_terlenka_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1570460,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "a3146a82868be776a249274fc209880a27e09ee9966484efd87d71f50f7f3897"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 6285240,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "28ba25acc09da1a2a82bc6886e28c7c6731698ce83bc4ad520b96732f233e9d1"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 5631768,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "212b4549b919ae5437927ac03a94bd69f0c1bd2d9c19c3b89486a73abebdf97a"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 898688,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "6f32e74b31700cf1eabe2b360445c92fc6ba20c58ee80c44e02822b2978c6550",
+      "repo_file": "assets/pbr_material/ph_tex_terlenka/ph_tex_terlenka_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_terlenka/ph_tex_terlenka_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1067096,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "8f8b79668da1f7183d7ab845288788a3aa2614c629e131327812b98a9594b286",
+      "repo_file": "assets/pbr_material/ph_tex_terlenka/ph_tex_terlenka_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_terlenka/ph_tex_terlenka_web.glb"
+    }
+  }
+}

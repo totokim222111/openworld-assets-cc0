@@ -1,0 +1,158 @@
+{
+  "asset_id": "ph_tex_bitumen",
+  "name": "Bitumen PBR",
+  "name_ko": "Bitumen PBR 재질",
+  "description": "Photoscanned CC0 PBR texture set from Poly Haven (bitumen).",
+  "description_ko": "",
+  "category": "pbr_material",
+  "subcategory": "roofing",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Rob Tuytel",
+  "source_url": "https://polyhaven.com/a/bitumen",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/bitumen/bitumen_diff_2k.jpg",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Bitumen PBR' by Rob Tuytel via Poly Haven (https://polyhaven.com/a/bitumen) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Bitumen PBR' by Rob Tuytel via Poly Haven (https://polyhaven.com/a/bitumen) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 3,227,272 B (8,832 tris) -> WEB 468,748 B (8,832 tris, meshopt) / VR 424,168 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "7043bfd74210cc67cd79706d7de4699a9122d0814d9a925e497575bd92c3ae65",
+  "downloaded_at": "2026-12-26T06:51:18Z",
+  "verified_at": "2026-12-26T06:51:18Z",
+  "tags": [
+    "roofing material",
+    "gritty",
+    "texture",
+    "bitumen",
+    "cc0",
+    "cracks",
+    "rough  ",
+    "rough",
+    "cracked",
+    "dirty",
+    "pbr",
+    "polyhaven",
+    "tar",
+    "4k",
+    "asphalt"
+  ],
+  "preview_image": "assets/pbr_material/ph_tex_bitumen/preview.png",
+  "turntable_image": "assets/pbr_material/ph_tex_bitumen/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/ph_tex_bitumen/ph_tex_bitumen_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_bitumen/ph_tex_bitumen_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 972108,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "5a7e9d673411a555009f4b3320c5dcf800d6860fe8dfbc356984ac2515486b5c"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 3880736,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "ef389239c0e18ce1c05d3726e997626d47dd8517dd1a3275a65987d1b7f3920f"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 3227272,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "7043bfd74210cc67cd79706d7de4699a9122d0814d9a925e497575bd92c3ae65"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 424168,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "23ef9c2fa67da9a9fda97794b1a68520b0c30d97367b051e1e14e19afc3a5a6f",
+      "repo_file": "assets/pbr_material/ph_tex_bitumen/ph_tex_bitumen_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_bitumen/ph_tex_bitumen_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 468748,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "82ed6d2b90891899e2e8269a322852d3cd518ffbd261b5dad7f9ea00d68e8d89",
+      "repo_file": "assets/pbr_material/ph_tex_bitumen/ph_tex_bitumen_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_bitumen/ph_tex_bitumen_web.glb"
+    }
+  }
+}

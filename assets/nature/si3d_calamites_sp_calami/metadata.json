@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_calamites_sp_calami",
+  "name": "Calamites sp",
+  "name_ko": "Calamites sp (스미소니언 식물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Calamites sp).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Calamites sp).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:2f1f8d49-0d8a-4ad8-a333-9c19a0fd6f27/Calamites_sp-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Calamites sp' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Calamites sp' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 11506,
+    "triangles": 20000,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.1264,
+        0,
+        -0.0181
+      ],
+      "max": [
+        0.1264,
+        0.1553,
+        0.0181
+      ],
+      "size": [
+        0.2527,
+        0.1553,
+        0.0363
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 118,580 B (20,000 tris) -> WEB 330,916 B (20,000 tris, meshopt) / VR 238,116 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "c97df5f78aff82e8f2ab8b2c65c401e7cf6e4d1a61a461a8f5c7c4c03d7f3988",
+  "downloaded_at": "2026-12-26T06:53:57Z",
+  "verified_at": "2026-12-26T06:53:57Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "식물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_calamites_sp_calami/preview.png",
+  "turntable_image": "assets/nature/si3d_calamites_sp_calami/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 3492,
+      "vertices": 302,
+      "triangles": 600,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b931efbafe0cdd682bfd24329e840dd68c5b3012fecf00bb833392496fa58ab5",
+      "repo_file": "assets/nature/si3d_calamites_sp_calami/si3d_calamites_sp_calami_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_calamites_sp_calami/si3d_calamites_sp_calami_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 143056,
+      "vertices": 11505,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "f5163dd103c9c18769e57a6fddf3104fdd60a7afa4d49341f7d336d1fe9b4aab"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 127352,
+      "vertices": 11505,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "205f27a6fbaf0084416546e625dc3fb6237266f498c84523cb90b1216b7cb9ac"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 118580,
+      "vertices": 11506,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "c97df5f78aff82e8f2ab8b2c65c401e7cf6e4d1a61a461a8f5c7c4c03d7f3988"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 238116,
+      "vertices": 7397,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "a51c9535ab1c025ed186316c2059d10c870bbaf8b025825776a9ea7b0177ad30",
+      "repo_file": "assets/nature/si3d_calamites_sp_calami/si3d_calamites_sp_calami_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_calamites_sp_calami/si3d_calamites_sp_calami_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 330916,
+      "vertices": 11505,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "7c930d458dccc0db909f334b00fad3516c2f555ea6c328009920fd5525250365",
+      "repo_file": "assets/nature/si3d_calamites_sp_calami/si3d_calamites_sp_calami_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_calamites_sp_calami/si3d_calamites_sp_calami_web.glb"
+    }
+  }
+}

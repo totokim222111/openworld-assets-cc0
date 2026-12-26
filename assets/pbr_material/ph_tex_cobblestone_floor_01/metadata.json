@@ -1,0 +1,152 @@
+{
+  "asset_id": "ph_tex_cobblestone_floor_01",
+  "name": "Cobblestone Floor 01 PBR",
+  "name_ko": "Cobblestone Floor 01 PBR 재질",
+  "description": "Photoscanned CC0 PBR texture set from Poly Haven (cobblestone_floor_01).",
+  "description_ko": "",
+  "category": "pbr_material",
+  "subcategory": "outdoor",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Rob Tuytel",
+  "source_url": "https://polyhaven.com/a/cobblestone_floor_01",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/cobblestone_floor_01/cobblestone_floor_01_diff_2k.jpg",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Cobblestone Floor 01 PBR' by Rob Tuytel via Poly Haven (https://polyhaven.com/a/cobblestone_floor_01) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Cobblestone Floor 01 PBR' by Rob Tuytel via Poly Haven (https://polyhaven.com/a/cobblestone_floor_01) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 5,088,548 B (8,832 tris) -> WEB 956,152 B (8,832 tris, meshopt) / VR 815,372 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "04cbb2de3478a5e74fe256f7a33cc0393abf0aeee927ab5c18618208c917c0c3",
+  "downloaded_at": "2026-12-26T06:48:29Z",
+  "verified_at": "2026-12-26T06:48:29Z",
+  "tags": [
+    "cobblestone",
+    "texture",
+    "cc0",
+    "path",
+    "pavement",
+    "pbr",
+    "polyhaven",
+    "4k",
+    "mud"
+  ],
+  "preview_image": "assets/pbr_material/ph_tex_cobblestone_floor_01/preview.png",
+  "turntable_image": "assets/pbr_material/ph_tex_cobblestone_floor_01/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/ph_tex_cobblestone_floor_01/ph_tex_cobblestone_floor_01_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_cobblestone_floor_01/ph_tex_cobblestone_floor_01_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1459516,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "3b69d1c324d566d5c0eb94fe83f46467a285241d63443a911656caccc5abccae"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5742008,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "909f6d63f6665ec321659d5f9806d66fb06cdce027cd7e243aafff961d1747d2"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 5088548,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "04cbb2de3478a5e74fe256f7a33cc0393abf0aeee927ab5c18618208c917c0c3"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 815372,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "d4016b1a8235b3591f44f40c97e505eefaabb466e959f7ec26ae722cab3dc463",
+      "repo_file": "assets/pbr_material/ph_tex_cobblestone_floor_01/ph_tex_cobblestone_floor_01_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_cobblestone_floor_01/ph_tex_cobblestone_floor_01_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 956152,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "c5ece897ea91eb62c3fefbf4e67772cfaa33eb54d2ddc131c6cea5f0b8ef5373",
+      "repo_file": "assets/pbr_material/ph_tex_cobblestone_floor_01/ph_tex_cobblestone_floor_01_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_cobblestone_floor_01/ph_tex_cobblestone_floor_01_web.glb"
+    }
+  }
+}

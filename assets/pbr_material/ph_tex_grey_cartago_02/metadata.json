@@ -1,0 +1,160 @@
+{
+  "asset_id": "ph_tex_grey_cartago_02",
+  "name": "Grey Cartago 02 PBR",
+  "name_ko": "Grey Cartago 02 PBR 재질",
+  "description": "Photoscanned CC0 PBR texture set from Poly Haven (grey_cartago_02).",
+  "description_ko": "",
+  "category": "pbr_material",
+  "subcategory": "floor",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Jenelle van Heerden, Lucas Sánchez Ros",
+  "source_url": "https://polyhaven.com/a/grey_cartago_02",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/grey_cartago_02/grey_cartago_02_diff_2k.jpg",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Grey Cartago 02 PBR' by Jenelle van Heerden, Lucas Sánchez Ros via Poly Haven (https://polyhaven.com/a/grey_cartago_02) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Grey Cartago 02 PBR' by Jenelle van Heerden, Lucas Sánchez Ros via Poly Haven (https://polyhaven.com/a/grey_cartago_02) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 3,898,956 B (8,832 tris) -> WEB 565,192 B (8,832 tris, meshopt) / VR 516,604 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "a5525b27529f0822d53e3da8c6929561c5a76d2567e39f7b4aad33baf1a04fd4",
+  "downloaded_at": "2026-12-26T06:48:39Z",
+  "verified_at": "2026-12-26T06:48:39Z",
+  "tags": [
+    "modern",
+    "texture",
+    "cc0",
+    "cartago",
+    "durable",
+    "tiles",
+    "patio",
+    "durable flooring",
+    "pbr",
+    "polyhaven",
+    "smooth",
+    "courtyard",
+    "4k",
+    "hard",
+    "waterproof tiles",
+    "grey",
+    "stones"
+  ],
+  "preview_image": "assets/pbr_material/ph_tex_grey_cartago_02/preview.png",
+  "turntable_image": "assets/pbr_material/ph_tex_grey_cartago_02/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/ph_tex_grey_cartago_02/ph_tex_grey_cartago_02_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_grey_cartago_02/ph_tex_grey_cartago_02_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1068556,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "e232d688e36a8606d4a4f4791aa302c6f3bd8ffea87029e2b8f0b1a740431f80"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 4552416,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "02081380a87340345470a1814e724177b6e951118b7a5d4d5b8a9915c22528ca"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 3898956,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "a5525b27529f0822d53e3da8c6929561c5a76d2567e39f7b4aad33baf1a04fd4"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 516604,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "e6e3cb5c0fda02a3559bd1299be284abe97d3cc5fc14a99c8be81b41e0cb7dde",
+      "repo_file": "assets/pbr_material/ph_tex_grey_cartago_02/ph_tex_grey_cartago_02_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_grey_cartago_02/ph_tex_grey_cartago_02_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 565192,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "b48118661d8352e76689d4d023f6c1b2a08f8508a343bff60c7027a80c88f23d",
+      "repo_file": "assets/pbr_material/ph_tex_grey_cartago_02/ph_tex_grey_cartago_02_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_grey_cartago_02/ph_tex_grey_cartago_02_web.glb"
+    }
+  }
+}

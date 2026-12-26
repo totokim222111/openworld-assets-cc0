@@ -1,0 +1,160 @@
+{
+  "asset_id": "ph_tex_precast_concrete_wall",
+  "name": "Precast Concrete Wall PBR",
+  "name_ko": "Precast Concrete Wall PBR 재질",
+  "description": "Photoscanned CC0 PBR texture set from Poly Haven (precast_concrete_wall).",
+  "description_ko": "",
+  "category": "pbr_material",
+  "subcategory": "wall",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Dimitrios Savva",
+  "source_url": "https://polyhaven.com/a/precast_concrete_wall",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/precast_concrete_wall/precast_concrete_wall_diff_2k.jpg",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Precast Concrete Wall PBR' by Dimitrios Savva via Poly Haven (https://polyhaven.com/a/precast_concrete_wall) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Precast Concrete Wall PBR' by Dimitrios Savva via Poly Haven (https://polyhaven.com/a/precast_concrete_wall) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 4,467,880 B (8,832 tris) -> WEB 749,136 B (8,832 tris, meshopt) / VR 653,644 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "3eb13f528b17b83640869275484c8291649c517f623b706e399f7b2d1ecf4e01",
+  "downloaded_at": "2026-12-26T06:58:28Z",
+  "verified_at": "2026-12-26T06:58:28Z",
+  "tags": [
+    "outdoor",
+    "patterned",
+    "exterior",
+    "worn",
+    "texture",
+    "stamped concrete",
+    "cc0",
+    "dirty",
+    "precast",
+    "polyhaven",
+    "pbr",
+    "weatherbeaten",
+    "concrete",
+    "4k",
+    "wall",
+    "pattern",
+    "weathered"
+  ],
+  "preview_image": "assets/pbr_material/ph_tex_precast_concrete_wall/preview.png",
+  "turntable_image": "assets/pbr_material/ph_tex_precast_concrete_wall/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/ph_tex_precast_concrete_wall/ph_tex_precast_concrete_wall_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_precast_concrete_wall/ph_tex_precast_concrete_wall_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1252500,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "a410754f3a6cf148415ce9d6ba67fcda1a1c8e5d3c77199821f85ad9d4b31cb2"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5121352,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "a1b957ab215b90c8e9cb2db99aa2dc8042a3ac5da926d186f7a63673590169c2"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 4467880,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "3eb13f528b17b83640869275484c8291649c517f623b706e399f7b2d1ecf4e01"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 653644,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "533d0b2a71a88ef5f08463784f27eb687e5f8068fbff69344dc126f1cb3936e7",
+      "repo_file": "assets/pbr_material/ph_tex_precast_concrete_wall/ph_tex_precast_concrete_wall_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_precast_concrete_wall/ph_tex_precast_concrete_wall_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 749136,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "16eb4f1487e24ede375acde095b2cdcece5eda631c17e62c52ed35f67955b89d",
+      "repo_file": "assets/pbr_material/ph_tex_precast_concrete_wall/ph_tex_precast_concrete_wall_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_precast_concrete_wall/ph_tex_precast_concrete_wall_web.glb"
+    }
+  }
+}

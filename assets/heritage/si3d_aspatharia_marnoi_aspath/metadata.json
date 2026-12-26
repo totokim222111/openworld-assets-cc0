@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_aspatharia_marnoi_aspath",
+  "name": "Aspatharia marnoi",
+  "name_ko": "Aspatharia marnoi (스미소니언 고대 이집트 유물)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Aspatharia marnoi).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Aspatharia marnoi).",
+  "category": "heritage",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "S",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:37ef1805-1dd1-437d-bf73-38f9cf3c710b/Aspatharia_marnoi-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Aspatharia marnoi' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Aspatharia marnoi' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 7594,
+    "triangles": 14058,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.2678,
+        0,
+        -0.2052
+      ],
+      "max": [
+        0.2678,
+        0.7475,
+        0.2052
+      ],
+      "size": [
+        0.5356,
+        0.7475,
+        0.4103
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 380,188 B (14,058 tris) -> WEB 375,144 B (14,058 tris, meshopt) / VR 241,796 B (14,058 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "b3cd227d8b8019cfbbb8a5b2e13180acffb33b774fceff29dbe335c99ec79ca1",
+  "downloaded_at": "2026-12-26T06:59:45Z",
+  "verified_at": "2026-12-26T06:59:45Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "heritage",
+    "고대 이집트 유물"
+  ],
+  "preview_image": "assets/heritage/si3d_aspatharia_marnoi_aspath/preview.png",
+  "turntable_image": "assets/heritage/si3d_aspatharia_marnoi_aspath/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 6468,
+      "vertices": 752,
+      "triangles": 1500,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "df31ef7138a28783d13b45b603d5e91c2a907729e64461c8a7a7165cd5b68cac",
+      "repo_file": "assets/heritage/si3d_aspatharia_marnoi_aspath/si3d_aspatharia_marnoi_aspath_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_aspatharia_marnoi_aspath/si3d_aspatharia_marnoi_aspath_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 243344,
+      "vertices": 7594,
+      "triangles": 14058,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "8b39e5876bdbfe38070f268a398060f605b158e788015b99e084423307582c41"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 391108,
+      "vertices": 7594,
+      "triangles": 14058,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "fbfcb5841f5fa27dbc102f5630c3fc10c835ea3b11502b85b9a9029b9d913f5d"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 380188,
+      "vertices": 7594,
+      "triangles": 14058,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "b3cd227d8b8019cfbbb8a5b2e13180acffb33b774fceff29dbe335c99ec79ca1"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 241796,
+      "vertices": 7594,
+      "triangles": 14058,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "66c7c2eaf80227f75a4574d65b8ead6a8d810a734ade6258ec24d4334a59119e",
+      "repo_file": "assets/heritage/si3d_aspatharia_marnoi_aspath/si3d_aspatharia_marnoi_aspath_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_aspatharia_marnoi_aspath/si3d_aspatharia_marnoi_aspath_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 375144,
+      "vertices": 7594,
+      "triangles": 14058,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "175c3a122d8a15747e45f98aa78fcd48f38bc96c17f71836b38b274e92dda977",
+      "repo_file": "assets/heritage/si3d_aspatharia_marnoi_aspath/si3d_aspatharia_marnoi_aspath_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_aspatharia_marnoi_aspath/si3d_aspatharia_marnoi_aspath_web.glb"
+    }
+  }
+}

@@ -1,0 +1,159 @@
+{
+  "asset_id": "ph_tex_container_side",
+  "name": "Container Side PBR",
+  "name_ko": "Container Side PBR 재질",
+  "description": "Photoscanned CC0 PBR texture set from Poly Haven (container_side).",
+  "description_ko": "",
+  "category": "pbr_material",
+  "subcategory": "man made",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Dimitrios Savva",
+  "source_url": "https://polyhaven.com/a/container_side",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/container_side/container_side_diff_2k.jpg",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Container Side PBR' by Dimitrios Savva via Poly Haven (https://polyhaven.com/a/container_side) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Container Side PBR' by Dimitrios Savva via Poly Haven (https://polyhaven.com/a/container_side) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 3,254,900 B (8,832 tris) -> WEB 384,192 B (8,832 tris, meshopt) / VR 380,956 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "b0e8483141539d784ebb30aaa0806ca8162a16a37876469194fcbb791e355721",
+  "downloaded_at": "2026-12-26T06:47:55Z",
+  "verified_at": "2026-12-26T06:47:55Z",
+  "tags": [
+    "metal",
+    "green",
+    "worn",
+    "industrial",
+    "texture",
+    "battered",
+    "damaged",
+    "cc0",
+    "container",
+    "freight container",
+    "corrugated",
+    "pbr",
+    "polyhaven",
+    "shipping container",
+    "4k",
+    "transport container"
+  ],
+  "preview_image": "assets/pbr_material/ph_tex_container_side/preview.png",
+  "turntable_image": "assets/pbr_material/ph_tex_container_side/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/ph_tex_container_side/ph_tex_container_side_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_container_side/ph_tex_container_side_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 887556,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "b64cd97dc2bfd8266c9c422e1db48a69af49fe8d6483e7374c2a2c3500f79aa1"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 3908368,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "9d707f15173862bca18f13a9efbe76432d3ce0f4ef469e241d41a49e6fd44f16"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 3254900,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "b0e8483141539d784ebb30aaa0806ca8162a16a37876469194fcbb791e355721"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 380956,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "d1ca4d31920a029090b6e86be63b06d8ee1cca2f7a5f9e83a48f37b33e6690ae",
+      "repo_file": "assets/pbr_material/ph_tex_container_side/ph_tex_container_side_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_container_side/ph_tex_container_side_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 384192,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "4685836f31492832385f1d8a57d488a38a5bab6509b825b61d17dfa05fdf73eb",
+      "repo_file": "assets/pbr_material/ph_tex_container_side/ph_tex_container_side_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_container_side/ph_tex_container_side_web.glb"
+    }
+  }
+}

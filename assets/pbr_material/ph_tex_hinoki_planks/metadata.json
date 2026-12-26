@@ -1,0 +1,161 @@
+{
+  "asset_id": "ph_tex_hinoki_planks",
+  "name": "Hinoki Planks PBR",
+  "name_ko": "Hinoki Planks PBR 재질",
+  "description": "Photoscanned CC0 PBR texture set from Poly Haven (hinoki_planks).",
+  "description_ko": "",
+  "category": "pbr_material",
+  "subcategory": "raw wood",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Charlotte Baglioni",
+  "source_url": "https://polyhaven.com/a/hinoki_planks",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/hinoki_planks/hinoki_planks_diff_2k.jpg",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Hinoki Planks PBR' by Charlotte Baglioni via Poly Haven (https://polyhaven.com/a/hinoki_planks) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Hinoki Planks PBR' by Charlotte Baglioni via Poly Haven (https://polyhaven.com/a/hinoki_planks) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,821,584 B (8,832 tris) -> WEB 447,924 B (8,832 tris, meshopt) / VR 431,608 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "262f82d834a8c5f9322ceed8a50bb29f98b2cda2bdd0a62c703d4f959bbc439d",
+  "downloaded_at": "2026-12-26T06:52:48Z",
+  "verified_at": "2026-12-26T06:52:48Z",
+  "tags": [
+    "lumber",
+    "knots",
+    "wood",
+    "wooden plank",
+    "texture",
+    "grain",
+    "wooden",
+    "cc0",
+    "wood siding",
+    "knotty wood",
+    "wooden knots",
+    "polyhaven",
+    "pbr",
+    "hinoki",
+    "plank",
+    "4k",
+    "wooden planks",
+    "timber"
+  ],
+  "preview_image": "assets/pbr_material/ph_tex_hinoki_planks/preview.png",
+  "turntable_image": "assets/pbr_material/ph_tex_hinoki_planks/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/ph_tex_hinoki_planks/ph_tex_hinoki_planks_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_hinoki_planks/ph_tex_hinoki_planks_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 951284,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "abcb5c32e9689425169bb2d9ca487296466ac9836de2bfc3df1017ec4e5b7319"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 3475056,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "9600d279c6c513b1320a35abb0da8fc0e1ef4ba9c2b66e9e742fd9dcb6d308a1"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 2821584,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "262f82d834a8c5f9322ceed8a50bb29f98b2cda2bdd0a62c703d4f959bbc439d"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 431608,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "55e064451239c7c8f69398550820f60d0cf96a38d86158461ca20899ba48855f",
+      "repo_file": "assets/pbr_material/ph_tex_hinoki_planks/ph_tex_hinoki_planks_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_hinoki_planks/ph_tex_hinoki_planks_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 447924,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "5c764ad22b6982d975f6d14b3b8cf5d30d78ec07a642809a1ec6aed5a4c48345",
+      "repo_file": "assets/pbr_material/ph_tex_hinoki_planks/ph_tex_hinoki_planks_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_hinoki_planks/ph_tex_hinoki_planks_web.glb"
+    }
+  }
+}

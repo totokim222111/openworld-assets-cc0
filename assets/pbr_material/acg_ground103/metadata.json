@@ -1,0 +1,161 @@
+{
+  "asset_id": "acg_ground103",
+  "name": "Ground103 PBR Material",
+  "name_ko": "Ground103 PBR 재질 (4K CC0)",
+  "description": "Seamless CC0 PBR material set from ambientCG (Material; tags: 103, brown, dirt, earth, ground, natural, old, outdoor).",
+  "description_ko": "ambientCG 공개 CC0 PBR 텍스처 세트 (Material).",
+  "category": "pbr_material",
+  "subcategory": "material",
+  "asset_tier": "B",
+  "country": "DE",
+  "region": "Europe",
+  "location": "",
+  "provider": "ambientCG",
+  "author": "Lennart Demes (ambientCG)",
+  "source_url": "https://ambientcg.com/view?id=Ground103",
+  "original_download_url": "https://ambientcg.com/get?file=Ground103_2K-JPG.zip",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Ground103 PBR Material' by Lennart Demes (ambientCG) via ambientCG (https://ambientcg.com/view?id=Ground103) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Ground103 PBR Material' by Lennart Demes (ambientCG) via ambientCG (https://ambientcg.com/view?id=Ground103) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "PNG/JPG",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 33,796,068 B (8,832 tris) -> WEB 1,466,060 B (8,832 tris, meshopt) / VR 1,280,080 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "6557e7cd452a1dc0d402c69a13b32f9ae082e7ef3dfab4fb1b49a4ffc7b1afa5",
+  "downloaded_at": "2026-12-26T07:23:32Z",
+  "verified_at": "2026-12-26T07:23:32Z",
+  "tags": [
+    "texture",
+    "103",
+    "dirt",
+    "ground",
+    "rough",
+    "재질",
+    "natural",
+    "pbr",
+    "old",
+    "4k",
+    "텍스처",
+    "earth",
+    "cc0",
+    "soil",
+    "outdoor",
+    "uneven",
+    "ambientcg",
+    "brown"
+  ],
+  "preview_image": "assets/pbr_material/acg_ground103/preview.png",
+  "turntable_image": "assets/pbr_material/acg_ground103/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/acg_ground103/acg_ground103_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_ground103/acg_ground103_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1969420,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "572fcdd267b82cc42b88259fa71e0b9166038a56f286a822022cb3adbca030b2"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 6629288,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "2fd896eddb513ab601f7c384cae1fdd32c7ea107a41985be5d7f1f6ed1a2ef02"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 33796068,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "6557e7cd452a1dc0d402c69a13b32f9ae082e7ef3dfab4fb1b49a4ffc7b1afa5"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1280080,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "46a71909fb789b0bbdb53649809452880c3526b232c203bf5cf8bdd772c8d674",
+      "repo_file": "assets/pbr_material/acg_ground103/acg_ground103_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_ground103/acg_ground103_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1466060,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "2f2f1a85c84c3726237d64ee548ad119c271304f9d209bef7e083bf36e4a496c",
+      "repo_file": "assets/pbr_material/acg_ground103/acg_ground103_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_ground103/acg_ground103_web.glb"
+    }
+  }
+}

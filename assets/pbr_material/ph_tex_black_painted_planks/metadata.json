@@ -1,0 +1,160 @@
+{
+  "asset_id": "ph_tex_black_painted_planks",
+  "name": "Black Painted Planks PBR",
+  "name_ko": "Black Painted Planks PBR 재질",
+  "description": "Photoscanned CC0 PBR texture set from Poly Haven (black_painted_planks).",
+  "description_ko": "",
+  "category": "pbr_material",
+  "subcategory": "wood",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Dimitrios Savva",
+  "source_url": "https://polyhaven.com/a/black_painted_planks",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/black_painted_planks/black_painted_planks_diff_2k.jpg",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Black Painted Planks PBR' by Dimitrios Savva via Poly Haven (https://polyhaven.com/a/black_painted_planks) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Black Painted Planks PBR' by Dimitrios Savva via Poly Haven (https://polyhaven.com/a/black_painted_planks) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 3,834,136 B (8,832 tris) -> WEB 553,008 B (8,832 tris, meshopt) / VR 498,820 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "4ef04061adf1e584e6407abbf1a7085bd00b6f8406205c698f63d89bfb872c6c",
+  "downloaded_at": "2026-12-26T06:49:00Z",
+  "verified_at": "2026-12-26T06:49:00Z",
+  "tags": [
+    "wood",
+    "painted wood",
+    "worn",
+    "texture",
+    "grain",
+    "cc0",
+    "scratched",
+    "painted",
+    "wood grain",
+    "pbr",
+    "polyhaven",
+    "plank",
+    "4k",
+    "wooden planks",
+    "distressed wood",
+    "timber",
+    "weathered"
+  ],
+  "preview_image": "assets/pbr_material/ph_tex_black_painted_planks/preview.png",
+  "turntable_image": "assets/pbr_material/ph_tex_black_painted_planks/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/ph_tex_black_painted_planks/ph_tex_black_painted_planks_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_black_painted_planks/ph_tex_black_painted_planks_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1056368,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "2f01b89c70bd0236ef2fa03ad4315f73a288d2f484394e37d9425fc64aa05920"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 4487600,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "e01be852e46ac2e50db7c545ad881a02c427b44bca612b77026522d5cebd70f2"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 3834136,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "4ef04061adf1e584e6407abbf1a7085bd00b6f8406205c698f63d89bfb872c6c"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 498820,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "a5e00d47ec61537ee5314fd4d42be92d5179eba7b06971c62e1fa6156134c5ba",
+      "repo_file": "assets/pbr_material/ph_tex_black_painted_planks/ph_tex_black_painted_planks_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_black_painted_planks/ph_tex_black_painted_planks_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 553008,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "1cf5030c8e9b7727054e7ebcccfa4026df3ac297d5c0fbb203f11d536cccfe2c",
+      "repo_file": "assets/pbr_material/ph_tex_black_painted_planks/ph_tex_black_painted_planks_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_black_painted_planks/ph_tex_black_painted_planks_web.glb"
+    }
+  }
+}

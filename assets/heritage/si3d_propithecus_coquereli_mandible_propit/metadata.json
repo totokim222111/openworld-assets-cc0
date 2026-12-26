@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_propithecus_coquereli_mandible_propit",
+  "name": "Propithecus coquereli: Mandible",
+  "name_ko": "Propithecus coquereli: Mandible (스미소니언 인도 고대 유물)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Propithecus coquereli: Mandible).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Propithecus coquereli: Mandible).",
+  "category": "heritage",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "S",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:59c776fa-4c7b-467c-9d91-40fd28bf7a83/USNM83966_mandible_0-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Propithecus coquereli: Mandible' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Propithecus coquereli: Mandible' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 88973,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -23.3794,
+        0,
+        -31.6445
+      ],
+      "max": [
+        23.3794,
+        39.6159,
+        31.6445
+      ],
+      "size": [
+        46.7588,
+        39.6159,
+        63.2889
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 728,832 B (150,000 tris) -> WEB 1,514,088 B (90,000 tris, meshopt) / VR 696,756 B (35,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "3cb0de12c11cc1382947970e7a49255952171b959f8742935502c7d0a7555632",
+  "downloaded_at": "2026-12-26T07:01:03Z",
+  "verified_at": "2026-12-26T07:01:03Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "heritage",
+    "인도 고대 유물"
+  ],
+  "preview_image": "assets/heritage/si3d_propithecus_coquereli_mandible_propit/preview.png",
+  "turntable_image": "assets/heritage/si3d_propithecus_coquereli_mandible_propit/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 13396,
+      "vertices": 1453,
+      "triangles": 2958,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "f011c367812162af10ceb86729fee5315c68fdddf7b50d70518eaf3610c0adfc",
+      "repo_file": "assets/heritage/si3d_propithecus_coquereli_mandible_propit/si3d_propithecus_coquereli_mandible_propit_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_propithecus_coquereli_mandible_propit/si3d_propithecus_coquereli_mandible_propit_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 743000,
+      "vertices": 88951,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "a4b3520cc8779bd25f1efacc742dd147b94d910904258c503273f5dbd04ae258"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 826672,
+      "vertices": 88951,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "1a0640b0969d48e0bd0d662e93607ea610aab66b495076515a0f5e273fb33f53"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 728832,
+      "vertices": 88973,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "3cb0de12c11cc1382947970e7a49255952171b959f8742935502c7d0a7555632"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 696756,
+      "vertices": 27793,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "838f664a873be29cc79787957bf1b3dcab53265ba7e0a76d0fc6688eea2ec793",
+      "repo_file": "assets/heritage/si3d_propithecus_coquereli_mandible_propit/si3d_propithecus_coquereli_mandible_propit_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_propithecus_coquereli_mandible_propit/si3d_propithecus_coquereli_mandible_propit_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1514088,
+      "vertices": 58446,
+      "triangles": 90000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "37a08e3683d0e5a4768dea7046bd1447a2958070c3c600f6240d58ead37c097b",
+      "repo_file": "assets/heritage/si3d_propithecus_coquereli_mandible_propit/si3d_propithecus_coquereli_mandible_propit_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_propithecus_coquereli_mandible_propit/si3d_propithecus_coquereli_mandible_propit_web.glb"
+    }
+  }
+}

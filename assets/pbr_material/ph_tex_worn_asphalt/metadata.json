@@ -1,0 +1,162 @@
+{
+  "asset_id": "ph_tex_worn_asphalt",
+  "name": "Worn Asphalt PBR",
+  "name_ko": "Worn Asphalt PBR 재질",
+  "description": "Photoscanned CC0 PBR texture set from Poly Haven (worn_asphalt).",
+  "description_ko": "",
+  "category": "pbr_material",
+  "subcategory": "floor",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Amal Kumar",
+  "source_url": "https://polyhaven.com/a/worn_asphalt",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/worn_asphalt/worn_asphalt_diff_2k.jpg",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Worn Asphalt PBR' by Amal Kumar via Poly Haven (https://polyhaven.com/a/worn_asphalt) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Worn Asphalt PBR' by Amal Kumar via Poly Haven (https://polyhaven.com/a/worn_asphalt) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 5,548,900 B (8,832 tris) -> WEB 1,202,796 B (8,832 tris, meshopt) / VR 1,071,872 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "8b5a0a9fd63092cf521387e5a34fb613623411f94108b4650a27767870f659ad",
+  "downloaded_at": "2026-12-26T06:58:22Z",
+  "verified_at": "2026-12-26T06:58:22Z",
+  "tags": [
+    "leaf litter",
+    "worn",
+    "4k",
+    "petals",
+    "outdoor",
+    "plant debris",
+    "asphalt road",
+    "gritty",
+    "cc0",
+    "pbr",
+    "polyhaven",
+    "coarse",
+    "texture",
+    "gravelly",
+    "twigs",
+    "driveway",
+    "asphalt",
+    "cracked",
+    "sticks"
+  ],
+  "preview_image": "assets/pbr_material/ph_tex_worn_asphalt/preview.png",
+  "turntable_image": "assets/pbr_material/ph_tex_worn_asphalt/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/ph_tex_worn_asphalt/ph_tex_worn_asphalt_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_worn_asphalt/ph_tex_worn_asphalt_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1706156,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "80b5ad28836238b08573d707011ca73f6661dde7c1d758bc4508b35a3d901766"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 6202360,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "4f0a016b256c7730a9539338290ea3aac10ab7903a36a81eea44497c5fdfdb9f"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 5548900,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "8b5a0a9fd63092cf521387e5a34fb613623411f94108b4650a27767870f659ad"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1071872,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "597c005e16c4a0a32ff166f63fdd9175c6957522b688193f49e6dfc311b3a833",
+      "repo_file": "assets/pbr_material/ph_tex_worn_asphalt/ph_tex_worn_asphalt_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_worn_asphalt/ph_tex_worn_asphalt_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1202796,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "0d2afe9a18d3a399887ecb2dd0b31edc8a95b6e4f0c2ac99de5efbe94a468425",
+      "repo_file": "assets/pbr_material/ph_tex_worn_asphalt/ph_tex_worn_asphalt_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_worn_asphalt/ph_tex_worn_asphalt_web.glb"
+    }
+  }
+}

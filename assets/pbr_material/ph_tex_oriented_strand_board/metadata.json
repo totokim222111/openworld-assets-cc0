@@ -1,0 +1,160 @@
+{
+  "asset_id": "ph_tex_oriented_strand_board",
+  "name": "Oriented Strand Board PBR",
+  "name_ko": "Oriented Strand Board PBR 재질",
+  "description": "Photoscanned CC0 PBR texture set from Poly Haven (oriented_strand_board).",
+  "description_ko": "",
+  "category": "pbr_material",
+  "subcategory": "wood",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Dimitrios Savva",
+  "source_url": "https://polyhaven.com/a/oriented_strand_board",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/oriented_strand_board/oriented_strand_board_diff_2k.jpg",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Oriented Strand Board PBR' by Dimitrios Savva via Poly Haven (https://polyhaven.com/a/oriented_strand_board) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Oriented Strand Board PBR' by Dimitrios Savva via Poly Haven (https://polyhaven.com/a/oriented_strand_board) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 5,267,916 B (8,832 tris) -> WEB 1,223,700 B (8,832 tris, meshopt) / VR 1,065,256 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "5f274f2ae77f54fabf65f139795e6c65a47d449f20253138f775f14065ab8a80",
+  "downloaded_at": "2026-12-26T06:51:48Z",
+  "verified_at": "2026-12-26T06:51:48Z",
+  "tags": [
+    "plywood",
+    "industrial",
+    "texture",
+    "coated finish",
+    "cc0",
+    "coated wood",
+    "polyhaven",
+    "lacquered",
+    "compressed",
+    "pbr",
+    "osb",
+    "coated",
+    "wood chips",
+    "waferboard",
+    "4k",
+    "oriented strand board",
+    "pressed wood panel"
+  ],
+  "preview_image": "assets/pbr_material/ph_tex_oriented_strand_board/preview.png",
+  "turntable_image": "assets/pbr_material/ph_tex_oriented_strand_board/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/ph_tex_oriented_strand_board/ph_tex_oriented_strand_board_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_oriented_strand_board/ph_tex_oriented_strand_board_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1727060,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "80cd5135c29c5fae1af10f58fc90ede778a089673d461fd27cb2dc75e41cd4f8"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5921384,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "d48b34616c839b59814a37ac4a72c9a246fabdbdfd490d2a73bebfef89f7a394"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 5267916,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "5f274f2ae77f54fabf65f139795e6c65a47d449f20253138f775f14065ab8a80"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1065256,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "158849409d20ae2421131bc991a686e5d1bd4b1aa019a7348a97a331d1ecea15",
+      "repo_file": "assets/pbr_material/ph_tex_oriented_strand_board/ph_tex_oriented_strand_board_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_oriented_strand_board/ph_tex_oriented_strand_board_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1223700,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "38424066fd51942a81e3764c4b401fc22dcc6c0392b13c2edf4de8cff5424d20",
+      "repo_file": "assets/pbr_material/ph_tex_oriented_strand_board/ph_tex_oriented_strand_board_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_oriented_strand_board/ph_tex_oriented_strand_board_web.glb"
+    }
+  }
+}

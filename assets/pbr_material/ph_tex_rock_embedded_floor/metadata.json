@@ -1,0 +1,155 @@
+{
+  "asset_id": "ph_tex_rock_embedded_floor",
+  "name": "Rock Embedded Floor PBR",
+  "name_ko": "Rock Embedded Floor PBR 재질",
+  "description": "Photoscanned CC0 PBR texture set from Poly Haven (rock_embedded_floor).",
+  "description_ko": "",
+  "category": "pbr_material",
+  "subcategory": "floor",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Dimitrios Savva",
+  "source_url": "https://polyhaven.com/a/rock_embedded_floor",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rock_embedded_floor/rock_embedded_floor_diff_2k.jpg",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Rock Embedded Floor PBR' by Dimitrios Savva via Poly Haven (https://polyhaven.com/a/rock_embedded_floor) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Rock Embedded Floor PBR' by Dimitrios Savva via Poly Haven (https://polyhaven.com/a/rock_embedded_floor) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 4,666,216 B (8,832 tris) -> WEB 882,384 B (8,832 tris, meshopt) / VR 738,836 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "67c53affebdea0ed621072a3684a22fecb1fbc13e6d1ea208a3b1b58f50a6962",
+  "downloaded_at": "2026-12-26T07:03:09Z",
+  "verified_at": "2026-12-26T07:03:09Z",
+  "tags": [
+    "embedded pebble",
+    "4k",
+    "texture",
+    "cc0",
+    "stone embedded",
+    "rough",
+    "pbr",
+    "polyhaven",
+    "uneven",
+    "concrete",
+    "bumpy",
+    "embedded rock"
+  ],
+  "preview_image": "assets/pbr_material/ph_tex_rock_embedded_floor/preview.png",
+  "turntable_image": "assets/pbr_material/ph_tex_rock_embedded_floor/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/ph_tex_rock_embedded_floor/ph_tex_rock_embedded_floor_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_rock_embedded_floor/ph_tex_rock_embedded_floor_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1385748,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "76fb8379a2d2d0abee216d1c5b6e68aaa8972550bd34e7673a6a96933a1a0c40"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5319680,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "cb25160124351cd6022a31ab0f0c591db65b73cb9ac327e13ffab3e0aa68d058"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 4666216,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "67c53affebdea0ed621072a3684a22fecb1fbc13e6d1ea208a3b1b58f50a6962"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 738836,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "189d5914c6cc41e98e1abb8955d4c91dd2ce9c44f2157d1d25c8a061f99b8e09",
+      "repo_file": "assets/pbr_material/ph_tex_rock_embedded_floor/ph_tex_rock_embedded_floor_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_rock_embedded_floor/ph_tex_rock_embedded_floor_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 882384,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "3d964c4285fd6344cc471290eedaae18750fed0f9b4970a806273e6670c955d9",
+      "repo_file": "assets/pbr_material/ph_tex_rock_embedded_floor/ph_tex_rock_embedded_floor_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_rock_embedded_floor/ph_tex_rock_embedded_floor_web.glb"
+    }
+  }
+}

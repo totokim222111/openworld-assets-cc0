@@ -1,0 +1,149 @@
+{
+  "asset_id": "si3d_unio_rotulatus_unio_r",
+  "name": "Unio rotulatus",
+  "name_ko": "Unio rotulatus (1903 라이트 플라이어 항공기)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Unio rotulatus).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Unio rotulatus).",
+  "category": "vehicle",
+  "subcategory": "smithsonian_hero",
+  "asset_tier": "S",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:a0ae19a4-7399-4815-be31-e20d65fe9a70/Unio_rotulatus-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Unio rotulatus' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Unio rotulatus' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 46528,
+    "triangles": 86224,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.022,
+        0,
+        -0.02
+      ],
+      "max": [
+        0.022,
+        0.0323,
+        0.02
+      ],
+      "size": [
+        0.044,
+        0.0323,
+        0.0401
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 876,768 B (86,224 tris) -> WEB 1,018,740 B (45,000 tris, meshopt) / VR 410,104 B (18,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "c2c7a10e4c181122c3057f5d7a995064f23b021ac7c45b869ba9050e2bc134fa",
+  "downloaded_at": "2026-12-26T07:07:44Z",
+  "verified_at": "2026-12-26T07:07:44Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "hero",
+    "vehicle",
+    "wright flyer"
+  ],
+  "preview_image": "assets/vehicle/si3d_unio_rotulatus_unio_r/preview.png",
+  "turntable_image": "assets/vehicle/si3d_unio_rotulatus_unio_r/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 7612,
+      "vertices": 864,
+      "triangles": 1724,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "bf03450c92b74c76e19ed1d8f333edef532fc05e6f6fc751796c5d81b85e9d40",
+      "repo_file": "assets/vehicle/si3d_unio_rotulatus_unio_r/si3d_unio_rotulatus_unio_r_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/vehicle/si3d_unio_rotulatus_unio_r/si3d_unio_rotulatus_unio_r_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 708872,
+      "vertices": 46525,
+      "triangles": 86224,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "9c77ccca5d3e589a43aa3e4d5b954940fba87c2c74962fddbe9feefe5d4e2d6f"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 928944,
+      "vertices": 46525,
+      "triangles": 86224,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "7a48f660a1ae136467276b94817c26424e26cfb4e3b18a3969e66f190d09d171"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 876768,
+      "vertices": 46528,
+      "triangles": 86224,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "c2c7a10e4c181122c3057f5d7a995064f23b021ac7c45b869ba9050e2bc134fa"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 410104,
+      "vertices": 11399,
+      "triangles": 18000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "8553cd7a9582ed9b4c1069a1af000891fb0b8614da75be4a74f3e870bfe529e7",
+      "repo_file": "assets/vehicle/si3d_unio_rotulatus_unio_r/si3d_unio_rotulatus_unio_r_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/vehicle/si3d_unio_rotulatus_unio_r/si3d_unio_rotulatus_unio_r_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1018740,
+      "vertices": 25540,
+      "triangles": 45000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "50021ad087a5923885cce874c137255406aea7639c43bccfc0bb018cc0cd9845",
+      "repo_file": "assets/vehicle/si3d_unio_rotulatus_unio_r/si3d_unio_rotulatus_unio_r_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/vehicle/si3d_unio_rotulatus_unio_r/si3d_unio_rotulatus_unio_r_web.glb"
+    }
+  }
+}

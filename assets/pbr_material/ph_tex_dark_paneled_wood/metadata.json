@@ -1,0 +1,156 @@
+{
+  "asset_id": "ph_tex_dark_paneled_wood",
+  "name": "Dark Paneled Wood PBR",
+  "name_ko": "Dark Paneled Wood PBR 재질",
+  "description": "Photoscanned CC0 PBR texture set from Poly Haven (dark_paneled_wood).",
+  "description_ko": "",
+  "category": "pbr_material",
+  "subcategory": "wood",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Dimitrios Savva",
+  "source_url": "https://polyhaven.com/a/dark_paneled_wood",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/dark_paneled_wood/dark_paneled_wood_diff_2k.jpg",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Dark Paneled Wood PBR' by Dimitrios Savva via Poly Haven (https://polyhaven.com/a/dark_paneled_wood) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Dark Paneled Wood PBR' by Dimitrios Savva via Poly Haven (https://polyhaven.com/a/dark_paneled_wood) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 4,428,600 B (8,832 tris) -> WEB 835,920 B (8,832 tris, meshopt) / VR 716,196 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "86abc059e2b6fcd8c83d3eac0b62642d0f3b7ed59a1e0b26545ec65a42cdc978",
+  "downloaded_at": "2026-12-26T06:59:50Z",
+  "verified_at": "2026-12-26T06:59:50Z",
+  "tags": [
+    "wood",
+    "painted wood",
+    "texture",
+    "cc0",
+    "door",
+    "rough",
+    "inlaid",
+    "paneling",
+    "lacquered",
+    "wood panel ",
+    "polyhaven",
+    "pbr",
+    "4k"
+  ],
+  "preview_image": "assets/pbr_material/ph_tex_dark_paneled_wood/preview.png",
+  "turntable_image": "assets/pbr_material/ph_tex_dark_paneled_wood/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/ph_tex_dark_paneled_wood/ph_tex_dark_paneled_wood_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_dark_paneled_wood/ph_tex_dark_paneled_wood_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1339284,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "c9ea80cac7eb389c452d393964da728070ad3cea4d17d1b4730c17c9936f2725"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5082072,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "055337079c559465c7bca7a920df8829a6d473b43a46912feca797199bb183a6"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 4428600,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "86abc059e2b6fcd8c83d3eac0b62642d0f3b7ed59a1e0b26545ec65a42cdc978"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 716196,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "d5c90db173a1c8c972ecb9df301c66194b91a81e9c0f14d5b7a87fc7da247410",
+      "repo_file": "assets/pbr_material/ph_tex_dark_paneled_wood/ph_tex_dark_paneled_wood_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_dark_paneled_wood/ph_tex_dark_paneled_wood_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 835920,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "4791acc094a6881f2c68d59873239d0b5943ad1e208c1dd0a5548f8061ea1aa8",
+      "repo_file": "assets/pbr_material/ph_tex_dark_paneled_wood/ph_tex_dark_paneled_wood_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_dark_paneled_wood/ph_tex_dark_paneled_wood_web.glb"
+    }
+  }
+}

@@ -1,0 +1,158 @@
+{
+  "asset_id": "acg_concrete033",
+  "name": "Concrete033 PBR Material",
+  "name_ko": "Concrete033 PBR 재질 (4K CC0)",
+  "description": "Seamless CC0 PBR material set from ambientCG (Material; tags: 33, bunker, concrete, dark, gray, green, mold, tiles).",
+  "description_ko": "ambientCG 공개 CC0 PBR 텍스처 세트 (Material).",
+  "category": "pbr_material",
+  "subcategory": "material",
+  "asset_tier": "B",
+  "country": "DE",
+  "region": "Europe",
+  "location": "",
+  "provider": "ambientCG",
+  "author": "Lennart Demes (ambientCG)",
+  "source_url": "https://ambientcg.com/view?id=Concrete033",
+  "original_download_url": "https://ambientcg.com/get?file=Concrete033_2K-JPG.zip",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Concrete033 PBR Material' by Lennart Demes (ambientCG) via ambientCG (https://ambientcg.com/view?id=Concrete033) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Concrete033 PBR Material' by Lennart Demes (ambientCG) via ambientCG (https://ambientcg.com/view?id=Concrete033) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "PNG/JPG",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 31,496,347 B (8,832 tris) -> WEB 973,528 B (8,832 tris, meshopt) / VR 798,668 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "298b35c5bf836a95bd6067d895aa0507952b0903436adb0eea8506d97adce3d0",
+  "downloaded_at": "2026-12-26T07:13:59Z",
+  "verified_at": "2026-12-26T07:13:59Z",
+  "tags": [
+    "texture",
+    "33",
+    "재질",
+    "concrete",
+    "gray",
+    "pbr",
+    "bunker",
+    "dark",
+    "4k",
+    "텍스처",
+    "cc0",
+    "green",
+    "tiles",
+    "ambientcg",
+    "mold"
+  ],
+  "preview_image": "assets/pbr_material/acg_concrete033/preview.png",
+  "turntable_image": "assets/pbr_material/acg_concrete033/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/acg_concrete033/acg_concrete033_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_concrete033/acg_concrete033_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1476892,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "07c69e54864bcde102d8e0f5e5b87365460cb61bd408bc61773d2d5eefa01f91"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5712992,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "b05f1ce4b894ec4cd94971b4db84bc8189a11292db3cd9ffe076bf647499b6b5"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 31496347,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "298b35c5bf836a95bd6067d895aa0507952b0903436adb0eea8506d97adce3d0"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 798668,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "62db51e8e7b419082afe7e369dec404e30cc3ddce4953632f3ee1c13cb92b58b",
+      "repo_file": "assets/pbr_material/acg_concrete033/acg_concrete033_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_concrete033/acg_concrete033_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 973528,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "7ca06de6438409537ef1ab633b5fd0058bae969889b164d9b8b3be48b704cab0",
+      "repo_file": "assets/pbr_material/acg_concrete033/acg_concrete033_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_concrete033/acg_concrete033_web.glb"
+    }
+  }
+}

@@ -1,0 +1,158 @@
+{
+  "asset_id": "ph_tex_slate_floor",
+  "name": "Slate Floor PBR",
+  "name_ko": "Slate Floor PBR 재질",
+  "description": "Photoscanned CC0 PBR texture set from Poly Haven (slate_floor).",
+  "description_ko": "",
+  "category": "pbr_material",
+  "subcategory": "floor",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Dimitrios Savva",
+  "source_url": "https://polyhaven.com/a/slate_floor",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/slate_floor/slate_floor_diff_2k.jpg",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Slate Floor PBR' by Dimitrios Savva via Poly Haven (https://polyhaven.com/a/slate_floor) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Slate Floor PBR' by Dimitrios Savva via Poly Haven (https://polyhaven.com/a/slate_floor) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 4,581,576 B (8,832 tris) -> WEB 820,568 B (8,832 tris, meshopt) / VR 690,932 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "71e8a80d7a6508a075685e700ae9f07bb1ea397a238a8bdda24853cfe4a35ef6",
+  "downloaded_at": "2026-12-26T06:50:15Z",
+  "verified_at": "2026-12-26T06:50:15Z",
+  "tags": [
+    "shiny",
+    "reflective",
+    "flooring",
+    "texture",
+    "stone",
+    "slates",
+    "cc0",
+    "interior design",
+    "polished",
+    "polyhaven",
+    "coated",
+    "pbr",
+    "4k",
+    "stone tile",
+    "slate"
+  ],
+  "preview_image": "assets/pbr_material/ph_tex_slate_floor/preview.png",
+  "turntable_image": "assets/pbr_material/ph_tex_slate_floor/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/ph_tex_slate_floor/ph_tex_slate_floor_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_slate_floor/ph_tex_slate_floor_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1323932,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "dc2a3f53cf902af657a04aced80c8a7a754c83fd4e68dad99b12e3dfab83bf95"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5235040,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "843ab76f3daf42049a1e66b2ad853c91b29c39f6a81960abbd7e169bc07ccf85"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 4581576,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "71e8a80d7a6508a075685e700ae9f07bb1ea397a238a8bdda24853cfe4a35ef6"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 690932,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "224cc49f007ee44ec13ebc4d413e22c611950335bcb490e8e45233545b24e1ab",
+      "repo_file": "assets/pbr_material/ph_tex_slate_floor/ph_tex_slate_floor_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_slate_floor/ph_tex_slate_floor_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 820568,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "3c472e393927563440096d0258c564fa0838cbe384c27bf27fbcb692c0a57cf8",
+      "repo_file": "assets/pbr_material/ph_tex_slate_floor/ph_tex_slate_floor_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_slate_floor/ph_tex_slate_floor_web.glb"
+    }
+  }
+}

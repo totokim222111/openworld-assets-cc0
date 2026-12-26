@@ -1,0 +1,159 @@
+{
+  "asset_id": "ph_tex_stone_pavers",
+  "name": "Stone Pavers PBR",
+  "name_ko": "Stone Pavers PBR 재질",
+  "description": "Photoscanned CC0 PBR texture set from Poly Haven (stone_pavers).",
+  "description_ko": "",
+  "category": "pbr_material",
+  "subcategory": "floor",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Amal Kumar",
+  "source_url": "https://polyhaven.com/a/stone_pavers",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/stone_pavers/stone_pavers_diff_2k.jpg",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Stone Pavers PBR' by Amal Kumar via Poly Haven (https://polyhaven.com/a/stone_pavers) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Stone Pavers PBR' by Amal Kumar via Poly Haven (https://polyhaven.com/a/stone_pavers) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 4,632,588 B (8,832 tris) -> WEB 808,336 B (8,832 tris, meshopt) / VR 689,508 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "6127ba1af0539ea78b4febb03aeaf41666bdb9df36951738426868daafdcee93",
+  "downloaded_at": "2026-12-26T07:02:40Z",
+  "verified_at": "2026-12-26T07:02:40Z",
+  "tags": [
+    "paving",
+    "texture",
+    "pavers",
+    "stone",
+    "cc0",
+    "cracks",
+    "rough",
+    "timeworn",
+    "cracked",
+    "pbr",
+    "polyhaven",
+    "stonework",
+    "concrete",
+    "4k",
+    "coarse",
+    "weathered"
+  ],
+  "preview_image": "assets/pbr_material/ph_tex_stone_pavers/preview.png",
+  "turntable_image": "assets/pbr_material/ph_tex_stone_pavers/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/ph_tex_stone_pavers/ph_tex_stone_pavers_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_stone_pavers/ph_tex_stone_pavers_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1311700,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "356a766d439ff2c86789573a4bcadab0f47c05cdeba21da75a44a94974a61c31"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5286056,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "88841896094581fe5514ceb47778a453a693ceabe7a6523de1e64dc0413180f2"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 4632588,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "6127ba1af0539ea78b4febb03aeaf41666bdb9df36951738426868daafdcee93"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 689508,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "892c3765db52088078e85575e445088395359991f0e42ffe14cec4ecce71f15a",
+      "repo_file": "assets/pbr_material/ph_tex_stone_pavers/ph_tex_stone_pavers_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_stone_pavers/ph_tex_stone_pavers_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 808336,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "41654888897885f133646c3e99ad27b3f8345a4d953a2cf29f8bdb8237d791e8",
+      "repo_file": "assets/pbr_material/ph_tex_stone_pavers/ph_tex_stone_pavers_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_stone_pavers/ph_tex_stone_pavers_web.glb"
+    }
+  }
+}

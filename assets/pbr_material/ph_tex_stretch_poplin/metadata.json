@@ -1,0 +1,158 @@
+{
+  "asset_id": "ph_tex_stretch_poplin",
+  "name": "Stretch Poplin PBR",
+  "name_ko": "Stretch Poplin PBR 재질",
+  "description": "Photoscanned CC0 PBR texture set from Poly Haven (stretch_poplin).",
+  "description_ko": "",
+  "category": "pbr_material",
+  "subcategory": "fabric",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "colormass, Rico Cilliers",
+  "source_url": "https://polyhaven.com/a/stretch_poplin",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/stretch_poplin/stretch_poplin_diff_2k.jpg",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Stretch Poplin PBR' by colormass, Rico Cilliers via Poly Haven (https://polyhaven.com/a/stretch_poplin) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Stretch Poplin PBR' by colormass, Rico Cilliers via Poly Haven (https://polyhaven.com/a/stretch_poplin) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 3,636,920 B (8,832 tris) -> WEB 434,928 B (8,832 tris, meshopt) / VR 394,156 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "c557f3e9372c85ea5fb630c4bb05563fd5786866dfd1ea68f2f49cd6dd9471cb",
+  "downloaded_at": "2026-12-26T06:57:38Z",
+  "verified_at": "2026-12-26T06:57:38Z",
+  "tags": [
+    "green",
+    "fine",
+    "cotton",
+    "texture",
+    "cc0",
+    "flexible",
+    "woven",
+    "stretch cotton",
+    "pbr",
+    "polyhaven",
+    "tight weave",
+    "poplin",
+    "textile ",
+    "4k",
+    "tightweave"
+  ],
+  "preview_image": "assets/pbr_material/ph_tex_stretch_poplin/preview.png",
+  "turntable_image": "assets/pbr_material/ph_tex_stretch_poplin/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/ph_tex_stretch_poplin/ph_tex_stretch_poplin_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_stretch_poplin/ph_tex_stretch_poplin_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 938292,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "763bc104499411b2f922f8231f611c656a5523acfa5d9f6bfb75448ef3372a32"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 4290384,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "28e48dd320c0882307c081dc7d25f564cb62a9d41e1ec2152e87a2d3e453f837"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 3636920,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "c557f3e9372c85ea5fb630c4bb05563fd5786866dfd1ea68f2f49cd6dd9471cb"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 394156,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "1b4063f88c563ec445fb8627e9d51d6be93f28ae3af80e8ea1a360fa33c7ab50",
+      "repo_file": "assets/pbr_material/ph_tex_stretch_poplin/ph_tex_stretch_poplin_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_stretch_poplin/ph_tex_stretch_poplin_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 434928,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "3aa664fbb8a1a0b8a05e9ff458ed9687ed6b203a3b140790339be5f4eb6d6e84",
+      "repo_file": "assets/pbr_material/ph_tex_stretch_poplin/ph_tex_stretch_poplin_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_stretch_poplin/ph_tex_stretch_poplin_web.glb"
+    }
+  }
+}

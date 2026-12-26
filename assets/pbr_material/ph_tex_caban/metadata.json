@@ -1,0 +1,160 @@
+{
+  "asset_id": "ph_tex_caban",
+  "name": "Caban PBR",
+  "name_ko": "Caban PBR 재질",
+  "description": "Photoscanned CC0 PBR texture set from Poly Haven (caban).",
+  "description_ko": "",
+  "category": "pbr_material",
+  "subcategory": "fabric",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "colormass, Rico Cilliers",
+  "source_url": "https://polyhaven.com/a/caban",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/caban/caban_diff_2k.jpg",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Caban PBR' by colormass, Rico Cilliers via Poly Haven (https://polyhaven.com/a/caban) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Caban PBR' by colormass, Rico Cilliers via Poly Haven (https://polyhaven.com/a/caban) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 4,284,748 B (8,832 tris) -> WEB 958,560 B (8,832 tris, meshopt) / VR 824,892 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "8929c3507d156d0cd040b8de26eec3a4b594b294ff24386e3cbf3fa795f8eaf6",
+  "downloaded_at": "2026-12-26T06:52:53Z",
+  "verified_at": "2026-12-26T06:52:53Z",
+  "tags": [
+    "woolen",
+    "fibrous",
+    "texture",
+    "warm",
+    "cc0",
+    "napped",
+    "fabric",
+    "fleece",
+    "soft",
+    "textile ",
+    "fuzzy",
+    "cozy",
+    "pbr",
+    "polyhaven",
+    "fluffy",
+    "orange",
+    "4k"
+  ],
+  "preview_image": "assets/pbr_material/ph_tex_caban/preview.png",
+  "turntable_image": "assets/pbr_material/ph_tex_caban/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/ph_tex_caban/ph_tex_caban_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_caban/ph_tex_caban_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1461924,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "3d6ca2d67b3b74c17825472af298421c8d2cabfb95e2e5dd8ed2f0ea62c12954"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 4938216,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "7e761104b7239496c4b8771c94f361788c37ca6c418e3be69d45cdc81a18e39d"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 4284748,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "8929c3507d156d0cd040b8de26eec3a4b594b294ff24386e3cbf3fa795f8eaf6"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 824892,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "46264bcbb6dc0342d5f4d609905c0b491c7e4882ee5ef50383887841eaead7e7",
+      "repo_file": "assets/pbr_material/ph_tex_caban/ph_tex_caban_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_caban/ph_tex_caban_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 958560,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "306555f1c5a34ca19ef370b96ebc663be82f69c6bd8b0d2505b845ec51582409",
+      "repo_file": "assets/pbr_material/ph_tex_caban/ph_tex_caban_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_caban/ph_tex_caban_web.glb"
+    }
+  }
+}

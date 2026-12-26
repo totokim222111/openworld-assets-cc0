@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_rhizosmilia_robusta_rhizos",
+  "name": "Rhizosmilia robusta",
+  "name_ko": "Rhizosmilia robusta (스미소니언 인도 고대 유물)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Rhizosmilia robusta).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Rhizosmilia robusta).",
+  "category": "heritage",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "S",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:4d6d764b-ffd8-417f-8a71-3e59e8cc665a/Rhizosmilia_robusta-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Rhizosmilia robusta' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Rhizosmilia robusta' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 86754,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0259,
+        0,
+        -0.0215
+      ],
+      "max": [
+        0.0259,
+        0.0529,
+        0.0215
+      ],
+      "size": [
+        0.0518,
+        0.0529,
+        0.043
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,072,280 B (150,000 tris) -> WEB 2,506,108 B (90,000 tris, meshopt) / VR 994,932 B (35,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "64c2177c814cd4b7148c9f5b84278bb2d2cdb3f974a2d34a57af1ed3590455bf",
+  "downloaded_at": "2026-12-26T07:00:47Z",
+  "verified_at": "2026-12-26T07:00:47Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "heritage",
+    "인도 고대 유물"
+  ],
+  "preview_image": "assets/heritage/si3d_rhizosmilia_robusta_rhizos/preview.png",
+  "turntable_image": "assets/heritage/si3d_rhizosmilia_robusta_rhizos/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 12632,
+      "vertices": 1501,
+      "triangles": 3000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "95e542e95a82723434e7b094fdec83e96237994aee5e320eb2ce7457e28a1326",
+      "repo_file": "assets/heritage/si3d_rhizosmilia_robusta_rhizos/si3d_rhizosmilia_robusta_rhizos_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_rhizosmilia_robusta_rhizos/si3d_rhizosmilia_robusta_rhizos_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1735564,
+      "vertices": 86752,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "8e8e039414e724838727035581ebd9251e6529ed1437ab81b4a4bd92c62997db"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2121956,
+      "vertices": 86752,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "48cdfb4c45d37fcbc7145030ead3e99eaf6c6009e84f86521869ed741c8fd3bf"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 2072280,
+      "vertices": 86754,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "64c2177c814cd4b7148c9f5b84278bb2d2cdb3f974a2d34a57af1ed3590455bf"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 994932,
+      "vertices": 25528,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "ce9e887c918e90202a8feac64fcf5987958ce91f3281131215940c7f2404702d",
+      "repo_file": "assets/heritage/si3d_rhizosmilia_robusta_rhizos/si3d_rhizosmilia_robusta_rhizos_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_rhizosmilia_robusta_rhizos/si3d_rhizosmilia_robusta_rhizos_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 2506108,
+      "vertices": 56113,
+      "triangles": 90000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "b397ce157761aa8e0c4093a8b28dc733b7c0ae0c7ace2d96ea08712794e4c33e",
+      "repo_file": "assets/heritage/si3d_rhizosmilia_robusta_rhizos/si3d_rhizosmilia_robusta_rhizos_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_rhizosmilia_robusta_rhizos/si3d_rhizosmilia_robusta_rhizos_web.glb"
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_archaeopteryx_siemensii_dames_archae",
+  "name": "Archaeopteryx siemensii Dames",
+  "name_ko": "Archaeopteryx siemensii Dames (스미소니언 조류 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Archaeopteryx siemensii Dames).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Archaeopteryx siemensii Dames).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:391660da-7c49-499c-91f5-88a298686c09/PAL509743-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Archaeopteryx siemensii Dames' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Archaeopteryx siemensii Dames' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 17010,
+    "triangles": 19999,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -312.0149,
+        0,
+        -13.7696
+      ],
+      "max": [
+        312.0149,
+        590.0915,
+        13.7696
+      ],
+      "size": [
+        624.0298,
+        590.0915,
+        27.5391
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 160,256 B (19,999 tris) -> WEB 395,660 B (19,999 tris, meshopt) / VR 313,188 B (11,998 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "064f1f363eac0e3fceab6af50239acb02495f250977fd400e12d99aee4738028",
+  "downloaded_at": "2026-12-26T06:47:46Z",
+  "verified_at": "2026-12-26T06:47:46Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "조류 표본"
+  ],
+  "preview_image": "assets/nature/si3d_archaeopteryx_siemensii_dames_archae/preview.png",
+  "turntable_image": "assets/nature/si3d_archaeopteryx_siemensii_dames_archae/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 4068,
+      "vertices": 275,
+      "triangles": 586,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "1bb35c57e2884815aba49229988f4ec83e18027f4aa27358af59a2c625ced8ef",
+      "repo_file": "assets/nature/si3d_archaeopteryx_siemensii_dames_archae/si3d_archaeopteryx_siemensii_dames_archae_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_archaeopteryx_siemensii_dames_archae/si3d_archaeopteryx_siemensii_dames_archae_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 144180,
+      "vertices": 17003,
+      "triangles": 19999,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "eb538cd69b8d5251ba94a8c6bfa27223fb203dbaeb5f9ce7de74c593da6d7b40"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 136104,
+      "vertices": 17003,
+      "triangles": 19999,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "2351f6898f3dcfd4b5a4fe9480813ca005b5149938d8638291935381c174ff13"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 160256,
+      "vertices": 17010,
+      "triangles": 19999,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "064f1f363eac0e3fceab6af50239acb02495f250977fd400e12d99aee4738028"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 313188,
+      "vertices": 12555,
+      "triangles": 11998,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "f8496de8aa0b6c12585165c1496df415fa0ec20f5b7cdfbdd51b6dcd6f1282ef",
+      "repo_file": "assets/nature/si3d_archaeopteryx_siemensii_dames_archae/si3d_archaeopteryx_siemensii_dames_archae_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_archaeopteryx_siemensii_dames_archae/si3d_archaeopteryx_siemensii_dames_archae_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 395660,
+      "vertices": 17003,
+      "triangles": 19999,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "d302a8884c5f58ef8bbd111e743626d4e4deb5d55260e09c1c71e174cf8a8f97",
+      "repo_file": "assets/nature/si3d_archaeopteryx_siemensii_dames_archae/si3d_archaeopteryx_siemensii_dames_archae_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_archaeopteryx_siemensii_dames_archae/si3d_archaeopteryx_siemensii_dames_archae_web.glb"
+    }
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "asset_id": "ph_tex_trident_maple_bark",
+  "name": "Trident Maple Bark PBR",
+  "name_ko": "Trident Maple Bark PBR 재질",
+  "description": "Photoscanned CC0 PBR texture set from Poly Haven (trident_maple_bark).",
+  "description_ko": "",
+  "category": "pbr_material",
+  "subcategory": "natural",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Charlotte Baglioni",
+  "source_url": "https://polyhaven.com/a/trident_maple_bark",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/trident_maple_bark/trident_maple_bark_diff_2k.jpg",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Trident Maple Bark PBR' by Charlotte Baglioni via Poly Haven (https://polyhaven.com/a/trident_maple_bark) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Trident Maple Bark PBR' by Charlotte Baglioni via Poly Haven (https://polyhaven.com/a/trident_maple_bark) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 4,609,100 B (8,832 tris) -> WEB 862,296 B (8,832 tris, meshopt) / VR 761,100 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "b831e7a1c8fe21f633ba0605133718900ce84d4243d4193323251ecc7cbe61b3",
+  "downloaded_at": "2026-12-26T07:01:40Z",
+  "verified_at": "2026-12-26T07:01:40Z",
+  "tags": [
+    "outdoor",
+    "nature",
+    "organic",
+    "trident maple",
+    "bark",
+    "texture",
+    "tree",
+    "botanical",
+    "tree bark texture",
+    "cc0",
+    "tree trunk",
+    "forest",
+    "polyhaven",
+    "tree bark",
+    "landscape",
+    "pbr",
+    "4k"
+  ],
+  "preview_image": "assets/pbr_material/ph_tex_trident_maple_bark/preview.png",
+  "turntable_image": "assets/pbr_material/ph_tex_trident_maple_bark/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/ph_tex_trident_maple_bark/ph_tex_trident_maple_bark_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_trident_maple_bark/ph_tex_trident_maple_bark_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1365660,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "6b954cff1c2024182957d1c4df5255e4ba079069dbe5a7cf775cc734ac1e430c"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5262568,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "1230b51ec01da11c875dbc51fb32f698811d606e89bb266e932f393a5b4d1e69"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 4609100,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "b831e7a1c8fe21f633ba0605133718900ce84d4243d4193323251ecc7cbe61b3"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 761100,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "a059d729cdd8ba63c4c0b6494250104d05d6df6f51f789a19f521510650928b3",
+      "repo_file": "assets/pbr_material/ph_tex_trident_maple_bark/ph_tex_trident_maple_bark_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_trident_maple_bark/ph_tex_trident_maple_bark_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 862296,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "8150cf0c01260554c077e2a97ce4476333f2eb13904638d395a9789cd8d0c4ac",
+      "repo_file": "assets/pbr_material/ph_tex_trident_maple_bark/ph_tex_trident_maple_bark_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_trident_maple_bark/ph_tex_trident_maple_bark_web.glb"
+    }
+  }
+}

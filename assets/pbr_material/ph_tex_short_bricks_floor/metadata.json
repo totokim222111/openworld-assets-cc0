@@ -1,0 +1,157 @@
+{
+  "asset_id": "ph_tex_short_bricks_floor",
+  "name": "Short Bricks Floor PBR",
+  "name_ko": "Short Bricks Floor PBR 재질",
+  "description": "Photoscanned CC0 PBR texture set from Poly Haven (short_bricks_floor).",
+  "description_ko": "",
+  "category": "pbr_material",
+  "subcategory": "man made",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Dimitrios Savva",
+  "source_url": "https://polyhaven.com/a/short_bricks_floor",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/short_bricks_floor/short_bricks_floor_diff_2k.jpg",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Short Bricks Floor PBR' by Dimitrios Savva via Poly Haven (https://polyhaven.com/a/short_bricks_floor) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Short Bricks Floor PBR' by Dimitrios Savva via Poly Haven (https://polyhaven.com/a/short_bricks_floor) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 5,083,856 B (8,832 tris) -> WEB 912,720 B (8,832 tris, meshopt) / VR 780,092 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "eb5a95593e0a6611ccb125299ce5c931484636c5fc9ad722e53575f56a125ee7",
+  "downloaded_at": "2026-12-26T06:49:06Z",
+  "verified_at": "2026-12-26T06:49:06Z",
+  "tags": [
+    "sidewalk",
+    "paving",
+    "4k",
+    "worn",
+    "texture",
+    "cc0",
+    "bricks",
+    "rough",
+    "pavement",
+    "pbr",
+    "polyhaven",
+    "brick",
+    "red brick",
+    "weathered"
+  ],
+  "preview_image": "assets/pbr_material/ph_tex_short_bricks_floor/preview.png",
+  "turntable_image": "assets/pbr_material/ph_tex_short_bricks_floor/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/ph_tex_short_bricks_floor/ph_tex_short_bricks_floor_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_short_bricks_floor/ph_tex_short_bricks_floor_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1416084,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "d2f01a9cdb3e73c94b7d6c0937af44f5cbfe1d3843fbf2bd6a15f543d1d20974"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5737320,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "4f7352248c3494bea9f8f9cfe95acfaae8e9210c29c9bc63800e64cfef91c97e"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 5083856,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "eb5a95593e0a6611ccb125299ce5c931484636c5fc9ad722e53575f56a125ee7"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 780092,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "b874db9e843ed3f443e55f790fc73045567445191932f1c6ebe29d33ff737415",
+      "repo_file": "assets/pbr_material/ph_tex_short_bricks_floor/ph_tex_short_bricks_floor_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_short_bricks_floor/ph_tex_short_bricks_floor_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 912720,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "f923d6c46a515fbacc46054851b11ee980ceb907efa99b5cc261a3ffbe819824",
+      "repo_file": "assets/pbr_material/ph_tex_short_bricks_floor/ph_tex_short_bricks_floor_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_short_bricks_floor/ph_tex_short_bricks_floor_web.glb"
+    }
+  }
+}

@@ -1,0 +1,159 @@
+{
+  "asset_id": "ph_tex_teak_veneer",
+  "name": "Teak Veneer PBR",
+  "name_ko": "Teak Veneer PBR 재질",
+  "description": "Photoscanned CC0 PBR texture set from Poly Haven (teak_veneer).",
+  "description_ko": "",
+  "category": "pbr_material",
+  "subcategory": "wood",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Jenelle van Heerden",
+  "source_url": "https://polyhaven.com/a/teak_veneer",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/teak_veneer/teak_veneer_diff_2k.jpg",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Teak Veneer PBR' by Jenelle van Heerden via Poly Haven (https://polyhaven.com/a/teak_veneer) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Teak Veneer PBR' by Jenelle van Heerden via Poly Haven (https://polyhaven.com/a/teak_veneer) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 3,581,432 B (8,832 tris) -> WEB 615,396 B (8,832 tris, meshopt) / VR 545,880 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "6208d7846ecd235200ab0856650cf02c804df0d1c21231c9f24546df6dc33d86",
+  "downloaded_at": "2026-12-26T06:55:09Z",
+  "verified_at": "2026-12-26T06:55:09Z",
+  "tags": [
+    "wood",
+    "texture",
+    "natural wood grain",
+    "teak wood",
+    "grain",
+    "brown",
+    "cc0",
+    "natural wood",
+    "natural veneer",
+    "teak",
+    "wood grain",
+    "natural",
+    "polyhaven",
+    "pbr",
+    "4k",
+    "natural grain"
+  ],
+  "preview_image": "assets/pbr_material/ph_tex_teak_veneer/preview.png",
+  "turntable_image": "assets/pbr_material/ph_tex_teak_veneer/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/ph_tex_teak_veneer/ph_tex_teak_veneer_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_teak_veneer/ph_tex_teak_veneer_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1118760,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "3a3562100173b1067058f5bbfa6090167e0369d070f9e288a131c4fea5979206"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 4234896,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "1bb8c53f2067755a3d87e81bf140eb7bd1cae9359f02016c3869165404922ffb"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 3581432,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "6208d7846ecd235200ab0856650cf02c804df0d1c21231c9f24546df6dc33d86"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 545880,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "7dafd1482eae0a486a1069c2ba4f1da95af2c9be46dda6ade7a46bc77a82b620",
+      "repo_file": "assets/pbr_material/ph_tex_teak_veneer/ph_tex_teak_veneer_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_teak_veneer/ph_tex_teak_veneer_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 615396,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "4e6cf65ace346e4bc02d0ca89d9c0fd15a1c31c6a1a0d69e53e31f0a97706d41",
+      "repo_file": "assets/pbr_material/ph_tex_teak_veneer/ph_tex_teak_veneer_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_teak_veneer/ph_tex_teak_veneer_web.glb"
+    }
+  }
+}

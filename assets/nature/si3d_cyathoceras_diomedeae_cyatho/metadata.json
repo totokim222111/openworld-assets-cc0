@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_cyathoceras_diomedeae_cyatho",
+  "name": "Cyathoceras diomedeae",
+  "name_ko": "Cyathoceras diomedeae (스미소니언 어류 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Cyathoceras diomedeae).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Cyathoceras diomedeae).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:40cdd7aa-be89-433b-bc6e-5bb43d5c25ae/Cyathoceras_diomedeae-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Cyathoceras diomedeae' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Cyathoceras diomedeae' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 15018,
+    "triangles": 20000,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0208,
+        0,
+        -0.0185
+      ],
+      "max": [
+        0.0208,
+        0.0228,
+        0.0185
+      ],
+      "size": [
+        0.0416,
+        0.0228,
+        0.037
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 176,564 B (20,000 tris) -> WEB 425,268 B (20,000 tris, meshopt) / VR 318,204 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "c3c6a5cf471bf955a8c7acc31cace3da9716f42806323c97546e90806cc3d4e5",
+  "downloaded_at": "2026-12-26T06:52:19Z",
+  "verified_at": "2026-12-26T06:52:19Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "어류 표본"
+  ],
+  "preview_image": "assets/nature/si3d_cyathoceras_diomedeae_cyatho/preview.png",
+  "turntable_image": "assets/nature/si3d_cyathoceras_diomedeae_cyatho/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 3668,
+      "vertices": 302,
+      "triangles": 600,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "6621ae6ecfbbbc11a0fdac2c041629e2e9f9dbd4b603b0895b2179f90bd6befe",
+      "repo_file": "assets/nature/si3d_cyathoceras_diomedeae_cyatho/si3d_cyathoceras_diomedeae_cyatho_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_cyathoceras_diomedeae_cyatho/si3d_cyathoceras_diomedeae_cyatho_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 181604,
+      "vertices": 15018,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "b9296bd6ec42df39f12822d0fe74a914b5db9b8fb3b87e62215f2080380bbc1e"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 163708,
+      "vertices": 15018,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "34dd527a7d06dd5d2fe42ade992ab67d2efa0c2caeace09825743918b0e85058"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 176564,
+      "vertices": 15018,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "c3c6a5cf471bf955a8c7acc31cace3da9716f42806323c97546e90806cc3d4e5"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 318204,
+      "vertices": 10243,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "09dfa175f057725a2ca4166352d9f1941f0ae3769d5c8683f5d5b09c0967a59e",
+      "repo_file": "assets/nature/si3d_cyathoceras_diomedeae_cyatho/si3d_cyathoceras_diomedeae_cyatho_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_cyathoceras_diomedeae_cyatho/si3d_cyathoceras_diomedeae_cyatho_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 425268,
+      "vertices": 15018,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "2a33dbf4f1a73cabd50be12502fe183d75c91b329bc3a07384517de0d996180b",
+      "repo_file": "assets/nature/si3d_cyathoceras_diomedeae_cyatho/si3d_cyathoceras_diomedeae_cyatho_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_cyathoceras_diomedeae_cyatho/si3d_cyathoceras_diomedeae_cyatho_web.glb"
+    }
+  }
+}

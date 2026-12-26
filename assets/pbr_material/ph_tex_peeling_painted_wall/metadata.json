@@ -1,0 +1,159 @@
+{
+  "asset_id": "ph_tex_peeling_painted_wall",
+  "name": "Peeling Painted Wall PBR",
+  "name_ko": "Peeling Painted Wall PBR 재질",
+  "description": "Photoscanned CC0 PBR texture set from Poly Haven (peeling_painted_wall).",
+  "description_ko": "",
+  "category": "pbr_material",
+  "subcategory": "wall",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Dimitrios Savva",
+  "source_url": "https://polyhaven.com/a/peeling_painted_wall",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/peeling_painted_wall/peeling_painted_wall_diff_2k.jpg",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Peeling Painted Wall PBR' by Dimitrios Savva via Poly Haven (https://polyhaven.com/a/peeling_painted_wall) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Peeling Painted Wall PBR' by Dimitrios Savva via Poly Haven (https://polyhaven.com/a/peeling_painted_wall) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 3,617,856 B (8,832 tris) -> WEB 614,108 B (8,832 tris, meshopt) / VR 551,476 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "bfc01bb16b9cd055dd736d4b855a3544d84e1d4e4a15bb2212c5e0896bf5a59d",
+  "downloaded_at": "2026-12-26T06:52:32Z",
+  "verified_at": "2026-12-26T06:52:32Z",
+  "tags": [
+    "scuffed",
+    "deteriorated",
+    "texture",
+    "flaking",
+    "peeling paint",
+    "cc0",
+    "scratched",
+    "painted",
+    "cracked",
+    "polyhaven",
+    "cracking paint",
+    "pbr",
+    "concrete",
+    "peeling",
+    "4k",
+    "wall"
+  ],
+  "preview_image": "assets/pbr_material/ph_tex_peeling_painted_wall/preview.png",
+  "turntable_image": "assets/pbr_material/ph_tex_peeling_painted_wall/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/ph_tex_peeling_painted_wall/ph_tex_peeling_painted_wall_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_peeling_painted_wall/ph_tex_peeling_painted_wall_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1117472,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "9082eec8cac974e35a862e748105fad030c906dd2b3b598d03bad4260290e9d5"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 4271320,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "f6eef3a5ec33a2a9c88e8072c4df7abda7a8c2d09012d93b1ddd65e98824334c"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 3617856,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "bfc01bb16b9cd055dd736d4b855a3544d84e1d4e4a15bb2212c5e0896bf5a59d"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 551476,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "6a091731c1b3b078861ff1715f8281e75a00c1f7afb65912d13e71351caf3f8f",
+      "repo_file": "assets/pbr_material/ph_tex_peeling_painted_wall/ph_tex_peeling_painted_wall_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_peeling_painted_wall/ph_tex_peeling_painted_wall_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 614108,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "9069f96415e0af16da27d2c8f817b0d1f65790b3ecb044699b16c1435da7bbba",
+      "repo_file": "assets/pbr_material/ph_tex_peeling_painted_wall/ph_tex_peeling_painted_wall_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_peeling_painted_wall/ph_tex_peeling_painted_wall_web.glb"
+    }
+  }
+}

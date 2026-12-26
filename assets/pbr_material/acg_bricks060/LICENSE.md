@@ -1,0 +1,38 @@
+# License & Provenance Record
+
+- **Asset ID**: `acg_bricks060`
+- **Asset Name**: Bricks060 PBR Material (Bricks060 PBR 재질 (4K CC0))
+- **Original Author / Creator**: Lennart Demes (ambientCG)
+- **Provider / Institution**: ambientCG
+- **Original Source URL**: https://ambientcg.com/view?id=Bricks060
+- **Original Download URL**: https://ambientcg.com/get?file=Bricks060_2K-JPG.zip
+- **License**: CC0 1.0 Universal (`GREEN` / `cc0`)
+- **License URL**: https://creativecommons.org/publicdomain/zero/1.0/
+- **Copyright Notice**: 'Bricks060 PBR Material' by Lennart Demes (ambientCG) via ambientCG (https://ambientcg.com/view?id=Bricks060) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.
+- **Verified Date**: 2026-12-26T07:08:12Z
+- **Downloaded Date**: 2026-12-26T07:08:12Z
+- **Original SHA-256 Checksum**: `a0dc1530f188b584aed1957a91007485ebdfa91f0028ecfcc254fa614398368b`
+
+## Usage Rights Matrix
+
+| Right / Obligation | Status |
+| :--- | :--- |
+| Free Download | `allowed` |
+| Commercial Use | `allowed` |
+| Modification & Optimization | `allowed` |
+| YouTube Monetized Video | `allowed` |
+| Commercial Game | `allowed` |
+| Web / WebXR Client Distribution | `allowed` |
+| Original Asset Redistribution | `allowed` |
+| Derived / Optimized Redistribution | `allowed` |
+| AI Training | `allowed` |
+| Attribution Required | `denied` |
+| ShareAlike Required | `denied` |
+
+## Required Attribution / Credits
+
+> 'Bricks060 PBR Material' by Lennart Demes (ambientCG) via ambientCG (https://ambientcg.com/view?id=Bricks060) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.
+
+## Modifications & Optimization History
+
+Normalized (meter-scale preserved); SOURCE 26,798,917 B (8,832 tris) -> WEB 883,480 B (8,832 tris, meshopt) / VR 756,368 B (8,832 tris, 1 drawcalls) + COLLISION mesh.

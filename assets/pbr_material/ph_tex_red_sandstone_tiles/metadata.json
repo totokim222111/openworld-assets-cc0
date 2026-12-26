@@ -1,0 +1,158 @@
+{
+  "asset_id": "ph_tex_red_sandstone_tiles",
+  "name": "Red Sandstone Tiles PBR",
+  "name_ko": "Red Sandstone Tiles PBR 재질",
+  "description": "Photoscanned CC0 PBR texture set from Poly Haven (red_sandstone_tiles).",
+  "description_ko": "",
+  "category": "pbr_material",
+  "subcategory": "floor",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Amal Kumar",
+  "source_url": "https://polyhaven.com/a/red_sandstone_tiles",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/red_sandstone_tiles/red_sandstone_tiles_diff_2k.jpg",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Red Sandstone Tiles PBR' by Amal Kumar via Poly Haven (https://polyhaven.com/a/red_sandstone_tiles) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Red Sandstone Tiles PBR' by Amal Kumar via Poly Haven (https://polyhaven.com/a/red_sandstone_tiles) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 3,823,076 B (8,832 tris) -> WEB 601,172 B (8,832 tris, meshopt) / VR 528,556 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "e2090ccea86b362b486f30fa78a51e3b1e82ea498e319900299816199111d685",
+  "downloaded_at": "2026-12-26T07:05:13Z",
+  "verified_at": "2026-12-26T07:05:13Z",
+  "tags": [
+    "paving",
+    "exterior",
+    "gritty",
+    "sandstone",
+    "chipped",
+    "texture",
+    "cc0",
+    "rough  ",
+    "rough",
+    "pbr",
+    "polyhaven",
+    "stone tiles",
+    "4k",
+    "stone blocks",
+    "coarse"
+  ],
+  "preview_image": "assets/pbr_material/ph_tex_red_sandstone_tiles/preview.png",
+  "turntable_image": "assets/pbr_material/ph_tex_red_sandstone_tiles/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/ph_tex_red_sandstone_tiles/ph_tex_red_sandstone_tiles_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_red_sandstone_tiles/ph_tex_red_sandstone_tiles_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1104536,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "80a01b012f190fd110e4aff75714d37cca4205b2f677ac5ed89f1a5f62d92508"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 4476544,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "5dbbab4dee152169e8e1846c39d942b04edf3a76e6d66ed45f451755692b9873"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 3823076,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "e2090ccea86b362b486f30fa78a51e3b1e82ea498e319900299816199111d685"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 528556,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "e5f43adb27a137076ceb16b4746aeab12661ce8eb6a8a0742b288e55b4ca48d2",
+      "repo_file": "assets/pbr_material/ph_tex_red_sandstone_tiles/ph_tex_red_sandstone_tiles_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_red_sandstone_tiles/ph_tex_red_sandstone_tiles_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 601172,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "de8e7d8ba7d34b2bc20df89b8cd4a6d56e25353ddc01f8a1020b573212ca046a",
+      "repo_file": "assets/pbr_material/ph_tex_red_sandstone_tiles/ph_tex_red_sandstone_tiles_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_red_sandstone_tiles/ph_tex_red_sandstone_tiles_web.glb"
+    }
+  }
+}

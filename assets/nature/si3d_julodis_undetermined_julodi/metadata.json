@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_julodis_undetermined_julodi",
+  "name": "Julodis undetermined",
+  "name_ko": "Julodis undetermined (스미소니언 곤충 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Julodis undetermined).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Julodis undetermined).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:4cc2228f-6772-4878-971d-04e4893c94cd/Julodis_undetermined-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Julodis undetermined' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Julodis undetermined' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 78705,
+    "triangles": 140100,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0075,
+        0,
+        -0.0186
+      ],
+      "max": [
+        0.0075,
+        0.0312,
+        0.0186
+      ],
+      "size": [
+        0.0151,
+        0.0312,
+        0.0371
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,249,156 B (140,100 tris) -> WEB 762,304 B (35,000 tris, meshopt) / VR 315,464 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "baa52fc0b1c1af4afba1dc8dca2c4746b358a0b32a05ba6bf00e95241f0abbbd",
+  "downloaded_at": "2026-12-26T07:02:55Z",
+  "verified_at": "2026-12-26T07:02:55Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "곤충 표본"
+  ],
+  "preview_image": "assets/nature/si3d_julodis_undetermined_julodi/preview.png",
+  "turntable_image": "assets/nature/si3d_julodis_undetermined_julodi/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 11096,
+      "vertices": 1397,
+      "triangles": 2800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "cb7906b51f36b72ab16378af00f83212db709eb5d23418f77eaf25fdf20cfddb",
+      "repo_file": "assets/nature/si3d_julodis_undetermined_julodi/si3d_julodis_undetermined_julodi_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_julodis_undetermined_julodi/si3d_julodis_undetermined_julodi_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 974024,
+      "vertices": 58211,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "f691da635bf2bd26840db98f261ff37acfad2cafb954cf97d4045ccf52774fdb"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1320680,
+      "vertices": 78702,
+      "triangles": 140096,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "79666f55e1866ea96c77b9fbb172cbb42e704bbb5d0ba7d1cc09d03f64af8253"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1249156,
+      "vertices": 78705,
+      "triangles": 140100,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "baa52fc0b1c1af4afba1dc8dca2c4746b358a0b32a05ba6bf00e95241f0abbbd"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 315464,
+      "vertices": 9309,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "c354a2b60306c89be38fa634bac7c5b999f15a61821e2056a74b4fa03e66d273",
+      "repo_file": "assets/nature/si3d_julodis_undetermined_julodi/si3d_julodis_undetermined_julodi_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_julodis_undetermined_julodi/si3d_julodis_undetermined_julodi_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 762304,
+      "vertices": 23828,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "567b40d7439967d0cc772f2a09a94dc2824825c60686b0ff8585c79cd3929d0f",
+      "repo_file": "assets/nature/si3d_julodis_undetermined_julodi/si3d_julodis_undetermined_julodi_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_julodis_undetermined_julodi/si3d_julodis_undetermined_julodi_web.glb"
+    }
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "asset_id": "si3d_1903_wright_flyer_1903_w",
+  "name": "1903 Wright Flyer",
+  "name_ko": "1903 Wright Flyer (1903 라이트 플라이어 항공기)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (1903 Wright Flyer).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (1903 Wright Flyer).",
+  "category": "vehicle",
+  "subcategory": "smithsonian_hero",
+  "asset_tier": "S",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:d8c62e5e-4ebc-11ea-b77f-2e728ce88125/resources/1903WrightFlyer-100k-2048_std_draco.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'1903 Wright Flyer' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'1903 Wright Flyer' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 94180,
+    "triangles": 99999,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -6.1446,
+        0,
+        -3.2184
+      ],
+      "max": [
+        6.1446,
+        2.7649,
+        3.2184
+      ],
+      "size": [
+        12.2892,
+        2.7649,
+        6.4368
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 630,156 B (99,999 tris) -> WEB 1,128,060 B (44,991 tris, meshopt) / VR 898,680 B (32,399 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "eacaea3ffefa99951b637062043c4b62c7d9438ce5b77870e166e073b5607cfc",
+  "downloaded_at": "2026-12-26T07:07:34Z",
+  "verified_at": "2026-12-26T07:07:34Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "hero",
+    "vehicle",
+    "wright flyer"
+  ],
+  "preview_image": "assets/vehicle/si3d_1903_wright_flyer_1903_w/preview.png",
+  "turntable_image": "assets/vehicle/si3d_1903_wright_flyer_1903_w/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 14000,
+      "vertices": 1482,
+      "triangles": 1967,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c2ec4cbff9238f6cddaf19373b933b42e367111ce94570d1537ac220af3d31b5",
+      "repo_file": "assets/vehicle/si3d_1903_wright_flyer_1903_w/si3d_1903_wright_flyer_1903_w_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/vehicle/si3d_1903_wright_flyer_1903_w/si3d_1903_wright_flyer_1903_w_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 431796,
+      "vertices": 94186,
+      "triangles": 99357,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "5a327e843f316be05cbbd809cefbfeb9b3481367dc764f9aada640f1988f3e6f"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 459400,
+      "vertices": 94186,
+      "triangles": 99357,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "4bf392dc90df0fd4d0c9daf0f4071db0467426996e8274f4cce9d622b4e44c4c"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 630156,
+      "vertices": 94180,
+      "triangles": 99999,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "eacaea3ffefa99951b637062043c4b62c7d9438ce5b77870e166e073b5607cfc"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 898680,
+      "vertices": 47639,
+      "triangles": 32399,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "346e66832b7a027ee50c304be5b87654e12605446ba6a23214571005cbb994a5",
+      "repo_file": "assets/vehicle/si3d_1903_wright_flyer_1903_w/si3d_1903_wright_flyer_1903_w_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/vehicle/si3d_1903_wright_flyer_1903_w/si3d_1903_wright_flyer_1903_w_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1128060,
+      "vertices": 58252,
+      "triangles": 44991,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "7e6230ca38fe8454bcf69aeb5abf2dd14a28a5d1607e5f4712c3b1eefe3e5941",
+      "repo_file": "assets/vehicle/si3d_1903_wright_flyer_1903_w/si3d_1903_wright_flyer_1903_w_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/vehicle/si3d_1903_wright_flyer_1903_w/si3d_1903_wright_flyer_1903_w_web.glb"
+    }
+  }
+}

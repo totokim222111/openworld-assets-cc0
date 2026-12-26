@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_phococetus_sp_mandible_fragment_phococ",
+  "name": "Phococetus ? sp: mandible fragment",
+  "name_ko": "Phococetus ? sp: mandible fragment (스미소니언 고래 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Phococetus ? sp: mandible fragment).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Phococetus ? sp: mandible fragment).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "S",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:b1a04b98-c12f-4123-8093-af32c20ce5f3/Phococetus_-_sp-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Phococetus ? sp: mandible fragment' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Phococetus ? sp: mandible fragment' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 12560,
+    "triangles": 20000,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0317,
+        0,
+        -0.015
+      ],
+      "max": [
+        0.0317,
+        0.0529,
+        0.015
+      ],
+      "size": [
+        0.0634,
+        0.0529,
+        0.03
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 148,276 B (20,000 tris) -> WEB 372,336 B (20,000 tris, meshopt) / VR 274,696 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "7a3867c7a34b885266a014b9e49654ce7f83a4b233b361b24f721db539055bd7",
+  "downloaded_at": "2026-12-26T06:44:21Z",
+  "verified_at": "2026-12-26T06:44:21Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "고래 표본"
+  ],
+  "preview_image": "assets/nature/si3d_phococetus_sp_mandible_fragment_phococ/preview.png",
+  "turntable_image": "assets/nature/si3d_phococetus_sp_mandible_fragment_phococ/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 3592,
+      "vertices": 302,
+      "triangles": 600,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c106a2d533643e213a7d186857bc917660df973759c2ff2c89b10f3e004faede",
+      "repo_file": "assets/nature/si3d_phococetus_sp_mandible_fragment_phococ/si3d_phococetus_sp_mandible_fragment_phococ_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_phococetus_sp_mandible_fragment_phococ/si3d_phococetus_sp_mandible_fragment_phococ_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 166308,
+      "vertices": 12560,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "7a640845d24baed8f7106496838281c318c032db985cd92376168a028a2232c7"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 149820,
+      "vertices": 12560,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "cb6bd0cba6c6e7459a3559d5c27b1cb8cca3a93a707648acba9bd66a1629d320"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 148276,
+      "vertices": 12560,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "7a3867c7a34b885266a014b9e49654ce7f83a4b233b361b24f721db539055bd7"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 274696,
+      "vertices": 8307,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "9abee8dabfd02f92f84deec1d1058d36099cb43c1dc8728350b4808ec791ceef",
+      "repo_file": "assets/nature/si3d_phococetus_sp_mandible_fragment_phococ/si3d_phococetus_sp_mandible_fragment_phococ_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_phococetus_sp_mandible_fragment_phococ/si3d_phococetus_sp_mandible_fragment_phococ_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 372336,
+      "vertices": 12560,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "e65b53a15378edf19657918ea5623485c76e72d96f03733bcbf66f1aa37ee8ab",
+      "repo_file": "assets/nature/si3d_phococetus_sp_mandible_fragment_phococ/si3d_phococetus_sp_mandible_fragment_phococ_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_phococetus_sp_mandible_fragment_phococ/si3d_phococetus_sp_mandible_fragment_phococ_web.glb"
+    }
+  }
+}

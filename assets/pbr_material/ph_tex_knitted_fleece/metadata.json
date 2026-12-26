@@ -1,0 +1,160 @@
+{
+  "asset_id": "ph_tex_knitted_fleece",
+  "name": "Knitted Fleece PBR",
+  "name_ko": "Knitted Fleece PBR 재질",
+  "description": "Photoscanned CC0 PBR texture set from Poly Haven (knitted_fleece).",
+  "description_ko": "",
+  "category": "pbr_material",
+  "subcategory": "fabric",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "colormass, Rico Cilliers",
+  "source_url": "https://polyhaven.com/a/knitted_fleece",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/knitted_fleece/knitted_fleece_diff_2k.jpg",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Knitted Fleece PBR' by colormass, Rico Cilliers via Poly Haven (https://polyhaven.com/a/knitted_fleece) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Knitted Fleece PBR' by colormass, Rico Cilliers via Poly Haven (https://polyhaven.com/a/knitted_fleece) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 5,494,944 B (8,832 tris) -> WEB 1,413,380 B (8,832 tris, meshopt) / VR 1,226,288 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "2fe1046b73ac3184b25f5b8b871667dc6ea9d1e56ca0956b4376aa395a970a87",
+  "downloaded_at": "2026-12-26T06:51:43Z",
+  "verified_at": "2026-12-26T06:51:43Z",
+  "tags": [
+    "insulating",
+    "4k",
+    "texture",
+    "brown",
+    "cc0",
+    "jersey",
+    "knitted",
+    "woven",
+    "soft",
+    "textile ",
+    "winter wear",
+    "polyhaven",
+    "dense weave",
+    "fleece",
+    "warm",
+    "pbr",
+    "knit"
+  ],
+  "preview_image": "assets/pbr_material/ph_tex_knitted_fleece/preview.png",
+  "turntable_image": "assets/pbr_material/ph_tex_knitted_fleece/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/ph_tex_knitted_fleece/ph_tex_knitted_fleece_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_knitted_fleece/ph_tex_knitted_fleece_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1916740,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "2e166ff86fd2030f1c9778e4204b5f6ced19d12eb35b11e502b9993db70f5009"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 6148416,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "768e818f8de23a49011619ca5209a7430bfee2bb84e3e974a8d7dcb3a31134e1"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 5494944,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "2fe1046b73ac3184b25f5b8b871667dc6ea9d1e56ca0956b4376aa395a970a87"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1226288,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "b9c0f590cba197166f81c501e51dd4f01e7eab230bd1a9f31041bed75487dfa7",
+      "repo_file": "assets/pbr_material/ph_tex_knitted_fleece/ph_tex_knitted_fleece_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_knitted_fleece/ph_tex_knitted_fleece_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1413380,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "c2767f263307320a9272b711f4736e133e9907c07a2e8d831fefa6cb04cb4672",
+      "repo_file": "assets/pbr_material/ph_tex_knitted_fleece/ph_tex_knitted_fleece_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_knitted_fleece/ph_tex_knitted_fleece_web.glb"
+    }
+  }
+}

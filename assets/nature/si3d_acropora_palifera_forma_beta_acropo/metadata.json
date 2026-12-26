@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_acropora_palifera_forma_beta_acropo",
+  "name": "Acropora palifera forma beta",
+  "name_ko": "Acropora palifera forma beta (스미소니언 해양 생물)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Acropora palifera forma beta).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Acropora palifera forma beta).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:0d426cfe-ae64-493e-9f75-3b1d52017e93/Acropora_palifera_forma_beta-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Acropora palifera forma beta' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Acropora palifera forma beta' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 13421,
+    "triangles": 20000,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.1252,
+        0,
+        -0.0692
+      ],
+      "max": [
+        0.1252,
+        0.146,
+        0.0692
+      ],
+      "size": [
+        0.2504,
+        0.146,
+        0.1384
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 173,388 B (20,000 tris) -> WEB 413,152 B (20,000 tris, meshopt) / VR 312,764 B (11,998 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "efaacb293c167226910fe6da757011cbe98a07a89ffff148f3ff65fc6dd2adf1",
+  "downloaded_at": "2026-12-26T06:43:18Z",
+  "verified_at": "2026-12-26T06:43:18Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "해양 생물"
+  ],
+  "preview_image": "assets/nature/si3d_acropora_palifera_forma_beta_acropo/preview.png",
+  "turntable_image": "assets/nature/si3d_acropora_palifera_forma_beta_acropo/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 3516,
+      "vertices": 302,
+      "triangles": 600,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "9644246a89e284f3f2ab1c5ad3a8635937849f5de165bf92a28e7ca819d3eee6",
+      "repo_file": "assets/nature/si3d_acropora_palifera_forma_beta_acropo/si3d_acropora_palifera_forma_beta_acropo_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_acropora_palifera_forma_beta_acropo/si3d_acropora_palifera_forma_beta_acropo_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 199648,
+      "vertices": 13421,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "2a93cad03ca92b046a50bf451c674450e99194e4a02eaf92deb8358aa5bd1f30"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 166764,
+      "vertices": 13421,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "714937ef045b1dfc8f362b400a7ede500b23a3cc2805dcd557af879811f285cd"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 173388,
+      "vertices": 13421,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "efaacb293c167226910fe6da757011cbe98a07a89ffff148f3ff65fc6dd2adf1"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 312764,
+      "vertices": 9037,
+      "triangles": 11998,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "7ca85a90a7e92ff117983f785a8675c9288185d3811ed143dc542aea4e10570e",
+      "repo_file": "assets/nature/si3d_acropora_palifera_forma_beta_acropo/si3d_acropora_palifera_forma_beta_acropo_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_acropora_palifera_forma_beta_acropo/si3d_acropora_palifera_forma_beta_acropo_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 413152,
+      "vertices": 13421,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "5b271385f6047d759baa77500d130e53052def365ab25162f9d192522c181e47",
+      "repo_file": "assets/nature/si3d_acropora_palifera_forma_beta_acropo/si3d_acropora_palifera_forma_beta_acropo_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_acropora_palifera_forma_beta_acropo/si3d_acropora_palifera_forma_beta_acropo_web.glb"
+    }
+  }
+}

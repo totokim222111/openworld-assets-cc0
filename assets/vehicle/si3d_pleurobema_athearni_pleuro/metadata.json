@@ -1,0 +1,149 @@
+{
+  "asset_id": "si3d_pleurobema_athearni_pleuro",
+  "name": "Pleurobema athearni",
+  "name_ko": "Pleurobema athearni (스피릿 오브 세인트루이스 항공기)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Pleurobema athearni).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Pleurobema athearni).",
+  "category": "vehicle",
+  "subcategory": "smithsonian_hero",
+  "asset_tier": "S",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:a5125c76-adf0-42b7-8444-80ba038db745/Pleurobema_athearni-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Pleurobema athearni' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Pleurobema athearni' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 78812,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0326,
+        0,
+        -0.0389
+      ],
+      "max": [
+        0.0326,
+        0.0374,
+        0.0389
+      ],
+      "size": [
+        0.0652,
+        0.0374,
+        0.0778
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,147,044 B (150,000 tris) -> WEB 1,145,140 B (45,000 tris, meshopt) / VR 445,504 B (18,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "effa6c60a34484778a634a68a2057ab5f17984d3341b81f83f5eeea0f7f95eda",
+  "downloaded_at": "2026-12-26T07:07:52Z",
+  "verified_at": "2026-12-26T07:07:52Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "hero",
+    "vehicle",
+    "spirit of st louis"
+  ],
+  "preview_image": "assets/vehicle/si3d_pleurobema_athearni_pleuro/preview.png",
+  "turntable_image": "assets/vehicle/si3d_pleurobema_athearni_pleuro/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 11792,
+      "vertices": 1502,
+      "triangles": 3000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "646186a05f1bcdac296cb11497158771a63e2bc0bdb91724cfcc68f7af9e21a6",
+      "repo_file": "assets/vehicle/si3d_pleurobema_athearni_pleuro/si3d_pleurobema_athearni_pleuro_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/vehicle/si3d_pleurobema_athearni_pleuro/si3d_pleurobema_athearni_pleuro_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 939356,
+      "vertices": 63728,
+      "triangles": 120000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "26bf1d6962c0935d08f04001f19f81b4c59b191ae042d8edbc0fe1b5ebc7f8c4"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1244044,
+      "vertices": 78812,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "66b8861e19603b3a91b384ac60f2f7f732582568876813f8c8afa2b0e2a8d848"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1147044,
+      "vertices": 78812,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "effa6c60a34484778a634a68a2057ab5f17984d3341b81f83f5eeea0f7f95eda"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 445504,
+      "vertices": 11313,
+      "triangles": 18000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "c4eef37b3c92288de3de900ba25d6a2c01d856e3db03927f31f32dce6440c50b",
+      "repo_file": "assets/vehicle/si3d_pleurobema_athearni_pleuro/si3d_pleurobema_athearni_pleuro_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/vehicle/si3d_pleurobema_athearni_pleuro/si3d_pleurobema_athearni_pleuro_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1145140,
+      "vertices": 25639,
+      "triangles": 45000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "6ce6710890022d780c5046ee69080a59d5a027c00bf68764ce9cc89a9d4a1c7a",
+      "repo_file": "assets/vehicle/si3d_pleurobema_athearni_pleuro/si3d_pleurobema_athearni_pleuro_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/vehicle/si3d_pleurobema_athearni_pleuro/si3d_pleurobema_athearni_pleuro_web.glb"
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_goniosoma_quadrimaculatum_gonios",
+  "name": "Goniosoma quadrimaculatum",
+  "name_ko": "Goniosoma quadrimaculatum (스미소니언 갑각류 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Goniosoma quadrimaculatum).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Goniosoma quadrimaculatum).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:28a32285-db66-420a-bc26-70577cdf0a23/Goniosoma_quadrimaculatum-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Goniosoma quadrimaculatum' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Goniosoma quadrimaculatum' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 86944,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0522,
+        0,
+        -0.0245
+      ],
+      "max": [
+        0.0522,
+        0.0625,
+        0.0245
+      ],
+      "size": [
+        0.1044,
+        0.0625,
+        0.0491
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,983,656 B (150,000 tris) -> WEB 962,424 B (35,000 tris, meshopt) / VR 383,552 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "874ebda0b127d827d51009e3800ecbb08f00cf49ed42d9a483f0c70acc6e8f18",
+  "downloaded_at": "2026-12-26T07:03:10Z",
+  "verified_at": "2026-12-26T07:03:10Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "갑각류 표본"
+  ],
+  "preview_image": "assets/nature/si3d_goniosoma_quadrimaculatum_gonios/preview.png",
+  "turntable_image": "assets/nature/si3d_goniosoma_quadrimaculatum_gonios/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 12076,
+      "vertices": 1477,
+      "triangles": 2996,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "aad532e2e66c3d7f4819758c49092106735726e7cd2b97209b2c1b123a8f0e43",
+      "repo_file": "assets/nature/si3d_goniosoma_quadrimaculatum_gonios/si3d_goniosoma_quadrimaculatum_gonios_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_goniosoma_quadrimaculatum_gonios/si3d_goniosoma_quadrimaculatum_gonios_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1511364,
+      "vertices": 61666,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "d9caf0c9193343110fd53be76bc977c1a9718fe2aab95de1af1b1af9607b227c"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2041432,
+      "vertices": 86935,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "e1a7f5ef8d19dfc962c843c21622e122ca1597fa6873b677a0a9cac7e2e297a0"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1983656,
+      "vertices": 86944,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "874ebda0b127d827d51009e3800ecbb08f00cf49ed42d9a483f0c70acc6e8f18"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 383552,
+      "vertices": 10575,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "3bb3c0bb26c985521e29c455d4f46f5e0a8e7740ed90679b5965146ad480d74f",
+      "repo_file": "assets/nature/si3d_goniosoma_quadrimaculatum_gonios/si3d_goniosoma_quadrimaculatum_gonios_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_goniosoma_quadrimaculatum_gonios/si3d_goniosoma_quadrimaculatum_gonios_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 962424,
+      "vertices": 26447,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "1a1f55c10c597f1e5035d857b805ea3278ed697651e58de22b7b6a1b591e58f9",
+      "repo_file": "assets/nature/si3d_goniosoma_quadrimaculatum_gonios/si3d_goniosoma_quadrimaculatum_gonios_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_goniosoma_quadrimaculatum_gonios/si3d_goniosoma_quadrimaculatum_gonios_web.glb"
+    }
+  }
+}

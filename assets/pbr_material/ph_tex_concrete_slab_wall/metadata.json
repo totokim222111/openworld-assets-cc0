@@ -1,0 +1,161 @@
+{
+  "asset_id": "ph_tex_concrete_slab_wall",
+  "name": "Concrete Slab Wall PBR",
+  "name_ko": "Concrete Slab Wall PBR 재질",
+  "description": "Photoscanned CC0 PBR texture set from Poly Haven (concrete_slab_wall).",
+  "description_ko": "",
+  "category": "pbr_material",
+  "subcategory": "wall",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Dimitrios Savva",
+  "source_url": "https://polyhaven.com/a/concrete_slab_wall",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/concrete_slab_wall/concrete_slab_wall_diff_2k.jpg",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Concrete Slab Wall PBR' by Dimitrios Savva via Poly Haven (https://polyhaven.com/a/concrete_slab_wall) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Concrete Slab Wall PBR' by Dimitrios Savva via Poly Haven (https://polyhaven.com/a/concrete_slab_wall) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 3,869,136 B (8,832 tris) -> WEB 545,300 B (8,832 tris, meshopt) / VR 482,776 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "02d457ad6c41b32a8be9d027b3f594f4d1d9ceed7ec794cdbe050f855e131360",
+  "downloaded_at": "2026-12-26T07:03:50Z",
+  "verified_at": "2026-12-26T07:03:50Z",
+  "tags": [
+    "worn",
+    "chipped",
+    "exterior",
+    "texture",
+    "cc0",
+    "rough",
+    "scratched",
+    "cracked",
+    "polyhaven",
+    "cracked cement",
+    "cement",
+    "pbr",
+    "old",
+    "concrete",
+    "4k",
+    "wall",
+    "coarse",
+    "weathered"
+  ],
+  "preview_image": "assets/pbr_material/ph_tex_concrete_slab_wall/preview.png",
+  "turntable_image": "assets/pbr_material/ph_tex_concrete_slab_wall/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/ph_tex_concrete_slab_wall/ph_tex_concrete_slab_wall_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_concrete_slab_wall/ph_tex_concrete_slab_wall_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1048664,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "63955f13b62ac20cb7290e6e17916daf3a740034518a9462034b913c6cf4e4f8"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 4522600,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "5ffbf4cc34a266d9f68635a63ba45f1d6091f5688ee888d51600f9b5ad5645e5"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 3869136,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "02d457ad6c41b32a8be9d027b3f594f4d1d9ceed7ec794cdbe050f855e131360"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 482776,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "05dfd3454857d33b5eb3718e2fef18491caffdf45cc967ac148a14ba8b5a8f32",
+      "repo_file": "assets/pbr_material/ph_tex_concrete_slab_wall/ph_tex_concrete_slab_wall_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_concrete_slab_wall/ph_tex_concrete_slab_wall_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 545300,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "dd401e462133ce38bc55ced9ab24d77b8c04ec98376c2e9090265a707cd6002d",
+      "repo_file": "assets/pbr_material/ph_tex_concrete_slab_wall/ph_tex_concrete_slab_wall_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_concrete_slab_wall/ph_tex_concrete_slab_wall_web.glb"
+    }
+  }
+}

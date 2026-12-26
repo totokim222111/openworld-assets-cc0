@@ -1,0 +1,158 @@
+{
+  "asset_id": "ph_tex_brick_villa_floor",
+  "name": "Brick Villa Floor PBR",
+  "name_ko": "Brick Villa Floor PBR 재질",
+  "description": "Photoscanned CC0 PBR texture set from Poly Haven (brick_villa_floor).",
+  "description_ko": "",
+  "category": "pbr_material",
+  "subcategory": "floor",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Dimitrios Savva",
+  "source_url": "https://polyhaven.com/a/brick_villa_floor",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/brick_villa_floor/brick_villa_floor_diff_2k.jpg",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Brick Villa Floor PBR' by Dimitrios Savva via Poly Haven (https://polyhaven.com/a/brick_villa_floor) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Brick Villa Floor PBR' by Dimitrios Savva via Poly Haven (https://polyhaven.com/a/brick_villa_floor) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 5,171,440 B (8,832 tris) -> WEB 1,065,048 B (8,832 tris, meshopt) / VR 942,700 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "3a891de6a9bdc517f9ef574ba6dc993d48b6fb63b28057e4263623530445cf07",
+  "downloaded_at": "2026-12-26T07:03:00Z",
+  "verified_at": "2026-12-26T07:03:00Z",
+  "tags": [
+    "outdoor",
+    "patterned",
+    "4k",
+    "outdoor flooring",
+    "texture",
+    "cc0",
+    "floor",
+    "bricks",
+    "rough",
+    "rough  ",
+    "pbr",
+    "polyhaven",
+    "brick",
+    "interlocking bricks",
+    "pattern"
+  ],
+  "preview_image": "assets/pbr_material/ph_tex_brick_villa_floor/preview.png",
+  "turntable_image": "assets/pbr_material/ph_tex_brick_villa_floor/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/ph_tex_brick_villa_floor/ph_tex_brick_villa_floor_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_brick_villa_floor/ph_tex_brick_villa_floor_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1568412,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "d29c7ec2c73cd4da6215e4467aa23776b5620bf9661c719343826ce17c497638"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5824904,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "b960e4ea4ffa4998b9279652a4c75b4c1853930c0e152835515976630f77e083"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 5171440,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "3a891de6a9bdc517f9ef574ba6dc993d48b6fb63b28057e4263623530445cf07"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 942700,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "c07b66613b25be403704aae413d84a2e6ab7bc197656d3752aa1e3bf5fb20a60",
+      "repo_file": "assets/pbr_material/ph_tex_brick_villa_floor/ph_tex_brick_villa_floor_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_brick_villa_floor/ph_tex_brick_villa_floor_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1065048,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "c32b4866e83b3e1a27119afed3247ce3372a756a26172b6cf52c60452ae28f8c",
+      "repo_file": "assets/pbr_material/ph_tex_brick_villa_floor/ph_tex_brick_villa_floor_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_brick_villa_floor/ph_tex_brick_villa_floor_web.glb"
+    }
+  }
+}

@@ -1,0 +1,161 @@
+{
+  "asset_id": "ph_tex_climbing_wall_02",
+  "name": "Climbing Wall 02 PBR",
+  "name_ko": "Climbing Wall 02 PBR 재질",
+  "description": "Photoscanned CC0 PBR texture set from Poly Haven (climbing_wall_02).",
+  "description_ko": "",
+  "category": "pbr_material",
+  "subcategory": "wall",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Dimitrios Savva",
+  "source_url": "https://polyhaven.com/a/climbing_wall_02",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/climbing_wall_02/climbing_wall_02_diff_2k.jpg",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Climbing Wall 02 PBR' by Dimitrios Savva via Poly Haven (https://polyhaven.com/a/climbing_wall_02) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Climbing Wall 02 PBR' by Dimitrios Savva via Poly Haven (https://polyhaven.com/a/climbing_wall_02) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 3,538,744 B (8,832 tris) -> WEB 499,180 B (8,832 tris, meshopt) / VR 453,480 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "0cfecc4bd334f27301b49240aaaed1831b99840436cee88af4bc881aff56356f",
+  "downloaded_at": "2026-12-26T07:02:50Z",
+  "verified_at": "2026-12-26T07:02:50Z",
+  "tags": [
+    "climbing gym",
+    "climbing holds",
+    "handholds",
+    "texture",
+    "bouldering",
+    "cc0",
+    "climbing surface",
+    "rough",
+    "sport",
+    "polyhaven",
+    "climbing",
+    "grip",
+    "foothold",
+    "gym",
+    "pbr",
+    "concrete",
+    "4k",
+    "rock climbing"
+  ],
+  "preview_image": "assets/pbr_material/ph_tex_climbing_wall_02/preview.png",
+  "turntable_image": "assets/pbr_material/ph_tex_climbing_wall_02/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/ph_tex_climbing_wall_02/ph_tex_climbing_wall_02_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_climbing_wall_02/ph_tex_climbing_wall_02_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1002544,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "457c610d1c1b84ca6d597f628f3999018cd710972fe5325829b6ed2377720df2"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 4192208,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "13d99e6e666a5ea10ab039a659126c5bdd9d4db7cd041524c19a8a2ed70ee102"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 3538744,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "0cfecc4bd334f27301b49240aaaed1831b99840436cee88af4bc881aff56356f"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 453480,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "84026b993a4f1da4b338eaafe8b3f4e7b99aae2191168a3510384b822a97b867",
+      "repo_file": "assets/pbr_material/ph_tex_climbing_wall_02/ph_tex_climbing_wall_02_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_climbing_wall_02/ph_tex_climbing_wall_02_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 499180,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "7fe9d941570a63fbcd181da0793b673073269923be7b24bf6c38b2dbbf469bcc",
+      "repo_file": "assets/pbr_material/ph_tex_climbing_wall_02/ph_tex_climbing_wall_02_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_climbing_wall_02/ph_tex_climbing_wall_02_web.glb"
+    }
+  }
+}

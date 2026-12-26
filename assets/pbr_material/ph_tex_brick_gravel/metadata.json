@@ -1,0 +1,158 @@
+{
+  "asset_id": "ph_tex_brick_gravel",
+  "name": "Brick Gravel PBR",
+  "name_ko": "Brick Gravel PBR 재질",
+  "description": "Photoscanned CC0 PBR texture set from Poly Haven (brick_gravel).",
+  "description_ko": "",
+  "category": "pbr_material",
+  "subcategory": "outdoor",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Dimitrios Savva",
+  "source_url": "https://polyhaven.com/a/brick_gravel",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/brick_gravel/brick_gravel_diff_2k.jpg",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Brick Gravel PBR' by Dimitrios Savva via Poly Haven (https://polyhaven.com/a/brick_gravel) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Brick Gravel PBR' by Dimitrios Savva via Poly Haven (https://polyhaven.com/a/brick_gravel) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 5,613,712 B (8,832 tris) -> WEB 1,258,180 B (8,832 tris, meshopt) / VR 1,097,408 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "fac315093030c860e8371afa92250fc9a35263170e77535a6b514d41960dcc92",
+  "downloaded_at": "2026-12-26T07:05:42Z",
+  "verified_at": "2026-12-26T07:05:42Z",
+  "tags": [
+    "terracotta",
+    "aggregate",
+    "texture",
+    "crushed",
+    "cc0",
+    "broken pieces",
+    "rough",
+    "gravel",
+    "polyhaven",
+    "uneven",
+    "pbr",
+    "brick",
+    "4k",
+    "rubble",
+    "fragmented"
+  ],
+  "preview_image": "assets/pbr_material/ph_tex_brick_gravel/preview.png",
+  "turntable_image": "assets/pbr_material/ph_tex_brick_gravel/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/ph_tex_brick_gravel/ph_tex_brick_gravel_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_brick_gravel/ph_tex_brick_gravel_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1761540,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "433ea5135b690641c4d5791110ddae3854b2382f841a8e33992634a1d964c232"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 6267184,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "5e4e5c0ed388436bab938cc3bcfce4981222ca3a7171b370e0a8d857679a0492"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 5613712,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "fac315093030c860e8371afa92250fc9a35263170e77535a6b514d41960dcc92"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1097408,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "8c51bdb2a2a28e07af80780fb363dc2688633fd252cc3bf342d731e06cfe8617",
+      "repo_file": "assets/pbr_material/ph_tex_brick_gravel/ph_tex_brick_gravel_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_brick_gravel/ph_tex_brick_gravel_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1258180,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "086b4bd42e13dd7af76851390aa76f6840ef20cc5b723b29825843fdbdcc9836",
+      "repo_file": "assets/pbr_material/ph_tex_brick_gravel/ph_tex_brick_gravel_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_brick_gravel/ph_tex_brick_gravel_web.glb"
+    }
+  }
+}

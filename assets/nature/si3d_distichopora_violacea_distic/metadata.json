@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_distichopora_violacea_distic",
+  "name": "Distichopora violacea",
+  "name_ko": "Distichopora violacea (스미소니언 어류 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Distichopora violacea).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Distichopora violacea).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:14ebe2e4-c7e3-4faa-aafe-d4f29e06c5de/USNM_76340-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Distichopora violacea' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Distichopora violacea' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 19807,
+    "triangles": 20000,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -97.2679,
+        0,
+        -120.3671
+      ],
+      "max": [
+        97.2679,
+        76.8208,
+        120.3671
+      ],
+      "size": [
+        194.5358,
+        76.8208,
+        240.7342
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 252,360 B (20,000 tris) -> WEB 563,304 B (20,000 tris, meshopt) / VR 444,564 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "0229e4e16d4058345a1467ed66dac449a1e90f8a89186466e45ae70e7c832fc8",
+  "downloaded_at": "2026-12-26T06:52:15Z",
+  "verified_at": "2026-12-26T06:52:15Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "어류 표본"
+  ],
+  "preview_image": "assets/nature/si3d_distichopora_violacea_distic/preview.png",
+  "turntable_image": "assets/nature/si3d_distichopora_violacea_distic/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 4908,
+      "vertices": 281,
+      "triangles": 550,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "eaf75f2bde3671a57af669281eec7d0b72473a346b2f004dab56c0ae85cf418b",
+      "repo_file": "assets/nature/si3d_distichopora_violacea_distic/si3d_distichopora_violacea_distic_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_distichopora_violacea_distic/si3d_distichopora_violacea_distic_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 255196,
+      "vertices": 19807,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "fafda0251e7a20e7bff12fc8e3d3905187b08a26f843b660770cdce3f3374b5e"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 210184,
+      "vertices": 19807,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "5f9ce24eb37c0651e401445726700293178357fd61c0baab7fe70eb31070096f"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 252360,
+      "vertices": 19807,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "0229e4e16d4058345a1467ed66dac449a1e90f8a89186466e45ae70e7c832fc8"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 444564,
+      "vertices": 14191,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "ff28a3974629e82a55b74ac2cf8b382fdb0524f8ea56f475c4a99ec59d78674e",
+      "repo_file": "assets/nature/si3d_distichopora_violacea_distic/si3d_distichopora_violacea_distic_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_distichopora_violacea_distic/si3d_distichopora_violacea_distic_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 563304,
+      "vertices": 19807,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "5b8aa8f43c43593bcf42df955e0456a88c4863c096bb1fb00b5967e2d9f6a9f3",
+      "repo_file": "assets/nature/si3d_distichopora_violacea_distic/si3d_distichopora_violacea_distic_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_distichopora_violacea_distic/si3d_distichopora_violacea_distic_web.glb"
+    }
+  }
+}

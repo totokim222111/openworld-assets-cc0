@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_leptomithrax_sinensis_leptom",
+  "name": "Leptomithrax sinensis",
+  "name_ko": "Leptomithrax sinensis (스미소니언 갑각류 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Leptomithrax sinensis).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Leptomithrax sinensis).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:f9fc978d-7541-4141-9aa7-5e0681d12c8e/Leptomithrax_sinensis-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Leptomithrax sinensis' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Leptomithrax sinensis' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 81166,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0144,
+        0,
+        -0.0129
+      ],
+      "max": [
+        0.0144,
+        0.0287,
+        0.0129
+      ],
+      "size": [
+        0.0288,
+        0.0287,
+        0.0257
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,595,260 B (150,000 tris) -> WEB 785,416 B (35,000 tris, meshopt) / VR 310,888 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "c3a7e5608acf0d0c17002af14536c09f1a9b4965db47dfadc86fa07f6e7b66f1",
+  "downloaded_at": "2026-12-26T07:03:19Z",
+  "verified_at": "2026-12-26T07:03:19Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "갑각류 표본"
+  ],
+  "preview_image": "assets/nature/si3d_leptomithrax_sinensis_leptom/preview.png",
+  "turntable_image": "assets/nature/si3d_leptomithrax_sinensis_leptom/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 12540,
+      "vertices": 1491,
+      "triangles": 3000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "15a611fe2a4d2aff7bdf51a38f2bf5b5412d0c8c781b9a1f9c4746701279694c",
+      "repo_file": "assets/nature/si3d_leptomithrax_sinensis_leptom/si3d_leptomithrax_sinensis_leptom_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_leptomithrax_sinensis_leptom/si3d_leptomithrax_sinensis_leptom_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1151208,
+      "vertices": 55972,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "1a73f6f616f23e0c22b478c1df62141555df95d0290fbe20b8fd703ec3562b59"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1681976,
+      "vertices": 81163,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "6bbe06cf1e3672f8599a1dd6cd90485f9514e01a8cdec82b33a2243989cef816"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1595260,
+      "vertices": 81166,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "c3a7e5608acf0d0c17002af14536c09f1a9b4965db47dfadc86fa07f6e7b66f1"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 310888,
+      "vertices": 8317,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "2e2414d10db25dc5d00a7537f047032696a074045f63d3f2b39fb7d46f8215e6",
+      "repo_file": "assets/nature/si3d_leptomithrax_sinensis_leptom/si3d_leptomithrax_sinensis_leptom_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_leptomithrax_sinensis_leptom/si3d_leptomithrax_sinensis_leptom_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 785416,
+      "vertices": 22102,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "458f8023e79cb5c91fc8d436477e0bc6314a37641a2d7a399ef87b12e9ec3146",
+      "repo_file": "assets/nature/si3d_leptomithrax_sinensis_leptom/si3d_leptomithrax_sinensis_leptom_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_leptomithrax_sinensis_leptom/si3d_leptomithrax_sinensis_leptom_web.glb"
+    }
+  }
+}

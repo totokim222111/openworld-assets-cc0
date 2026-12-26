@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_fungia_vaughani_fungia",
+  "name": "Fungia vaughani",
+  "name_ko": "Fungia vaughani (스미소니언 어류 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Fungia vaughani).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Fungia vaughani).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:8e7980d3-0bd9-4fd8-a98c-fb1942e4dc8f/Fungia_vaughani-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Fungia vaughani' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Fungia vaughani' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 16598,
+    "triangles": 20000,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0271,
+        0,
+        -0.0122
+      ],
+      "max": [
+        0.0271,
+        0.0488,
+        0.0122
+      ],
+      "size": [
+        0.0541,
+        0.0488,
+        0.0244
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 216,948 B (20,000 tris) -> WEB 493,112 B (20,000 tris, meshopt) / VR 372,684 B (11,998 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "110154538639440ac746e5852eaa98a34973945d8aa4a5c6007d31ff6698d711",
+  "downloaded_at": "2026-12-26T06:52:17Z",
+  "verified_at": "2026-12-26T06:52:17Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "어류 표본"
+  ],
+  "preview_image": "assets/nature/si3d_fungia_vaughani_fungia/preview.png",
+  "turntable_image": "assets/nature/si3d_fungia_vaughani_fungia/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 3692,
+      "vertices": 302,
+      "triangles": 600,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4289080a4270c57200b9aa45fdaff1b69c25d06464be899dc2ce97146fcc5da4",
+      "repo_file": "assets/nature/si3d_fungia_vaughani_fungia/si3d_fungia_vaughani_fungia_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_fungia_vaughani_fungia/si3d_fungia_vaughani_fungia_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 225856,
+      "vertices": 16598,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "6f451233af6e38b435d019f7c2d9cf53eb726914e32d55951a8d35c43707c659"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 193416,
+      "vertices": 16598,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "0eef9232fb38d24bcc709423821d5dd5bf4ead1c325e625650ae6990695d5d5a"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 216948,
+      "vertices": 16598,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "110154538639440ac746e5852eaa98a34973945d8aa4a5c6007d31ff6698d711"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 372684,
+      "vertices": 11179,
+      "triangles": 11998,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "d62fcc482799adc2e656a1f381e178919c22b1e18e3d67924259dced768c56dd",
+      "repo_file": "assets/nature/si3d_fungia_vaughani_fungia/si3d_fungia_vaughani_fungia_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_fungia_vaughani_fungia/si3d_fungia_vaughani_fungia_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 493112,
+      "vertices": 16598,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "fa2b8b393b09cfea2419be4c340c22a43839524610ba0751f1d6ed759c44e449",
+      "repo_file": "assets/nature/si3d_fungia_vaughani_fungia/si3d_fungia_vaughani_fungia_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_fungia_vaughani_fungia/si3d_fungia_vaughani_fungia_web.glb"
+    }
+  }
+}

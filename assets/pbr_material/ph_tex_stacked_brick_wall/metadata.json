@@ -1,0 +1,159 @@
+{
+  "asset_id": "ph_tex_stacked_brick_wall",
+  "name": "Stacked Brick Wall PBR",
+  "name_ko": "Stacked Brick Wall PBR 재질",
+  "description": "Photoscanned CC0 PBR texture set from Poly Haven (stacked_brick_wall).",
+  "description_ko": "",
+  "category": "pbr_material",
+  "subcategory": "outdoor",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Amal Kumar",
+  "source_url": "https://polyhaven.com/a/stacked_brick_wall",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/stacked_brick_wall/stacked_brick_wall_diff_2k.jpg",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Stacked Brick Wall PBR' by Amal Kumar via Poly Haven (https://polyhaven.com/a/stacked_brick_wall) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Stacked Brick Wall PBR' by Amal Kumar via Poly Haven (https://polyhaven.com/a/stacked_brick_wall) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 4,275,188 B (8,832 tris) -> WEB 855,064 B (8,832 tris, meshopt) / VR 758,220 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "1a05f32d3b29a7051595ac41546a92ab66ea3437a38515441c65b1c9376435f5",
+  "downloaded_at": "2026-12-26T06:51:08Z",
+  "verified_at": "2026-12-26T06:51:08Z",
+  "tags": [
+    "stacked bricks",
+    "irregular pattern",
+    "stacked",
+    "texture",
+    "cc0",
+    "rough",
+    "bricks",
+    "polyhaven",
+    "pbr",
+    "old",
+    "uneven",
+    "aged",
+    "brick",
+    "4k",
+    "coarse",
+    "weathered"
+  ],
+  "preview_image": "assets/pbr_material/ph_tex_stacked_brick_wall/preview.png",
+  "turntable_image": "assets/pbr_material/ph_tex_stacked_brick_wall/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/ph_tex_stacked_brick_wall/ph_tex_stacked_brick_wall_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_stacked_brick_wall/ph_tex_stacked_brick_wall_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1358424,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "785d659a0d70c12c9d5eed837dfcb5bbb49977974ccede5eef365b3d813dade0"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 4928656,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "628d523894a08ab40c7017e0286331428671be48613cd3fc087d1c0829972993"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 4275188,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "1a05f32d3b29a7051595ac41546a92ab66ea3437a38515441c65b1c9376435f5"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 758220,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "1c887310117823bfe8ce9d7a1ed2ee3f981677168fbd3b868530841fc2a2c444",
+      "repo_file": "assets/pbr_material/ph_tex_stacked_brick_wall/ph_tex_stacked_brick_wall_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_stacked_brick_wall/ph_tex_stacked_brick_wall_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 855064,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "a3ec491ad669c0676c108adfc288af9e8028836556281d7fc5af9c22447d52a0",
+      "repo_file": "assets/pbr_material/ph_tex_stacked_brick_wall/ph_tex_stacked_brick_wall_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_stacked_brick_wall/ph_tex_stacked_brick_wall_web.glb"
+    }
+  }
+}

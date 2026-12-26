@@ -1,0 +1,163 @@
+{
+  "asset_id": "ph_tex_worn_concrete_floor",
+  "name": "Worn Concrete Floor PBR",
+  "name_ko": "Worn Concrete Floor PBR 재질",
+  "description": "Photoscanned CC0 PBR texture set from Poly Haven (worn_concrete_floor).",
+  "description_ko": "",
+  "category": "pbr_material",
+  "subcategory": "floor",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Dimitrios Savva",
+  "source_url": "https://polyhaven.com/a/worn_concrete_floor",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/worn_concrete_floor/worn_concrete_floor_diff_2k.jpg",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Worn Concrete Floor PBR' by Dimitrios Savva via Poly Haven (https://polyhaven.com/a/worn_concrete_floor) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Worn Concrete Floor PBR' by Dimitrios Savva via Poly Haven (https://polyhaven.com/a/worn_concrete_floor) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 4,774,620 B (8,832 tris) -> WEB 909,680 B (8,832 tris, meshopt) / VR 792,732 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "d6192e457b2ab070654b8c2d4afca6a8929161a5111336c1dbc9233e71fa6296",
+  "downloaded_at": "2026-12-26T06:59:05Z",
+  "verified_at": "2026-12-26T06:59:05Z",
+  "tags": [
+    "worn",
+    "rough",
+    "distressed",
+    "concrete",
+    "4k",
+    "cc0",
+    "chipped surface",
+    "pbr",
+    "polyhaven",
+    "texture",
+    "chipped",
+    "scratched",
+    "old",
+    "discolored",
+    "damaged",
+    "cracked",
+    "cracked cement",
+    "cement",
+    "uneven",
+    "weathered"
+  ],
+  "preview_image": "assets/pbr_material/ph_tex_worn_concrete_floor/preview.png",
+  "turntable_image": "assets/pbr_material/ph_tex_worn_concrete_floor/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/ph_tex_worn_concrete_floor/ph_tex_worn_concrete_floor_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_worn_concrete_floor/ph_tex_worn_concrete_floor_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1413044,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "264eb42d0382f00a983e54778098d17156417df64d51c0637136ab012bb13d97"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5428088,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "67a11e18bc987823d6c7753dceb24195c9b176d0c87be321e9cc4a634824b28d"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 4774620,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "d6192e457b2ab070654b8c2d4afca6a8929161a5111336c1dbc9233e71fa6296"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 792732,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "ae2a1e0859d90dc7e2cd91efd184546cd507784240e3e0fcc61df27355f9b0af",
+      "repo_file": "assets/pbr_material/ph_tex_worn_concrete_floor/ph_tex_worn_concrete_floor_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_worn_concrete_floor/ph_tex_worn_concrete_floor_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 909680,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "f3b3148a0a9b846f895eec6b27a0b7e572b46741f3f2a2b13f2d3415cba7f322",
+      "repo_file": "assets/pbr_material/ph_tex_worn_concrete_floor/ph_tex_worn_concrete_floor_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_worn_concrete_floor/ph_tex_worn_concrete_floor_web.glb"
+    }
+  }
+}

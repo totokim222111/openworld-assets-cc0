@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_sterculia_snowii_lesquereux_stercu",
+  "name": "Sterculia snowii Lesquereux",
+  "name_ko": "Sterculia snowii Lesquereux (스미소니언 식물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Sterculia snowii Lesquereux).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Sterculia snowii Lesquereux).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:36d41180-2a3d-4c0d-a397-fe77507009bf/Sterculia_snowii_Lesquereux-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Sterculia snowii Lesquereux' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Sterculia snowii Lesquereux' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 12571,
+    "triangles": 20000,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.1225,
+        0,
+        -0.0374
+      ],
+      "max": [
+        0.1225,
+        0.2574,
+        0.0374
+      ],
+      "size": [
+        0.2449,
+        0.2574,
+        0.0747
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 142,448 B (20,000 tris) -> WEB 363,164 B (20,000 tris, meshopt) / VR 267,304 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "ee8b662b17e9537ff163d2c8d7bba270e5a61a1e7e62e5d8c0fa9c6187098fde",
+  "downloaded_at": "2026-12-26T06:53:54Z",
+  "verified_at": "2026-12-26T06:53:54Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "식물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_sterculia_snowii_lesquereux_stercu/preview.png",
+  "turntable_image": "assets/nature/si3d_sterculia_snowii_lesquereux_stercu/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 3624,
+      "vertices": 302,
+      "triangles": 600,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d930a38560f25e26ad359f9fb2766aeb1981f70b6e6cc5fa833d9be37116addc",
+      "repo_file": "assets/nature/si3d_sterculia_snowii_lesquereux_stercu/si3d_sterculia_snowii_lesquereux_stercu_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_sterculia_snowii_lesquereux_stercu/si3d_sterculia_snowii_lesquereux_stercu_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 158136,
+      "vertices": 12571,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "8d3ce715035759422ea56d5b864ccd154dcbc33f712bff1ebe243368a5d7de25"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 143492,
+      "vertices": 12571,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "b1e8fa1a25d479a866887af9083ebeb577e4d045677bb763bf711465f2f2b1b4"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 142448,
+      "vertices": 12571,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "ee8b662b17e9537ff163d2c8d7bba270e5a61a1e7e62e5d8c0fa9c6187098fde"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 267304,
+      "vertices": 8334,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "ac23f2a68c0ffe05a6418c0bfa985f29aa0fac943f5f5246680f7ef32bab4d9e",
+      "repo_file": "assets/nature/si3d_sterculia_snowii_lesquereux_stercu/si3d_sterculia_snowii_lesquereux_stercu_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_sterculia_snowii_lesquereux_stercu/si3d_sterculia_snowii_lesquereux_stercu_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 363164,
+      "vertices": 12571,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "0d5c92efdedf265b6302a7e803e981a8032651f60d63f4db050fb247345d2690",
+      "repo_file": "assets/nature/si3d_sterculia_snowii_lesquereux_stercu/si3d_sterculia_snowii_lesquereux_stercu_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_sterculia_snowii_lesquereux_stercu/si3d_sterculia_snowii_lesquereux_stercu_web.glb"
+    }
+  }
+}

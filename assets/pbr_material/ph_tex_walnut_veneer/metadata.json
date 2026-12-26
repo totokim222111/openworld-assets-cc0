@@ -1,0 +1,158 @@
+{
+  "asset_id": "ph_tex_walnut_veneer",
+  "name": "Walnut Veneer PBR",
+  "name_ko": "Walnut Veneer PBR 재질",
+  "description": "Photoscanned CC0 PBR texture set from Poly Haven (walnut_veneer).",
+  "description_ko": "",
+  "category": "pbr_material",
+  "subcategory": "wood",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Jenelle van Heerden",
+  "source_url": "https://polyhaven.com/a/walnut_veneer",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/walnut_veneer/walnut_veneer_diff_2k.jpg",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Walnut Veneer PBR' by Jenelle van Heerden via Poly Haven (https://polyhaven.com/a/walnut_veneer) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Walnut Veneer PBR' by Jenelle van Heerden via Poly Haven (https://polyhaven.com/a/walnut_veneer) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 3,140,288 B (8,832 tris) -> WEB 496,924 B (8,832 tris, meshopt) / VR 463,248 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "9fe61a6b54d8351d498c5fe4f5b731ef57793af9812504163c88963ca0be55ab",
+  "downloaded_at": "2026-12-26T07:06:02Z",
+  "verified_at": "2026-12-26T07:06:02Z",
+  "tags": [
+    "4k",
+    "raw wood",
+    "texture",
+    "grain",
+    "cc0",
+    "raw",
+    "walnut",
+    "veneer",
+    "wood grain",
+    "pbr",
+    "polyhaven",
+    "smooth",
+    "walnut wood",
+    "veneer wood",
+    "timber"
+  ],
+  "preview_image": "assets/pbr_material/ph_tex_walnut_veneer/preview.png",
+  "turntable_image": "assets/pbr_material/ph_tex_walnut_veneer/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/ph_tex_walnut_veneer/ph_tex_walnut_veneer_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_walnut_veneer/ph_tex_walnut_veneer_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1000288,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "aacf4a706ab2ef213edfbf733b80ac5c56c0f912c5f64579f499d8b9669806b8"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 3793752,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "6b29cfb940b3303dd560f06650cb0eda50314a3fdffc305cc5619486c881cd33"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 3140288,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "9fe61a6b54d8351d498c5fe4f5b731ef57793af9812504163c88963ca0be55ab"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 463248,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "a963d0fd61ad933112d604e76cba36f53f7446d62e165a3ff936127c36f8c902",
+      "repo_file": "assets/pbr_material/ph_tex_walnut_veneer/ph_tex_walnut_veneer_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_walnut_veneer/ph_tex_walnut_veneer_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 496924,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "29c4d026e4ba412eee42e3d297a062127666f3d1320628fc41109612b800a288",
+      "repo_file": "assets/pbr_material/ph_tex_walnut_veneer/ph_tex_walnut_veneer_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_walnut_veneer/ph_tex_walnut_veneer_web.glb"
+    }
+  }
+}

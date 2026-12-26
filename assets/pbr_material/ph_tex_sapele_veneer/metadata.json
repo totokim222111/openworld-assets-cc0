@@ -1,0 +1,158 @@
+{
+  "asset_id": "ph_tex_sapele_veneer",
+  "name": "Sapele Veneer PBR",
+  "name_ko": "Sapele Veneer PBR 재질",
+  "description": "Photoscanned CC0 PBR texture set from Poly Haven (sapele_veneer).",
+  "description_ko": "",
+  "category": "pbr_material",
+  "subcategory": "raw wood",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Jenelle van Heerden",
+  "source_url": "https://polyhaven.com/a/sapele_veneer",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/sapele_veneer/sapele_veneer_diff_2k.jpg",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Sapele Veneer PBR' by Jenelle van Heerden via Poly Haven (https://polyhaven.com/a/sapele_veneer) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Sapele Veneer PBR' by Jenelle van Heerden via Poly Haven (https://polyhaven.com/a/sapele_veneer) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 3,439,384 B (8,832 tris) -> WEB 471,284 B (8,832 tris, meshopt) / VR 441,424 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "52091e140dd0c0f2bec5449f0e727fbf6f1f11a04176336ca9c8f210fc3698c4",
+  "downloaded_at": "2026-12-26T07:06:17Z",
+  "verified_at": "2026-12-26T07:06:17Z",
+  "tags": [
+    "wood",
+    "raw wood",
+    "texture",
+    "4k",
+    "grain",
+    "cc0",
+    "raw",
+    "natural wood",
+    "veneer",
+    "wood grain",
+    "sapele",
+    "pbr",
+    "polyhaven",
+    "veneer wood",
+    "timber"
+  ],
+  "preview_image": "assets/pbr_material/ph_tex_sapele_veneer/preview.png",
+  "turntable_image": "assets/pbr_material/ph_tex_sapele_veneer/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/ph_tex_sapele_veneer/ph_tex_sapele_veneer_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_sapele_veneer/ph_tex_sapele_veneer_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 974644,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "76c80dc38435ba8374e2a6af722d0a56b16d3ab741e5cecb0866dfa3c772f73c"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 4092848,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "a1be62a3c1405c6a29278cb6e2a2e7b7c072ecd81390e4374f675167e8529a9d"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 3439384,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "52091e140dd0c0f2bec5449f0e727fbf6f1f11a04176336ca9c8f210fc3698c4"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 441424,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "775fff72f1ddecdc8538ee1d4625467c7728d2d0a7960853137049849f7ed20d",
+      "repo_file": "assets/pbr_material/ph_tex_sapele_veneer/ph_tex_sapele_veneer_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_sapele_veneer/ph_tex_sapele_veneer_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 471284,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "de716dba97c5ef11b6d4e0be256f7d1fcabf5c80ca809d2747c80edefc7b7038",
+      "repo_file": "assets/pbr_material/ph_tex_sapele_veneer/ph_tex_sapele_veneer_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_sapele_veneer/ph_tex_sapele_veneer_web.glb"
+    }
+  }
+}

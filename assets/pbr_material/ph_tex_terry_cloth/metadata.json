@@ -1,0 +1,159 @@
+{
+  "asset_id": "ph_tex_terry_cloth",
+  "name": "Terry Cloth PBR",
+  "name_ko": "Terry Cloth PBR 재질",
+  "description": "Photoscanned CC0 PBR texture set from Poly Haven (terry_cloth).",
+  "description_ko": "",
+  "category": "pbr_material",
+  "subcategory": "fabric",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "colormass, Rico Cilliers",
+  "source_url": "https://polyhaven.com/a/terry_cloth",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/terry_cloth/terry_cloth_diff_2k.jpg",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Terry Cloth PBR' by colormass, Rico Cilliers via Poly Haven (https://polyhaven.com/a/terry_cloth) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Terry Cloth PBR' by colormass, Rico Cilliers via Poly Haven (https://polyhaven.com/a/terry_cloth) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 5,370,796 B (8,832 tris) -> WEB 1,298,668 B (8,832 tris, meshopt) / VR 1,110,792 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "2ad4abb7a4bc98b239fcc9fb74bac0c1903e9a250d3adcb3872891fd88f5eaee",
+  "downloaded_at": "2026-12-26T06:48:24Z",
+  "verified_at": "2026-12-26T06:48:24Z",
+  "tags": [
+    "4k",
+    "texture",
+    "terry cloth",
+    "raised loops",
+    "cc0",
+    "blue",
+    "woven",
+    "textile ",
+    "soft",
+    "plush",
+    "pbr",
+    "polyhaven",
+    "terry",
+    "absorbent",
+    "microfiber",
+    "looped fibers"
+  ],
+  "preview_image": "assets/pbr_material/ph_tex_terry_cloth/preview.png",
+  "turntable_image": "assets/pbr_material/ph_tex_terry_cloth/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/ph_tex_terry_cloth/ph_tex_terry_cloth_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_terry_cloth/ph_tex_terry_cloth_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1802028,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "d647b5341a08204fd54d3822341aaf0e43eaa1014a0c99343d595c83299f035a"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 6024264,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "0e019a3348b0bcd8f545c5e1875b6af8faac9e9e91038d47e9f40ba153a0c111"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 5370796,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "2ad4abb7a4bc98b239fcc9fb74bac0c1903e9a250d3adcb3872891fd88f5eaee"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1110792,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "7467f47afc7d4ecd199e7082d9446205c492a1985210d5946c3ae6eb53544d59",
+      "repo_file": "assets/pbr_material/ph_tex_terry_cloth/ph_tex_terry_cloth_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_terry_cloth/ph_tex_terry_cloth_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1298668,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "3f86f0875309d5f6e6d66646b9ab04620ee5aa2ff0138b89da02ec3aa8645306",
+      "repo_file": "assets/pbr_material/ph_tex_terry_cloth/ph_tex_terry_cloth_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_terry_cloth/ph_tex_terry_cloth_web.glb"
+    }
+  }
+}

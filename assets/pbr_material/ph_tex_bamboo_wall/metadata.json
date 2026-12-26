@@ -1,0 +1,159 @@
+{
+  "asset_id": "ph_tex_bamboo_wall",
+  "name": "Bamboo Wall PBR",
+  "name_ko": "Bamboo Wall PBR 재질",
+  "description": "Photoscanned CC0 PBR texture set from Poly Haven (bamboo_wall).",
+  "description_ko": "",
+  "category": "pbr_material",
+  "subcategory": "wall",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Amal Kumar",
+  "source_url": "https://polyhaven.com/a/bamboo_wall",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/bamboo_wall/bamboo_wall_diff_2k.jpg",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Bamboo Wall PBR' by Amal Kumar via Poly Haven (https://polyhaven.com/a/bamboo_wall) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Bamboo Wall PBR' by Amal Kumar via Poly Haven (https://polyhaven.com/a/bamboo_wall) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 3,650,572 B (8,832 tris) -> WEB 611,056 B (8,832 tris, meshopt) / VR 560,060 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "780c7013fcfcd4e7919f81bf9c60c6923961208f9b65b5e0900c10aa1218e11f",
+  "downloaded_at": "2026-12-26T07:02:36Z",
+  "verified_at": "2026-12-26T07:02:36Z",
+  "tags": [
+    "organic",
+    "wood",
+    "wood wall",
+    "texture",
+    "bamboo culm",
+    "wooden",
+    "cc0",
+    "bamboo texture",
+    "raw",
+    "culm",
+    "bamboo pole",
+    "paneling",
+    "pbr",
+    "polyhaven",
+    "bamboo",
+    "4k"
+  ],
+  "preview_image": "assets/pbr_material/ph_tex_bamboo_wall/preview.png",
+  "turntable_image": "assets/pbr_material/ph_tex_bamboo_wall/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/ph_tex_bamboo_wall/ph_tex_bamboo_wall_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_bamboo_wall/ph_tex_bamboo_wall_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1114416,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "ac4c6ecffd654a6538939f1881109d5f5fbe79909b3a080d83bda8399887423f"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 4304040,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "28ad1e3de80ca719e76ad6b76feb36423d6fe8bc0ae908598b50adc86f56542b"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 3650572,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "780c7013fcfcd4e7919f81bf9c60c6923961208f9b65b5e0900c10aa1218e11f"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 560060,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "33d245bf0755204555411290fc1c1240609095f13f548aa1ee190c5a5c6b6e85",
+      "repo_file": "assets/pbr_material/ph_tex_bamboo_wall/ph_tex_bamboo_wall_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_bamboo_wall/ph_tex_bamboo_wall_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 611056,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "92e722821399520ea71ff4f8e6376b4fec682bf19f0c21168689dfa398220b0a",
+      "repo_file": "assets/pbr_material/ph_tex_bamboo_wall/ph_tex_bamboo_wall_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_bamboo_wall/ph_tex_bamboo_wall_web.glb"
+    }
+  }
+}

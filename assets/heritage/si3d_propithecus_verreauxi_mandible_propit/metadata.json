@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_propithecus_verreauxi_mandible_propit",
+  "name": "Propithecus verreauxi: Mandible",
+  "name_ko": "Propithecus verreauxi: Mandible (스미소니언 인도 고대 유물)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Propithecus verreauxi: Mandible).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Propithecus verreauxi: Mandible).",
+  "category": "heritage",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "S",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:b160f8bc-91d5-46ee-9bf4-0f3cd73b4bd8/USNM83965_Mandible_-100-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Propithecus verreauxi: Mandible' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Propithecus verreauxi: Mandible' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 92135,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -21.2628,
+        0,
+        -30.8546
+      ],
+      "max": [
+        21.2628,
+        39.0226,
+        30.8546
+      ],
+      "size": [
+        42.5255,
+        39.0226,
+        61.7091
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 862,988 B (150,000 tris) -> WEB 1,585,004 B (90,000 tris, meshopt) / VR 720,480 B (34,998 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "8474e99d4857603a48e25c317342df1e8f905b896660be0161289089d10cdf77",
+  "downloaded_at": "2026-12-26T07:01:12Z",
+  "verified_at": "2026-12-26T07:01:12Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "heritage",
+    "인도 고대 유물"
+  ],
+  "preview_image": "assets/heritage/si3d_propithecus_verreauxi_mandible_propit/preview.png",
+  "turntable_image": "assets/heritage/si3d_propithecus_verreauxi_mandible_propit/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 13844,
+      "vertices": 1369,
+      "triangles": 2952,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "f61b6f74a089ef08862e417f17681305f05ff823155560d71726a6679a27fa5c",
+      "repo_file": "assets/heritage/si3d_propithecus_verreauxi_mandible_propit/si3d_propithecus_verreauxi_mandible_propit_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_propithecus_verreauxi_mandible_propit/si3d_propithecus_verreauxi_mandible_propit_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 771516,
+      "vertices": 92122,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "86f4fa46978247f55947fa41ab71dbce7b343788c8f684e8a8ad2c03360b2408"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 943416,
+      "vertices": 92122,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "8bf392b9f17adb181c58360f09afe0917c922e52986a926a88a51c0c9b8c4d5b"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 862988,
+      "vertices": 92135,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "8474e99d4857603a48e25c317342df1e8f905b896660be0161289089d10cdf77"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 720480,
+      "vertices": 29113,
+      "triangles": 34998,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "091d890232b392de824b681921cf932a07958d99be7a0b69c5aa5821911f19aa",
+      "repo_file": "assets/heritage/si3d_propithecus_verreauxi_mandible_propit/si3d_propithecus_verreauxi_mandible_propit_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_propithecus_verreauxi_mandible_propit/si3d_propithecus_verreauxi_mandible_propit_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1585004,
+      "vertices": 61354,
+      "triangles": 90000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "e5db34931f64c07205a6de7f0d060a9d9fa079c65aefa88e3c73d808c40447b6",
+      "repo_file": "assets/heritage/si3d_propithecus_verreauxi_mandible_propit/si3d_propithecus_verreauxi_mandible_propit_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_propithecus_verreauxi_mandible_propit/si3d_propithecus_verreauxi_mandible_propit_web.glb"
+    }
+  }
+}

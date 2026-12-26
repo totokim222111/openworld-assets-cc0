@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_porites_tenuis_porite",
+  "name": "Porites tenuis",
+  "name_ko": "Porites tenuis (스미소니언 조각상·유물)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Porites tenuis).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Porites tenuis).",
+  "category": "heritage",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "S",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:703134b0-9284-424f-9b6a-f2dbee9a9069/Porites_tenuis-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Porites tenuis' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Porites tenuis' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 11287,
+    "triangles": 20000,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0307,
+        0,
+        -0.0297
+      ],
+      "max": [
+        0.0307,
+        0.0903,
+        0.0297
+      ],
+      "size": [
+        0.0615,
+        0.0903,
+        0.0595
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 114,176 B (20,000 tris) -> WEB 334,180 B (20,000 tris, meshopt) / VR 324,876 B (20,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "150048c8c30f44f5202c24bfd15f96f411f58ba1815bce92ad944239e3a0f786",
+  "downloaded_at": "2026-12-26T06:42:42Z",
+  "verified_at": "2026-12-26T06:42:42Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "heritage",
+    "조각상·유물"
+  ],
+  "preview_image": "assets/heritage/si3d_porites_tenuis_porite/preview.png",
+  "turntable_image": "assets/heritage/si3d_porites_tenuis_porite/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 6660,
+      "vertices": 752,
+      "triangles": 1500,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "0ff77094513925804f41ae2b186e87529063348192dd980d63cc8e623e97750d",
+      "repo_file": "assets/heritage/si3d_porites_tenuis_porite/si3d_porites_tenuis_porite_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_porites_tenuis_porite/si3d_porites_tenuis_porite_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 138416,
+      "vertices": 11287,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "a7a71df385b3770ade99ed37234341b980dd20df81de60c0b7ad49ffd2578b1c"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 123920,
+      "vertices": 11287,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "0bd4678c00962ac8842331f2720bd6b11c7ef9e5b6825bdb1d8c4d4726f35daf"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 114176,
+      "vertices": 11287,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "150048c8c30f44f5202c24bfd15f96f411f58ba1815bce92ad944239e3a0f786"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 324876,
+      "vertices": 11287,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "287ed348fbf3c229a83c75d680d450b645ed3f440879ca04e292b7f1913f5935",
+      "repo_file": "assets/heritage/si3d_porites_tenuis_porite/si3d_porites_tenuis_porite_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_porites_tenuis_porite/si3d_porites_tenuis_porite_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 334180,
+      "vertices": 11287,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "fd70e86fa33bde821dd2fed99b1f9ea6f3519c3b634eec5589700a0fee4d9452",
+      "repo_file": "assets/heritage/si3d_porites_tenuis_porite/si3d_porites_tenuis_porite_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_porites_tenuis_porite/si3d_porites_tenuis_porite_web.glb"
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_psalidognathus_superbus_psalid",
+  "name": "Psalidognathus superbus",
+  "name_ko": "Psalidognathus superbus (스미소니언 곤충 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Psalidognathus superbus).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Psalidognathus superbus).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:991f0339-b7bd-4fe1-8ab2-85cd5ae038fb/Psalidognathus_superbus-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Psalidognathus superbus' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Psalidognathus superbus' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 88076,
+    "triangles": 149999,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0311,
+        0,
+        -0.0192
+      ],
+      "max": [
+        0.0311,
+        0.049,
+        0.0192
+      ],
+      "size": [
+        0.0623,
+        0.049,
+        0.0385
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,203,172 B (149,999 tris) -> WEB 1,037,720 B (34,997 tris, meshopt) / VR 403,324 B (11,999 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "9754f6ca33449d0af20c941acf4c184b4a672c14a991beca3b23e4f24fc3a682",
+  "downloaded_at": "2026-12-26T07:02:44Z",
+  "verified_at": "2026-12-26T07:02:44Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "곤충 표본"
+  ],
+  "preview_image": "assets/nature/si3d_psalidognathus_superbus_psalid/preview.png",
+  "turntable_image": "assets/nature/si3d_psalidognathus_superbus_psalid/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 12664,
+      "vertices": 1461,
+      "triangles": 2994,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "392947e7adf1382b723e5d5ba9b797bf880847a64b4583f3bad81da146c7eb5e",
+      "repo_file": "assets/nature/si3d_psalidognathus_superbus_psalid/si3d_psalidognathus_superbus_psalid_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_psalidognathus_superbus_psalid/si3d_psalidognathus_superbus_psalid_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1674956,
+      "vertices": 62548,
+      "triangles": 99999,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "c832f957bb457fe514ab7538b61069bf00e2e1f2120fae81a39ef54f5c30ec46"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2251948,
+      "vertices": 88072,
+      "triangles": 149999,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "c921bb81646edf82f0899368c97c85ba643c8da57a13c9856a236d73a8874775"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 2203172,
+      "vertices": 88076,
+      "triangles": 149999,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "9754f6ca33449d0af20c941acf4c184b4a672c14a991beca3b23e4f24fc3a682"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 403324,
+      "vertices": 10542,
+      "triangles": 11999,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "2c75d80adcea52f80dac997eecda75de6b64992e8c499ffca901ea688d0ce198",
+      "repo_file": "assets/nature/si3d_psalidognathus_superbus_psalid/si3d_psalidognathus_superbus_psalid_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_psalidognathus_superbus_psalid/si3d_psalidognathus_superbus_psalid_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1037720,
+      "vertices": 26489,
+      "triangles": 34997,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "56347e4c09604e5925edb7e5a7ee1d3649e1147152578dde505e1d5c93feba15",
+      "repo_file": "assets/nature/si3d_psalidognathus_superbus_psalid/si3d_psalidognathus_superbus_psalid_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_psalidognathus_superbus_psalid/si3d_psalidognathus_superbus_psalid_web.glb"
+    }
+  }
+}

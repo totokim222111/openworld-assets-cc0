@@ -1,0 +1,161 @@
+{
+  "asset_id": "ph_tex_granite_tile_02",
+  "name": "Granite Tile 02 PBR",
+  "name_ko": "Granite Tile 02 PBR 재질",
+  "description": "Photoscanned CC0 PBR texture set from Poly Haven (granite_tile_02).",
+  "description_ko": "",
+  "category": "pbr_material",
+  "subcategory": "floor",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Charlotte Baglioni",
+  "source_url": "https://polyhaven.com/a/granite_tile_02",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/granite_tile_02/granite_tile_02_diff_2k.jpg",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Granite Tile 02 PBR' by Charlotte Baglioni via Poly Haven (https://polyhaven.com/a/granite_tile_02) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Granite Tile 02 PBR' by Charlotte Baglioni via Poly Haven (https://polyhaven.com/a/granite_tile_02) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 3,843,116 B (8,832 tris) -> WEB 589,792 B (8,832 tris, meshopt) / VR 525,480 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "9b55edc076517a64a6dcd7ec0e0b1c916149fccc0e4c0bac78d41fadb0e2be77",
+  "downloaded_at": "2026-12-26T06:56:23Z",
+  "verified_at": "2026-12-26T06:56:23Z",
+  "tags": [
+    "grid",
+    "flooring",
+    "texture",
+    "luxury",
+    "square tiles",
+    "multicoloured",
+    "rectangular",
+    "cc0",
+    "modern design",
+    "interior",
+    "stone tile",
+    "pbr",
+    "polyhaven",
+    "home decor",
+    "4k",
+    "decor",
+    "decorative tiles",
+    "tiled"
+  ],
+  "preview_image": "assets/pbr_material/ph_tex_granite_tile_02/preview.png",
+  "turntable_image": "assets/pbr_material/ph_tex_granite_tile_02/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/ph_tex_granite_tile_02/ph_tex_granite_tile_02_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_granite_tile_02/ph_tex_granite_tile_02_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1093152,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "7936daf481ad95a3caf85972ee2159ee7b810a1e8ed34c90a134649f6240418c"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 4496584,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "8ca9d5eebdff6f1aa87ff70743cc5df0014c87dcf749d4e2b629c6324797188e"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 3843116,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "9b55edc076517a64a6dcd7ec0e0b1c916149fccc0e4c0bac78d41fadb0e2be77"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 525480,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "e798fcf94f9b5f32537d49354b113575bd50fc57f222654e8c6a23a09c81f957",
+      "repo_file": "assets/pbr_material/ph_tex_granite_tile_02/ph_tex_granite_tile_02_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_granite_tile_02/ph_tex_granite_tile_02_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 589792,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "748add7b81fbae975969327ccbd88f384765e3ecfe4a9efba2f2061d33e42ceb",
+      "repo_file": "assets/pbr_material/ph_tex_granite_tile_02/ph_tex_granite_tile_02_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/ph_tex_granite_tile_02/ph_tex_granite_tile_02_web.glb"
+    }
+  }
+}

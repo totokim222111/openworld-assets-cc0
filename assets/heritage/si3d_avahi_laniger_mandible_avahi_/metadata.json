@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_avahi_laniger_mandible_avahi_",
+  "name": "Avahi laniger: Mandible",
+  "name_ko": "Avahi laniger: Mandible (스미소니언 인도 고대 유물)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Avahi laniger: Mandible).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Avahi laniger: Mandible).",
+  "category": "heritage",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "S",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:5c5576ad-4b8a-4c52-8ec5-9aae8a579635/USNM83651_mandible_0-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Avahi laniger: Mandible' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Avahi laniger: Mandible' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 47296,
+    "triangles": 81958,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -15.0907,
+        0,
+        -19.8978
+      ],
+      "max": [
+        15.0907,
+        27.7935,
+        19.8978
+      ],
+      "size": [
+        30.1813,
+        27.7935,
+        39.7956
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 553,476 B (81,958 tris) -> WEB 1,275,984 B (81,958 tris, meshopt) / VR 615,272 B (35,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "2d434c2816bf9106439f3d8a07dd05395f9ba3da484b32e3eb7878cd01169831",
+  "downloaded_at": "2026-12-26T07:01:25Z",
+  "verified_at": "2026-12-26T07:01:25Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "heritage",
+    "인도 고대 유물"
+  ],
+  "preview_image": "assets/heritage/si3d_avahi_laniger_mandible_avahi_/preview.png",
+  "turntable_image": "assets/heritage/si3d_avahi_laniger_mandible_avahi_/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 7400,
+      "vertices": 778,
+      "triangles": 1626,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "acdd4007219c3a4b681db35cddf47302178cfb06a2d452769b1d25b938aa059b",
+      "repo_file": "assets/heritage/si3d_avahi_laniger_mandible_avahi_/si3d_avahi_laniger_mandible_avahi__collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_avahi_laniger_mandible_avahi_/si3d_avahi_laniger_mandible_avahi__collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 504184,
+      "vertices": 47293,
+      "triangles": 81958,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "8b36e89f5713d64fc640aacdd701d9ca95a7e7842d3ca1e435163c47d406d1ad"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 600380,
+      "vertices": 47293,
+      "triangles": 81958,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "4b321008d907c61ee8a4ea651d608bb4264335e1e7a35005a6f1c96d12a469fc"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 553476,
+      "vertices": 47296,
+      "triangles": 81958,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "2d434c2816bf9106439f3d8a07dd05395f9ba3da484b32e3eb7878cd01169831"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 615272,
+      "vertices": 23429,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "d031c3aab35719f021adfc840aeb55b59ff6a2ef4bc1d84678fa63b7fe3a4079",
+      "repo_file": "assets/heritage/si3d_avahi_laniger_mandible_avahi_/si3d_avahi_laniger_mandible_avahi__vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_avahi_laniger_mandible_avahi_/si3d_avahi_laniger_mandible_avahi__vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1275984,
+      "vertices": 47293,
+      "triangles": 81958,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "808a19f83d891e425d412a94caeb8052772424e17989ab047817a27da800f415",
+      "repo_file": "assets/heritage/si3d_avahi_laniger_mandible_avahi_/si3d_avahi_laniger_mandible_avahi__web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_avahi_laniger_mandible_avahi_/si3d_avahi_laniger_mandible_avahi__web.glb"
+    }
+  }
+}
