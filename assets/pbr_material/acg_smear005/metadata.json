@@ -1,0 +1,155 @@
+{
+  "asset_id": "acg_smear005",
+  "name": "Smear005 PBR Material",
+  "name_ko": "Smear005 PBR 재질 (4K CC0)",
+  "description": "Seamless CC0 PBR material set from ambientCG (Material; tags: 5, imperfections, smear, smudge, surface).",
+  "description_ko": "ambientCG 공개 CC0 PBR 텍스처 세트 (Material).",
+  "category": "pbr_material",
+  "subcategory": "material",
+  "asset_tier": "B",
+  "country": "DE",
+  "region": "Europe",
+  "location": "",
+  "provider": "ambientCG",
+  "author": "Lennart Demes (ambientCG)",
+  "source_url": "https://ambientcg.com/view?id=Smear005",
+  "original_download_url": "https://ambientcg.com/get?file=Smear005_2K-JPG.zip",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Smear005 PBR Material' by Lennart Demes (ambientCG) via ambientCG (https://ambientcg.com/view?id=Smear005) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Smear005 PBR Material' by Lennart Demes (ambientCG) via ambientCG (https://ambientcg.com/view?id=Smear005) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 6,339,357 B (8,832 tris) -> WEB 420,024 B (8,832 tris, meshopt) / VR 414,648 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "62022e57cb92b6ceb528ac5d8b057facb8e73fc437a4d191e2ebe1a90ec3d084",
+  "downloaded_at": "2026-12-27T07:03:08Z",
+  "verified_at": "2026-12-27T07:03:08Z",
+  "tags": [
+    "ambientcg",
+    "4k",
+    "재질",
+    "5",
+    "pbr",
+    "surface",
+    "imperfections",
+    "텍스처",
+    "texture",
+    "cc0",
+    "smudge",
+    "smear"
+  ],
+  "preview_image": "assets/pbr_material/acg_smear005/preview.png",
+  "turntable_image": "assets/pbr_material/acg_smear005/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/acg_smear005/acg_smear005_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_smear005/acg_smear005_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 923388,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "7940c8e4ea34aba15e5d116b19e6c7f2f76209d4e51adbd959b9c7803d6385b6"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1555984,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "cf4e889c3232daea22921423ccf3184fe49f7964075cde0f9d23182634a777ce"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 6339357,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "62022e57cb92b6ceb528ac5d8b057facb8e73fc437a4d191e2ebe1a90ec3d084"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 414648,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "4148d0785a50ded2073fea918320a968e959c3c512eefd7a0bad03db9db90692",
+      "repo_file": "assets/pbr_material/acg_smear005/acg_smear005_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_smear005/acg_smear005_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 420024,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "3b8d3973a853eefcce44fad351ba962e3643cc99116c5f0072e04f8533a8e1df",
+      "repo_file": "assets/pbr_material/acg_smear005/acg_smear005_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_smear005/acg_smear005_web.glb"
+    }
+  }
+}

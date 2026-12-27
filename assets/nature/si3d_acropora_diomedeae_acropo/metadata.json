@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_acropora_diomedeae_acropo",
+  "name": "Acropora diomedeae",
+  "name_ko": "Acropora diomedeae (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Acropora diomedeae).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Acropora diomedeae).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:3d911744-fa6e-47b9-8afc-8641bd85ec49/Acropora_diomedeae-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Acropora diomedeae' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Acropora diomedeae' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 105932,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.1509,
+        0,
+        -0.1362
+      ],
+      "max": [
+        0.1509,
+        0.2578,
+        0.1362
+      ],
+      "size": [
+        0.3019,
+        0.2578,
+        0.2724
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 3,811,004 B (150,000 tris) -> WEB 1,673,976 B (34,980 tris, meshopt) / VR 618,136 B (12,226 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "f15d72d8463bb6f51245358627339d8fadf3eb253944c4c5a4736786ac1f8e06",
+  "downloaded_at": "2026-12-27T06:40:39Z",
+  "verified_at": "2026-12-27T06:40:39Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_acropora_diomedeae_acropo/preview.png",
+  "turntable_image": "assets/nature/si3d_acropora_diomedeae_acropo/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 16108,
+      "vertices": 1456,
+      "triangles": 2992,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "cc26527ce36f8acd2ed86c7d7343875175999f12a5f9ac93a1c61bc8722a0327",
+      "repo_file": "assets/nature/si3d_acropora_diomedeae_acropo/si3d_acropora_diomedeae_acropo_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_acropora_diomedeae_acropo/si3d_acropora_diomedeae_acropo_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 3192764,
+      "vertices": 78799,
+      "triangles": 99998,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "2f78eb87053153443da84bbea558a799a617aa28ad71a21a2ac5aeaf1a3d7245"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 3732136,
+      "vertices": 105924,
+      "triangles": 149998,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "81c7f4af18bbf52f97f320d67750b297371c01d12b47c17ab987103ac950ec6b"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 3811004,
+      "vertices": 105932,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "f15d72d8463bb6f51245358627339d8fadf3eb253944c4c5a4736786ac1f8e06"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 618136,
+      "vertices": 15980,
+      "triangles": 12226,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "ee788ece85b25096d5586168189b5dbb128e9ac8f823e7c2a4a75e60789c174d",
+      "repo_file": "assets/nature/si3d_acropora_diomedeae_acropo/si3d_acropora_diomedeae_acropo_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_acropora_diomedeae_acropo/si3d_acropora_diomedeae_acropo_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1673976,
+      "vertices": 34987,
+      "triangles": 34980,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "bbc608695d089a1a3c7dacfae9c751381aeb29e88e3eaf17488f39223123f934",
+      "repo_file": "assets/nature/si3d_acropora_diomedeae_acropo/si3d_acropora_diomedeae_acropo_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_acropora_diomedeae_acropo/si3d_acropora_diomedeae_acropo_web.glb"
+    }
+  }
+}

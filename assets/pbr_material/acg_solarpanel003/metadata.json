@@ -1,0 +1,155 @@
+{
+  "asset_id": "acg_solarpanel003",
+  "name": "SolarPanel003 PBR Material",
+  "name_ko": "SolarPanel003 PBR 재질 (4K CC0)",
+  "description": "Seamless CC0 PBR material set from ambientCG (Material; tags: 3, cell, panel, solar, sun).",
+  "description_ko": "ambientCG 공개 CC0 PBR 텍스처 세트 (Material).",
+  "category": "pbr_material",
+  "subcategory": "material",
+  "asset_tier": "B",
+  "country": "DE",
+  "region": "Europe",
+  "location": "",
+  "provider": "ambientCG",
+  "author": "Lennart Demes (ambientCG)",
+  "source_url": "https://ambientcg.com/view?id=SolarPanel003",
+  "original_download_url": "https://ambientcg.com/get?file=SolarPanel003_2K-JPG.zip",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'SolarPanel003 PBR Material' by Lennart Demes (ambientCG) via ambientCG (https://ambientcg.com/view?id=SolarPanel003) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'SolarPanel003 PBR Material' by Lennart Demes (ambientCG) via ambientCG (https://ambientcg.com/view?id=SolarPanel003) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 12,406,946 B (8,832 tris) -> WEB 565,628 B (8,832 tris, meshopt) / VR 526,372 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "dc5fb0ba8dc5e92f6c54bf19e986dd61ee3c521f9d1071ab80fa0e0a4ac70d01",
+  "downloaded_at": "2026-12-27T06:53:24Z",
+  "verified_at": "2026-12-27T06:53:24Z",
+  "tags": [
+    "ambientcg",
+    "4k",
+    "재질",
+    "solar",
+    "pbr",
+    "텍스처",
+    "cell",
+    "panel",
+    "cc0",
+    "texture",
+    "sun",
+    "3"
+  ],
+  "preview_image": "assets/pbr_material/acg_solarpanel003/preview.png",
+  "turntable_image": "assets/pbr_material/acg_solarpanel003/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/acg_solarpanel003/acg_solarpanel003_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_solarpanel003/acg_solarpanel003_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1068992,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "aab95b283e370c4646c8e7b6dd57853e1f940dde5c0945c0bded35be6252e787"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 3462016,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "38537a399a938ad8a1ff1e07c22bce0db7ffeb928321db9262d79075182e745b"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 12406946,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "dc5fb0ba8dc5e92f6c54bf19e986dd61ee3c521f9d1071ab80fa0e0a4ac70d01"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 526372,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "c4d32bb6cd42af09960bec5d03fa58b16268b87f10a5de2a1bca3d8cfc8176be",
+      "repo_file": "assets/pbr_material/acg_solarpanel003/acg_solarpanel003_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_solarpanel003/acg_solarpanel003_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 565628,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "2caff9a050ca0ae35c44164dc22e1fde244f90b2af4c6e5885c7556237ca5fa3",
+      "repo_file": "assets/pbr_material/acg_solarpanel003/acg_solarpanel003_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_solarpanel003/acg_solarpanel003_web.glb"
+    }
+  }
+}

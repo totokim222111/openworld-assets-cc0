@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_teichaxinella_morchella_teicha",
+  "name": "Teichaxinella morchella",
+  "name_ko": "Teichaxinella morchella (스미소니언 해면·해양 생물)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Teichaxinella morchella).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Teichaxinella morchella).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:865998bb-fc37-41e7-a74f-b32fb0007c4f/Teichaxinella_morchella-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Teichaxinella morchella' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Teichaxinella morchella' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 17169,
+    "triangles": 19999,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0509,
+        0,
+        -0.0225
+      ],
+      "max": [
+        0.0509,
+        0.0928,
+        0.0225
+      ],
+      "size": [
+        0.1017,
+        0.0928,
+        0.0449
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 235,164 B (19,999 tris) -> WEB 529,372 B (19,999 tris, meshopt) / VR 420,892 B (11,999 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "c2cd1c51321eb2ad843bfb83348b94a5d373c24d7bd5836760211eb004087355",
+  "downloaded_at": "2026-12-27T05:50:18Z",
+  "verified_at": "2026-12-27T05:50:18Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "해면·해양 생물"
+  ],
+  "preview_image": "assets/nature/si3d_teichaxinella_morchella_teicha/preview.png",
+  "turntable_image": "assets/nature/si3d_teichaxinella_morchella_teicha/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 3900,
+      "vertices": 292,
+      "triangles": 598,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "caa87659453c0d5fcf0a3a4ddf49a22c4a2d7a677e76aeeb44d557e1a4c08d9d",
+      "repo_file": "assets/nature/si3d_teichaxinella_morchella_teicha/si3d_teichaxinella_morchella_teicha_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_teichaxinella_morchella_teicha/si3d_teichaxinella_morchella_teicha_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 257100,
+      "vertices": 17169,
+      "triangles": 19999,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "85b32e167d8873662032ecd1555724a9c8868ffa295f4be506178fe7dabed78a"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 206724,
+      "vertices": 17169,
+      "triangles": 19999,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "50fb06a4ed6f81b992cbc9498209fd97d89ca838a13b3ad5c4d6361ee60a8ff3"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 235164,
+      "vertices": 17169,
+      "triangles": 19999,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "c2cd1c51321eb2ad843bfb83348b94a5d373c24d7bd5836760211eb004087355"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 420892,
+      "vertices": 12288,
+      "triangles": 11999,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "f4a4d120f097d95eec9b354a43f01959883eb3c8667623a2b358a5bd46ff1c80",
+      "repo_file": "assets/nature/si3d_teichaxinella_morchella_teicha/si3d_teichaxinella_morchella_teicha_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_teichaxinella_morchella_teicha/si3d_teichaxinella_morchella_teicha_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 529372,
+      "vertices": 17169,
+      "triangles": 19999,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "8c121795e3adbfacf6d67ad2cbac305d4b171dcbbbec0bd7e25f1cf275408bcc",
+      "repo_file": "assets/nature/si3d_teichaxinella_morchella_teicha/si3d_teichaxinella_morchella_teicha_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_teichaxinella_morchella_teicha/si3d_teichaxinella_morchella_teicha_web.glb"
+    }
+  }
+}

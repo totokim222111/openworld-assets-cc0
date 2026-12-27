@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_pyganodon_cataracta_pygano",
+  "name": "Pyganodon cataracta",
+  "name_ko": "Pyganodon cataracta (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Pyganodon cataracta).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Pyganodon cataracta).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:fe692898-3d26-44f5-91b2-5f1fa6add756/Pyganodon_cataracta-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Pyganodon cataracta' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Pyganodon cataracta' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 24217,
+    "triangles": 43438,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0398,
+        0,
+        -0.0246
+      ],
+      "max": [
+        0.0398,
+        0.0325,
+        0.0246
+      ],
+      "size": [
+        0.0796,
+        0.0325,
+        0.0492
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 783,504 B (43,438 tris) -> WEB 581,152 B (35,000 tris, meshopt) / VR 252,632 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "42a00047fe033d4830db81a7e9ef48ddfb8097e67d6e75326c478dd3598e691c",
+  "downloaded_at": "2026-12-27T07:01:20Z",
+  "verified_at": "2026-12-27T07:01:20Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_pyganodon_cataracta_pygano/preview.png",
+  "turntable_image": "assets/nature/si3d_pyganodon_cataracta_pygano/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 4456,
+      "vertices": 436,
+      "triangles": 868,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "69a9cb431e288b5b86748a94bdb0bc9ad40fb1f77201f8d818516070888449f7",
+      "repo_file": "assets/nature/si3d_pyganodon_cataracta_pygano/si3d_pyganodon_cataracta_pygano_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_pyganodon_cataracta_pygano/si3d_pyganodon_cataracta_pygano_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 571420,
+      "vertices": 24214,
+      "triangles": 43438,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "62ef10aad859a1aeb0c268ff32aa496af018719162773a8a19da21ca7fcde179"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 812868,
+      "vertices": 24214,
+      "triangles": 43438,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "5027afedfbe8d82904b2edaba560f70e5afa8e4e427c32e674c113bcc11252aa"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 783504,
+      "vertices": 24217,
+      "triangles": 43438,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "42a00047fe033d4830db81a7e9ef48ddfb8097e67d6e75326c478dd3598e691c"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 252632,
+      "vertices": 8205,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "4d233e8792b8b2ad938381d4975bd9e4e10b32a4a3f9f8d2c4f1e5766a8caf32",
+      "repo_file": "assets/nature/si3d_pyganodon_cataracta_pygano/si3d_pyganodon_cataracta_pygano_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_pyganodon_cataracta_pygano/si3d_pyganodon_cataracta_pygano_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 581152,
+      "vertices": 19976,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "5c2c00443fb34df35977ef8dacd8ceea0dc2d2090230979aa447a26588d1cf3c",
+      "repo_file": "assets/nature/si3d_pyganodon_cataracta_pygano/si3d_pyganodon_cataracta_pygano_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_pyganodon_cataracta_pygano/si3d_pyganodon_cataracta_pygano_web.glb"
+    }
+  }
+}

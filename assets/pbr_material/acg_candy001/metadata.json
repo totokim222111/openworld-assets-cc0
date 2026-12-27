@@ -1,0 +1,158 @@
+{
+  "asset_id": "acg_candy001",
+  "name": "Candy001 PBR Material",
+  "name_ko": "Candy001 PBR 재질 (4K CC0)",
+  "description": "Seamless CC0 PBR material set from ambientCG (Material; tags: 1, candy, cane, christmas, coating, red, sugar, white).",
+  "description_ko": "ambientCG 공개 CC0 PBR 텍스처 세트 (Material).",
+  "category": "pbr_material",
+  "subcategory": "material",
+  "asset_tier": "B",
+  "country": "DE",
+  "region": "Europe",
+  "location": "",
+  "provider": "ambientCG",
+  "author": "Lennart Demes (ambientCG)",
+  "source_url": "https://ambientcg.com/view?id=Candy001",
+  "original_download_url": "https://ambientcg.com/get?file=Candy001_2K-JPG.zip",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Candy001 PBR Material' by Lennart Demes (ambientCG) via ambientCG (https://ambientcg.com/view?id=Candy001) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Candy001 PBR Material' by Lennart Demes (ambientCG) via ambientCG (https://ambientcg.com/view?id=Candy001) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 16,646,902 B (8,832 tris) -> WEB 437,820 B (8,832 tris, meshopt) / VR 418,792 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "0a6b79c7d16308c245c5cc058848f4c612e092aee14fc36add7f5081f62c1d1e",
+  "downloaded_at": "2026-12-27T07:03:00Z",
+  "verified_at": "2026-12-27T07:03:00Z",
+  "tags": [
+    "candy",
+    "ambientcg",
+    "4k",
+    "재질",
+    "1",
+    "christmas",
+    "pbr",
+    "white",
+    "cane",
+    "sugar",
+    "red",
+    "텍스처",
+    "coating",
+    "texture",
+    "cc0"
+  ],
+  "preview_image": "assets/pbr_material/acg_candy001/preview.png",
+  "turntable_image": "assets/pbr_material/acg_candy001/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/acg_candy001/acg_candy001_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_candy001/acg_candy001_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 941184,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "b8557b9c600711e671d4e64f9d9d702cf9bb7cd91c7de4177d7ffc1ed2e6a990"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 3758424,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "1143ed2197ed590767165331fc0b4051fa1352016436f4a70628baf3a0699ae1"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 16646902,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "0a6b79c7d16308c245c5cc058848f4c612e092aee14fc36add7f5081f62c1d1e"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 418792,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "f0cc26944dc1a65b9a3adf973bccd55c96d3ed41f48ece707b10f14475c84922",
+      "repo_file": "assets/pbr_material/acg_candy001/acg_candy001_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_candy001/acg_candy001_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 437820,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "0d8e0396b8de97cce84efc6bad7410b5139b35aba0a584d30ce29e73aabb423b",
+      "repo_file": "assets/pbr_material/acg_candy001/acg_candy001_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_candy001/acg_candy001_web.glb"
+    }
+  }
+}

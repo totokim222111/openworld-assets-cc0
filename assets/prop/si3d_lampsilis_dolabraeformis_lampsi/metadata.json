@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_lampsilis_dolabraeformis_lampsi",
+  "name": "Lampsilis dolabraeformis",
+  "name_ko": "Lampsilis dolabraeformis (스미소니언 역사 공예·소품)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Lampsilis dolabraeformis).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Lampsilis dolabraeformis).",
+  "category": "prop",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:b6e31d40-0f0a-4488-8cab-363bada2c0b8/Lampsilis_dolabraeformis-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Lampsilis dolabraeformis' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Lampsilis dolabraeformis' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 78953,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.6746,
+        0,
+        -0.8918
+      ],
+      "max": [
+        1.6746,
+        2.1575,
+        0.8918
+      ],
+      "size": [
+        3.3491,
+        2.1575,
+        1.7836
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,200,528 B (150,000 tris) -> WEB 387,972 B (14,998 tris, meshopt) / VR 156,944 B (4,996 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "229dc28afd954ceaa1e67e34a1eff821b382f8d2fbb2a7650d22951f0b343d2e",
+  "downloaded_at": "2026-12-27T06:49:45Z",
+  "verified_at": "2026-12-27T06:49:45Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "prop",
+    "역사 공예·소품"
+  ],
+  "preview_image": "assets/prop/si3d_lampsilis_dolabraeformis_lampsi/preview.png",
+  "turntable_image": "assets/prop/si3d_lampsilis_dolabraeformis_lampsi/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 11940,
+      "vertices": 1499,
+      "triangles": 2994,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "62ad320c9a4ea1cbb5a218db643ff51de0ffbb516283e1c84ab6fb14f413d153",
+      "repo_file": "assets/prop/si3d_lampsilis_dolabraeformis_lampsi/si3d_lampsilis_dolabraeformis_lampsi_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/si3d_lampsilis_dolabraeformis_lampsi/si3d_lampsilis_dolabraeformis_lampsi_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 643464,
+      "vertices": 23434,
+      "triangles": 40000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "e1cdedb57d5b1ab01511984ee893e54f7d639f0b2c5de6cd0a93dd8253d3bbdc"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1289184,
+      "vertices": 78952,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "383f899ef060a3e1fce0588293b3587f1f48b27551d7e9fb787da0c53c615a01"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1200528,
+      "vertices": 78953,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "229dc28afd954ceaa1e67e34a1eff821b382f8d2fbb2a7650d22951f0b343d2e"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 156944,
+      "vertices": 3677,
+      "triangles": 4996,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "89a30665174b0bc24a85aff563449df611e19826f49a27df594dd0ff2520f238",
+      "repo_file": "assets/prop/si3d_lampsilis_dolabraeformis_lampsi/si3d_lampsilis_dolabraeformis_lampsi_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/si3d_lampsilis_dolabraeformis_lampsi/si3d_lampsilis_dolabraeformis_lampsi_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 387972,
+      "vertices": 9904,
+      "triangles": 14998,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "dccbc30e5f91a15508bcc4d318607d989f89563b4e04e052b40141562a0e1edf",
+      "repo_file": "assets/prop/si3d_lampsilis_dolabraeformis_lampsi/si3d_lampsilis_dolabraeformis_lampsi_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/si3d_lampsilis_dolabraeformis_lampsi/si3d_lampsilis_dolabraeformis_lampsi_web.glb"
+    }
+  }
+}

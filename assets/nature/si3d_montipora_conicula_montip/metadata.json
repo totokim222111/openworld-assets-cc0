@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_montipora_conicula_montip",
+  "name": "Montipora conicula",
+  "name_ko": "Montipora conicula (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Montipora conicula).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Montipora conicula).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:164acb70-f31c-4e22-ae0b-29f371a05014/Montipora_conicula-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Montipora conicula' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Montipora conicula' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 87909,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0608,
+        0,
+        -0.0788
+      ],
+      "max": [
+        0.0608,
+        0.1332,
+        0.0788
+      ],
+      "size": [
+        0.1217,
+        0.1332,
+        0.1575
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,932,308 B (150,000 tris) -> WEB 1,297,468 B (35,000 tris, meshopt) / VR 487,864 B (11,992 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "13232778fda0e8938030939b10a90390cdde9fcc4eb4d13956c0b0faea2cc61c",
+  "downloaded_at": "2026-12-27T06:41:01Z",
+  "verified_at": "2026-12-27T06:41:01Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_montipora_conicula_montip/preview.png",
+  "turntable_image": "assets/nature/si3d_montipora_conicula_montip/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 12600,
+      "vertices": 1497,
+      "triangles": 2996,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "becffc81ce158376ac729160f862c314bd84245db55d33eae9313088ae3d413a",
+      "repo_file": "assets/nature/si3d_montipora_conicula_montip/si3d_montipora_conicula_montip_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_montipora_conicula_montip/si3d_montipora_conicula_montip_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2367704,
+      "vertices": 62311,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "373f404943ad97547796e4e6b4f57f478e0fa88f4ca34502b572e836b3350afd"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2969756,
+      "vertices": 87909,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "737af97d69496fac7ab4bc11770a58aed40125f089248973d2b1e8b1c44c6f4d"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 2932308,
+      "vertices": 87909,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "13232778fda0e8938030939b10a90390cdde9fcc4eb4d13956c0b0faea2cc61c"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 487864,
+      "vertices": 10123,
+      "triangles": 11992,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "4d4727f97fa7daae7cf117e8b384e9446a2d1ff0c06a476831e09216530eb34c",
+      "repo_file": "assets/nature/si3d_montipora_conicula_montip/si3d_montipora_conicula_montip_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_montipora_conicula_montip/si3d_montipora_conicula_montip_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1297468,
+      "vertices": 25542,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "6c896f9a3187c92bbea5a4da384cea3589871e0ad0f14f857c12dfc1e0b58b80",
+      "repo_file": "assets/nature/si3d_montipora_conicula_montip/si3d_montipora_conicula_montip_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_montipora_conicula_montip/si3d_montipora_conicula_montip_web.glb"
+    }
+  }
+}

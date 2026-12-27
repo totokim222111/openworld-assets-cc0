@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_pocillopora_meandrina_pocill",
+  "name": "Pocillopora meandrina",
+  "name_ko": "Pocillopora meandrina (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Pocillopora meandrina).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Pocillopora meandrina).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:16d816f9-4b38-45f5-8add-151182f9a5c4/USNM_89696-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Pocillopora meandrina' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Pocillopora meandrina' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 97895,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -53.8765,
+        0,
+        -59.2747
+      ],
+      "max": [
+        53.8765,
+        83.2588,
+        59.2747
+      ],
+      "size": [
+        107.753,
+        83.2588,
+        118.5493
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 3,472,592 B (150,000 tris) -> WEB 1,484,304 B (34,998 tris, meshopt) / VR 548,544 B (12,606 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "bfd1a32df4ae5a35921165b062bb5185b250991748a06d6f2d8619ccf9815ad1",
+  "downloaded_at": "2026-12-27T06:21:53Z",
+  "verified_at": "2026-12-27T06:21:53Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_pocillopora_meandrina_pocill/preview.png",
+  "turntable_image": "assets/nature/si3d_pocillopora_meandrina_pocill/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 12672,
+      "vertices": 1498,
+      "triangles": 2998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "49e51dbe1b432939930a583880ff9b4aa7bb9776cfc95c7f578707084387a550",
+      "repo_file": "assets/nature/si3d_pocillopora_meandrina_pocill/si3d_pocillopora_meandrina_pocill_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_pocillopora_meandrina_pocill/si3d_pocillopora_meandrina_pocill_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2877652,
+      "vertices": 70764,
+      "triangles": 99994,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "99ae63dd3a4cc14fbbeed0798898513940ddbe76a8fc742599f66d99fc81d217"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 3449900,
+      "vertices": 97895,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "5ed0dd8b5faf52509c62b56e4adcfc7b6d98c79b5132a911250420519eb5e62f"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 3472592,
+      "vertices": 97895,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "bfd1a32df4ae5a35921165b062bb5185b250991748a06d6f2d8619ccf9815ad1"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 548544,
+      "vertices": 13150,
+      "triangles": 12606,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "7155387d66c7bb0fd3c2c5b28d2feb359035f22530d16e8219a3faf62361349a",
+      "repo_file": "assets/nature/si3d_pocillopora_meandrina_pocill/si3d_pocillopora_meandrina_pocill_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_pocillopora_meandrina_pocill/si3d_pocillopora_meandrina_pocill_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1484304,
+      "vertices": 29882,
+      "triangles": 34998,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "da164cf92cf8808280cdf796173f6afac8f0fe92840fafe3b196bcedfbb617b8",
+      "repo_file": "assets/nature/si3d_pocillopora_meandrina_pocill/si3d_pocillopora_meandrina_pocill_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_pocillopora_meandrina_pocill/si3d_pocillopora_meandrina_pocill_web.glb"
+    }
+  }
+}

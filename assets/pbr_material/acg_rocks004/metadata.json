@@ -1,0 +1,155 @@
+{
+  "asset_id": "acg_rocks004",
+  "name": "Rocks004 PBR Material",
+  "name_ko": "Rocks004 PBR 재질 (4K CC0)",
+  "description": "Seamless CC0 PBR material set from ambientCG (Material; tags: 4, modern, rocks, stones, wall).",
+  "description_ko": "ambientCG 공개 CC0 PBR 텍스처 세트 (Material).",
+  "category": "pbr_material",
+  "subcategory": "material",
+  "asset_tier": "B",
+  "country": "DE",
+  "region": "Europe",
+  "location": "",
+  "provider": "ambientCG",
+  "author": "Lennart Demes (ambientCG)",
+  "source_url": "https://ambientcg.com/view?id=Rocks004",
+  "original_download_url": "https://ambientcg.com/get?file=Rocks004_2K-JPG.zip",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Rocks004 PBR Material' by Lennart Demes (ambientCG) via ambientCG (https://ambientcg.com/view?id=Rocks004) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Rocks004 PBR Material' by Lennart Demes (ambientCG) via ambientCG (https://ambientcg.com/view?id=Rocks004) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 23,956,234 B (8,832 tris) -> WEB 1,021,352 B (8,832 tris, meshopt) / VR 879,324 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "61e7680e02b76c856f8e2fddbe4be037e1839851d0209e04a73c31d5eebef3a7",
+  "downloaded_at": "2026-12-27T05:46:54Z",
+  "verified_at": "2026-12-27T05:46:54Z",
+  "tags": [
+    "재질",
+    "ambientcg",
+    "pbr",
+    "4",
+    "texture",
+    "텍스처",
+    "stones",
+    "4k",
+    "wall",
+    "modern",
+    "cc0",
+    "rocks"
+  ],
+  "preview_image": "assets/pbr_material/acg_rocks004/preview.png",
+  "turntable_image": "assets/pbr_material/acg_rocks004/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/acg_rocks004/acg_rocks004_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_rocks004/acg_rocks004_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1524716,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "8ead235cc609b11d29f79f57748f7e535d24c6cbab8e331c92d354ae88d9de08"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5800136,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "5bbe3347575544e050d39d6052441487cb4725ba004b5ad7f351d486e6b83691"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 23956234,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "61e7680e02b76c856f8e2fddbe4be037e1839851d0209e04a73c31d5eebef3a7"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 879324,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "bc538edd7a8104b63a5a7e9db4bfd8d566b98384137895ab1680cd415af133e8",
+      "repo_file": "assets/pbr_material/acg_rocks004/acg_rocks004_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_rocks004/acg_rocks004_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1021352,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "7e348b5ccf12f392416c33cfdc55fa39028fc5633b0afb73a842547ffcc4ce7c",
+      "repo_file": "assets/pbr_material/acg_rocks004/acg_rocks004_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_rocks004/acg_rocks004_web.glb"
+    }
+  }
+}

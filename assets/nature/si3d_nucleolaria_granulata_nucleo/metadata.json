@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_nucleolaria_granulata_nucleo",
+  "name": "Nucleolaria granulata",
+  "name_ko": "Nucleolaria granulata (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Nucleolaria granulata).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Nucleolaria granulata).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:e625ae68-e5be-4fcc-ad46-6ef2812ec826/Nucleolaria_granulata-150k-1024-low.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Nucleolaria granulata' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Nucleolaria granulata' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 79164,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0097,
+        0,
+        -0.0064
+      ],
+      "max": [
+        0.0097,
+        0.0289,
+        0.0064
+      ],
+      "size": [
+        0.0194,
+        0.0289,
+        0.0129
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 97.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 625,100 B (150,000 tris) -> WEB 639,300 B (35,000 tris, meshopt) / VR 255,972 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "35245c43abf8e245d29694c0573d69b987a99e634f445676ce6464a58f792623",
+  "downloaded_at": "2026-12-27T06:09:35Z",
+  "verified_at": "2026-12-27T06:09:35Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_nucleolaria_granulata_nucleo/preview.png",
+  "turntable_image": "assets/nature/si3d_nucleolaria_granulata_nucleo/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 11664,
+      "vertices": 1502,
+      "triangles": 3000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "938a8aa67af8dc617fec463eaa59c5c37ffb62e94f62a9ec7a7f318e7fff1236",
+      "repo_file": "assets/nature/si3d_nucleolaria_granulata_nucleo/si3d_nucleolaria_granulata_nucleo_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_nucleolaria_granulata_nucleo/si3d_nucleolaria_granulata_nucleo_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 514464,
+      "vertices": 54052,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "995ebc1ae77f23ae832cf889434f10a15240fd325385b7462c3f32c9e6d1c348"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 740720,
+      "vertices": 79164,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "301273704414304a6e1c0daf1c4f1ebeedb101103ee1379ef304e03294d17d90"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 625100,
+      "vertices": 79164,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "35245c43abf8e245d29694c0573d69b987a99e634f445676ce6464a58f792623"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 255972,
+      "vertices": 7776,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "dc1d5364d635a366553c26dc4f32c88afdf0b739088b4e74aab5302353c8ae27",
+      "repo_file": "assets/nature/si3d_nucleolaria_granulata_nucleo/si3d_nucleolaria_granulata_nucleo_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_nucleolaria_granulata_nucleo/si3d_nucleolaria_granulata_nucleo_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 639300,
+      "vertices": 20790,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "7992e8f516984af79d9bcef60dd7b0b2f33c67e3f1b0fa1a6fdb0017a51308c5",
+      "repo_file": "assets/nature/si3d_nucleolaria_granulata_nucleo/si3d_nucleolaria_granulata_nucleo_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_nucleolaria_granulata_nucleo/si3d_nucleolaria_granulata_nucleo_web.glb"
+    }
+  }
+}

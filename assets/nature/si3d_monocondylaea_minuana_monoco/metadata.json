@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_monocondylaea_minuana_monoco",
+  "name": "Monocondylaea minuana",
+  "name_ko": "Monocondylaea minuana (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Monocondylaea minuana).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Monocondylaea minuana).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:30d99fd0-ad21-4997-a4ca-95532280b250/resources/Monocondylaea_minuana-100k-2048_std_draco.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Monocondylaea minuana' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Monocondylaea minuana' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 63591,
+    "triangles": 120646,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0257,
+        0,
+        -0.0075
+      ],
+      "max": [
+        0.0257,
+        0.033,
+        0.0075
+      ],
+      "size": [
+        0.0514,
+        0.033,
+        0.015
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 751,956 B (120,646 tris) -> WEB 568,384 B (35,000 tris, meshopt) / VR 229,488 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "0ba4d38d2fd475bf2619bb0e2e8d4dfba5b703411e14119beb9571614d20f5eb",
+  "downloaded_at": "2026-12-27T06:43:42Z",
+  "verified_at": "2026-12-27T06:43:42Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_monocondylaea_minuana_monoco/preview.png",
+  "turntable_image": "assets/nature/si3d_monocondylaea_minuana_monoco/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 9620,
+      "vertices": 1208,
+      "triangles": 2412,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "1ab72c7d160372ac9e23f851ac8e38aa3a9157bf4902fdec2db4724b41044e66",
+      "repo_file": "assets/nature/si3d_monocondylaea_minuana_monoco/si3d_monocondylaea_minuana_monoco_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_monocondylaea_minuana_monoco/si3d_monocondylaea_minuana_monoco_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 638236,
+      "vertices": 53226,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "2d8df7a6753ad21bcaa6faba09712791c4172323b72bcf0c5d02f3755a7d6e76"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 843288,
+      "vertices": 63591,
+      "triangles": 120646,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "f5d68b4f7ae8cdfe4490de251aedf890f06a0211d5bcf93c022fe4f4a3d5c87b"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 751956,
+      "vertices": 63591,
+      "triangles": 120646,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "0ba4d38d2fd475bf2619bb0e2e8d4dfba5b703411e14119beb9571614d20f5eb"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 229488,
+      "vertices": 7794,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "ba53f6fd8bf5388895b5bfe55eec8765732626f99c482009f853954967a51673",
+      "repo_file": "assets/nature/si3d_monocondylaea_minuana_monoco/si3d_monocondylaea_minuana_monoco_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_monocondylaea_minuana_monoco/si3d_monocondylaea_minuana_monoco_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 568384,
+      "vertices": 20201,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "4db047cdf0b12523d12030bb8c23e517daae6462bfa588a78ae16287c9e75810",
+      "repo_file": "assets/nature/si3d_monocondylaea_minuana_monoco/si3d_monocondylaea_minuana_monoco_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_monocondylaea_minuana_monoco/si3d_monocondylaea_minuana_monoco_web.glb"
+    }
+  }
+}

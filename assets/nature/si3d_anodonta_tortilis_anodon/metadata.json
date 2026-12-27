@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_anodonta_tortilis_anodon",
+  "name": "Anodonta tortilis",
+  "name_ko": "Anodonta tortilis (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Anodonta tortilis).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Anodonta tortilis).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:67adc728-ee41-4a89-b3c3-f89d1cf6a346/Anodonta_tortilis-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Anodonta tortilis' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Anodonta tortilis' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 8711,
+    "triangles": 16394,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.018,
+        0,
+        -0.0055
+      ],
+      "max": [
+        0.018,
+        0.0203,
+        0.0055
+      ],
+      "size": [
+        0.0361,
+        0.0203,
+        0.0111
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 470,884 B (16,394 tris) -> WEB 286,316 B (16,394 tris, meshopt) / VR 190,620 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "3d1027aa1bd66ea41a3db0a9c23fc1c591ce44805091767227cad2810098a126",
+  "downloaded_at": "2026-12-27T06:53:04Z",
+  "verified_at": "2026-12-27T06:53:04Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_anodonta_tortilis_anodon/preview.png",
+  "turntable_image": "assets/nature/si3d_anodonta_tortilis_anodon/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 3560,
+      "vertices": 302,
+      "triangles": 600,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "e2e66c2ed010b07ad2974943931528a396b003ae4cfef883713d052b46712d33",
+      "repo_file": "assets/nature/si3d_anodonta_tortilis_anodon/si3d_anodonta_tortilis_anodon_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_anodonta_tortilis_anodon/si3d_anodonta_tortilis_anodon_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 317644,
+      "vertices": 8711,
+      "triangles": 16394,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "cb5a76454ff6507a5d25439feccc926247f69b9d3b7398bffc05bf9d119b0b35"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 481640,
+      "vertices": 8711,
+      "triangles": 16394,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "dfc66a13521297852759ee4927d7f23603b5c9593ac26b9729532f0000db4fa8"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 470884,
+      "vertices": 8711,
+      "triangles": 16394,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "3d1027aa1bd66ea41a3db0a9c23fc1c591ce44805091767227cad2810098a126"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 190620,
+      "vertices": 6456,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "6f5666013b68dbaac6fc4a6ebdf6636049ffcc87020291aeed4ce40f2998c780",
+      "repo_file": "assets/nature/si3d_anodonta_tortilis_anodon/si3d_anodonta_tortilis_anodon_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_anodonta_tortilis_anodon/si3d_anodonta_tortilis_anodon_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 286316,
+      "vertices": 8711,
+      "triangles": 16394,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "d4632bcaa469066ff145677dff965f8fd0de3f8a8ef2f008ea178bd31e686177",
+      "repo_file": "assets/nature/si3d_anodonta_tortilis_anodon/si3d_anodonta_tortilis_anodon_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_anodonta_tortilis_anodon/si3d_anodonta_tortilis_anodon_web.glb"
+    }
+  }
+}

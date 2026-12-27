@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_anodonta_wymanii_anodon",
+  "name": "Anodonta wymanii",
+  "name_ko": "Anodonta wymanii (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Anodonta wymanii).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Anodonta wymanii).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:31a81d66-d0dc-43b6-bccc-1e46c921ae3b/Anodonta_wymanii-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Anodonta wymanii' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Anodonta wymanii' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 41670,
+    "triangles": 78824,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.035,
+        0,
+        -0.0222
+      ],
+      "max": [
+        0.035,
+        0.0605,
+        0.0222
+      ],
+      "size": [
+        0.0699,
+        0.0605,
+        0.0444
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 852,912 B (78,824 tris) -> WEB 590,936 B (35,000 tris, meshopt) / VR 238,676 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "2fd19c198438a5b0a9db623df600e66093e4e7090583e1a22e7bf0a6f218b1dc",
+  "downloaded_at": "2026-12-27T06:53:16Z",
+  "verified_at": "2026-12-27T06:53:16Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_anodonta_wymanii_anodon/preview.png",
+  "turntable_image": "assets/nature/si3d_anodonta_wymanii_anodon/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 7004,
+      "vertices": 790,
+      "triangles": 1576,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "dcd458d530fe12e48cf577c06177fd4af0d8885f899c1fa417578e1b441e4559",
+      "repo_file": "assets/nature/si3d_anodonta_wymanii_anodon/si3d_anodonta_wymanii_anodon_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_anodonta_wymanii_anodon/si3d_anodonta_wymanii_anodon_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 671452,
+      "vertices": 41670,
+      "triangles": 78824,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "7904b2c3c1e8b7b25e493d9dc2e7501aabe44024f691c791d56e064107c9a592"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 904468,
+      "vertices": 41670,
+      "triangles": 78824,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "18b5865b11a941c4320972193a5f6926dec884df9843f51ded4943c0f64249ac"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 852912,
+      "vertices": 41670,
+      "triangles": 78824,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "2fd19c198438a5b0a9db623df600e66093e4e7090583e1a22e7bf0a6f218b1dc"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 238676,
+      "vertices": 7385,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "9d77e93a910d9e114e19f278e23fc2d8fab9fd38b55e5dcf4b580d9809b0c43f",
+      "repo_file": "assets/nature/si3d_anodonta_wymanii_anodon/si3d_anodonta_wymanii_anodon_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_anodonta_wymanii_anodon/si3d_anodonta_wymanii_anodon_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 590936,
+      "vertices": 19374,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "d37a113ea4054ae41ca2161c00a3b2f39961708706f9ed90ec8cd519cce61cdf",
+      "repo_file": "assets/nature/si3d_anodonta_wymanii_anodon/si3d_anodonta_wymanii_anodon_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_anodonta_wymanii_anodon/si3d_anodonta_wymanii_anodon_web.glb"
+    }
+  }
+}

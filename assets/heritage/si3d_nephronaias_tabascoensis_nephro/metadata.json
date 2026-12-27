@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_nephronaias_tabascoensis_nephro",
+  "name": "Nephronaias tabascoensis",
+  "name_ko": "Nephronaias tabascoensis (스미소니언 마야 문명 유물)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Nephronaias tabascoensis).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Nephronaias tabascoensis).",
+  "category": "heritage",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "S",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:93b4bf91-aa7c-45c5-874f-773b64ad70fc/Nephronaias_tabascoensis-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Nephronaias tabascoensis' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Nephronaias tabascoensis' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 11613,
+    "triangles": 20000,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0315,
+        0,
+        -0.0099
+      ],
+      "max": [
+        0.0315,
+        0.065,
+        0.0099
+      ],
+      "size": [
+        0.0629,
+        0.065,
+        0.0197
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 103,612 B (20,000 tris) -> WEB 318,428 B (20,000 tris, meshopt) / VR 310,000 B (20,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "74f4af5a11e9ae519d1d4f8847d6afa20f4875820a628feaf56afc78b9f35ffb",
+  "downloaded_at": "2026-12-27T05:57:36Z",
+  "verified_at": "2026-12-27T05:57:36Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "heritage",
+    "마야 문명 유물"
+  ],
+  "preview_image": "assets/heritage/si3d_nephronaias_tabascoensis_nephro/preview.png",
+  "turntable_image": "assets/heritage/si3d_nephronaias_tabascoensis_nephro/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 6572,
+      "vertices": 752,
+      "triangles": 1500,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "68ac95611c80776e60deb30fa6b63806b80856052a1c5bbcdf5cfb575b3ae26a",
+      "repo_file": "assets/heritage/si3d_nephronaias_tabascoensis_nephro/si3d_nephronaias_tabascoensis_nephro_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_nephronaias_tabascoensis_nephro/si3d_nephronaias_tabascoensis_nephro_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 121888,
+      "vertices": 11611,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "c30828b7c7b8062e2ac186176cbe4a0f0aee65d6fc7a3ec28a9aa21f5306b551"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 116300,
+      "vertices": 11611,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "6f8c3a68ff8c64cba9b2b613d32aba0d0b1a23fd8d9731b076965afcafb3b343"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 103612,
+      "vertices": 11613,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "74f4af5a11e9ae519d1d4f8847d6afa20f4875820a628feaf56afc78b9f35ffb"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 310000,
+      "vertices": 11611,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "bd09d304a8ec6b0265178389ba238b243b0ac7e8c1f3c3a59db92be9c0d77bf6",
+      "repo_file": "assets/heritage/si3d_nephronaias_tabascoensis_nephro/si3d_nephronaias_tabascoensis_nephro_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_nephronaias_tabascoensis_nephro/si3d_nephronaias_tabascoensis_nephro_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 318428,
+      "vertices": 11611,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "cce6ec54b7680202ffe7c4341921f6e147b944e0ee740a87128d033be1c51c29",
+      "repo_file": "assets/heritage/si3d_nephronaias_tabascoensis_nephro/si3d_nephronaias_tabascoensis_nephro_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_nephronaias_tabascoensis_nephro/si3d_nephronaias_tabascoensis_nephro_web.glb"
+    }
+  }
+}

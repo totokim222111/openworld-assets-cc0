@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_pleurobema_pyramidatum_pleuro",
+  "name": "Pleurobema pyramidatum",
+  "name_ko": "Pleurobema pyramidatum (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Pleurobema pyramidatum).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Pleurobema pyramidatum).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:ed69c60b-c4e7-4266-9e6e-9e09cae039c9/Pleurobema_pyramidatum-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Pleurobema pyramidatum' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Pleurobema pyramidatum' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 78060,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0497,
+        0,
+        -0.036
+      ],
+      "max": [
+        0.0497,
+        0.0335,
+        0.036
+      ],
+      "size": [
+        0.0995,
+        0.0335,
+        0.072
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,031,940 B (150,000 tris) -> WEB 617,648 B (35,000 tris, meshopt) / VR 247,972 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "6cb3d6692f676887a3bad501c70299514b735a7a016ed7d6fe80d60ce374519f",
+  "downloaded_at": "2026-12-27T07:03:03Z",
+  "verified_at": "2026-12-27T07:03:03Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_pleurobema_pyramidatum_pleuro/preview.png",
+  "turntable_image": "assets/nature/si3d_pleurobema_pyramidatum_pleuro/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 11604,
+      "vertices": 1502,
+      "triangles": 3000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b5172f2bafcdd027e9838b417ae250a8bb6dc37f7e9201315127be2e4e659977",
+      "repo_file": "assets/nature/si3d_pleurobema_pyramidatum_pleuro/si3d_pleurobema_pyramidatum_pleuro_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_pleurobema_pyramidatum_pleuro/si3d_pleurobema_pyramidatum_pleuro_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 795828,
+      "vertices": 52990,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "ba096eb057e1b871c0255450d7fc67c1ee3ca32ef8879069dc367142af0c8b49"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1151860,
+      "vertices": 78060,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "f36ca375f169878811b2b269eafb99940899a0f258e93cde79e4ec826d302bb1"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1031940,
+      "vertices": 78060,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "6cb3d6692f676887a3bad501c70299514b735a7a016ed7d6fe80d60ce374519f"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 247972,
+      "vertices": 7706,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "66ef875b00c6bedd8f59ffef3ce2adc05e855c0abc4ba26d296a46d92545fe86",
+      "repo_file": "assets/nature/si3d_pleurobema_pyramidatum_pleuro/si3d_pleurobema_pyramidatum_pleuro_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_pleurobema_pyramidatum_pleuro/si3d_pleurobema_pyramidatum_pleuro_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 617648,
+      "vertices": 20109,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "13145adf30ae20a3f5ccfc5ba23a6cc45c47b7f0c60fc1e1b40dd7e0de80713f",
+      "repo_file": "assets/nature/si3d_pleurobema_pyramidatum_pleuro/si3d_pleurobema_pyramidatum_pleuro_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_pleurobema_pyramidatum_pleuro/si3d_pleurobema_pyramidatum_pleuro_web.glb"
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_climactichnites_sp_climac",
+  "name": "Climactichnites sp",
+  "name_ko": "Climactichnites sp (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Climactichnites sp).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Climactichnites sp).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:10ca8c37-43d5-4f70-bee4-fcacbb8bab59/PAL532848-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Climactichnites sp' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Climactichnites sp' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 77886,
+    "triangles": 148086,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -214.2894,
+        0,
+        -11.1049
+      ],
+      "max": [
+        214.2894,
+        320.9828,
+        11.1049
+      ],
+      "size": [
+        428.5787,
+        320.9828,
+        22.2098
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,022,456 B (148,086 tris) -> WEB 583,360 B (35,000 tris, meshopt) / VR 222,116 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "a28d0dde26f3e79a964e89cdd8ceafdb8786138dc1ecd790e0e9d39e16344282",
+  "downloaded_at": "2026-12-27T06:57:52Z",
+  "verified_at": "2026-12-27T06:57:52Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_climactichnites_sp_climac/preview.png",
+  "turntable_image": "assets/nature/si3d_climactichnites_sp_climac/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 11208,
+      "vertices": 1482,
+      "triangles": 2960,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "9969af069cd0b88adbdd204cdebdf2f672a9f976f6b306554dd869cb4278d8e8",
+      "repo_file": "assets/nature/si3d_climactichnites_sp_climac/si3d_climactichnites_sp_climac_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_climactichnites_sp_climac/si3d_climactichnites_sp_climac_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 733016,
+      "vertices": 53630,
+      "triangles": 99998,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "080740475372fbfd993250d2d625b816c6b78c01067bf01810c023916d8afeda"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1129252,
+      "vertices": 77874,
+      "triangles": 148084,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "bbce696ba3ee6e77492e19054ae764a70da18da3f8d37cdaf07698bd8dd747e1"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1022456,
+      "vertices": 77886,
+      "triangles": 148086,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "a28d0dde26f3e79a964e89cdd8ceafdb8786138dc1ecd790e0e9d39e16344282"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 222116,
+      "vertices": 7650,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "f8600af403c1567542e954afc5fba72509c8faeba6044e6cd4336e8d37c0ab0d",
+      "repo_file": "assets/nature/si3d_climactichnites_sp_climac/si3d_climactichnites_sp_climac_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_climactichnites_sp_climac/si3d_climactichnites_sp_climac_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 583360,
+      "vertices": 20263,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "a9546ebaec88a3e17e2b6cc8c1b73770b5b4cd197f8dca86eae6bbd9c5c44032",
+      "repo_file": "assets/nature/si3d_climactichnites_sp_climac/si3d_climactichnites_sp_climac_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_climactichnites_sp_climac/si3d_climactichnites_sp_climac_web.glb"
+    }
+  }
+}

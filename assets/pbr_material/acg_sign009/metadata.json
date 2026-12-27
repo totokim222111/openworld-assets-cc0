@@ -1,0 +1,159 @@
+{
+  "asset_id": "acg_sign009",
+  "name": "Sign009 PBR Material",
+  "name_ko": "Sign009 PBR 재질 (4K CC0)",
+  "description": "Seamless CC0 PBR material set from ambientCG (Material; tags: 9, black, danger, electricity, high, sign, voltage, warning).",
+  "description_ko": "ambientCG 공개 CC0 PBR 텍스처 세트 (Material).",
+  "category": "pbr_material",
+  "subcategory": "material",
+  "asset_tier": "B",
+  "country": "DE",
+  "region": "Europe",
+  "location": "",
+  "provider": "ambientCG",
+  "author": "Lennart Demes (ambientCG)",
+  "source_url": "https://ambientcg.com/view?id=Sign009",
+  "original_download_url": "https://ambientcg.com/get?file=Sign009_2K-JPG.zip",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Sign009 PBR Material' by Lennart Demes (ambientCG) via ambientCG (https://ambientcg.com/view?id=Sign009) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Sign009 PBR Material' by Lennart Demes (ambientCG) via ambientCG (https://ambientcg.com/view?id=Sign009) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 9,030,136 B (8,832 tris) -> WEB 465,364 B (8,832 tris, meshopt) / VR 448,504 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "6109b5308cfae5d8551c3901532b7460be07f36eb1de5617bdef29832bcddd2d",
+  "downloaded_at": "2026-12-27T07:03:23Z",
+  "verified_at": "2026-12-27T07:03:23Z",
+  "tags": [
+    "ambientcg",
+    "4k",
+    "재질",
+    "9",
+    "warning",
+    "yellow",
+    "pbr",
+    "텍스처",
+    "black",
+    "texture",
+    "sign",
+    "danger",
+    "electricity",
+    "high",
+    "cc0",
+    "voltage"
+  ],
+  "preview_image": "assets/pbr_material/acg_sign009/preview.png",
+  "turntable_image": "assets/pbr_material/acg_sign009/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/acg_sign009/acg_sign009_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_sign009/acg_sign009_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 968728,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "68ca79f05bdf4b0989a7db5f42c8067f6a13abadaaf8dd3a03b77b7d9f181fca"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2616044,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "d7ced11d80498baf930e7f69273896e8096d6d196d42936a7eccdeff0b4063bf"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 9030136,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "6109b5308cfae5d8551c3901532b7460be07f36eb1de5617bdef29832bcddd2d"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 448504,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "bff2fca1282e8e86bf932f749a089d9b0ebeaa2361f771ac5a588619e92429d5",
+      "repo_file": "assets/pbr_material/acg_sign009/acg_sign009_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_sign009/acg_sign009_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 465364,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "80031b446d85addb764c72245e2300e8ddd68c29b9ec47958f9ee34f773f71b7",
+      "repo_file": "assets/pbr_material/acg_sign009/acg_sign009_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_sign009/acg_sign009_web.glb"
+    }
+  }
+}

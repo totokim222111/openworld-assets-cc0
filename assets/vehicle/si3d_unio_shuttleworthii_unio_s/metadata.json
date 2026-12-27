@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_unio_shuttleworthii_unio_s",
+  "name": "Unio shuttleworthii",
+  "name_ko": "Unio shuttleworthii (스미소니언 항공·우주·역사 이동수단)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Unio shuttleworthii).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Unio shuttleworthii).",
+  "category": "vehicle",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:cc50215e-4334-486f-aed4-5a77af30189b/Unio_shuttleworthii-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Unio shuttleworthii' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Unio shuttleworthii' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 78389,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0537,
+        0,
+        -0.0145
+      ],
+      "max": [
+        0.0537,
+        0.0664,
+        0.0145
+      ],
+      "size": [
+        0.1074,
+        0.0664,
+        0.029
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,012,804 B (150,000 tris) -> WEB 1,013,164 B (45,000 tris, meshopt) / VR 402,360 B (18,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "7547a608f33c9d38ed1dd83457685b3d9778a5923d7d2c22729eed7a97ce25a2",
+  "downloaded_at": "2026-12-27T06:49:54Z",
+  "verified_at": "2026-12-27T06:49:54Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "vehicle",
+    "항공·우주·역사 이동수단"
+  ],
+  "preview_image": "assets/vehicle/si3d_unio_shuttleworthii_unio_s/preview.png",
+  "turntable_image": "assets/vehicle/si3d_unio_shuttleworthii_unio_s/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 11680,
+      "vertices": 1502,
+      "triangles": 3000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "af94e5bc30730c78d116a4317a32247cca1995f1e4544111e832a0c93d7190ba",
+      "repo_file": "assets/vehicle/si3d_unio_shuttleworthii_unio_s/si3d_unio_shuttleworthii_unio_s_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/vehicle/si3d_unio_shuttleworthii_unio_s/si3d_unio_shuttleworthii_unio_s_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 816016,
+      "vertices": 63303,
+      "triangles": 120000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "ee8b0e24cb551da028f52f55096b6dd61a609b2aeedaa5898a7afbd9778a189a"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1112292,
+      "vertices": 78389,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "d8665b792b37ab376741f23675cc41f165f891e284184d9c1a9aa235b6c92ee3"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1012804,
+      "vertices": 78389,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "7547a608f33c9d38ed1dd83457685b3d9778a5923d7d2c22729eed7a97ce25a2"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 402360,
+      "vertices": 11143,
+      "triangles": 18000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "241fdd7885ae0d7a82225ee258f22847ff02a062c10c98d4dbaf1731de7bf15e",
+      "repo_file": "assets/vehicle/si3d_unio_shuttleworthii_unio_s/si3d_unio_shuttleworthii_unio_s_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/vehicle/si3d_unio_shuttleworthii_unio_s/si3d_unio_shuttleworthii_unio_s_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1013164,
+      "vertices": 25279,
+      "triangles": 45000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "8f24106a71aee0e30a91b7ffbba23a6007d3106578c16739d337303c4bbcb8a7",
+      "repo_file": "assets/vehicle/si3d_unio_shuttleworthii_unio_s/si3d_unio_shuttleworthii_unio_s_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/vehicle/si3d_unio_shuttleworthii_unio_s/si3d_unio_shuttleworthii_unio_s_web.glb"
+    }
+  }
+}

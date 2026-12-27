@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_unio_lamellatus_unio_l",
+  "name": "Unio lamellatus",
+  "name_ko": "Unio lamellatus (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Unio lamellatus).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Unio lamellatus).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:b1012fd6-6e61-47fe-85a5-2451638b1137/Unio_lamellatus-100k-2048_std_draco.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Unio lamellatus' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Unio lamellatus' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 32672,
+    "triangles": 61964,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0326,
+        0,
+        -0.0066
+      ],
+      "max": [
+        0.0326,
+        0.0386,
+        0.0066
+      ],
+      "size": [
+        0.0653,
+        0.0386,
+        0.0133
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 447,640 B (61,964 tris) -> WEB 487,920 B (35,000 tris, meshopt) / VR 192,824 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "f6d95e25a563f3e96908abdc5f71a0f62eba560b68ee1fe14ddb8a74f4d05f6c",
+  "downloaded_at": "2026-12-27T06:51:27Z",
+  "verified_at": "2026-12-27T06:51:27Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_unio_lamellatus_unio_l/preview.png",
+  "turntable_image": "assets/nature/si3d_unio_lamellatus_unio_l/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 5596,
+      "vertices": 621,
+      "triangles": 1238,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "dae82021383a931a85f9d639301fb80df64f002376ee7e82dcd81da0bd99fdae",
+      "repo_file": "assets/nature/si3d_unio_lamellatus_unio_l/si3d_unio_lamellatus_unio_l_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_unio_lamellatus_unio_l/si3d_unio_lamellatus_unio_l_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 376712,
+      "vertices": 32672,
+      "triangles": 61964,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "484804018cc011430d6161eeac31fa7d22326f02ede6c2a69e5f705e94668b97"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 492840,
+      "vertices": 32672,
+      "triangles": 61964,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "4ffcafee67d7484302aeea500ea7d6c6721a143e14e6989aad060789bd1e812a"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 447640,
+      "vertices": 32672,
+      "triangles": 61964,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "f6d95e25a563f3e96908abdc5f71a0f62eba560b68ee1fe14ddb8a74f4d05f6c"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 192824,
+      "vertices": 7024,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "0ffcdc7729ee6ae3418cfae6ce68810e629872f8b706aecedc792e958c1114ba",
+      "repo_file": "assets/nature/si3d_unio_lamellatus_unio_l/si3d_unio_lamellatus_unio_l_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_unio_lamellatus_unio_l/si3d_unio_lamellatus_unio_l_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 487920,
+      "vertices": 18913,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "747596bde28ebec6caa0f3f224dd044941a79a852cb6cf3019f5a09c1a58c619",
+      "repo_file": "assets/nature/si3d_unio_lamellatus_unio_l/si3d_unio_lamellatus_unio_l_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_unio_lamellatus_unio_l/si3d_unio_lamellatus_unio_l_web.glb"
+    }
+  }
+}

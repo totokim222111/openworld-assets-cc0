@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_dromus_dromas_dromus",
+  "name": "Dromus dromas",
+  "name_ko": "Dromus dromas (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Dromus dromas).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Dromus dromas).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:cbbbf498-3460-4334-b618-0247af414cb4/Dromus_dromas-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Dromus dromas' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Dromus dromas' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 36076,
+    "triangles": 68150,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0214,
+        0,
+        -0.0233
+      ],
+      "max": [
+        0.0214,
+        0.013,
+        0.0233
+      ],
+      "size": [
+        0.0429,
+        0.013,
+        0.0466
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 838,564 B (68,150 tris) -> WEB 615,132 B (35,000 tris, meshopt) / VR 257,956 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "45da5dc7a8099fad136d4f192c8cdbed7309aeed84c52f1485c7133ce74eff7d",
+  "downloaded_at": "2026-12-27T07:02:07Z",
+  "verified_at": "2026-12-27T07:02:07Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_dromus_dromas_dromus/preview.png",
+  "turntable_image": "assets/nature/si3d_dromus_dromas_dromus/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 6156,
+      "vertices": 683,
+      "triangles": 1362,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "756b130bcb2cb286af8303e92a2589295d206bc19dd7798080cf90aaf24ba302",
+      "repo_file": "assets/nature/si3d_dromus_dromas_dromus/si3d_dromus_dromas_dromus_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_dromus_dromas_dromus/si3d_dromus_dromas_dromus_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 653068,
+      "vertices": 36076,
+      "triangles": 68150,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "6d14cbdd2c2077777d0aaf0d07644e9d5c6b3b869e62c203e60713fef666b3a2"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 894588,
+      "vertices": 36076,
+      "triangles": 68150,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "343c3f5c858229e9fe5ac3f9756e97c579a1061d450b297815ff9d6b5ef14614"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 838564,
+      "vertices": 36076,
+      "triangles": 68150,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "45da5dc7a8099fad136d4f192c8cdbed7309aeed84c52f1485c7133ce74eff7d"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 257956,
+      "vertices": 7540,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "8aa7ac2f55178b0f42ea53fcc04b9556d81424e27e6b14ccbcc09ac94eb14c73",
+      "repo_file": "assets/nature/si3d_dromus_dromas_dromus/si3d_dromus_dromas_dromus_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_dromus_dromas_dromus/si3d_dromus_dromas_dromus_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 615132,
+      "vertices": 19419,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "5949bf7c78aff0b962db9bd60ae84f7654fcc81e89f48d483215f5749cd9fa38",
+      "repo_file": "assets/nature/si3d_dromus_dromas_dromus/si3d_dromus_dromas_dromus_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_dromus_dromas_dromus/si3d_dromus_dromas_dromus_web.glb"
+    }
+  }
+}

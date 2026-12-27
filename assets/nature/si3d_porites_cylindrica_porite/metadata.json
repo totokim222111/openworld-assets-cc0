@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_porites_cylindrica_porite",
+  "name": "Porites cylindrica",
+  "name_ko": "Porites cylindrica (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Porites cylindrica).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Porites cylindrica).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:1bc97e79-1481-4040-9580-916de1034c0e/Porites_cylindrica-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Porites cylindrica' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Porites cylindrica' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 82504,
+    "triangles": 149999,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.064,
+        0,
+        -0.0361
+      ],
+      "max": [
+        0.064,
+        0.1185,
+        0.0361
+      ],
+      "size": [
+        0.1279,
+        0.1185,
+        0.0722
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,923,352 B (149,999 tris) -> WEB 878,144 B (35,000 tris, meshopt) / VR 339,556 B (11,998 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "47db7c2cd6c859111294474ddd9b4318c7a9229ecdb44cb7215a0b6c25a21595",
+  "downloaded_at": "2026-12-27T06:39:32Z",
+  "verified_at": "2026-12-27T06:39:32Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_porites_cylindrica_porite/preview.png",
+  "turntable_image": "assets/nature/si3d_porites_cylindrica_porite/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 12184,
+      "vertices": 1487,
+      "triangles": 2996,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "a7b07a93e7c879a183ad4c1777a44191b846ae293a2558f1688caf3be3ad9f6e",
+      "repo_file": "assets/nature/si3d_porites_cylindrica_porite/si3d_porites_cylindrica_porite_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_porites_cylindrica_porite/si3d_porites_cylindrica_porite_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1453812,
+      "vertices": 57319,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "8f9f13a2cc99dc54c168f046f0d17dc87e03bd7e333312a68799d128a5116e45"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2001364,
+      "vertices": 82504,
+      "triangles": 149999,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "bb88d306e036d0f124f5fb756c9ba693c4786e9db0bffb07aab5bef7888689f9"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1923352,
+      "vertices": 82504,
+      "triangles": 149999,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "47db7c2cd6c859111294474ddd9b4318c7a9229ecdb44cb7215a0b6c25a21595"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 339556,
+      "vertices": 8970,
+      "triangles": 11998,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "d8936d750a434acf7435372e885cc3422a02071c8af99767822d7b00c416579b",
+      "repo_file": "assets/nature/si3d_porites_cylindrica_porite/si3d_porites_cylindrica_porite_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_porites_cylindrica_porite/si3d_porites_cylindrica_porite_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 878144,
+      "vertices": 23275,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "0a1022e4c1fb02a4032474e667fbdaedd63b71f50933590493c76e771b51e224",
+      "repo_file": "assets/nature/si3d_porites_cylindrica_porite/si3d_porites_cylindrica_porite_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_porites_cylindrica_porite/si3d_porites_cylindrica_porite_web.glb"
+    }
+  }
+}

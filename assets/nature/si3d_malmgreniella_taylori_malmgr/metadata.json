@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_malmgreniella_taylori_malmgr",
+  "name": "Malmgreniella taylori",
+  "name_ko": "Malmgreniella taylori (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Malmgreniella taylori).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Malmgreniella taylori).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:f89492c4-03cb-4f03-9d56-7273282db9e3/Malmgreniella_taylori-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Malmgreniella taylori' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Malmgreniella taylori' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 137376,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.2352,
+        0,
+        -0.8497
+      ],
+      "max": [
+        1.2352,
+        8.2227,
+        0.8497
+      ],
+      "size": [
+        2.4704,
+        8.2227,
+        1.6995
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 85.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 3,485,648 B (150,000 tris) -> WEB 1,991,572 B (43,320 tris, meshopt) / VR 1,452,108 B (43,308 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "3799a6acf9e8b401b63656ad24c0ff3c603b1bcfa3063ee5e00da9f2c292de99",
+  "downloaded_at": "2026-12-27T06:28:32Z",
+  "verified_at": "2026-12-27T06:28:32Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_malmgreniella_taylori_malmgr/preview.png",
+  "turntable_image": "assets/nature/si3d_malmgreniella_taylori_malmgr/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 18128,
+      "vertices": 1058,
+      "triangles": 2768,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "5e44ee18ab80c79b36022d78f6115b9184dc03cd406a083f723222f0248d6344",
+      "repo_file": "assets/nature/si3d_malmgreniella_taylori_malmgr/si3d_malmgreniella_taylori_malmgr_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_malmgreniella_taylori_malmgr/si3d_malmgreniella_taylori_malmgr_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2885640,
+      "vertices": 107255,
+      "triangles": 99984,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "d714f8bf376ec5e34e8b585d0a26e430299d622c5fc95713fdcf4e843a891779"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 3256280,
+      "vertices": 137376,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "570f60bea0a0d5b31a1963ceed5900c1cc4a13eda629cd3431ac6004d5df658e"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 3485648,
+      "vertices": 137376,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "3799a6acf9e8b401b63656ad24c0ff3c603b1bcfa3063ee5e00da9f2c292de99"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1452108,
+      "vertices": 61770,
+      "triangles": 43308,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "0a3e2bc34c4863aa974c9c1e71748587c0ff793c5530c139038099fb0bed00a1",
+      "repo_file": "assets/nature/si3d_malmgreniella_taylori_malmgr/si3d_malmgreniella_taylori_malmgr_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_malmgreniella_taylori_malmgr/si3d_malmgreniella_taylori_malmgr_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1991572,
+      "vertices": 61785,
+      "triangles": 43320,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "11400f8f2c2b8a874dbeff481f2530d6d9b43d5ebdb0de845fe775fbc7c8cef5",
+      "repo_file": "assets/nature/si3d_malmgreniella_taylori_malmgr/si3d_malmgreniella_taylori_malmgr_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_malmgreniella_taylori_malmgr/si3d_malmgreniella_taylori_malmgr_web.glb"
+    }
+  }
+}

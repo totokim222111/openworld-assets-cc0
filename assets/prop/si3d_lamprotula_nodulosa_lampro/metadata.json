@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_lamprotula_nodulosa_lampro",
+  "name": "Lamprotula nodulosa",
+  "name_ko": "Lamprotula nodulosa (스미소니언 역사 공예·소품)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Lamprotula nodulosa).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Lamprotula nodulosa).",
+  "category": "prop",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:a85e8eaf-ed7e-4839-9708-29a47e0d94fd/Lamprotula_nodulosa-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Lamprotula nodulosa' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Lamprotula nodulosa' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 79570,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0299,
+        0,
+        -0.0188
+      ],
+      "max": [
+        0.0299,
+        0.0695,
+        0.0188
+      ],
+      "size": [
+        0.0597,
+        0.0695,
+        0.0377
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,231,264 B (150,000 tris) -> WEB 426,028 B (15,000 tris, meshopt) / VR 168,512 B (5,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "f85fe3032ae0d9bd816f76d474badd622748c6ed9e3d6b9181ed45948651597d",
+  "downloaded_at": "2026-12-27T06:53:41Z",
+  "verified_at": "2026-12-27T06:53:41Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "prop",
+    "역사 공예·소품"
+  ],
+  "preview_image": "assets/prop/si3d_lamprotula_nodulosa_lampro/preview.png",
+  "turntable_image": "assets/prop/si3d_lamprotula_nodulosa_lampro/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 11848,
+      "vertices": 1502,
+      "triangles": 3000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "562fa11a9af7d4dcc32421c5a6c0194b4e79e8f2c7fc27cba4df949dc4a11518",
+      "repo_file": "assets/prop/si3d_lamprotula_nodulosa_lampro/si3d_lamprotula_nodulosa_lampro_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/si3d_lamprotula_nodulosa_lampro/si3d_lamprotula_nodulosa_lampro_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 734956,
+      "vertices": 23738,
+      "triangles": 40000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "824458b04c13bfcd3f85b03b67d67a82216aeb96ec1e3b5990a70f53e6acd688"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1344116,
+      "vertices": 79566,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "3971a87d15b9dd3f8eeb91bbc9e8ec4bd565c0d5e29e94e34037e7e4ff6eea14"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1231264,
+      "vertices": 79570,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "f85fe3032ae0d9bd816f76d474badd622748c6ed9e3d6b9181ed45948651597d"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 168512,
+      "vertices": 3537,
+      "triangles": 5000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "e3fdb7315782efaf56696b1e74ba0cfd4ee386c367070ea83c7aeb6fc0c1cc86",
+      "repo_file": "assets/prop/si3d_lamprotula_nodulosa_lampro/si3d_lamprotula_nodulosa_lampro_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/si3d_lamprotula_nodulosa_lampro/si3d_lamprotula_nodulosa_lampro_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 426028,
+      "vertices": 9753,
+      "triangles": 15000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "876ba76e02a89ad251e5a0546090cddc410bca31a74a258a015a014842568c0b",
+      "repo_file": "assets/prop/si3d_lamprotula_nodulosa_lampro/si3d_lamprotula_nodulosa_lampro_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/si3d_lamprotula_nodulosa_lampro/si3d_lamprotula_nodulosa_lampro_web.glb"
+    }
+  }
+}

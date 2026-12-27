@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_popenaias_semirasa_popena",
+  "name": "Popenaias semirasa",
+  "name_ko": "Popenaias semirasa (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Popenaias semirasa).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Popenaias semirasa).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:aa2a1925-1b20-469d-9780-b4da21f8a016/Popenaias_metallica-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Popenaias semirasa' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Popenaias semirasa' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 62347,
+    "triangles": 120710,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.019,
+        0,
+        -0.0045
+      ],
+      "max": [
+        0.019,
+        0.035,
+        0.0045
+      ],
+      "size": [
+        0.038,
+        0.035,
+        0.009
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 765,544 B (120,710 tris) -> WEB 548,692 B (35,000 tris, meshopt) / VR 222,932 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "1bf7c4c35fdc6e86a1fcf389d28f4beae308a34607b292cb99b35f18e8f9d461",
+  "downloaded_at": "2026-12-27T06:58:11Z",
+  "verified_at": "2026-12-27T06:58:11Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_popenaias_semirasa_popena/preview.png",
+  "turntable_image": "assets/nature/si3d_popenaias_semirasa_popena/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 9676,
+      "vertices": 1209,
+      "triangles": 2414,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "09c7d8b8c02f09703107b761933d951b92bb7407eb20330ce93cca2e68a4af57",
+      "repo_file": "assets/nature/si3d_popenaias_semirasa_popena/si3d_popenaias_semirasa_popena_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_popenaias_semirasa_popena/si3d_popenaias_semirasa_popena_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 610768,
+      "vertices": 51985,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "91ef040c4f7e724e2ef4e572fd998e1ec184cc802f86e9a631cea6703a263756"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 861556,
+      "vertices": 62347,
+      "triangles": 120710,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "84e62363037d2d67e3812cb1dd4093aa9e422161780a470b0aceca4e7b7c17e5"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 765544,
+      "vertices": 62347,
+      "triangles": 120710,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "1bf7c4c35fdc6e86a1fcf389d28f4beae308a34607b292cb99b35f18e8f9d461"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 222932,
+      "vertices": 7167,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "1db3b4651a4a5267bafd13ec7053edc79d56bf01b3f58bffd091d23df64a7453",
+      "repo_file": "assets/nature/si3d_popenaias_semirasa_popena/si3d_popenaias_semirasa_popena_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_popenaias_semirasa_popena/si3d_popenaias_semirasa_popena_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 548692,
+      "vertices": 19213,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "7c82f3944d3abbd13e38beeb4c92d464ca1c2a98d5a1b345c51687aad85ab9ad",
+      "repo_file": "assets/nature/si3d_popenaias_semirasa_popena/si3d_popenaias_semirasa_popena_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_popenaias_semirasa_popena/si3d_popenaias_semirasa_popena_web.glb"
+    }
+  }
+}

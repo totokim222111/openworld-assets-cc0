@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_margaritifera_margaritifera_margar",
+  "name": "Margaritifera margaritifera",
+  "name_ko": "Margaritifera margaritifera (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Margaritifera margaritifera).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Margaritifera margaritifera).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:f0eb61e3-9ed2-4b37-a2f1-520025d47244/Margaritifera_margaritifera-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Margaritifera margaritifera' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Margaritifera margaritifera' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 53516,
+    "triangles": 98976,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0501,
+        0,
+        -0.0247
+      ],
+      "max": [
+        0.0501,
+        0.0513,
+        0.0247
+      ],
+      "size": [
+        0.1001,
+        0.0513,
+        0.0495
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 971,016 B (98,976 tris) -> WEB 630,584 B (35,000 tris, meshopt) / VR 258,184 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "ad86879c4ff7aebd6dff2de2c7e4904eaba6761748da5ca1ca9e261cbfa83891",
+  "downloaded_at": "2026-12-27T06:59:59Z",
+  "verified_at": "2026-12-27T06:59:59Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_margaritifera_margaritifera_margar/preview.png",
+  "turntable_image": "assets/nature/si3d_margaritifera_margaritifera_margar/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 8088,
+      "vertices": 991,
+      "triangles": 1978,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b5de101688171851574b4917f7d9eed89deb08f7e4927487f318610db0e5f812",
+      "repo_file": "assets/nature/si3d_margaritifera_margaritifera_margar/si3d_margaritifera_margaritifera_margar_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_margaritifera_margaritifera_margar/si3d_margaritifera_margaritifera_margar_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 824264,
+      "vertices": 53513,
+      "triangles": 98974,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "b3b826f4eb4701d115155fa5fa76d150256c490ca498040b815123f567e35bae"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1040496,
+      "vertices": 53513,
+      "triangles": 98974,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "0704d4c6d0f50cfd4633fdce357676ec9e8514f1baece506c5650c778f59ee42"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 971016,
+      "vertices": 53516,
+      "triangles": 98976,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "ad86879c4ff7aebd6dff2de2c7e4904eaba6761748da5ca1ca9e261cbfa83891"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 258184,
+      "vertices": 8328,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "cb26edd0ec4f1e94c51349ec56915fc04a028e66be004edf8b3610b5eff2a0c7",
+      "repo_file": "assets/nature/si3d_margaritifera_margaritifera_margar/si3d_margaritifera_margaritifera_margar_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_margaritifera_margaritifera_margar/si3d_margaritifera_margaritifera_margar_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 630584,
+      "vertices": 20895,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "81d4186921e9564f7a5ec55abee4cf438d68665dec03aaf828ec36e9e76be4a5",
+      "repo_file": "assets/nature/si3d_margaritifera_margaritifera_margar/si3d_margaritifera_margaritifera_margar_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_margaritifera_margaritifera_margar/si3d_margaritifera_margaritifera_margar_web.glb"
+    }
+  }
+}

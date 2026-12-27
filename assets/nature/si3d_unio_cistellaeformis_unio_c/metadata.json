@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_unio_cistellaeformis_unio_c",
+  "name": "Unio cistellaeformis",
+  "name_ko": "Unio cistellaeformis (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Unio cistellaeformis).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Unio cistellaeformis).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:9a70db6a-5f0d-405d-a409-fd8a88fe8c6c/Unio_cistellaeformis-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Unio cistellaeformis' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Unio cistellaeformis' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 15875,
+    "triangles": 28708,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.015,
+        0,
+        -0.0134
+      ],
+      "max": [
+        0.015,
+        0.0369,
+        0.0134
+      ],
+      "size": [
+        0.0299,
+        0.0369,
+        0.0267
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 758,692 B (28,708 tris) -> WEB 513,728 B (28,708 tris, meshopt) / VR 239,216 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "e3353475094801df91fe0a53c8697c865cfa58a76626023fc064cd91f507bbd4",
+  "downloaded_at": "2026-12-27T06:51:10Z",
+  "verified_at": "2026-12-27T06:51:10Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_unio_cistellaeformis_unio_c/preview.png",
+  "turntable_image": "assets/nature/si3d_unio_cistellaeformis_unio_c/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 3612,
+      "vertices": 302,
+      "triangles": 600,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d9cb828cf7116693878356f303b1264202b62f5b2bae6c6c47107588b892b33d",
+      "repo_file": "assets/nature/si3d_unio_cistellaeformis_unio_c/si3d_unio_cistellaeformis_unio_c_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_unio_cistellaeformis_unio_c/si3d_unio_cistellaeformis_unio_c_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 537024,
+      "vertices": 15875,
+      "triangles": 28708,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "58391d9228c19daa29b86edb26c041f93e5f8ad6de384eae973328d8bf257801"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 776032,
+      "vertices": 15875,
+      "triangles": 28708,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "d36d1581fc586119e7b86fa842e45cd1d09fca5a080671752da7a63d6cee6703"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 758692,
+      "vertices": 15875,
+      "triangles": 28708,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "e3353475094801df91fe0a53c8697c865cfa58a76626023fc064cd91f507bbd4"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 239216,
+      "vertices": 7287,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "a2e31a608278f5be76d780161043d51e96f672aad7bc74467aba4cedccfef9c7",
+      "repo_file": "assets/nature/si3d_unio_cistellaeformis_unio_c/si3d_unio_cistellaeformis_unio_c_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_unio_cistellaeformis_unio_c/si3d_unio_cistellaeformis_unio_c_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 513728,
+      "vertices": 15875,
+      "triangles": 28708,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "c76588358a01d478ff40eeb0ad55cd38ea8c5c18dc8c8924b9a5f560b0c2b082",
+      "repo_file": "assets/nature/si3d_unio_cistellaeformis_unio_c/si3d_unio_cistellaeformis_unio_c_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_unio_cistellaeformis_unio_c/si3d_unio_cistellaeformis_unio_c_web.glb"
+    }
+  }
+}

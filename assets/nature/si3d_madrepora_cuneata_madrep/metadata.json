@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_madrepora_cuneata_madrep",
+  "name": "Madrepora cuneata",
+  "name_ko": "Madrepora cuneata (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Madrepora cuneata).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Madrepora cuneata).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:8b475c34-00db-4046-b020-c5c7bfab0f00/Madrepora_cuneata-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Madrepora cuneata' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Madrepora cuneata' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 85856,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.1094,
+        0,
+        -0.0979
+      ],
+      "max": [
+        0.1094,
+        0.1479,
+        0.0979
+      ],
+      "size": [
+        0.2187,
+        0.1479,
+        0.1958
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,991,356 B (150,000 tris) -> WEB 1,293,480 B (34,998 tris, meshopt) / VR 466,340 B (11,996 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "a72aaedbd543803037b3cb042868dda9c0a797f510c080d532415f0fa3b57e6e",
+  "downloaded_at": "2026-12-27T06:42:34Z",
+  "verified_at": "2026-12-27T06:42:34Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_madrepora_cuneata_madrep/preview.png",
+  "turntable_image": "assets/nature/si3d_madrepora_cuneata_madrep/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 12488,
+      "vertices": 1500,
+      "triangles": 3000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "088656c327ea04547bd1575cd2f5385cd990c4c454700415596a3c11e0ac7839",
+      "repo_file": "assets/nature/si3d_madrepora_cuneata_madrep/si3d_madrepora_cuneata_madrep_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_madrepora_cuneata_madrep/si3d_madrepora_cuneata_madrep_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2425980,
+      "vertices": 60351,
+      "triangles": 99998,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "55499a47543e7f648f8e747885149dcec3e7b2d4bf0f5ea0976f03b6c49a4c3a"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 3041544,
+      "vertices": 85854,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "c54b57d31bad4adf32b52333881159cac6bbcfa4fc73710a6ab9423da81f88b5"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 2991356,
+      "vertices": 85856,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "a72aaedbd543803037b3cb042868dda9c0a797f510c080d532415f0fa3b57e6e"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 466340,
+      "vertices": 9636,
+      "triangles": 11996,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "b5b8b5d9c9c8fcd8663c4da2977db0ab5cbc05f6fcf09e636644cdc73eb0d198",
+      "repo_file": "assets/nature/si3d_madrepora_cuneata_madrep/si3d_madrepora_cuneata_madrep_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_madrepora_cuneata_madrep/si3d_madrepora_cuneata_madrep_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1293480,
+      "vertices": 24548,
+      "triangles": 34998,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "a6271d9f34fd0dabc13890ab775645d572600aed3d37ac480f3ed54beb951f18",
+      "repo_file": "assets/nature/si3d_madrepora_cuneata_madrep/si3d_madrepora_cuneata_madrep_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_madrepora_cuneata_madrep/si3d_madrepora_cuneata_madrep_web.glb"
+    }
+  }
+}

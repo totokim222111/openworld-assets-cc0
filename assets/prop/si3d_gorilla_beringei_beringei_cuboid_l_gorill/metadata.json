@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_gorilla_beringei_beringei_cuboid_l_gorill",
+  "name": "Gorilla beringei beringei: Cuboid Left",
+  "name_ko": "Gorilla beringei beringei: Cuboid Left (스미소니언 역사 말안장·마구)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Gorilla beringei beringei: Cuboid Left).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Gorilla beringei beringei: Cuboid Left).",
+  "category": "prop",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:5cd71673-11c5-42cf-a1fc-159538e4dcbe/USNM397351_cuboid_left_-300-150k-4096-high.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Gorilla beringei beringei: Cuboid Left' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Gorilla beringei beringei: Cuboid Left' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 41249,
+    "triangles": 73718,
+    "materials": 1,
+    "texture_resolution": 4096,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -12.5026,
+        0,
+        -16.8018
+      ],
+      "max": [
+        12.5026,
+        23.9264,
+        16.8018
+      ],
+      "size": [
+        25.0053,
+        23.9264,
+        33.6036
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 618,192 B (73,718 tris) -> WEB 295,752 B (15,000 tris, meshopt) / VR 122,636 B (4,998 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "660b0d3a3718ffa3c10e57409f5f7e5e8dd6e5109d68dac32ce925ef08340c78",
+  "downloaded_at": "2026-12-27T05:44:27Z",
+  "verified_at": "2026-12-27T05:44:27Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "prop",
+    "역사 말안장·마구"
+  ],
+  "preview_image": "assets/prop/si3d_gorilla_beringei_beringei_cuboid_l_gorill/preview.png",
+  "turntable_image": "assets/prop/si3d_gorilla_beringei_beringei_cuboid_l_gorill/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 6840,
+      "vertices": 724,
+      "triangles": 1472,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "af6669c0a5cc7fd776740683c2bd6b43d502a870f750a4f22cb710384c53d092",
+      "repo_file": "assets/prop/si3d_gorilla_beringei_beringei_cuboid_l_gorill/si3d_gorilla_beringei_beringei_cuboid_l_gorill_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/si3d_gorilla_beringei_beringei_cuboid_l_gorill/si3d_gorilla_beringei_beringei_cuboid_l_gorill_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 246408,
+      "vertices": 24300,
+      "triangles": 40000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "b9114d207f0a8fdb392e8498ab08929e1c4d3ff5619f252235e5802c76deaa05"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 667792,
+      "vertices": 41249,
+      "triangles": 73718,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "438ca4ba5fd143d65b08bd85457e0ed069c3a199f8b8a8ff1d92f309ec9b9002"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 618192,
+      "vertices": 41249,
+      "triangles": 73718,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "original",
+      "checksum": "660b0d3a3718ffa3c10e57409f5f7e5e8dd6e5109d68dac32ce925ef08340c78"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 122636,
+      "vertices": 4165,
+      "triangles": 4998,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "fc02d07e6509fc86ca3a2f73328f8ef341f7ac9e998df6d4d02544965054b13c",
+      "repo_file": "assets/prop/si3d_gorilla_beringei_beringei_cuboid_l_gorill/si3d_gorilla_beringei_beringei_cuboid_l_gorill_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/si3d_gorilla_beringei_beringei_cuboid_l_gorill/si3d_gorilla_beringei_beringei_cuboid_l_gorill_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 295752,
+      "vertices": 10850,
+      "triangles": 15000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "5bea2477f4685624dad7f2f53c38f8f40c93a9400df2ccaf119018307aa44f1d",
+      "repo_file": "assets/prop/si3d_gorilla_beringei_beringei_cuboid_l_gorill/si3d_gorilla_beringei_beringei_cuboid_l_gorill_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/si3d_gorilla_beringei_beringei_cuboid_l_gorill/si3d_gorilla_beringei_beringei_cuboid_l_gorill_web.glb"
+    }
+  }
+}

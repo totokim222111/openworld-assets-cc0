@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_physunio_physunio_superbus_physun",
+  "name": "Physunio (Physunio) superbus",
+  "name_ko": "Physunio (Physunio) superbus (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Physunio (Physunio) superbus).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Physunio (Physunio) superbus).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:9e492788-9cb5-4b1a-a11c-b30563ffb32e/Physunio_-Physunio-_superbus-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Physunio (Physunio) superbus' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Physunio (Physunio) superbus' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 78764,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0425,
+        0,
+        -0.0169
+      ],
+      "max": [
+        0.0425,
+        0.1,
+        0.0169
+      ],
+      "size": [
+        0.0849,
+        0.1,
+        0.0337
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,009,456 B (150,000 tris) -> WEB 603,260 B (35,000 tris, meshopt) / VR 254,084 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "0ac9d39df35b7c044456367d91963550b1c28376f0c5c42b19f379b81a09c5b0",
+  "downloaded_at": "2026-12-27T06:58:22Z",
+  "verified_at": "2026-12-27T06:58:22Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_physunio_physunio_superbus_physun/preview.png",
+  "turntable_image": "assets/nature/si3d_physunio_physunio_superbus_physun/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 11580,
+      "vertices": 1502,
+      "triangles": 3000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "6dabe4cb17f1a7d341ea17ba7babf0965adc2beb3879a2328b9302678b1a8d0a",
+      "repo_file": "assets/nature/si3d_physunio_physunio_superbus_physun/si3d_physunio_physunio_superbus_physun_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_physunio_physunio_superbus_physun/si3d_physunio_physunio_superbus_physun_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 726952,
+      "vertices": 53696,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "ddcb6f946b12dc327639786781ec57ebf93d70382c5c5630edcf68799d5b9223"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1118472,
+      "vertices": 78764,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "3f63f524c7ea67e7be4b67ebe5fa6837b8990a769875a267a897da35d8512d0b"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1009456,
+      "vertices": 78764,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "0ac9d39df35b7c044456367d91963550b1c28376f0c5c42b19f379b81a09c5b0"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 254084,
+      "vertices": 8315,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "3d46e81ab8f9add8679435ab68530943cc0322f02b65d38085570d5ea3e228a7",
+      "repo_file": "assets/nature/si3d_physunio_physunio_superbus_physun/si3d_physunio_physunio_superbus_physun_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_physunio_physunio_superbus_physun/si3d_physunio_physunio_superbus_physun_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 603260,
+      "vertices": 20775,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "47ca6a126d332bbbffd8be4372261b1541bd22078000a9fe7181146b965b0d2e",
+      "repo_file": "assets/nature/si3d_physunio_physunio_superbus_physun/si3d_physunio_physunio_superbus_physun_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_physunio_physunio_superbus_physun/si3d_physunio_physunio_superbus_physun_web.glb"
+    }
+  }
+}

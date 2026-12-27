@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_porites_limosa_porite",
+  "name": "Porites limosa",
+  "name_ko": "Porites limosa (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Porites limosa).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Porites limosa).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:058ae7ba-b32b-4b61-82ab-c4a21698ba00/Porites_limosa-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Porites limosa' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Porites limosa' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 79949,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0902,
+        0,
+        -0.0636
+      ],
+      "max": [
+        0.0902,
+        0.1393,
+        0.0636
+      ],
+      "size": [
+        0.1804,
+        0.1393,
+        0.1271
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,286,720 B (150,000 tris) -> WEB 980,460 B (35,000 tris, meshopt) / VR 359,184 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "5c82f7157b5bd35b5ab54031e1d6ab4d6ba28b6a737c473396419dc28999fc85",
+  "downloaded_at": "2026-12-27T06:39:12Z",
+  "verified_at": "2026-12-27T06:39:12Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_porites_limosa_porite/preview.png",
+  "turntable_image": "assets/nature/si3d_porites_limosa_porite/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 11988,
+      "vertices": 1500,
+      "triangles": 3000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "74254ddedf04b848a5f84c91b04bcb2c797cc0537d3ca92362022ea0ae644c14",
+      "repo_file": "assets/nature/si3d_porites_limosa_porite/si3d_porites_limosa_porite_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_porites_limosa_porite/si3d_porites_limosa_porite_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1763280,
+      "vertices": 54825,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "68ecc2d1af894d8c7ad2008699532f484bf2047fa594840685e121f2ebe519c5"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2373640,
+      "vertices": 79949,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "38d3350585a2c88d19d99e4eb6e817bf4b52e34604b76cd517834cfbaa71ea4c"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 2286720,
+      "vertices": 79949,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "5c82f7157b5bd35b5ab54031e1d6ab4d6ba28b6a737c473396419dc28999fc85"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 359184,
+      "vertices": 7985,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "b48cd27f0101371b4f82659d5b706b48b2691f5d64587658f1cf61ac65b05dd6",
+      "repo_file": "assets/nature/si3d_porites_limosa_porite/si3d_porites_limosa_porite_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_porites_limosa_porite/si3d_porites_limosa_porite_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 980460,
+      "vertices": 21275,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "bcae3e02a5c0cdf9b61e9e3b2d5c35332a61d7d0dcc4c3a46e2fb079a36ae110",
+      "repo_file": "assets/nature/si3d_porites_limosa_porite/si3d_porites_limosa_porite_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_porites_limosa_porite/si3d_porites_limosa_porite_web.glb"
+    }
+  }
+}

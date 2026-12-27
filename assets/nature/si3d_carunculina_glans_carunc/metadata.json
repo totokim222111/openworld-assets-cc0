@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_carunculina_glans_carunc",
+  "name": "Carunculina glans",
+  "name_ko": "Carunculina glans (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Carunculina glans).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Carunculina glans).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:db5f8f6e-faa7-4e6e-ba43-3ee382fccb3e/Carunculina_glans-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Carunculina glans' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Carunculina glans' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 77843,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0129,
+        0,
+        -0.0132
+      ],
+      "max": [
+        0.0129,
+        0.0097,
+        0.0132
+      ],
+      "size": [
+        0.0258,
+        0.0097,
+        0.0264
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,035,064 B (150,000 tris) -> WEB 603,324 B (35,000 tris, meshopt) / VR 242,392 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "823d6d34aec41d5b0a849a5dacd1432069d3efeff21b0abb0a212873a6d603e2",
+  "downloaded_at": "2026-12-27T07:01:37Z",
+  "verified_at": "2026-12-27T07:01:37Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_carunculina_glans_carunc/preview.png",
+  "turntable_image": "assets/nature/si3d_carunculina_glans_carunc/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 11728,
+      "vertices": 1502,
+      "triangles": 3000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "2e49602a4f7335cfc2de443efaae7af9a897662050a74ca6b4388da4efe8a403",
+      "repo_file": "assets/nature/si3d_carunculina_glans_carunc/si3d_carunculina_glans_carunc_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_carunculina_glans_carunc/si3d_carunculina_glans_carunc_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 750984,
+      "vertices": 52793,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "677bd568fd94ea23a0b516d0ebfb6c4a31e1b9ded07090a3375da6d966a07768"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1149404,
+      "vertices": 77843,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "35051cca81b9f9ed30d53de6ca00b9e7bf8881d4c8ba051861d53703e317c03f"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1035064,
+      "vertices": 77843,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "823d6d34aec41d5b0a849a5dacd1432069d3efeff21b0abb0a212873a6d603e2"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 242392,
+      "vertices": 7441,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "45f07530cc21881372889725099fcf31fe73440a04bf68e19197f9d6831c85cc",
+      "repo_file": "assets/nature/si3d_carunculina_glans_carunc/si3d_carunculina_glans_carunc_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_carunculina_glans_carunc/si3d_carunculina_glans_carunc_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 603324,
+      "vertices": 19858,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "112c1c4638c11168a503eb0a21d0533bbf13d573e7ca33594f07251a3aad864f",
+      "repo_file": "assets/nature/si3d_carunculina_glans_carunc/si3d_carunculina_glans_carunc_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_carunculina_glans_carunc/si3d_carunculina_glans_carunc_web.glb"
+    }
+  }
+}

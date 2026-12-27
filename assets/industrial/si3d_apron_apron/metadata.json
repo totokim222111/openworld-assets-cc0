@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_apron_apron",
+  "name": "apron",
+  "name_ko": "apron (스미소니언 역사 산업기계)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (apron).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (apron).",
+  "category": "industrial",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "S",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:5e57373d-1160-4309-81f8-7d52e21d1e89/NMAH-2017-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'apron' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'apron' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 14555,
+    "triangles": 20000,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.2111,
+        0,
+        -0.1577
+      ],
+      "max": [
+        0.2111,
+        0.3765,
+        0.1577
+      ],
+      "size": [
+        0.4222,
+        0.3765,
+        0.3155
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 164,940 B (20,000 tris) -> WEB 427,496 B (19,997 tris, meshopt) / VR 412,708 B (19,997 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "1be6dcad5c0d7ef60926b5f0924a4f0ae49cfee24c7143a45d437bb278782b54",
+  "downloaded_at": "2026-12-27T05:55:15Z",
+  "verified_at": "2026-12-27T05:55:15Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "industrial",
+    "역사 산업기계"
+  ],
+  "preview_image": "assets/industrial/si3d_apron_apron/preview.png",
+  "turntable_image": "assets/industrial/si3d_apron_apron/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 5120,
+      "vertices": 517,
+      "triangles": 999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "9c715c7ba81f7ba43132f397e959dad30786de5a2fa299156b0fc5fa8282c28f",
+      "repo_file": "assets/industrial/si3d_apron_apron/si3d_apron_apron_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/industrial/si3d_apron_apron/si3d_apron_apron_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 198796,
+      "vertices": 14553,
+      "triangles": 19997,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "2a4908ca34fe9a42520f63ac24e4ce7505ebc02883a6510620ae4e9331a8bc9b"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 174736,
+      "vertices": 14553,
+      "triangles": 19997,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "b23177c849c1a4d93060f5a3a2c993d653c6e54bc47cc353452e952314f55eba"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 164940,
+      "vertices": 14555,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "1be6dcad5c0d7ef60926b5f0924a4f0ae49cfee24c7143a45d437bb278782b54"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 412708,
+      "vertices": 14553,
+      "triangles": 19997,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "0f218c978b228e90e099ab3c0b3bae91064c6414a3a226a05d399665ea7aeffb",
+      "repo_file": "assets/industrial/si3d_apron_apron/si3d_apron_apron_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/industrial/si3d_apron_apron/si3d_apron_apron_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 427496,
+      "vertices": 14553,
+      "triangles": 19997,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "15d29da6bee57e5d1c9ecb3a70924ee8ad779522c5d8e0aab2f227cfc56cc460",
+      "repo_file": "assets/industrial/si3d_apron_apron/si3d_apron_apron_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/industrial/si3d_apron_apron/si3d_apron_apron_web.glb"
+    }
+  }
+}

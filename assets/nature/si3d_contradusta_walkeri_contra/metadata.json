@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_contradusta_walkeri_contra",
+  "name": "Contradusta walkeri",
+  "name_ko": "Contradusta walkeri (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Contradusta walkeri).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Contradusta walkeri).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:06626391-48df-4645-9393-b7a93db3345c/Contradusta_walkeri-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Contradusta walkeri' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Contradusta walkeri' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 69755,
+    "triangles": 132246,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0149,
+        0,
+        -0.007
+      ],
+      "max": [
+        0.0149,
+        0.0171,
+        0.007
+      ],
+      "size": [
+        0.0297,
+        0.0171,
+        0.0141
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 778,200 B (132,246 tris) -> WEB 573,660 B (34,999 tris, meshopt) / VR 241,664 B (11,999 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "bd6385572d5f6f0e73ef595b3e580b5d53c1c9d1297f2f98eb4ecfd9136ad448",
+  "downloaded_at": "2026-12-27T06:10:22Z",
+  "verified_at": "2026-12-27T06:10:22Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_contradusta_walkeri_contra/preview.png",
+  "turntable_image": "assets/nature/si3d_contradusta_walkeri_contra/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10572,
+      "vertices": 1326,
+      "triangles": 2643,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "76d18df7191247396b5220e35b01a725bffa57d97069025ab7c60e347b68b7e7",
+      "repo_file": "assets/nature/si3d_contradusta_walkeri_contra/si3d_contradusta_walkeri_contra_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_contradusta_walkeri_contra/si3d_contradusta_walkeri_contra_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 599604,
+      "vertices": 53588,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "9780579d3274436c0332eba4b9c8878b4f8c8560ce91624ddfca85d8edebef73"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 864028,
+      "vertices": 69755,
+      "triangles": 132246,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "fd79d9a64ff7060bafa4d5166a83b4e09680d3837b9e27606681dc1959b3200b"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 778200,
+      "vertices": 69755,
+      "triangles": 132246,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "bd6385572d5f6f0e73ef595b3e580b5d53c1c9d1297f2f98eb4ecfd9136ad448"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 241664,
+      "vertices": 8057,
+      "triangles": 11999,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "6744f96c67d76ea0779125e7d6c1a3a8d9d61e7de52c65f178d0dcbeddb5634a",
+      "repo_file": "assets/nature/si3d_contradusta_walkeri_contra/si3d_contradusta_walkeri_contra_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_contradusta_walkeri_contra/si3d_contradusta_walkeri_contra_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 573660,
+      "vertices": 20589,
+      "triangles": 34999,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "4d38bf72ada54dabd5024c5b4acd6116a6ce844921d7c4bf9c8e5cd96cc2ef24",
+      "repo_file": "assets/nature/si3d_contradusta_walkeri_contra/si3d_contradusta_walkeri_contra_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_contradusta_walkeri_contra/si3d_contradusta_walkeri_contra_web.glb"
+    }
+  }
+}

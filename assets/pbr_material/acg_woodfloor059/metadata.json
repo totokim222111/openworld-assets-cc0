@@ -1,0 +1,154 @@
+{
+  "asset_id": "acg_woodfloor059",
+  "name": "WoodFloor059 PBR Material",
+  "name_ko": "WoodFloor059 PBR 재질 (4K CC0)",
+  "description": "Seamless CC0 PBR material set from ambientCG (Material; tags: 59, floor, parquet, wood).",
+  "description_ko": "ambientCG 공개 CC0 PBR 텍스처 세트 (Material).",
+  "category": "pbr_material",
+  "subcategory": "material",
+  "asset_tier": "B",
+  "country": "DE",
+  "region": "Europe",
+  "location": "",
+  "provider": "ambientCG",
+  "author": "Lennart Demes (ambientCG)",
+  "source_url": "https://ambientcg.com/view?id=WoodFloor059",
+  "original_download_url": "https://ambientcg.com/get?file=WoodFloor059_2K-JPG.zip",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'WoodFloor059 PBR Material' by Lennart Demes (ambientCG) via ambientCG (https://ambientcg.com/view?id=WoodFloor059) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'WoodFloor059 PBR Material' by Lennart Demes (ambientCG) via ambientCG (https://ambientcg.com/view?id=WoodFloor059) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 18,866,764 B (8,832 tris) -> WEB 617,760 B (8,832 tris, meshopt) / VR 558,356 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "dcc5ae68b9cab3791ba0fe249279a36e3d55e2149c4e6e6c6e6dfeeef73bb996",
+  "downloaded_at": "2026-12-27T06:17:43Z",
+  "verified_at": "2026-12-27T06:17:43Z",
+  "tags": [
+    "ambientcg",
+    "floor",
+    "4k",
+    "재질",
+    "pbr",
+    "59",
+    "텍스처",
+    "wood",
+    "parquet",
+    "cc0",
+    "texture"
+  ],
+  "preview_image": "assets/pbr_material/acg_woodfloor059/preview.png",
+  "turntable_image": "assets/pbr_material/acg_woodfloor059/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/acg_woodfloor059/acg_woodfloor059_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_woodfloor059/acg_woodfloor059_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1121120,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "d3c7fceecc6d5b8daf3f140c1f42e4ef77c8033fc3b0782759ad50c27bebe68d"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 3869016,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "cbe3eeae22eb6e18f13114d19ecd79e0e68b3a8486129472eb8807b5399eff3e"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 18866764,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "dcc5ae68b9cab3791ba0fe249279a36e3d55e2149c4e6e6c6e6dfeeef73bb996"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 558356,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "ac9df4c8d8592f363cc5c0076c6959c6f0d6cf7085ad22d540ae94ad66bf0286",
+      "repo_file": "assets/pbr_material/acg_woodfloor059/acg_woodfloor059_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_woodfloor059/acg_woodfloor059_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 617760,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "3a88b15f3a64bfa7a7058500b56fc61c06c0f5796797103fa488bf76dbbed84b",
+      "repo_file": "assets/pbr_material/acg_woodfloor059/acg_woodfloor059_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_woodfloor059/acg_woodfloor059_web.glb"
+    }
+  }
+}

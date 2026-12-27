@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_pavonia_crassa_ascia_pavoni",
+  "name": "Pavonia crassa ascia",
+  "name_ko": "Pavonia crassa ascia (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Pavonia crassa ascia).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Pavonia crassa ascia).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:1dcf8d5d-2ea0-4c76-bcdc-f60d7ab45912/Pavonia_crassa_ascia-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Pavonia crassa ascia' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Pavonia crassa ascia' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 79030,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0626,
+        0,
+        -0.0645
+      ],
+      "max": [
+        0.0626,
+        0.1154,
+        0.0645
+      ],
+      "size": [
+        0.1252,
+        0.1154,
+        0.1291
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,134,104 B (150,000 tris) -> WEB 907,744 B (35,000 tris, meshopt) / VR 339,896 B (11,962 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "30d1deb3626aac1e00085e8906769b16c7eb8dcc1f45343cb4ae67865a44cf5a",
+  "downloaded_at": "2026-12-27T06:49:03Z",
+  "verified_at": "2026-12-27T06:49:03Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_pavonia_crassa_ascia_pavoni/preview.png",
+  "turntable_image": "assets/nature/si3d_pavonia_crassa_ascia_pavoni/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 12292,
+      "vertices": 1501,
+      "triangles": 2998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "1e727eac0a328bbb71bc7828475fd481d220acb3737d171c76401dcfc9a38c04",
+      "repo_file": "assets/nature/si3d_pavonia_crassa_ascia_pavoni/si3d_pavonia_crassa_ascia_pavoni_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_pavonia_crassa_ascia_pavoni/si3d_pavonia_crassa_ascia_pavoni_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1642264,
+      "vertices": 53923,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "aa5d7e742f0ef280dd293a9db30952e7c7155607aee640b017cc8b66495a8b91"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2226020,
+      "vertices": 79030,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "eedcdddf14a9047cd21d9e92e6df0e3eccec89c5c0c9bb65a571f03be5fa6412"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 2134104,
+      "vertices": 79030,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "30d1deb3626aac1e00085e8906769b16c7eb8dcc1f45343cb4ae67865a44cf5a"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 339896,
+      "vertices": 7521,
+      "triangles": 11962,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "22945167fdae0057324354c8220ab00dde677d49dd372ec860f9dbdaf2fd0289",
+      "repo_file": "assets/nature/si3d_pavonia_crassa_ascia_pavoni/si3d_pavonia_crassa_ascia_pavoni_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_pavonia_crassa_ascia_pavoni/si3d_pavonia_crassa_ascia_pavoni_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 907744,
+      "vertices": 20529,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "c7a6d85b4e6af337aa9c33f8885f645f50da5d5d13875e7b840cacb938abf870",
+      "repo_file": "assets/nature/si3d_pavonia_crassa_ascia_pavoni/si3d_pavonia_crassa_ascia_pavoni_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_pavonia_crassa_ascia_pavoni/si3d_pavonia_crassa_ascia_pavoni_web.glb"
+    }
+  }
+}

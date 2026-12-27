@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_epioblasma_walkeri_epiobl",
+  "name": "Epioblasma walkeri",
+  "name_ko": "Epioblasma walkeri (스미소니언 역사 교량·건축)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Epioblasma walkeri).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Epioblasma walkeri).",
+  "category": "architecture",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "S",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:926508cb-f5e7-4bc6-a8e5-c392bb437ff5/Epioblasma_walkeri-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Epioblasma walkeri' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Epioblasma walkeri' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 11392,
+    "triangles": 20000,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0157,
+        0,
+        -0.0136
+      ],
+      "max": [
+        0.0157,
+        0.0318,
+        0.0136
+      ],
+      "size": [
+        0.0314,
+        0.0318,
+        0.0272
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 107,448 B (20,000 tris) -> WEB 320,780 B (20,000 tris, meshopt) / VR 311,976 B (20,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "970105f9f20a85aee52e8db523fa9b1d7606c2911cd46de8947e2b1dd1d67d7a",
+  "downloaded_at": "2026-12-27T05:54:43Z",
+  "verified_at": "2026-12-27T05:54:43Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "architecture",
+    "역사 교량·건축"
+  ],
+  "preview_image": "assets/architecture/si3d_epioblasma_walkeri_epiobl/preview.png",
+  "turntable_image": "assets/architecture/si3d_epioblasma_walkeri_epiobl/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 6592,
+      "vertices": 752,
+      "triangles": 1500,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b91b965df9f8f24de9e35a45c6fd634c6479143e629e2294d7130ca74590f5cb",
+      "repo_file": "assets/architecture/si3d_epioblasma_walkeri_epiobl/si3d_epioblasma_walkeri_epiobl_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/architecture/si3d_epioblasma_walkeri_epiobl/si3d_epioblasma_walkeri_epiobl_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 127392,
+      "vertices": 11392,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "da1e8367e01a79b98bd8b505e5d39e828dd469eee417fc0cc0f5b6d016d2dd16"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 120608,
+      "vertices": 11392,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "1dfa3a70b9a2bbc811d0c8b8435a6e2e96715cfb016692675177dfc5dd6556e8"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 107448,
+      "vertices": 11392,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "970105f9f20a85aee52e8db523fa9b1d7606c2911cd46de8947e2b1dd1d67d7a"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 311976,
+      "vertices": 11392,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "1497ef8416da58506fb1eef75bc820154c3bfddb368b3fb57d8e1ab9a9fe77f5",
+      "repo_file": "assets/architecture/si3d_epioblasma_walkeri_epiobl/si3d_epioblasma_walkeri_epiobl_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/architecture/si3d_epioblasma_walkeri_epiobl/si3d_epioblasma_walkeri_epiobl_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 320780,
+      "vertices": 11392,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "a22264b93f15056716028aa787e19fc90f89c2a7ed3489d5aaf04899a7de3250",
+      "repo_file": "assets/architecture/si3d_epioblasma_walkeri_epiobl/si3d_epioblasma_walkeri_epiobl_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/architecture/si3d_epioblasma_walkeri_epiobl/si3d_epioblasma_walkeri_epiobl_web.glb"
+    }
+  }
+}

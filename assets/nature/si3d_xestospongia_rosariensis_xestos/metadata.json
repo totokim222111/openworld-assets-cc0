@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_xestospongia_rosariensis_xestos",
+  "name": "Xestospongia rosariensis",
+  "name_ko": "Xestospongia rosariensis (스미소니언 해면·해양 생물)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Xestospongia rosariensis).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Xestospongia rosariensis).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:bd11b502-a785-4bf7-8368-15e866c5052e/Xestospongia_rosariensis-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Xestospongia rosariensis' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Xestospongia rosariensis' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 12104,
+    "triangles": 20000,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.1252,
+        0,
+        -0.0328
+      ],
+      "max": [
+        0.1252,
+        0.1133,
+        0.0328
+      ],
+      "size": [
+        0.2504,
+        0.1133,
+        0.0657
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 132,648 B (20,000 tris) -> WEB 354,744 B (19,999 tris, meshopt) / VR 262,296 B (11,999 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "2c37ef90cebb38e63e2b18877632dd83399a6a5b3bd7c82615fa0178bb2ad84e",
+  "downloaded_at": "2026-12-27T05:50:20Z",
+  "verified_at": "2026-12-27T05:50:20Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "해면·해양 생물"
+  ],
+  "preview_image": "assets/nature/si3d_xestospongia_rosariensis_xestos/preview.png",
+  "turntable_image": "assets/nature/si3d_xestospongia_rosariensis_xestos/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 3440,
+      "vertices": 304,
+      "triangles": 599,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "96f7afd34b3f8eeaf2e64a2b3150089813d9c231f083f0f1a1fba85b76dd6dce",
+      "repo_file": "assets/nature/si3d_xestospongia_rosariensis_xestos/si3d_xestospongia_rosariensis_xestos_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_xestospongia_rosariensis_xestos/si3d_xestospongia_rosariensis_xestos_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 157572,
+      "vertices": 12103,
+      "triangles": 19999,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "ab5f1ca4e8e4b94b35e081888df9ed1189ce44b035fc280b9e84e1f750480a7a"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 141676,
+      "vertices": 12103,
+      "triangles": 19999,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "19d39960d59a59c91818bb8559752f4a1eaf1d9f6ee4b7ea8f88bf7b04258d3a"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 132648,
+      "vertices": 12104,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "2c37ef90cebb38e63e2b18877632dd83399a6a5b3bd7c82615fa0178bb2ad84e"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 262296,
+      "vertices": 8021,
+      "triangles": 11999,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "6fc803a563146f48cb3475cc6d7d25e50c5783c4d65475dacc7e9bdca0c05278",
+      "repo_file": "assets/nature/si3d_xestospongia_rosariensis_xestos/si3d_xestospongia_rosariensis_xestos_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_xestospongia_rosariensis_xestos/si3d_xestospongia_rosariensis_xestos_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 354744,
+      "vertices": 12103,
+      "triangles": 19999,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "08fb5960bf53aee6550027f2e20e9b9864129f70e61dec039a95abfafa7198a8",
+      "repo_file": "assets/nature/si3d_xestospongia_rosariensis_xestos/si3d_xestospongia_rosariensis_xestos_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_xestospongia_rosariensis_xestos/si3d_xestospongia_rosariensis_xestos_web.glb"
+    }
+  }
+}

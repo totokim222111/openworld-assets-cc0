@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_alathyria_pertexta_alathy",
+  "name": "Alathyria pertexta",
+  "name_ko": "Alathyria pertexta (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Alathyria pertexta).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Alathyria pertexta).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:c7bc63c9-6ecf-4818-9339-3408951b546c/Alathyria_pertexta-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Alathyria pertexta' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Alathyria pertexta' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 78295,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0497,
+        0,
+        -0.0089
+      ],
+      "max": [
+        0.0497,
+        0.0819,
+        0.0089
+      ],
+      "size": [
+        0.0995,
+        0.0819,
+        0.0177
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,003,760 B (150,000 tris) -> WEB 591,592 B (35,000 tris, meshopt) / VR 239,884 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "63059f965f1cf02815cbdb6be805e8344ca26527fd922ca360e88ade02375584",
+  "downloaded_at": "2026-12-27T06:43:57Z",
+  "verified_at": "2026-12-27T06:43:57Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_alathyria_pertexta_alathy/preview.png",
+  "turntable_image": "assets/nature/si3d_alathyria_pertexta_alathy/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 11616,
+      "vertices": 1502,
+      "triangles": 3000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "a6c4ddeee5a7f19d01a3962ae66c6d0754ddd271bbd699ec2fca98cba2358b89",
+      "repo_file": "assets/nature/si3d_alathyria_pertexta_alathy/si3d_alathyria_pertexta_alathy_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_alathyria_pertexta_alathy/si3d_alathyria_pertexta_alathy_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 712276,
+      "vertices": 53217,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "b01415a40494cf13daf7cafa63a81a08dba3e1fc78850f5795f09b8cb7122bfc"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1113780,
+      "vertices": 78295,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "9c57053a59a7ea1adb71e2d0a2a2882924374919d448e8a2faba9b585485cff4"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1003760,
+      "vertices": 78295,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "63059f965f1cf02815cbdb6be805e8344ca26527fd922ca360e88ade02375584"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 239884,
+      "vertices": 7648,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "3104f2a57a826b59e0e7bec584a3066569db9183898a597701d0ec65e885ead0",
+      "repo_file": "assets/nature/si3d_alathyria_pertexta_alathy/si3d_alathyria_pertexta_alathy_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_alathyria_pertexta_alathy/si3d_alathyria_pertexta_alathy_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 591592,
+      "vertices": 20217,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "6edcde306042da2e4e89aeaebab71b65802b84ce777dbe00a86f04714bd513a7",
+      "repo_file": "assets/nature/si3d_alathyria_pertexta_alathy/si3d_alathyria_pertexta_alathy_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_alathyria_pertexta_alathy/si3d_alathyria_pertexta_alathy_web.glb"
+    }
+  }
+}

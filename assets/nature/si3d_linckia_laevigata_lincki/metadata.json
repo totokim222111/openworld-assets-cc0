@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_linckia_laevigata_lincki",
+  "name": "Linckia laevigata",
+  "name_ko": "Linckia laevigata (스미소니언 성게·해양 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Linckia laevigata).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Linckia laevigata).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:aff2c3e5-e909-4c18-87ce-8390bac19186/usnm_e15868-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Linckia laevigata' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Linckia laevigata' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 12821,
+    "triangles": 20000,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -80.1851,
+        0,
+        -78.7305
+      ],
+      "max": [
+        80.1851,
+        23.4824,
+        78.7305
+      ],
+      "size": [
+        160.3703,
+        23.4824,
+        157.4609
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 122,888 B (20,000 tris) -> WEB 342,328 B (20,000 tris, meshopt) / VR 250,228 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "72868bbed4cd79656068ec77fe8088cca6d4ade75a9cf9f63197126da77c31fc",
+  "downloaded_at": "2026-12-27T05:50:11Z",
+  "verified_at": "2026-12-27T05:50:11Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "성게·해양 표본"
+  ],
+  "preview_image": "assets/nature/si3d_linckia_laevigata_lincki/preview.png",
+  "turntable_image": "assets/nature/si3d_linckia_laevigata_lincki/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 3328,
+      "vertices": 300,
+      "triangles": 600,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "be16cd71738bcb66f8e084408e98162100f96d0fe89edf5b696f0d0cf2356722",
+      "repo_file": "assets/nature/si3d_linckia_laevigata_lincki/si3d_linckia_laevigata_lincki_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_linckia_laevigata_lincki/si3d_linckia_laevigata_lincki_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 135492,
+      "vertices": 12819,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "1204b2776b0e02b7edfd8ac93f571c04f20047b46be1ad5647d52e2dfeab1e7f"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 128992,
+      "vertices": 12819,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "76167a6bd475a03649f0b0755ebd249d8da0b31186a8152b3d8f637b79671831"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 122888,
+      "vertices": 12821,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "72868bbed4cd79656068ec77fe8088cca6d4ade75a9cf9f63197126da77c31fc"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 250228,
+      "vertices": 8584,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "305dd4aaba55b485bc7e3b4a3b171b62976eafc3aa5c6578d2171a935e4c116b",
+      "repo_file": "assets/nature/si3d_linckia_laevigata_lincki/si3d_linckia_laevigata_lincki_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_linckia_laevigata_lincki/si3d_linckia_laevigata_lincki_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 342328,
+      "vertices": 12819,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "e4d4563787e6a198ac874b30b83b587440fa325f086eebcc6f5d946b5c2f0675",
+      "repo_file": "assets/nature/si3d_linckia_laevigata_lincki/si3d_linckia_laevigata_lincki_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_linckia_laevigata_lincki/si3d_linckia_laevigata_lincki_web.glb"
+    }
+  }
+}

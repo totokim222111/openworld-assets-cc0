@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_hyriopsis_delaportei_hyriop",
+  "name": "Hyriopsis delaportei",
+  "name_ko": "Hyriopsis delaportei (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Hyriopsis delaportei).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Hyriopsis delaportei).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:6fe05e71-e6c9-4470-a531-6aeb79dd3049/Hyriopsis_delaportei-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Hyriopsis delaportei' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Hyriopsis delaportei' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 78783,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0415,
+        0,
+        -0.0097
+      ],
+      "max": [
+        0.0415,
+        0.0589,
+        0.0097
+      ],
+      "size": [
+        0.083,
+        0.0589,
+        0.0194
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 892,756 B (150,000 tris) -> WEB 573,856 B (35,000 tris, meshopt) / VR 238,460 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "df2662fb4b38b480d8c505c79983d3bc154eb65662719dff4ff7745b4bb37174",
+  "downloaded_at": "2026-12-27T06:58:45Z",
+  "verified_at": "2026-12-27T06:58:45Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_hyriopsis_delaportei_hyriop/preview.png",
+  "turntable_image": "assets/nature/si3d_hyriopsis_delaportei_hyriop/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 11520,
+      "vertices": 1502,
+      "triangles": 3000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "006fb7542c283c4801c73f3e5411e892bb81794bdde003cd8972dea44b1cf462",
+      "repo_file": "assets/nature/si3d_hyriopsis_delaportei_hyriop/si3d_hyriopsis_delaportei_hyriop_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_hyriopsis_delaportei_hyriop/si3d_hyriopsis_delaportei_hyriop_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 665124,
+      "vertices": 53679,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "7ede770f345caf28863579df9af65ab40fb872773a8965ded419af131babd9fe"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 999764,
+      "vertices": 78774,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "a2c2d90f65e23177cee125ada82a0b59acbeb8b5a36f29882a06371007580c6e"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 892756,
+      "vertices": 78783,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "df2662fb4b38b480d8c505c79983d3bc154eb65662719dff4ff7745b4bb37174"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 238460,
+      "vertices": 8120,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "e8a27cc02abb8afd358559054126b378f8ce34d8c6f6367be00b08bb7f55b57a",
+      "repo_file": "assets/nature/si3d_hyriopsis_delaportei_hyriop/si3d_hyriopsis_delaportei_hyriop_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_hyriopsis_delaportei_hyriop/si3d_hyriopsis_delaportei_hyriop_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 573856,
+      "vertices": 20577,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "9d7ad14264d78fe6cc0e6b8dfa9e77e11ee7b5e53f064a32a3fd5d900234b37b",
+      "repo_file": "assets/nature/si3d_hyriopsis_delaportei_hyriop/si3d_hyriopsis_delaportei_hyriop_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_hyriopsis_delaportei_hyriop/si3d_hyriopsis_delaportei_hyriop_web.glb"
+    }
+  }
+}

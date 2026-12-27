@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_anodonta_lacustris_anodon",
+  "name": "Anodonta lacustris",
+  "name_ko": "Anodonta lacustris (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Anodonta lacustris).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Anodonta lacustris).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:b66431ec-e7b8-4765-a129-72de143499f8/Anodonta_lacustris-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Anodonta lacustris' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Anodonta lacustris' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 33932,
+    "triangles": 65232,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0397,
+        0,
+        -0.0095
+      ],
+      "max": [
+        0.0397,
+        0.0456,
+        0.0095
+      ],
+      "size": [
+        0.0793,
+        0.0456,
+        0.019
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 752,836 B (65,232 tris) -> WEB 551,832 B (35,000 tris, meshopt) / VR 217,488 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "7a4c4233770f583b7f9651a9637b2b55a938cdb32307bc6f417fedbad364f284",
+  "downloaded_at": "2026-12-27T06:51:22Z",
+  "verified_at": "2026-12-27T06:51:22Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_anodonta_lacustris_anodon/preview.png",
+  "turntable_image": "assets/nature/si3d_anodonta_lacustris_anodon/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 6032,
+      "vertices": 655,
+      "triangles": 1304,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d549415e6261b0d294f69c892d33deba049d5896fe5015e5b60ec04fef58b7ff",
+      "repo_file": "assets/nature/si3d_anodonta_lacustris_anodon/si3d_anodonta_lacustris_anodon_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_anodonta_lacustris_anodon/si3d_anodonta_lacustris_anodon_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 597476,
+      "vertices": 33938,
+      "triangles": 65232,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "bf65a83ac68145b2b7fbc2aec0d217b2f12abdf594bdd1ce799f0e6874eb397e"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 799332,
+      "vertices": 33938,
+      "triangles": 65232,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "99e996c18d453ae91fcf4acb4196a96e667da00245d10261b04fd65050da1e82"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 752836,
+      "vertices": 33932,
+      "triangles": 65232,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "7a4c4233770f583b7f9651a9637b2b55a938cdb32307bc6f417fedbad364f284"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 217488,
+      "vertices": 6969,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "7e4a6cfbb2e06180053eec7ed44b6735ea4967afe6844d1e7dfa9e173b651084",
+      "repo_file": "assets/nature/si3d_anodonta_lacustris_anodon/si3d_anodonta_lacustris_anodon_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_anodonta_lacustris_anodon/si3d_anodonta_lacustris_anodon_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 551832,
+      "vertices": 18764,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "26cdc8f867d8f83dbc57a068a4322788d9b6a95d244e4ae6cbb37062916c27b9",
+      "repo_file": "assets/nature/si3d_anodonta_lacustris_anodon/si3d_anodonta_lacustris_anodon_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_anodonta_lacustris_anodon/si3d_anodonta_lacustris_anodon_web.glb"
+    }
+  }
+}

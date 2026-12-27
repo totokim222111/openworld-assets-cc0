@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_palmadusta_asellus_palmad",
+  "name": "Palmadusta asellus",
+  "name_ko": "Palmadusta asellus (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Palmadusta asellus).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Palmadusta asellus).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:2bee7601-5c2b-4d34-852b-c16b4d44bc10/Palmadusta_asellus-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Palmadusta asellus' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Palmadusta asellus' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 4978,
+    "triangles": 9012,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.2148,
+        0,
+        -0.2435
+      ],
+      "max": [
+        0.2148,
+        0.6486,
+        0.2435
+      ],
+      "size": [
+        0.4296,
+        0.6486,
+        0.487
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 440,132 B (9,012 tris) -> WEB 203,512 B (9,012 tris, meshopt) / VR 164,664 B (9,012 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "4080b4d8e25a5ba7f155d80cdf3f6334f8ac232c8d0ce589e5db2bf26723b8d0",
+  "downloaded_at": "2026-12-27T06:09:50Z",
+  "verified_at": "2026-12-27T06:09:50Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_palmadusta_asellus_palmad/preview.png",
+  "turntable_image": "assets/nature/si3d_palmadusta_asellus_palmad/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 3576,
+      "vertices": 302,
+      "triangles": 600,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b3be027fe07bd383331147f483c26b1a2ebbea27a5e44e7dc59b212365e21039",
+      "repo_file": "assets/nature/si3d_palmadusta_asellus_palmad/si3d_palmadusta_asellus_palmad_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_palmadusta_asellus_palmad/si3d_palmadusta_asellus_palmad_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 259344,
+      "vertices": 4978,
+      "triangles": 9012,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "83b642b32c1ba03f4527f788ac6d76bc2eff706a237e4775f82959b2d9f67f4b"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 445912,
+      "vertices": 4978,
+      "triangles": 9012,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "ca8784ef10985a702ee8d410782e7cfd3137d5f8566539460f3b3e7a3030eb87"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 440132,
+      "vertices": 4978,
+      "triangles": 9012,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "4080b4d8e25a5ba7f155d80cdf3f6334f8ac232c8d0ce589e5db2bf26723b8d0"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 164664,
+      "vertices": 4978,
+      "triangles": 9012,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "e910c3db25644f4d4acbcd6296ed18f90fe18a430c58d5e456442f38623fedd1",
+      "repo_file": "assets/nature/si3d_palmadusta_asellus_palmad/si3d_palmadusta_asellus_palmad_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_palmadusta_asellus_palmad/si3d_palmadusta_asellus_palmad_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 203512,
+      "vertices": 4978,
+      "triangles": 9012,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "c3a959ace0801667f00bfe3811f89fe70c1c12f80f5ecc35ae7458c8544b49af",
+      "repo_file": "assets/nature/si3d_palmadusta_asellus_palmad/si3d_palmadusta_asellus_palmad_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_palmadusta_asellus_palmad/si3d_palmadusta_asellus_palmad_web.glb"
+    }
+  }
+}

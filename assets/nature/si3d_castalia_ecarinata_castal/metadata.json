@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_castalia_ecarinata_castal",
+  "name": "Castalia ecarinata",
+  "name_ko": "Castalia ecarinata (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Castalia ecarinata).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Castalia ecarinata).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:af59ca39-afdd-4e91-b995-7808cf3900cf/Castalia_ecarinata-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Castalia ecarinata' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Castalia ecarinata' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 78662,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0101,
+        0,
+        -0.0042
+      ],
+      "max": [
+        0.0101,
+        0.0281,
+        0.0042
+      ],
+      "size": [
+        0.0203,
+        0.0281,
+        0.0085
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 992,748 B (150,000 tris) -> WEB 602,000 B (35,000 tris, meshopt) / VR 242,320 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "925a80dadfe9b34327210e4f7ff3633f927001ee899c1d8c1be2a22b8a4345db",
+  "downloaded_at": "2026-12-27T06:45:28Z",
+  "verified_at": "2026-12-27T06:45:28Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_castalia_ecarinata_castal/preview.png",
+  "turntable_image": "assets/nature/si3d_castalia_ecarinata_castal/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 11656,
+      "vertices": 1502,
+      "triangles": 3000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "a03fdd040aad62ca25b97e3b3e6fde7637f824ee64699424e316b2af89f9696b",
+      "repo_file": "assets/nature/si3d_castalia_ecarinata_castal/si3d_castalia_ecarinata_castal_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_castalia_ecarinata_castal/si3d_castalia_ecarinata_castal_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 719292,
+      "vertices": 53508,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "af4bac9ed94143024d0fe3c80bd81bb0aa568049bde3b3edcf28196a31cf285a"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1106448,
+      "vertices": 78658,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "570bc54b866edc28e3d9fd7816b10fc6f99a07d32778fad6da688e094513ac84"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 992748,
+      "vertices": 78662,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "925a80dadfe9b34327210e4f7ff3633f927001ee899c1d8c1be2a22b8a4345db"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 242320,
+      "vertices": 7587,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "d098c3310b3bdffcfd4279722927f105e56dafeb5045b0f64b3fddfd21b5a925",
+      "repo_file": "assets/nature/si3d_castalia_ecarinata_castal/si3d_castalia_ecarinata_castal_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_castalia_ecarinata_castal/si3d_castalia_ecarinata_castal_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 602000,
+      "vertices": 20306,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "3f470a016add0e759b4428e475887638e2f0d35e60ef60b435c44f464ad397df",
+      "repo_file": "assets/nature/si3d_castalia_ecarinata_castal/si3d_castalia_ecarinata_castal_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_castalia_ecarinata_castal/si3d_castalia_ecarinata_castal_web.glb"
+    }
+  }
+}

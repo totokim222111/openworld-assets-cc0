@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_coelatura_gabonensis_coelat",
+  "name": "Coelatura gabonensis",
+  "name_ko": "Coelatura gabonensis (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Coelatura gabonensis).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Coelatura gabonensis).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:80cd5336-fb42-4144-80a0-92c2d5e20e22/Coelatura_gabonensis-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Coelatura gabonensis' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Coelatura gabonensis' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 51230,
+    "triangles": 96248,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.2148,
+        0,
+        -0.2524
+      ],
+      "max": [
+        0.2148,
+        0.466,
+        0.2524
+      ],
+      "size": [
+        0.4297,
+        0.466,
+        0.5048
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 677,368 B (96,248 tris) -> WEB 547,552 B (35,000 tris, meshopt) / VR 226,512 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "7296246b8d6fcaf51dcaaaa810b3f341a3c7643affc6da14bc156189f8a05141",
+  "downloaded_at": "2026-12-27T06:51:31Z",
+  "verified_at": "2026-12-27T06:51:31Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_coelatura_gabonensis_coelat/preview.png",
+  "turntable_image": "assets/nature/si3d_coelatura_gabonensis_coelat/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 7972,
+      "vertices": 964,
+      "triangles": 1924,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "97cbb9189c17871a309b4ab5b1d7f4f18cc5489bb28bd35b450f64a20f5b9e20",
+      "repo_file": "assets/nature/si3d_coelatura_gabonensis_coelat/si3d_coelatura_gabonensis_coelat_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_coelatura_gabonensis_coelat/si3d_coelatura_gabonensis_coelat_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 547300,
+      "vertices": 51230,
+      "triangles": 96248,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "97901fe283906b0c06e870a0e23935fe581affc3374ac894e600b52de39befe3"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 745256,
+      "vertices": 51230,
+      "triangles": 96248,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "5c4a6284ff54f28db7dc4b4bd943e3e7c7252a1a55152e53774916f7c62c0397"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 677368,
+      "vertices": 51230,
+      "triangles": 96248,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "7296246b8d6fcaf51dcaaaa810b3f341a3c7643affc6da14bc156189f8a05141"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 226512,
+      "vertices": 7824,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "85eb31356eeb73d3cb043e188618053fcbbdf989a5b20482843084e6e633b46d",
+      "repo_file": "assets/nature/si3d_coelatura_gabonensis_coelat/si3d_coelatura_gabonensis_coelat_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_coelatura_gabonensis_coelat/si3d_coelatura_gabonensis_coelat_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 547552,
+      "vertices": 20053,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "1e7e9d696a40c21a449dcd383f50ce3a41885b9373dfb79281a6307ec7500d1e",
+      "repo_file": "assets/nature/si3d_coelatura_gabonensis_coelat/si3d_coelatura_gabonensis_coelat_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_coelatura_gabonensis_coelat/si3d_coelatura_gabonensis_coelat_web.glb"
+    }
+  }
+}

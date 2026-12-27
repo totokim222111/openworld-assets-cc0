@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_carnegie_mansion_carnegie_mansion__carneg",
+  "name": "Andrew Carnegie Mansion — Cooper Hewitt Smithsonian (CC0)",
+  "name_ko": "뉴욕 앤드류 카네기 맨션 실측 3D 건축 (스미소니언 CC0)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Carnegie Mansion: Carnegie Mansion: Interior).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Carnegie Mansion: Carnegie Mansion: Interior).",
+  "category": "architecture",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:f8998076-078c-4951-9665-f643cce1ff69/carnegie_mansion-interior-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Carnegie Mansion: Carnegie Mansion: Interior' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Carnegie Mansion: Carnegie Mansion: Interior' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 169597,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -10.643,
+        0,
+        -27.6156
+      ],
+      "max": [
+        10.643,
+        15.2684,
+        27.6156
+      ],
+      "size": [
+        21.2861,
+        15.2684,
+        55.2312
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 95.0,
+    "game_ready_score": 85.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 3,656,568 B (150,000 tris) -> WEB 2,027,976 B (57,253 tris, meshopt) / VR 1,774,448 B (57,260 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "7803c330f53c625fcd4a2de7c56369b5091e9f2c4fd28a7c8dbc884fa327d4c4",
+  "downloaded_at": "2026-12-27T06:54:41Z",
+  "verified_at": "2026-12-27T06:54:41Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/architecture/si3d_carnegie_mansion_carnegie_mansion__carneg/preview.png",
+  "turntable_image": "assets/architecture/si3d_carnegie_mansion_carnegie_mansion__carneg/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 184168,
+      "vertices": 66183,
+      "triangles": 45297,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "30c9a3b142a80043eef855dcccf16bdb6febd37627cf0b5aa7c8fdf609dfe458",
+      "repo_file": "assets/architecture/si3d_carnegie_mansion_carnegie_mansion__carneg/si3d_carnegie_mansion_carnegie_mansion__carneg_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/architecture/si3d_carnegie_mansion_carnegie_mansion__carneg/si3d_carnegie_mansion_carnegie_mansion__carneg_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1749824,
+      "vertices": 132471,
+      "triangles": 99997,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "1834be568e48a2dc5f7d4c5ac696db6d115f6c337a4dcd10585fd867caa94841"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 3522572,
+      "vertices": 169153,
+      "triangles": 148443,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "4124c7aca9ec683612e18694b1a99707fc97e9635bed3353424b68d4889c55ac"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 3656568,
+      "vertices": 169597,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "7803c330f53c625fcd4a2de7c56369b5091e9f2c4fd28a7c8dbc884fa327d4c4"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1774448,
+      "vertices": 92663,
+      "triangles": 57260,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "0173fbdb092482c64b8d587560b6c986761d839a15a8885e8c922085d38725bd",
+      "repo_file": "assets/architecture/si3d_carnegie_mansion_carnegie_mansion__carneg/si3d_carnegie_mansion_carnegie_mansion__carneg_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/architecture/si3d_carnegie_mansion_carnegie_mansion__carneg/si3d_carnegie_mansion_carnegie_mansion__carneg_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 2027976,
+      "vertices": 92652,
+      "triangles": 57253,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "267d66f895a54b61249b048c2bb012637359f382358b110c39216d86c2509aa5",
+      "repo_file": "assets/architecture/si3d_carnegie_mansion_carnegie_mansion__carneg/si3d_carnegie_mansion_carnegie_mansion__carneg_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/architecture/si3d_carnegie_mansion_carnegie_mansion__carneg/si3d_carnegie_mansion_carnegie_mansion__carneg_web.glb"
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_gymnasium_suit_3_piece_gymnas",
+  "name": "gymnasium suit, 3-piece",
+  "name_ko": "gymnasium suit, 3-piece (스미소니언 역사 성문·건축)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (gymnasium suit, 3-piece).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (gymnasium suit, 3-piece).",
+  "category": "architecture",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "S",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:dcbeee14-b4ef-43a9-b541-c8402dd9400b/ply_Model-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'gymnasium suit, 3-piece' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'gymnasium suit, 3-piece' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 14487,
+    "triangles": 20000,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.3373,
+        0,
+        -0.6847
+      ],
+      "max": [
+        0.3373,
+        0.5749,
+        0.6847
+      ],
+      "size": [
+        0.6747,
+        0.5749,
+        1.3695
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 193,064 B (20,000 tris) -> WEB 485,284 B (20,000 tris, meshopt) / VR 464,968 B (20,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "81b295f6318a45ab36bf61dfcc5ef60473bd93ffbffe06f3900037398b2aa281",
+  "downloaded_at": "2026-12-27T05:54:47Z",
+  "verified_at": "2026-12-27T05:54:47Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "architecture",
+    "역사 성문·건축"
+  ],
+  "preview_image": "assets/architecture/si3d_gymnasium_suit_3_piece_gymnas/preview.png",
+  "turntable_image": "assets/architecture/si3d_gymnasium_suit_3_piece_gymnas/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 7504,
+      "vertices": 833,
+      "triangles": 1498,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "59cd39764153de27dda87c19d98e3e9255d571b4e66c1f39e78e8cfdbd6f5ddd",
+      "repo_file": "assets/architecture/si3d_gymnasium_suit_3_piece_gymnas/si3d_gymnasium_suit_3_piece_gymnas_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/architecture/si3d_gymnasium_suit_3_piece_gymnas/si3d_gymnasium_suit_3_piece_gymnas_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 238092,
+      "vertices": 14487,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "afb567236bbef04e0a12331eab868739d80bd026cb5010a6797a2749139c6732"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 191436,
+      "vertices": 14487,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "a5b619e8816e81d06bc3c5e7992bed402b438037f7fe86dc2b42a7091815da91"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 193064,
+      "vertices": 14487,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "81b295f6318a45ab36bf61dfcc5ef60473bd93ffbffe06f3900037398b2aa281"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 464968,
+      "vertices": 14487,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "299959f336f5d5acf5c3ebbccc3f1d3ed3e8d49fc9a593ec0eba17575ad5e44d",
+      "repo_file": "assets/architecture/si3d_gymnasium_suit_3_piece_gymnas/si3d_gymnasium_suit_3_piece_gymnas_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/architecture/si3d_gymnasium_suit_3_piece_gymnas/si3d_gymnasium_suit_3_piece_gymnas_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 485284,
+      "vertices": 14487,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "fc6585240289d6df348492c4f1c06c5f47a01425bb5cb48fe776c11a2b285a1f",
+      "repo_file": "assets/architecture/si3d_gymnasium_suit_3_piece_gymnas/si3d_gymnasium_suit_3_piece_gymnas_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/architecture/si3d_gymnasium_suit_3_piece_gymnas/si3d_gymnasium_suit_3_piece_gymnas_web.glb"
+    }
+  }
+}

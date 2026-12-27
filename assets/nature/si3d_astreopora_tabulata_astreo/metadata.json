@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_astreopora_tabulata_astreo",
+  "name": "Astreopora tabulata",
+  "name_ko": "Astreopora tabulata (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Astreopora tabulata).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Astreopora tabulata).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:be91509d-bccd-4fd5-a704-9227c2af5f10/resources/Astreopora_tabulata-100k-2048_std_draco.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Astreopora tabulata' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Astreopora tabulata' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 85884,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0371,
+        0,
+        -0.0346
+      ],
+      "max": [
+        0.0371,
+        0.0488,
+        0.0346
+      ],
+      "size": [
+        0.0742,
+        0.0488,
+        0.0693
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,351,256 B (150,000 tris) -> WEB 1,052,904 B (34,998 tris, meshopt) / VR 404,288 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "234add25fa80a9ec62e759d7dd46ad025888e5d4a71af5ac5db0df15637647cc",
+  "downloaded_at": "2026-12-27T06:46:10Z",
+  "verified_at": "2026-12-27T06:46:10Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_astreopora_tabulata_astreo/preview.png",
+  "turntable_image": "assets/nature/si3d_astreopora_tabulata_astreo/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 13080,
+      "vertices": 1502,
+      "triangles": 3000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "46875e731e506633f4f65e748053742dbb8bbf0d168ff4a1cc5a7bbd17f1d7e3",
+      "repo_file": "assets/nature/si3d_astreopora_tabulata_astreo/si3d_astreopora_tabulata_astreo_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_astreopora_tabulata_astreo/si3d_astreopora_tabulata_astreo_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1860328,
+      "vertices": 60524,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "cbe6d1511f1cbe2cd373a58ba2437292085cd7c38df36e6a343632cc618ec30e"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2403524,
+      "vertices": 85882,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "29c0b95886a229900a2bf1ec41bd89e78bf73819724fcb3fa8f67b1804b2f40e"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 2351256,
+      "vertices": 85884,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "234add25fa80a9ec62e759d7dd46ad025888e5d4a71af5ac5db0df15637647cc"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 404288,
+      "vertices": 9908,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "04253b461474e0a6f49baf58a4042f18998e64832729fefb2cb5f3b0b28cd003",
+      "repo_file": "assets/nature/si3d_astreopora_tabulata_astreo/si3d_astreopora_tabulata_astreo_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_astreopora_tabulata_astreo/si3d_astreopora_tabulata_astreo_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1052904,
+      "vertices": 25053,
+      "triangles": 34998,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "546906e10b1a918d32c263476a34fed427f47a927c7dbe774655f579643f83d8",
+      "repo_file": "assets/nature/si3d_astreopora_tabulata_astreo/si3d_astreopora_tabulata_astreo_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_astreopora_tabulata_astreo/si3d_astreopora_tabulata_astreo_web.glb"
+    }
+  }
+}

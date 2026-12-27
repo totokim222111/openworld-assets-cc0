@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_unio_tigris_unio_t",
+  "name": "Unio tigris",
+  "name_ko": "Unio tigris (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Unio tigris).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Unio tigris).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:c4245ead-7cc9-4fac-a055-610a01ed41ec/Unio_tigris-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Unio tigris' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Unio tigris' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 73470,
+    "triangles": 140516,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0175,
+        0,
+        -0.0045
+      ],
+      "max": [
+        0.0175,
+        0.0186,
+        0.0045
+      ],
+      "size": [
+        0.035,
+        0.0186,
+        0.0091
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 747,592 B (140,516 tris) -> WEB 534,052 B (35,000 tris, meshopt) / VR 219,732 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "2072c3f1500ce4a79abfb3f5f2e3acbcb6a98cd0a92b7bd5d22a0d56ebc084b2",
+  "downloaded_at": "2026-12-27T06:52:10Z",
+  "verified_at": "2026-12-27T06:52:10Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_unio_tigris_unio_t/preview.png",
+  "turntable_image": "assets/nature/si3d_unio_tigris_unio_t/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 11008,
+      "vertices": 1407,
+      "triangles": 2810,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b2b2c772923510ea9bf3938b958454ebf91e1bdb76d6971e3e7037107d98c395",
+      "repo_file": "assets/nature/si3d_unio_tigris_unio_t/si3d_unio_tigris_unio_t_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_unio_tigris_unio_t/si3d_unio_tigris_unio_t_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 559224,
+      "vertices": 53130,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "503fe996d531a5e9180e135f5860985b123fc6c84a264f8efed1a74466dff8eb"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 833908,
+      "vertices": 73466,
+      "triangles": 140516,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "0e0af97579afb3e44aaf6044eb9fb5e2b0bd8906b560900e60b79e72e280120e"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 747592,
+      "vertices": 73470,
+      "triangles": 140516,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "2072c3f1500ce4a79abfb3f5f2e3acbcb6a98cd0a92b7bd5d22a0d56ebc084b2"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 219732,
+      "vertices": 7613,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "51ec32890edd6b43ae092bd58029fb9782244c3a19123120ce7cf066d35f3144",
+      "repo_file": "assets/nature/si3d_unio_tigris_unio_t/si3d_unio_tigris_unio_t_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_unio_tigris_unio_t/si3d_unio_tigris_unio_t_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 534052,
+      "vertices": 20030,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "f2f18496fb108e0d2d1b0584b87cba9644b161e1dfb514997b9433cfa05b9d18",
+      "repo_file": "assets/nature/si3d_unio_tigris_unio_t/si3d_unio_tigris_unio_t_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_unio_tigris_unio_t/si3d_unio_tigris_unio_t_web.glb"
+    }
+  }
+}

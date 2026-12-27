@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_herpetolithus_crassus_herpet",
+  "name": "Herpetolithus crassus",
+  "name_ko": "Herpetolithus crassus (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Herpetolithus crassus).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Herpetolithus crassus).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:980fadc9-3b73-4bc9-892f-dbc4df237354/USNM_160-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Herpetolithus crassus' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Herpetolithus crassus' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 86547,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.1667,
+        0,
+        -0.0825
+      ],
+      "max": [
+        0.1667,
+        0.0826,
+        0.0825
+      ],
+      "size": [
+        0.3335,
+        0.0826,
+        0.1651
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,838,648 B (150,000 tris) -> WEB 1,160,816 B (35,000 tris, meshopt) / VR 410,056 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "20b27123537a5aa80b54917b5220c9cac6fc7df469eb71de8e8ac817a75982cf",
+  "downloaded_at": "2026-12-27T06:47:44Z",
+  "verified_at": "2026-12-27T06:47:44Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_herpetolithus_crassus_herpet/preview.png",
+  "turntable_image": "assets/nature/si3d_herpetolithus_crassus_herpet/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 12388,
+      "vertices": 1498,
+      "triangles": 2996,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "3457f4234a718d7a1b72931d38bb9fb39aba2b48389369687362c2abe3a7fe40",
+      "repo_file": "assets/nature/si3d_herpetolithus_crassus_herpet/si3d_herpetolithus_crassus_herpet_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_herpetolithus_crassus_herpet/si3d_herpetolithus_crassus_herpet_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2307604,
+      "vertices": 61086,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "d29bf82ecee58ed8a198b3d2e24f82d92d077d3199374f5a2a053360b1473b65"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2907468,
+      "vertices": 86546,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "3637729141d684728be070fcfdba06031cce063fd56cde3261012fc414badbe7"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 2838648,
+      "vertices": 86547,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "20b27123537a5aa80b54917b5220c9cac6fc7df469eb71de8e8ac817a75982cf"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 410056,
+      "vertices": 9777,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "f209d44d718c36d2553f68c709e3dd7fcdecc89627f572aa72b8f9bb14fa2da1",
+      "repo_file": "assets/nature/si3d_herpetolithus_crassus_herpet/si3d_herpetolithus_crassus_herpet_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_herpetolithus_crassus_herpet/si3d_herpetolithus_crassus_herpet_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1160816,
+      "vertices": 25019,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "2f3ba9032539538d10ba7b6aacc281be468fa11c0c6c835df554e9442b93e207",
+      "repo_file": "assets/nature/si3d_herpetolithus_crassus_herpet/si3d_herpetolithus_crassus_herpet_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_herpetolithus_crassus_herpet/si3d_herpetolithus_crassus_herpet_web.glb"
+    }
+  }
+}

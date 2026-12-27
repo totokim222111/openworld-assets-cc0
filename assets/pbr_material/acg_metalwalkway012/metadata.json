@@ -1,0 +1,156 @@
+{
+  "asset_id": "acg_metalwalkway012",
+  "name": "MetalWalkway012 PBR Material",
+  "name_ko": "MetalWalkway012 PBR 재질 (4K CC0)",
+  "description": "Seamless CC0 PBR material set from ambientCG (Material; tags: 12, fence, floor, grid, metal, walkway).",
+  "description_ko": "ambientCG 공개 CC0 PBR 텍스처 세트 (Material).",
+  "category": "pbr_material",
+  "subcategory": "material",
+  "asset_tier": "B",
+  "country": "DE",
+  "region": "Europe",
+  "location": "",
+  "provider": "ambientCG",
+  "author": "Lennart Demes (ambientCG)",
+  "source_url": "https://ambientcg.com/view?id=MetalWalkway012",
+  "original_download_url": "https://ambientcg.com/get?file=MetalWalkway012_2K-JPG.zip",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'MetalWalkway012 PBR Material' by Lennart Demes (ambientCG) via ambientCG (https://ambientcg.com/view?id=MetalWalkway012) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'MetalWalkway012 PBR Material' by Lennart Demes (ambientCG) via ambientCG (https://ambientcg.com/view?id=MetalWalkway012) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 19,275,330 B (8,832 tris) -> WEB 809,728 B (8,832 tris, meshopt) / VR 691,300 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "2028f874c780deaaa9e82a196ee909cf22e45ceacbe19c7dadbab9193f9b56c3",
+  "downloaded_at": "2026-12-27T06:21:21Z",
+  "verified_at": "2026-12-27T06:21:21Z",
+  "tags": [
+    "grid",
+    "ambientcg",
+    "floor",
+    "4k",
+    "metal",
+    "재질",
+    "12",
+    "pbr",
+    "fence",
+    "텍스처",
+    "walkway",
+    "texture",
+    "cc0"
+  ],
+  "preview_image": "assets/pbr_material/acg_metalwalkway012/preview.png",
+  "turntable_image": "assets/pbr_material/acg_metalwalkway012/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/acg_metalwalkway012/acg_metalwalkway012_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_metalwalkway012/acg_metalwalkway012_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1313092,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "8b01907cbdd07918c7b1cdd095fb876f2b4f876f99fcad3728347693810849cf"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 4532304,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "df96591f7d69de098c33de000aadfa76fd4a831b99688838bdcc69425eca6f22"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 19275330,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "2028f874c780deaaa9e82a196ee909cf22e45ceacbe19c7dadbab9193f9b56c3"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 691300,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "cd6b1a0284698e9adee914e375796e9da30bf4c956b92c7dfe469f28da6d5778",
+      "repo_file": "assets/pbr_material/acg_metalwalkway012/acg_metalwalkway012_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_metalwalkway012/acg_metalwalkway012_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 809728,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "b72f765d45d582adfa2076090e9267a72a01f1504a0bbeba68387f93342ebdef",
+      "repo_file": "assets/pbr_material/acg_metalwalkway012/acg_metalwalkway012_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_metalwalkway012/acg_metalwalkway012_web.glb"
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_cyclonaias_micronaias_aratus_cyclon",
+  "name": "Cyclonaias (Micronaias) aratus",
+  "name_ko": "Cyclonaias (Micronaias) aratus (스미소니언 역사 교량·건축)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Cyclonaias (Micronaias) aratus).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Cyclonaias (Micronaias) aratus).",
+  "category": "architecture",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "S",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:6b774a2f-7120-473d-b7bb-093d478fba68/Cyclonaias_-Micronaias-_aratus-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Cyclonaias (Micronaias) aratus' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Cyclonaias (Micronaias) aratus' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 11244,
+    "triangles": 20000,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0175,
+        0,
+        -0.005
+      ],
+      "max": [
+        0.0175,
+        0.0262,
+        0.005
+      ],
+      "size": [
+        0.035,
+        0.0262,
+        0.0101
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 99,024 B (20,000 tris) -> WEB 303,248 B (20,000 tris, meshopt) / VR 295,552 B (20,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "34b922b8d7fa2f69c48f14a0265fae39c60681ccae27aa4be25f07975e15985a",
+  "downloaded_at": "2026-12-27T05:54:36Z",
+  "verified_at": "2026-12-27T05:54:36Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "architecture",
+    "역사 교량·건축"
+  ],
+  "preview_image": "assets/architecture/si3d_cyclonaias_micronaias_aratus_cyclon/preview.png",
+  "turntable_image": "assets/architecture/si3d_cyclonaias_micronaias_aratus_cyclon/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 6520,
+      "vertices": 752,
+      "triangles": 1500,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "54e5991565e404c850151db927172fcbd037939e587b7b368507192191605a8b",
+      "repo_file": "assets/architecture/si3d_cyclonaias_micronaias_aratus_cyclon/si3d_cyclonaias_micronaias_aratus_cyclon_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/architecture/si3d_cyclonaias_micronaias_aratus_cyclon/si3d_cyclonaias_micronaias_aratus_cyclon_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 114940,
+      "vertices": 11241,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "7f4c7043683a61ee7e8a57a7549bb279e60bab9c3b19fcb322897ecfd4caa66f"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 111720,
+      "vertices": 11241,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "df9aea2b99889c247227b95fd78e0c538fd3b6cf5344f105dfbb191ef2a95b6d"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 99024,
+      "vertices": 11244,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "34b922b8d7fa2f69c48f14a0265fae39c60681ccae27aa4be25f07975e15985a"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 295552,
+      "vertices": 11241,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "6a06937523698edc15a809d60f2bb7abbfa67e99dbf1d38217d29617b2cc8179",
+      "repo_file": "assets/architecture/si3d_cyclonaias_micronaias_aratus_cyclon/si3d_cyclonaias_micronaias_aratus_cyclon_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/architecture/si3d_cyclonaias_micronaias_aratus_cyclon/si3d_cyclonaias_micronaias_aratus_cyclon_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 303248,
+      "vertices": 11241,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "9374242f54a32dee2e725a0bd550051f119dc1aff14b8b2c504352056f6b32ae",
+      "repo_file": "assets/architecture/si3d_cyclonaias_micronaias_aratus_cyclon/si3d_cyclonaias_micronaias_aratus_cyclon_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/architecture/si3d_cyclonaias_micronaias_aratus_cyclon/si3d_cyclonaias_micronaias_aratus_cyclon_web.glb"
+    }
+  }
+}

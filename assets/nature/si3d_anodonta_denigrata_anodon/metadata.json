@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_anodonta_denigrata_anodon",
+  "name": "Anodonta denigrata",
+  "name_ko": "Anodonta denigrata (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Anodonta denigrata).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Anodonta denigrata).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:508e165e-d076-4be3-8c8c-cd86340f6f56/Anodonta_denigrata-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Anodonta denigrata' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Anodonta denigrata' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 25715,
+    "triangles": 47580,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0242,
+        0,
+        -0.0114
+      ],
+      "max": [
+        0.0242,
+        0.0374,
+        0.0114
+      ],
+      "size": [
+        0.0484,
+        0.0374,
+        0.0228
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 740,532 B (47,580 tris) -> WEB 570,776 B (34,998 tris, meshopt) / VR 232,028 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "e0b3ca9848100902ac49550c39a4a69867dd14f5c56829f3c3ad173a7ff74fce",
+  "downloaded_at": "2026-12-27T06:52:50Z",
+  "verified_at": "2026-12-27T06:52:50Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_anodonta_denigrata_anodon/preview.png",
+  "turntable_image": "assets/nature/si3d_anodonta_denigrata_anodon/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 4796,
+      "vertices": 477,
+      "triangles": 950,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "57a6ef5e776b143d3b34c8d60f9f7937d4fdeb3114680c9014290f8fa54a3b10",
+      "repo_file": "assets/nature/si3d_anodonta_denigrata_anodon/si3d_anodonta_denigrata_anodon_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_anodonta_denigrata_anodon/si3d_anodonta_denigrata_anodon_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 564028,
+      "vertices": 25715,
+      "triangles": 47580,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "9eaba9b26bca874e6c238842247de1f6f5ea929989e063321e003b0a5c4a8697"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 771020,
+      "vertices": 25715,
+      "triangles": 47580,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "05bd741c472199391920fa41ad7153006eeb67282d15f02c7567e1c2583d6a7a"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 740532,
+      "vertices": 25715,
+      "triangles": 47580,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "e0b3ca9848100902ac49550c39a4a69867dd14f5c56829f3c3ad173a7ff74fce"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 232028,
+      "vertices": 7372,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "494b5ec1c6da9e0dbf2e57c1dd628a1365e397fa880fffad3ae789194915f584",
+      "repo_file": "assets/nature/si3d_anodonta_denigrata_anodon/si3d_anodonta_denigrata_anodon_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_anodonta_denigrata_anodon/si3d_anodonta_denigrata_anodon_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 570776,
+      "vertices": 19344,
+      "triangles": 34998,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "9a1278d6ab2e4da092e44749f5d4393f0223e2ffbb2778878c319129d02d131e",
+      "repo_file": "assets/nature/si3d_anodonta_denigrata_anodon/si3d_anodonta_denigrata_anodon_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_anodonta_denigrata_anodon/si3d_anodonta_denigrata_anodon_web.glb"
+    }
+  }
+}

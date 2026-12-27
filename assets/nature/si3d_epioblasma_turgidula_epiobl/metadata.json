@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_epioblasma_turgidula_epiobl",
+  "name": "Epioblasma turgidula",
+  "name_ko": "Epioblasma turgidula (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Epioblasma turgidula).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Epioblasma turgidula).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:61ac68a8-18ee-4dd5-a279-1c55db0dd392/Epioblasma_turgidula-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Epioblasma turgidula' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Epioblasma turgidula' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 78144,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0173,
+        0,
+        -0.0138
+      ],
+      "max": [
+        0.0173,
+        0.011,
+        0.0138
+      ],
+      "size": [
+        0.0345,
+        0.011,
+        0.0276
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 946,408 B (150,000 tris) -> WEB 582,600 B (35,000 tris, meshopt) / VR 240,292 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "6dc73f11bcb0fe30943a24b797b9ddc39255337b5e7fe07a4b817e85c68bfb69",
+  "downloaded_at": "2026-12-27T06:18:08Z",
+  "verified_at": "2026-12-27T06:18:08Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_epioblasma_turgidula_epiobl/preview.png",
+  "turntable_image": "assets/nature/si3d_epioblasma_turgidula_epiobl/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 11660,
+      "vertices": 1502,
+      "triangles": 3000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "f4a39c0c3a8f57be0617e4b9fb497fbf650e128b32ab27f337a199582be5c9af",
+      "repo_file": "assets/nature/si3d_epioblasma_turgidula_epiobl/si3d_epioblasma_turgidula_epiobl_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_epioblasma_turgidula_epiobl/si3d_epioblasma_turgidula_epiobl_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 688672,
+      "vertices": 53070,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "aaa09bb47b679f67d122e28f687ee37a41b4ff17a8e01ae66aa5fe01dcfc504b"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1058416,
+      "vertices": 78144,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "ed1f95fa21797c77b2c16fde3ef028ed8ef6f7525ceeb2286bd11d1b41ea1fda"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 946408,
+      "vertices": 78144,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "6dc73f11bcb0fe30943a24b797b9ddc39255337b5e7fe07a4b817e85c68bfb69"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 240292,
+      "vertices": 7757,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "d4084a220d431358cda22da556b4cc35afbc4869c97ab7f9027139b8c73fb286",
+      "repo_file": "assets/nature/si3d_epioblasma_turgidula_epiobl/si3d_epioblasma_turgidula_epiobl_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_epioblasma_turgidula_epiobl/si3d_epioblasma_turgidula_epiobl_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 582600,
+      "vertices": 20178,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "4cfefe91e1f979b02ae789c0c345005b597a553ece6a95a63f4d7d9ae3116f4c",
+      "repo_file": "assets/nature/si3d_epioblasma_turgidula_epiobl/si3d_epioblasma_turgidula_epiobl_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_epioblasma_turgidula_epiobl/si3d_epioblasma_turgidula_epiobl_web.glb"
+    }
+  }
+}

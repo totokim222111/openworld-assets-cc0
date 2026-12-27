@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_lampsilis_brittsi_lampsi",
+  "name": "Lampsilis brittsi",
+  "name_ko": "Lampsilis brittsi (스미소니언 역사 공예·소품)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Lampsilis brittsi).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Lampsilis brittsi).",
+  "category": "prop",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:ec6ff2d3-dca6-4233-8899-7b966d19b152/Lampsilis_brittsi-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Lampsilis brittsi' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Lampsilis brittsi' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 40079,
+    "triangles": 74418,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0297,
+        0,
+        -0.0094
+      ],
+      "max": [
+        0.0297,
+        0.0382,
+        0.0094
+      ],
+      "size": [
+        0.0593,
+        0.0382,
+        0.0189
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 967,060 B (74,418 tris) -> WEB 398,380 B (15,000 tris, meshopt) / VR 164,772 B (5,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "51fcf4224dc3707250b94366e9c5eb9d0a8d0ef25fb4dfb909b1c3c57377306d",
+  "downloaded_at": "2026-12-27T06:53:52Z",
+  "verified_at": "2026-12-27T06:53:52Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "prop",
+    "역사 공예·소품"
+  ],
+  "preview_image": "assets/prop/si3d_lampsilis_brittsi_lampsi/preview.png",
+  "turntable_image": "assets/prop/si3d_lampsilis_brittsi_lampsi/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 6668,
+      "vertices": 746,
+      "triangles": 1488,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "df116b0701b48389930619d138ea457cc657c6266ed644bfef999cf5f4f973f0",
+      "repo_file": "assets/prop/si3d_lampsilis_brittsi_lampsi/si3d_lampsilis_brittsi_lampsi_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/si3d_lampsilis_brittsi_lampsi/si3d_lampsilis_brittsi_lampsi_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 657220,
+      "vertices": 22678,
+      "triangles": 40000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "f7dac25b3a266f27bc1acfd897b9aef0990027cf482e190429baeeae46af895f"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1015656,
+      "vertices": 40079,
+      "triangles": 74418,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "585537ce26b96c961c731118e3693598d830a3efd13682b78f36fad0b283069a"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 967060,
+      "vertices": 40079,
+      "triangles": 74418,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "51fcf4224dc3707250b94366e9c5eb9d0a8d0ef25fb4dfb909b1c3c57377306d"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 164772,
+      "vertices": 3717,
+      "triangles": 5000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "b2adaf62bee9dbc5edd9ab35f7f58e1551bd8ee01aae85b30d2f99bf04d9c68b",
+      "repo_file": "assets/prop/si3d_lampsilis_brittsi_lampsi/si3d_lampsilis_brittsi_lampsi_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/si3d_lampsilis_brittsi_lampsi/si3d_lampsilis_brittsi_lampsi_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 398380,
+      "vertices": 9666,
+      "triangles": 15000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "b3b8c7c5c7150fdc529209af237bc9bd62b0c8f056f7017c875b73f44ae59e7d",
+      "repo_file": "assets/prop/si3d_lampsilis_brittsi_lampsi/si3d_lampsilis_brittsi_lampsi_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/si3d_lampsilis_brittsi_lampsi/si3d_lampsilis_brittsi_lampsi_web.glb"
+    }
+  }
+}

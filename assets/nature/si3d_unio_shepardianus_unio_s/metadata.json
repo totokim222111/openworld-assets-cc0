@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_unio_shepardianus_unio_s",
+  "name": "Unio shepardianus",
+  "name_ko": "Unio shepardianus (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Unio shepardianus).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Unio shepardianus).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:a59d209d-06e5-49c4-b215-f744a97fdcbe/Unio_shepardianus-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Unio shepardianus' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Unio shepardianus' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 79708,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0883,
+        0,
+        -0.0122
+      ],
+      "max": [
+        0.0883,
+        0.0558,
+        0.0122
+      ],
+      "size": [
+        0.1765,
+        0.0558,
+        0.0244
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,166,928 B (150,000 tris) -> WEB 621,804 B (34,998 tris, meshopt) / VR 255,796 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "b46f09bebf38bcc1813b2e308edd479c325cbdd2195ca50bd32b4fb2857b81f7",
+  "downloaded_at": "2026-12-27T06:41:54Z",
+  "verified_at": "2026-12-27T06:41:54Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_unio_shepardianus_unio_s/preview.png",
+  "turntable_image": "assets/nature/si3d_unio_shepardianus_unio_s/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 11492,
+      "vertices": 1502,
+      "triangles": 3000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "65c6f78ec329880f76d5c5675f3c701ac7c2f9e8024da30b3fe10335c295681e",
+      "repo_file": "assets/nature/si3d_unio_shepardianus_unio_s/si3d_unio_shepardianus_unio_s_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_unio_shepardianus_unio_s/si3d_unio_shepardianus_unio_s_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 790864,
+      "vertices": 54618,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "e46e31cd55f4613cd6e9a2c9debdb2c8e50d2ff5e1e4e12ad5a2af90ed20735f"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1253424,
+      "vertices": 79702,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "7a7f66c8cf9e5ab0bf8ba26091bd13cd6934e2e2f49d1a83023d7f92e524188f"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1166928,
+      "vertices": 79708,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "b46f09bebf38bcc1813b2e308edd479c325cbdd2195ca50bd32b4fb2857b81f7"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 255796,
+      "vertices": 8685,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "520a5a6e53c358d89cb48df9e8dcd3cc3de3a622e79b267d12463e6550eeed56",
+      "repo_file": "assets/nature/si3d_unio_shepardianus_unio_s/si3d_unio_shepardianus_unio_s_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_unio_shepardianus_unio_s/si3d_unio_shepardianus_unio_s_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 621804,
+      "vertices": 21534,
+      "triangles": 34998,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "38d0037fe407557c6d9460d3097e9fa43b7ce43acdafcd29eb6737035ac60b71",
+      "repo_file": "assets/nature/si3d_unio_shepardianus_unio_s/si3d_unio_shepardianus_unio_s_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_unio_shepardianus_unio_s/si3d_unio_shepardianus_unio_s_web.glb"
+    }
+  }
+}

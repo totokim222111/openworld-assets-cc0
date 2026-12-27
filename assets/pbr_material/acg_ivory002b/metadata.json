@@ -1,0 +1,153 @@
+{
+  "asset_id": "acg_ivory002b",
+  "name": "Ivory002B PBR Material",
+  "name_ko": "Ivory002B PBR 재질 (4K CC0)",
+  "description": "Seamless CC0 PBR material set from ambientCG (Material; tags: 2, ivory, white).",
+  "description_ko": "ambientCG 공개 CC0 PBR 텍스처 세트 (Material).",
+  "category": "pbr_material",
+  "subcategory": "material",
+  "asset_tier": "B",
+  "country": "DE",
+  "region": "Europe",
+  "location": "",
+  "provider": "ambientCG",
+  "author": "Lennart Demes (ambientCG)",
+  "source_url": "https://ambientcg.com/view?id=Ivory002B",
+  "original_download_url": "https://ambientcg.com/get?file=Ivory002B_2K-JPG.zip",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Ivory002B PBR Material' by Lennart Demes (ambientCG) via ambientCG (https://ambientcg.com/view?id=Ivory002B) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Ivory002B PBR Material' by Lennart Demes (ambientCG) via ambientCG (https://ambientcg.com/view?id=Ivory002B) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 7,785,918 B (8,832 tris) -> WEB 376,784 B (8,832 tris, meshopt) / VR 379,020 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "090c4ab52b1310b1ff76fbf9c5bc8efa06d2231e70f21c6fcde2328ab2f44f51",
+  "downloaded_at": "2026-12-27T06:54:50Z",
+  "verified_at": "2026-12-27T06:54:50Z",
+  "tags": [
+    "ivory",
+    "ambientcg",
+    "4k",
+    "재질",
+    "pbr",
+    "white",
+    "2",
+    "텍스처",
+    "cc0",
+    "texture"
+  ],
+  "preview_image": "assets/pbr_material/acg_ivory002b/preview.png",
+  "turntable_image": "assets/pbr_material/acg_ivory002b/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/acg_ivory002b/acg_ivory002b_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_ivory002b/acg_ivory002b_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 880148,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "c61cb0b71fe1b0ee3a74f36b86f16bdfe864f1bebdc36ca2dc48ddd5d6021867"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2697916,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "58def4b1c3ac745721035dd1a3e241d21fe51ad6890b29c77d37cd3b829fd41b"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 7785918,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "090c4ab52b1310b1ff76fbf9c5bc8efa06d2231e70f21c6fcde2328ab2f44f51"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 379020,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "918836934e4317c8b1c63d2419fdb377d106c117639a123f7f54a516f03e95f5",
+      "repo_file": "assets/pbr_material/acg_ivory002b/acg_ivory002b_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_ivory002b/acg_ivory002b_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 376784,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "f60a5ea065a73c04e0b993a79c99e7b93cd62e6731383d49591f3e4a022f282c",
+      "repo_file": "assets/pbr_material/acg_ivory002b/acg_ivory002b_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_ivory002b/acg_ivory002b_web.glb"
+    }
+  }
+}

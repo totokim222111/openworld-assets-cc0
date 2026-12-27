@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_unio_florentinus_unio_f",
+  "name": "Unio florentinus",
+  "name_ko": "Unio florentinus (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Unio florentinus).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Unio florentinus).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:5dd37a29-a1ff-4fc5-8ad7-af51a7689e7d/Unio_florentinus-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Unio florentinus' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Unio florentinus' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 18519,
+    "triangles": 33266,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0158,
+        0,
+        -0.009
+      ],
+      "max": [
+        0.0158,
+        0.0255,
+        0.009
+      ],
+      "size": [
+        0.0317,
+        0.0255,
+        0.0179
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 821,736 B (33,266 tris) -> WEB 586,448 B (33,266 tris, meshopt) / VR 253,240 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "c5ebe81276f65c6b43898edfb526d8add8f28b7931b88a2a8e16fef2f916f9e8",
+  "downloaded_at": "2026-12-27T07:00:13Z",
+  "verified_at": "2026-12-27T07:00:13Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_unio_florentinus_unio_f/preview.png",
+  "turntable_image": "assets/nature/si3d_unio_florentinus_unio_f/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 3808,
+      "vertices": 334,
+      "triangles": 664,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "556ee785f2f8907bc6e8ee030e2ba68005a756f3e81339d4c30a681c2446f577",
+      "repo_file": "assets/nature/si3d_unio_florentinus_unio_f/si3d_unio_florentinus_unio_f_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_unio_florentinus_unio_f/si3d_unio_florentinus_unio_f_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 589744,
+      "vertices": 18518,
+      "triangles": 33266,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "af3fbdeb60208698f5f7408990d06c2f5296556ba4174a54421b627ddb08474f"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 840312,
+      "vertices": 18518,
+      "triangles": 33266,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "1f2b931a453663e56ac3949722d941678e24cde86abddcaa21d3f036dcd93380"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 821736,
+      "vertices": 18519,
+      "triangles": 33266,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "c5ebe81276f65c6b43898edfb526d8add8f28b7931b88a2a8e16fef2f916f9e8"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 253240,
+      "vertices": 7559,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "67978b8a67881480285c1903348378e513eb904ca245e442e6a018b6ebe68ec0",
+      "repo_file": "assets/nature/si3d_unio_florentinus_unio_f/si3d_unio_florentinus_unio_f_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_unio_florentinus_unio_f/si3d_unio_florentinus_unio_f_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 586448,
+      "vertices": 18518,
+      "triangles": 33266,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "13a3c725e4a26750240da21fb7a98d4723d142f922c20a36fcad629064165966",
+      "repo_file": "assets/nature/si3d_unio_florentinus_unio_f/si3d_unio_florentinus_unio_f_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_unio_florentinus_unio_f/si3d_unio_florentinus_unio_f_web.glb"
+    }
+  }
+}

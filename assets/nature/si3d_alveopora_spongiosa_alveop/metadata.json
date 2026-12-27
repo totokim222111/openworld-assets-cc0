@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_alveopora_spongiosa_alveop",
+  "name": "Alveopora spongiosa",
+  "name_ko": "Alveopora spongiosa (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Alveopora spongiosa).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Alveopora spongiosa).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:884cc1be-252e-4fec-89c9-61ad7c61492c/Alveopora_spongiosa-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Alveopora spongiosa' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Alveopora spongiosa' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 82025,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.1295,
+        0,
+        -0.1567
+      ],
+      "max": [
+        0.1295,
+        0.3378,
+        0.1567
+      ],
+      "size": [
+        0.259,
+        0.3378,
+        0.3133
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,404,356 B (150,000 tris) -> WEB 1,021,932 B (34,998 tris, meshopt) / VR 357,480 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "345f8bb917374d73e424df6dcffef6493cc11b611ceff8a35d0730af01df2ccd",
+  "downloaded_at": "2026-12-27T06:38:38Z",
+  "verified_at": "2026-12-27T06:38:38Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_alveopora_spongiosa_alveop/preview.png",
+  "turntable_image": "assets/nature/si3d_alveopora_spongiosa_alveop/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 12128,
+      "vertices": 1500,
+      "triangles": 3000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "9eaf9e7f29ed249ea525aca7b31031203cc89d368e261535108a4738bb984dbe",
+      "repo_file": "assets/nature/si3d_alveopora_spongiosa_alveop/si3d_alveopora_spongiosa_alveop_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_alveopora_spongiosa_alveop/si3d_alveopora_spongiosa_alveop_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1932292,
+      "vertices": 56833,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "11a7669820a8c315e3280b9b9d1d82d54ac696bdffb6305102b4a4005e7f0683"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2478408,
+      "vertices": 82021,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "c58ad862a0dbaff16af30c08b50e03f404ffb28e1dfa837116efb79cf45b9fac"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 2404356,
+      "vertices": 82025,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "345f8bb917374d73e424df6dcffef6493cc11b611ceff8a35d0730af01df2ccd"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 357480,
+      "vertices": 8762,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "359a346f4cb35bd1b5695867f84902c85c2099b11214806c6906a87301b16a16",
+      "repo_file": "assets/nature/si3d_alveopora_spongiosa_alveop/si3d_alveopora_spongiosa_alveop_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_alveopora_spongiosa_alveop/si3d_alveopora_spongiosa_alveop_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1021932,
+      "vertices": 22810,
+      "triangles": 34998,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "710452fce1d63ed3d1dff5ddc5972186ce06ae91ee9c7f08087b7264bb16ac8b",
+      "repo_file": "assets/nature/si3d_alveopora_spongiosa_alveop/si3d_alveopora_spongiosa_alveop_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_alveopora_spongiosa_alveop/si3d_alveopora_spongiosa_alveop_web.glb"
+    }
+  }
+}

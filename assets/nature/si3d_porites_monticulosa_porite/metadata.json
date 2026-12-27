@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_porites_monticulosa_porite",
+  "name": "Porites monticulosa",
+  "name_ko": "Porites monticulosa (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Porites monticulosa).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Porites monticulosa).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:32cb1ed0-3d3d-40d7-856f-8d3c599ca0fc/USNM_664-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Porites monticulosa' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Porites monticulosa' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 89033,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -111.3883,
+        0,
+        -65.3569
+      ],
+      "max": [
+        111.3883,
+        325.8994,
+        65.3569
+      ],
+      "size": [
+        222.7765,
+        325.8994,
+        130.7138
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,580,288 B (150,000 tris) -> WEB 1,136,324 B (35,000 tris, meshopt) / VR 431,828 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "e16fed0b163a3f986b4696d3ad00e0648add671069ebaa55335868a729dd5e2a",
+  "downloaded_at": "2026-12-27T06:36:23Z",
+  "verified_at": "2026-12-27T06:36:23Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_porites_monticulosa_porite/preview.png",
+  "turntable_image": "assets/nature/si3d_porites_monticulosa_porite/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 12092,
+      "vertices": 1493,
+      "triangles": 3000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "cb31084c93e0410fd5281e5c865e59f867f5459b60dd83d26eeeaddbfa9f0e1e",
+      "repo_file": "assets/nature/si3d_porites_monticulosa_porite/si3d_porites_monticulosa_porite_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_porites_monticulosa_porite/si3d_porites_monticulosa_porite_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2005044,
+      "vertices": 63243,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "46af478037902dfd6096d65ffa2f8ef4541a37f7e7242490b3a7e402b31db7da"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2634408,
+      "vertices": 89030,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "d26c021f1d6f7ac910b174074d24a1e9e51d2dbe2488378038b806eebdc2a585"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 2580288,
+      "vertices": 89033,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "e16fed0b163a3f986b4696d3ad00e0648add671069ebaa55335868a729dd5e2a"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 431828,
+      "vertices": 10498,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "37d7296081d8c24d3f610225673f7b1ef8452d2b3bb69cfa4b67e2c4c952c4f6",
+      "repo_file": "assets/nature/si3d_porites_monticulosa_porite/si3d_porites_monticulosa_porite_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_porites_monticulosa_porite/si3d_porites_monticulosa_porite_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1136324,
+      "vertices": 26206,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "9280515cf13156ee3df0a39959724fcf86fcd0e941c1ac321cd36aede79170f2",
+      "repo_file": "assets/nature/si3d_porites_monticulosa_porite/si3d_porites_monticulosa_porite_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_porites_monticulosa_porite/si3d_porites_monticulosa_porite_web.glb"
+    }
+  }
+}

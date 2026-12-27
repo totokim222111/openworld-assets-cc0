@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_favia_matthaii_favia_",
+  "name": "Favia matthaii",
+  "name_ko": "Favia matthaii (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Favia matthaii).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Favia matthaii).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:38525e39-31cd-484f-a09d-974eeeb54047/Favia_matthaii-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Favia matthaii' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Favia matthaii' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 93110,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0421,
+        0,
+        -0.0366
+      ],
+      "max": [
+        0.0421,
+        0.0712,
+        0.0366
+      ],
+      "size": [
+        0.0841,
+        0.0712,
+        0.0732
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,855,588 B (150,000 tris) -> WEB 1,323,656 B (34,994 tris, meshopt) / VR 509,804 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "53d45a7d7aac334517b356164fac55362e5342d897e5b68e98e92ef29ef223ad",
+  "downloaded_at": "2026-12-27T06:22:59Z",
+  "verified_at": "2026-12-27T06:22:59Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_favia_matthaii_favia_/preview.png",
+  "turntable_image": "assets/nature/si3d_favia_matthaii_favia_/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 12684,
+      "vertices": 1493,
+      "triangles": 2994,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d00120f5d2830aa28362313b7dde53a4ce209f2da6e9c8e6f0a3dfd80a131cb3",
+      "repo_file": "assets/nature/si3d_favia_matthaii_favia_/si3d_favia_matthaii_favia__collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_favia_matthaii_favia_/si3d_favia_matthaii_favia__collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2277184,
+      "vertices": 67132,
+      "triangles": 99998,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "64746f81ea31df5749c5907377aa7d0e38ade2b45f7bbed67b1ea2ec2001f327"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2872236,
+      "vertices": 93110,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "5d73bb086b8f52ebd103dedc6f4e4f51de4b8f2a5c37a1c50eaeeec6dcdad9f1"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 2855588,
+      "vertices": 93110,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "53d45a7d7aac334517b356164fac55362e5342d897e5b68e98e92ef29ef223ad"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 509804,
+      "vertices": 11797,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "bee19b031b714d343d898053334a17c93f03d745a4fbd598b1a3805fee80b78e",
+      "repo_file": "assets/nature/si3d_favia_matthaii_favia_/si3d_favia_matthaii_favia__vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_favia_matthaii_favia_/si3d_favia_matthaii_favia__vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1323656,
+      "vertices": 28300,
+      "triangles": 34994,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "6d37ad5674aff4a9584346ff6568aa30bf340283b69e94c01871c86bc36a8ac1",
+      "repo_file": "assets/nature/si3d_favia_matthaii_favia_/si3d_favia_matthaii_favia__web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_favia_matthaii_favia_/si3d_favia_matthaii_favia__web.glb"
+    }
+  }
+}

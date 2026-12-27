@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_myxaster_sol_myxast",
+  "name": "Myxaster sol",
+  "name_ko": "Myxaster sol (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Myxaster sol).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Myxaster sol).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:6eab6e76-93ef-4c6f-9bbd-0ed302bea4a6/Myxaster_sol-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Myxaster sol' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Myxaster sol' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 91951,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0475,
+        0,
+        -0.0095
+      ],
+      "max": [
+        0.0475,
+        0.0894,
+        0.0095
+      ],
+      "size": [
+        0.0949,
+        0.0894,
+        0.019
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,698,316 B (150,000 tris) -> WEB 1,249,304 B (34,997 tris, meshopt) / VR 489,628 B (11,999 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "8f13d4b4d432a1151a9162b64719884b36387898256bae7b0f218da1cb3c02fa",
+  "downloaded_at": "2026-12-27T06:26:09Z",
+  "verified_at": "2026-12-27T06:26:09Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_myxaster_sol_myxast/preview.png",
+  "turntable_image": "assets/nature/si3d_myxaster_sol_myxast/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 12780,
+      "vertices": 1448,
+      "triangles": 2998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "48f4e137e3858b7037b15e0d8a1323c7e8eb4321339f08f89e899981b8204988",
+      "repo_file": "assets/nature/si3d_myxaster_sol_myxast/si3d_myxaster_sol_myxast_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_myxaster_sol_myxast/si3d_myxaster_sol_myxast_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2101152,
+      "vertices": 66136,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "dfc4794832463ce7f064fd2a9623d160aad8352a16725300d2e298ab8381161a"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2717236,
+      "vertices": 91950,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "779334b7444b9e10564dafa39a1722392ceb425330a56992ad811ef442368eb9"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 2698316,
+      "vertices": 91951,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "8f13d4b4d432a1151a9162b64719884b36387898256bae7b0f218da1cb3c02fa"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 489628,
+      "vertices": 11505,
+      "triangles": 11999,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "f80bfbdb99b99dc0c13e3c9b27ca3a37fb1b12e37b34137684024c736f9f1d9e",
+      "repo_file": "assets/nature/si3d_myxaster_sol_myxast/si3d_myxaster_sol_myxast_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_myxaster_sol_myxast/si3d_myxaster_sol_myxast_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1249304,
+      "vertices": 28066,
+      "triangles": 34997,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "2b5ca8b0a94f3157b1f751310d3c1b442a693a538fdc39fbe0477a7ff299a302",
+      "repo_file": "assets/nature/si3d_myxaster_sol_myxast/si3d_myxaster_sol_myxast_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_myxaster_sol_myxast/si3d_myxaster_sol_myxast_web.glb"
+    }
+  }
+}

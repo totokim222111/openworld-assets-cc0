@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_3rd_floor_3rd_fl",
+  "name": ": 3rd Floor",
+  "name_ko": ": 3rd Floor (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (: 3rd Floor).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (: 3rd Floor).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:29702a91-7f25-4012-855c-1fb0f39afbb7/resources/cooper-hewitt_floor_03.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "': 3rd Floor' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "': 3rd Floor' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 102096,
+    "triangles": 48512,
+    "materials": 25,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1064.1361,
+        0,
+        -1786.638
+      ],
+      "max": [
+        1064.1361,
+        441.8718,
+        1786.638
+      ],
+      "size": [
+        2128.2722,
+        441.8718,
+        3573.2759
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 5,125,280 B (48,512 tris) -> WEB 828,616 B (46,052 tris, meshopt) / VR 676,796 B (45,656 tris, 20 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "8597504f7c213d01d8d3eeffa2aa04bf9f606ad0be2d7db8d84d5ddb702ea886",
+  "downloaded_at": "2026-12-27T06:03:06Z",
+  "verified_at": "2026-12-27T06:03:06Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_3rd_floor_3rd_fl/preview.png",
+  "turntable_image": "assets/nature/si3d_3rd_floor_3rd_fl/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 2483484,
+      "vertices": 81735,
+      "triangles": 43386,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "88cd6262e12f3d1da75f8fcf3a7be867a3cbd110330933d1e0792a855d30145f",
+      "repo_file": "assets/nature/si3d_3rd_floor_3rd_fl/si3d_3rd_floor_3rd_fl_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_3rd_floor_3rd_fl/si3d_3rd_floor_3rd_fl_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2714432,
+      "vertices": 102096,
+      "triangles": 48512,
+      "draw_calls": 486,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "0caff42b403047259127b4993c9d90011cb2f324ae09d918a964ee44b5cc6c62"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2770776,
+      "vertices": 102096,
+      "triangles": 48512,
+      "draw_calls": 486,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "0ce52123ad59224d6f00f67f1e27070ba64b72cc4cca18ea2d23a6b180d8baa1"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 5125280,
+      "vertices": 102096,
+      "triangles": 48512,
+      "draw_calls": 486,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "8597504f7c213d01d8d3eeffa2aa04bf9f606ad0be2d7db8d84d5ddb702ea886"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 676796,
+      "vertices": 83340,
+      "triangles": 45656,
+      "draw_calls": 20,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "78baac897d366be9952a9023d656a7c0919185cb6b09fc44f4e72795355f6d06",
+      "repo_file": "assets/nature/si3d_3rd_floor_3rd_fl/si3d_3rd_floor_3rd_fl_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_3rd_floor_3rd_fl/si3d_3rd_floor_3rd_fl_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 828616,
+      "vertices": 83650,
+      "triangles": 46052,
+      "draw_calls": 486,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "3806476239d3c740d432475666d68491484a3fa5fec28a0aa14b9bd57b1c9172",
+      "repo_file": "assets/nature/si3d_3rd_floor_3rd_fl/si3d_3rd_floor_3rd_fl_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_3rd_floor_3rd_fl/si3d_3rd_floor_3rd_fl_web.glb"
+    }
+  }
+}

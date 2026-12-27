@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_barycypraea_teulerei_barycy",
+  "name": "Barycypraea teulerei",
+  "name_ko": "Barycypraea teulerei (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Barycypraea teulerei).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Barycypraea teulerei).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:002b9110-8388-4820-80c9-6363030943ce/Barycypraea_teulerei-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Barycypraea teulerei' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Barycypraea teulerei' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 76901,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0165,
+        0,
+        -0.0178
+      ],
+      "max": [
+        0.0165,
+        0.0489,
+        0.0178
+      ],
+      "size": [
+        0.033,
+        0.0489,
+        0.0355
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 661,360 B (150,000 tris) -> WEB 513,196 B (35,000 tris, meshopt) / VR 211,700 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "38a35991405f463e9e09b5115bdadd2f4fabbbf277d8bd964deddba8f4d7773c",
+  "downloaded_at": "2026-12-27T06:10:51Z",
+  "verified_at": "2026-12-27T06:10:51Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_barycypraea_teulerei_barycy/preview.png",
+  "turntable_image": "assets/nature/si3d_barycypraea_teulerei_barycy/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 11328,
+      "vertices": 1502,
+      "triangles": 3000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "dcd49e4b5c1e0806422c8c23f99b3c8ab795d44396f740dab53cbdce0f870d5f",
+      "repo_file": "assets/nature/si3d_barycypraea_teulerei_barycy/si3d_barycypraea_teulerei_barycy_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_barycypraea_teulerei_barycy/si3d_barycypraea_teulerei_barycy_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 521372,
+      "vertices": 51861,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "eaca5edf66eeb57e4fea5a356611b20a41f07ea1005ff1b7f93f4d0c46f2558f"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 760796,
+      "vertices": 76901,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "071beb26dbb6d571861bae48b16e8e874d8abaf6d2d56f49ce2443a789362490"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 661360,
+      "vertices": 76901,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "38a35991405f463e9e09b5115bdadd2f4fabbbf277d8bd964deddba8f4d7773c"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 211700,
+      "vertices": 7302,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "ee9846ea657a01cbd76457a52384bb536d6df4b5bf5f471e9780253aabdd8636",
+      "repo_file": "assets/nature/si3d_barycypraea_teulerei_barycy/si3d_barycypraea_teulerei_barycy_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_barycypraea_teulerei_barycy/si3d_barycypraea_teulerei_barycy_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 513196,
+      "vertices": 19155,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "9e1bcf55a9f6f2beab1bbb6c65d6408f297dd805448e4d46197c911f9c17b80b",
+      "repo_file": "assets/nature/si3d_barycypraea_teulerei_barycy/si3d_barycypraea_teulerei_barycy_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_barycypraea_teulerei_barycy/si3d_barycypraea_teulerei_barycy_web.glb"
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_psoronaias_distincta_psoron",
+  "name": "Psoronaias distincta",
+  "name_ko": "Psoronaias distincta (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Psoronaias distincta).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Psoronaias distincta).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:aeeea626-789c-49fd-b124-df05f58af8fc/Psoronaias_semigranosus-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Psoronaias distincta' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Psoronaias distincta' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 78236,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.026,
+        0,
+        -0.0063
+      ],
+      "max": [
+        0.026,
+        0.0355,
+        0.0063
+      ],
+      "size": [
+        0.0521,
+        0.0355,
+        0.0126
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 885,160 B (150,000 tris) -> WEB 572,896 B (35,000 tris, meshopt) / VR 234,236 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "bccb89d0db16b616075fdb145301f8c25f325547ab666da3dd0aa844f8d26eac",
+  "downloaded_at": "2026-12-27T06:58:04Z",
+  "verified_at": "2026-12-27T06:58:04Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_psoronaias_distincta_psoron/preview.png",
+  "turntable_image": "assets/nature/si3d_psoronaias_distincta_psoron/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 11552,
+      "vertices": 1502,
+      "triangles": 3000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "00ea174647028e0c648a44d5aa60606d7d1ce524adc23566ef69bd6db4cf50a6",
+      "repo_file": "assets/nature/si3d_psoronaias_distincta_psoron/si3d_psoronaias_distincta_psoron_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_psoronaias_distincta_psoron/si3d_psoronaias_distincta_psoron_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 652776,
+      "vertices": 53147,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "88e0bb14a0258661b063439552e9acd599a116a57bf02e304fa7a1d6853bcb1a"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1000372,
+      "vertices": 78236,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "c97734abd3f2da8c62bac89236d0003658172b0c02cf7a0f25459dfb00a73496"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 885160,
+      "vertices": 78236,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "bccb89d0db16b616075fdb145301f8c25f325547ab666da3dd0aa844f8d26eac"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 234236,
+      "vertices": 7553,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "309ba214f17e3af19338be28f9da321219ac822e02450113806d15dec7ea7045",
+      "repo_file": "assets/nature/si3d_psoronaias_distincta_psoron/si3d_psoronaias_distincta_psoron_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_psoronaias_distincta_psoron/si3d_psoronaias_distincta_psoron_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 572896,
+      "vertices": 20066,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "b4c4d804e091ddfdb4e63d60bb742a9abc0dac000d2264fa1dc5e5bafd0f5776",
+      "repo_file": "assets/nature/si3d_psoronaias_distincta_psoron/si3d_psoronaias_distincta_psoron_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_psoronaias_distincta_psoron/si3d_psoronaias_distincta_psoron_web.glb"
+    }
+  }
+}

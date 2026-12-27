@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_malmgreniella_galetaensis_malmgr",
+  "name": "Malmgreniella galetaensis",
+  "name_ko": "Malmgreniella galetaensis (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Malmgreniella galetaensis).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Malmgreniella galetaensis).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:f4c91d94-1c56-4ee2-9d53-18c6521e8995/Malmgreniella_galetaensis-100k-2048_std_draco.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Malmgreniella galetaensis' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Malmgreniella galetaensis' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 126608,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0006,
+        0,
+        -0.0028
+      ],
+      "max": [
+        0.0006,
+        0.002,
+        0.0028
+      ],
+      "size": [
+        0.0012,
+        0.002,
+        0.0056
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 3,453,456 B (150,000 tris) -> WEB 1,646,716 B (34,994 tris, meshopt) / VR 1,046,484 B (28,622 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "41cfeb63e782172348fe9a958fc7c943b73d6a02cb5d876cd44a98a65e822540",
+  "downloaded_at": "2026-12-27T06:27:20Z",
+  "verified_at": "2026-12-27T06:27:20Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_malmgreniella_galetaensis_malmgr/preview.png",
+  "turntable_image": "assets/nature/si3d_malmgreniella_galetaensis_malmgr/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 15728,
+      "vertices": 1308,
+      "triangles": 2916,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "0bb62d5f51cd8bcb2003e526fb68d0e5bb3db3824c45ba6c8d17c06a03472fdf",
+      "repo_file": "assets/nature/si3d_malmgreniella_galetaensis_malmgr/si3d_malmgreniella_galetaensis_malmgr_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_malmgreniella_galetaensis_malmgr/si3d_malmgreniella_galetaensis_malmgr_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2970928,
+      "vertices": 97722,
+      "triangles": 99998,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "8cf78b2b09ce0dba73d7134b94f2ebffce25e9eb7d7284020e4d3aafefac24ca"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 3266912,
+      "vertices": 126608,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "d7fe6c2f89e9cd4e4a029d07a2e9c3e7eed0f3dc36962ab719c40cf5850e5f7d"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 3453456,
+      "vertices": 126608,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "41cfeb63e782172348fe9a958fc7c943b73d6a02cb5d876cd44a98a65e822540"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1046484,
+      "vertices": 41075,
+      "triangles": 28622,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "968305146ff2f1c77800438a5072eaf249e972a249a7f6233fe0e9385e64cbe4",
+      "repo_file": "assets/nature/si3d_malmgreniella_galetaensis_malmgr/si3d_malmgreniella_galetaensis_malmgr_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_malmgreniella_galetaensis_malmgr/si3d_malmgreniella_galetaensis_malmgr_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1646716,
+      "vertices": 47085,
+      "triangles": 34994,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "323e84af156092401f4c24913d66615c7f36a0cc1c12d5f828a070af7ef0fb69",
+      "repo_file": "assets/nature/si3d_malmgreniella_galetaensis_malmgr/si3d_malmgreniella_galetaensis_malmgr_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_malmgreniella_galetaensis_malmgr/si3d_malmgreniella_galetaensis_malmgr_web.glb"
+    }
+  }
+}

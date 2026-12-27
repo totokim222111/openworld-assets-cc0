@@ -1,0 +1,157 @@
+{
+  "asset_id": "acg_tiles132d",
+  "name": "Tiles132D PBR Material",
+  "name_ko": "Tiles132D PBR 재질 (4K CC0)",
+  "description": "Seamless CC0 PBR material set from ambientCG (Material; tags: 132, bathroom, blue, broken, damaged, pool, tiles).",
+  "description_ko": "ambientCG 공개 CC0 PBR 텍스처 세트 (Material).",
+  "category": "pbr_material",
+  "subcategory": "material",
+  "asset_tier": "B",
+  "country": "DE",
+  "region": "Europe",
+  "location": "",
+  "provider": "ambientCG",
+  "author": "Lennart Demes (ambientCG)",
+  "source_url": "https://ambientcg.com/view?id=Tiles132D",
+  "original_download_url": "https://ambientcg.com/get?file=Tiles132D_2K-JPG.zip",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Tiles132D PBR Material' by Lennart Demes (ambientCG) via ambientCG (https://ambientcg.com/view?id=Tiles132D) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Tiles132D PBR Material' by Lennart Demes (ambientCG) via ambientCG (https://ambientcg.com/view?id=Tiles132D) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 21,265,866 B (8,832 tris) -> WEB 849,392 B (8,832 tris, meshopt) / VR 742,132 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "5e75b10e9c8a0a30afbabfc7dbdaa1fb56a8d932fa75c54418333dbdae354732",
+  "downloaded_at": "2026-12-27T06:35:16Z",
+  "verified_at": "2026-12-27T06:35:16Z",
+  "tags": [
+    "blue",
+    "damaged",
+    "ambientcg",
+    "4k",
+    "재질",
+    "pbr",
+    "broken",
+    "tiles",
+    "cc0",
+    "텍스처",
+    "132",
+    "bathroom",
+    "texture",
+    "pool"
+  ],
+  "preview_image": "assets/pbr_material/acg_tiles132d/preview.png",
+  "turntable_image": "assets/pbr_material/acg_tiles132d/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/acg_tiles132d/acg_tiles132d_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_tiles132d/acg_tiles132d_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1352756,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "d6d9ee077c1336ac624b63ec80e6bd406d5e5271f4e8d4a39a4c10dbd2980799"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 4710360,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "4260e3cca7306360e470d3ea27dd53d3278c737c9316228fcc70cdbcb11fe223"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 21265866,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "5e75b10e9c8a0a30afbabfc7dbdaa1fb56a8d932fa75c54418333dbdae354732"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 742132,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "71aa9d7fcd388f8630735ed781d018edbb7da2bdca564d617978f9533ca7b864",
+      "repo_file": "assets/pbr_material/acg_tiles132d/acg_tiles132d_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_tiles132d/acg_tiles132d_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 849392,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "0b7de42cd78d4662bcd90c9bea7b8ba4a8ed740382b08cb03529e7207461468a",
+      "repo_file": "assets/pbr_material/acg_tiles132d/acg_tiles132d_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_tiles132d/acg_tiles132d_web.glb"
+    }
+  }
+}

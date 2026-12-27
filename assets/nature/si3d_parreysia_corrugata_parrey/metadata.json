@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_parreysia_corrugata_parrey",
+  "name": "Parreysia corrugata",
+  "name_ko": "Parreysia corrugata (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Parreysia corrugata).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Parreysia corrugata).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:dccb2168-ef93-4643-8c00-e113bfce312a/Parreysia_corrugata-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Parreysia corrugata' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Parreysia corrugata' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 55392,
+    "triangles": 104276,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0185,
+        0,
+        -0.0059
+      ],
+      "max": [
+        0.0185,
+        0.0364,
+        0.0059
+      ],
+      "size": [
+        0.037,
+        0.0364,
+        0.0118
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 800,280 B (104,276 tris) -> WEB 574,068 B (35,000 tris, meshopt) / VR 240,960 B (11,998 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "1df176d0316554ca20b9450f6ff163fe3892b2bc62408feafc4638681d45e543",
+  "downloaded_at": "2026-12-27T07:03:54Z",
+  "verified_at": "2026-12-27T07:03:54Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_parreysia_corrugata_parrey/preview.png",
+  "turntable_image": "assets/nature/si3d_parreysia_corrugata_parrey/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 8552,
+      "vertices": 1044,
+      "triangles": 2084,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "6502a7a51ec709d6fe3b203c1b34e0a4a4f13b205a590b6bef5c6f5e4bc94596",
+      "repo_file": "assets/nature/si3d_parreysia_corrugata_parrey/si3d_parreysia_corrugata_parrey_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_parreysia_corrugata_parrey/si3d_parreysia_corrugata_parrey_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 634132,
+      "vertices": 52785,
+      "triangles": 99062,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "06f17b70d339a2708142765442490f3d3c17aa6790fdc23094221590b13d8551"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 876576,
+      "vertices": 55392,
+      "triangles": 104276,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "2f33e69653d1d3201e936f0c0042c69d55861438ab3884679146fc85421dfd4f"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 800280,
+      "vertices": 55392,
+      "triangles": 104276,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "1df176d0316554ca20b9450f6ff163fe3892b2bc62408feafc4638681d45e543"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 240960,
+      "vertices": 7861,
+      "triangles": 11998,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "aa8343bbe95edde3dc58cd13619b21e258e631b9d65abc2ff51288d8c7f58d0d",
+      "repo_file": "assets/nature/si3d_parreysia_corrugata_parrey/si3d_parreysia_corrugata_parrey_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_parreysia_corrugata_parrey/si3d_parreysia_corrugata_parrey_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 574068,
+      "vertices": 20261,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "95a53d27d14ae7964b119db68b5fa1448929c961ceb6fbb1ce766adf3711bf5d",
+      "repo_file": "assets/nature/si3d_parreysia_corrugata_parrey/si3d_parreysia_corrugata_parrey_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_parreysia_corrugata_parrey/si3d_parreysia_corrugata_parrey_web.glb"
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_polynoe_renotubulata_polyno",
+  "name": "Polynoe renotubulata",
+  "name_ko": "Polynoe renotubulata (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Polynoe renotubulata).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Polynoe renotubulata).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:850a57cc-2ad0-4ab6-9b99-d7753eb42c3e/Polynoe_renotubulata-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Polynoe renotubulata' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Polynoe renotubulata' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 127604,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -5.8622,
+        0,
+        -3.2218
+      ],
+      "max": [
+        5.8622,
+        32.6226,
+        3.2218
+      ],
+      "size": [
+        11.7245,
+        32.6226,
+        6.4437
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 3,379,208 B (150,000 tris) -> WEB 1,740,356 B (34,992 tris, meshopt) / VR 1,103,612 B (30,856 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "f77f788e6f17017138ceb03e1a8b023edf5c461bbcfdc63fcf47e9fb3b320e77",
+  "downloaded_at": "2026-12-27T06:29:09Z",
+  "verified_at": "2026-12-27T06:29:09Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_polynoe_renotubulata_polyno/preview.png",
+  "turntable_image": "assets/nature/si3d_polynoe_renotubulata_polyno/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 15368,
+      "vertices": 1375,
+      "triangles": 2938,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "45e0c019e15c26089bd6a83d33b239fae1b27b5df8c5a268b8f7a81e92843ce2",
+      "repo_file": "assets/nature/si3d_polynoe_renotubulata_polyno/si3d_polynoe_renotubulata_polyno_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_polynoe_renotubulata_polyno/si3d_polynoe_renotubulata_polyno_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2913852,
+      "vertices": 96717,
+      "triangles": 99990,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "31f95837c633c7ec87e174ec1dbb24868e12b55f049606686e7c9b044197ebb1"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 3226532,
+      "vertices": 127604,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "590a7a16f5f61d0c087f7dce931a5fbcc335655b111620e5c0a0fad0ff28a36d"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 3379208,
+      "vertices": 127604,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "f77f788e6f17017138ceb03e1a8b023edf5c461bbcfdc63fcf47e9fb3b320e77"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1103612,
+      "vertices": 43787,
+      "triangles": 30856,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "c9f9e1d99b305cf6bfba6458f6d3ac1c64ee67a22ddccd0a37bf12e502733475",
+      "repo_file": "assets/nature/si3d_polynoe_renotubulata_polyno/si3d_polynoe_renotubulata_polyno_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_polynoe_renotubulata_polyno/si3d_polynoe_renotubulata_polyno_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1740356,
+      "vertices": 47508,
+      "triangles": 34992,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "f894de00a9111fd148fcbed26b5fa791bafa499a7cf3d435e4deecd80a61bb33",
+      "repo_file": "assets/nature/si3d_polynoe_renotubulata_polyno/si3d_polynoe_renotubulata_polyno_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_polynoe_renotubulata_polyno/si3d_polynoe_renotubulata_polyno_web.glb"
+    }
+  }
+}

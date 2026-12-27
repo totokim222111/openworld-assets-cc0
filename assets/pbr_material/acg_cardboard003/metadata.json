@@ -1,0 +1,156 @@
+{
+  "asset_id": "acg_cardboard003",
+  "name": "Cardboard003 PBR Material",
+  "name_ko": "Cardboard003 PBR 재질 (4K CC0)",
+  "description": "Seamless CC0 PBR material set from ambientCG (Material; tags: 3, broken, brown, cardboard, paper, torn).",
+  "description_ko": "ambientCG 공개 CC0 PBR 텍스처 세트 (Material).",
+  "category": "pbr_material",
+  "subcategory": "material",
+  "asset_tier": "B",
+  "country": "DE",
+  "region": "Europe",
+  "location": "",
+  "provider": "ambientCG",
+  "author": "Lennart Demes (ambientCG)",
+  "source_url": "https://ambientcg.com/view?id=Cardboard003",
+  "original_download_url": "https://ambientcg.com/get?file=Cardboard003_2K-JPG.zip",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Cardboard003 PBR Material' by Lennart Demes (ambientCG) via ambientCG (https://ambientcg.com/view?id=Cardboard003) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Cardboard003 PBR Material' by Lennart Demes (ambientCG) via ambientCG (https://ambientcg.com/view?id=Cardboard003) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 23,418,670 B (8,832 tris) -> WEB 556,224 B (8,832 tris, meshopt) / VR 473,784 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "8decccfdaad9d586609fdd9b882466d3a77ebc702a8f7b1a8a8b2d20e810a8a0",
+  "downloaded_at": "2026-12-27T06:56:46Z",
+  "verified_at": "2026-12-27T06:56:46Z",
+  "tags": [
+    "ambientcg",
+    "4k",
+    "재질",
+    "cardboard",
+    "pbr",
+    "torn",
+    "broken",
+    "텍스처",
+    "cc0",
+    "texture",
+    "brown",
+    "3",
+    "paper"
+  ],
+  "preview_image": "assets/pbr_material/acg_cardboard003/preview.png",
+  "turntable_image": "assets/pbr_material/acg_cardboard003/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/acg_cardboard003/acg_cardboard003_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_cardboard003/acg_cardboard003_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1059584,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "0e5594aa5f0289b68697bd7a5de1c0e368d5a8060d331feb9189398a5d3da92f"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 4830984,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "6fad6c4aa96b6bd5d0012aa1440e3ef6e21bb75f4b62a35d2972cfcabf0fe0d1"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 23418670,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "8decccfdaad9d586609fdd9b882466d3a77ebc702a8f7b1a8a8b2d20e810a8a0"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 473784,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "e03863f470d7171f328e98e1c3dba738fb21c3c148bb05477fb4aaeef4aa1c27",
+      "repo_file": "assets/pbr_material/acg_cardboard003/acg_cardboard003_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_cardboard003/acg_cardboard003_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 556224,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "e64a48210c79f9b0f7c54f78143424c1ab582f1f6def05092f368a4c8afaa63a",
+      "repo_file": "assets/pbr_material/acg_cardboard003/acg_cardboard003_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_cardboard003/acg_cardboard003_web.glb"
+    }
+  }
+}

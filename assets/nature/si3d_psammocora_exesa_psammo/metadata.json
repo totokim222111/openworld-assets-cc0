@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_psammocora_exesa_psammo",
+  "name": "Psammocora exesa",
+  "name_ko": "Psammocora exesa (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Psammocora exesa).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Psammocora exesa).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:54a8042d-de98-42f5-972c-8d33fb37a9b7/Psammocora_exesa-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Psammocora exesa' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Psammocora exesa' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 82212,
+    "triangles": 149999,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0713,
+        0,
+        -0.0709
+      ],
+      "max": [
+        0.0713,
+        0.1274,
+        0.0709
+      ],
+      "size": [
+        0.1426,
+        0.1274,
+        0.1418
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,266,156 B (149,999 tris) -> WEB 977,652 B (35,000 tris, meshopt) / VR 376,456 B (11,996 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "677dceeeb49e1081fe9af5d38670f87b2db62de5ef8ffa6bfe9a37a9504096ed",
+  "downloaded_at": "2026-12-27T06:49:32Z",
+  "verified_at": "2026-12-27T06:49:32Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_psammocora_exesa_psammo/preview.png",
+  "turntable_image": "assets/nature/si3d_psammocora_exesa_psammo/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 12392,
+      "vertices": 1499,
+      "triangles": 2998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "5e0f669f3a6fa7262d89fb8a7a6578deada612c88853c249a3ace86655361881",
+      "repo_file": "assets/nature/si3d_psammocora_exesa_psammo/si3d_psammocora_exesa_psammo_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_psammocora_exesa_psammo/si3d_psammocora_exesa_psammo_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1738828,
+      "vertices": 56996,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "c671779571d091b488c137a4179c3da966d4e0b51fe66e4373ae9822d8574920"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2343888,
+      "vertices": 82209,
+      "triangles": 149998,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "bff3a4a483e53d581cc0088d4b3a239365aeb17d27755df8d83d5cf6d5dd99a6"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 2266156,
+      "vertices": 82212,
+      "triangles": 149999,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "677dceeeb49e1081fe9af5d38670f87b2db62de5ef8ffa6bfe9a37a9504096ed"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 376456,
+      "vertices": 8599,
+      "triangles": 11996,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "b46d91610eee4bd43c275c236616a6ec7a1daa961487d702db1aeeb46beec3cd",
+      "repo_file": "assets/nature/si3d_psammocora_exesa_psammo/si3d_psammocora_exesa_psammo_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_psammocora_exesa_psammo/si3d_psammocora_exesa_psammo_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 977652,
+      "vertices": 22700,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "065606885b2257282bf53575eb63761d94377d70a9ba800df33fcd198ba779aa",
+      "repo_file": "assets/nature/si3d_psammocora_exesa_psammo/si3d_psammocora_exesa_psammo_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_psammocora_exesa_psammo/si3d_psammocora_exesa_psammo_web.glb"
+    }
+  }
+}

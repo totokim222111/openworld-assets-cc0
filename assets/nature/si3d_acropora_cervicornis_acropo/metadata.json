@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_acropora_cervicornis_acropo",
+  "name": "Acropora cervicornis",
+  "name_ko": "Acropora cervicornis (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Acropora cervicornis).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Acropora cervicornis).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:31d1de41-2c76-46bd-8484-afb32e969431/USNM_1171477-150k-2048-medium-100k-2048_draco.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Acropora cervicornis' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Acropora cervicornis' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 72515,
+    "triangles": 100000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -68.2588,
+        0,
+        -58.2552
+      ],
+      "max": [
+        68.2588,
+        93.82,
+        58.2552
+      ],
+      "size": [
+        136.5177,
+        93.82,
+        116.5104
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 3,348,744 B (100,000 tris) -> WEB 1,518,452 B (34,994 tris, meshopt) / VR 587,136 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "7a2d6c07c42164b7aeb9b8f6c594f23aa48b171f316e77573a833dff7807374e",
+  "downloaded_at": "2026-12-27T06:37:43Z",
+  "verified_at": "2026-12-27T06:37:43Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_acropora_cervicornis_acropo/preview.png",
+  "turntable_image": "assets/nature/si3d_acropora_cervicornis_acropo/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 8956,
+      "vertices": 986,
+      "triangles": 2000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "dd5dcac3a801aef0fb57b087768b3c764fff25ff0f36bb1f59ce8f083982ae03",
+      "repo_file": "assets/nature/si3d_acropora_cervicornis_acropo/si3d_acropora_cervicornis_acropo_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_acropora_cervicornis_acropo/si3d_acropora_cervicornis_acropo_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2842008,
+      "vertices": 72515,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "65d15aae13a3ceca1e1299ac2ba4e4fb7fa4617be6e11a7826a3e5e236e49f99"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 3314936,
+      "vertices": 72515,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "cad41e473c3034f1a630b05861d1742866a0248181cae08584a925bdfc80a1fe"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 3348744,
+      "vertices": 72515,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "7a2d6c07c42164b7aeb9b8f6c594f23aa48b171f316e77573a833dff7807374e"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 587136,
+      "vertices": 14330,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "441e01f879d0bc692e2cdfce73296b1b53074835d1c5199db97ce3844b02c83b",
+      "repo_file": "assets/nature/si3d_acropora_cervicornis_acropo/si3d_acropora_cervicornis_acropo_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_acropora_cervicornis_acropo/si3d_acropora_cervicornis_acropo_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1518452,
+      "vertices": 32478,
+      "triangles": 34994,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "e13755ad6f5bcbc2b18f44e1b4974c61f4247e90dbdff2be565da2df7b4fde74",
+      "repo_file": "assets/nature/si3d_acropora_cervicornis_acropo/si3d_acropora_cervicornis_acropo_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_acropora_cervicornis_acropo/si3d_acropora_cervicornis_acropo_web.glb"
+    }
+  }
+}

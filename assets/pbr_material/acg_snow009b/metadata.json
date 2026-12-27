@@ -1,0 +1,154 @@
+{
+  "asset_id": "acg_snow009b",
+  "name": "Snow009B PBR Material",
+  "name_ko": "Snow009B PBR 재질 (4K CC0)",
+  "description": "Seamless CC0 PBR material set from ambientCG (Material; tags: 9, footsteps, snow, trails).",
+  "description_ko": "ambientCG 공개 CC0 PBR 텍스처 세트 (Material).",
+  "category": "pbr_material",
+  "subcategory": "material",
+  "asset_tier": "B",
+  "country": "DE",
+  "region": "Europe",
+  "location": "",
+  "provider": "ambientCG",
+  "author": "Lennart Demes (ambientCG)",
+  "source_url": "https://ambientcg.com/view?id=Snow009B",
+  "original_download_url": "https://ambientcg.com/get?file=Snow009B_2K-JPG.zip",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Snow009B PBR Material' by Lennart Demes (ambientCG) via ambientCG (https://ambientcg.com/view?id=Snow009B) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Snow009B PBR Material' by Lennart Demes (ambientCG) via ambientCG (https://ambientcg.com/view?id=Snow009B) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 25,029,206 B (8,832 tris) -> WEB 850,264 B (8,832 tris, meshopt) / VR 742,004 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "c42219b9d16e871841b4f4bfaf4aec56c317affdfd14497ff44e158c968a7f33",
+  "downloaded_at": "2026-12-27T06:00:46Z",
+  "verified_at": "2026-12-27T06:00:46Z",
+  "tags": [
+    "재질",
+    "ambientcg",
+    "trails",
+    "pbr",
+    "footsteps",
+    "snow",
+    "texture",
+    "텍스처",
+    "4k",
+    "9",
+    "cc0"
+  ],
+  "preview_image": "assets/pbr_material/acg_snow009b/preview.png",
+  "turntable_image": "assets/pbr_material/acg_snow009b/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/acg_snow009b/acg_snow009b_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_snow009b/acg_snow009b_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1353628,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "718a964a627651359e23a1c031c6c9c0a1a3da4b4327a42ae827bba537bcc6f4"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 4975032,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "043eeaa5724b532c7f7e3357a2cdc96810fe22a11e090f4556a4906d5fa8cc2b"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 25029206,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "c42219b9d16e871841b4f4bfaf4aec56c317affdfd14497ff44e158c968a7f33"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 742004,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "acba2e82a82ad623df6ad05eb2b138f3cf39f54fd6d442e57c834f2c6983b58e",
+      "repo_file": "assets/pbr_material/acg_snow009b/acg_snow009b_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_snow009b/acg_snow009b_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 850264,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "9c961e830698bb4ed1c6a8fd2fcc9958d8d548178e18bdf20de0c078f8393730",
+      "repo_file": "assets/pbr_material/acg_snow009b/acg_snow009b_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_snow009b/acg_snow009b_web.glb"
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_tretodictyum_amchitkensis_tretod",
+  "name": "Tretodictyum amchitkensis",
+  "name_ko": "Tretodictyum amchitkensis (스미소니언 해면·해양 생물)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Tretodictyum amchitkensis).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Tretodictyum amchitkensis).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:058af3cf-e829-4107-b1e6-6760938bc854/Tretodictyum_amchitkensis-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Tretodictyum amchitkensis' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Tretodictyum amchitkensis' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 12277,
+    "triangles": 20000,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0746,
+        0,
+        -0.0451
+      ],
+      "max": [
+        0.0746,
+        0.1514,
+        0.0451
+      ],
+      "size": [
+        0.1492,
+        0.1514,
+        0.0902
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 156,384 B (20,000 tris) -> WEB 389,252 B (20,000 tris, meshopt) / VR 297,840 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "f46f81b09aef5698c34939f3df165520b3a3ffb28feb2329c30c31ecae73d530",
+  "downloaded_at": "2026-12-27T05:50:15Z",
+  "verified_at": "2026-12-27T05:50:15Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "해면·해양 생물"
+  ],
+  "preview_image": "assets/nature/si3d_tretodictyum_amchitkensis_tretod/preview.png",
+  "turntable_image": "assets/nature/si3d_tretodictyum_amchitkensis_tretod/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 3492,
+      "vertices": 300,
+      "triangles": 596,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "e369d49b842f786411a69812057029480734919713121c4e11a27138c1dc7074",
+      "repo_file": "assets/nature/si3d_tretodictyum_amchitkensis_tretod/si3d_tretodictyum_amchitkensis_tretod_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_tretodictyum_amchitkensis_tretod/si3d_tretodictyum_amchitkensis_tretod_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 193020,
+      "vertices": 12277,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "d37033fd6bc4b12e2e456d372ee713c0969edab6478a00c15bf0055de783f823"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 161540,
+      "vertices": 12277,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "8bd738438d3db5fb1f59cd6461fd4a4013b25be073250354c6961d54e6972e26"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 156384,
+      "vertices": 12277,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "f46f81b09aef5698c34939f3df165520b3a3ffb28feb2329c30c31ecae73d530"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 297840,
+      "vertices": 8196,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "39208413da6411a3f55d55b5d54dbd476d9bad3bd8a5cdcba0ca9f1ef8660558",
+      "repo_file": "assets/nature/si3d_tretodictyum_amchitkensis_tretod/si3d_tretodictyum_amchitkensis_tretod_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_tretodictyum_amchitkensis_tretod/si3d_tretodictyum_amchitkensis_tretod_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 389252,
+      "vertices": 12277,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "c9e6346b4ffd0eb5c3fcb571d267e5268c531e4f61f7981b6900cf9173cb065a",
+      "repo_file": "assets/nature/si3d_tretodictyum_amchitkensis_tretod/si3d_tretodictyum_amchitkensis_tretod_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_tretodictyum_amchitkensis_tretod/si3d_tretodictyum_amchitkensis_tretod_web.glb"
+    }
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "asset_id": "acg_paintedmetal015",
+  "name": "PaintedMetal015 PBR Material",
+  "name_ko": "PaintedMetal015 PBR 재질 (4K CC0)",
+  "description": "Seamless CC0 PBR material set from ambientCG (Material; tags: 15, metal, painted, rust).",
+  "description_ko": "ambientCG 공개 CC0 PBR 텍스처 세트 (Material).",
+  "category": "pbr_material",
+  "subcategory": "material",
+  "asset_tier": "B",
+  "country": "DE",
+  "region": "Europe",
+  "location": "",
+  "provider": "ambientCG",
+  "author": "Lennart Demes (ambientCG)",
+  "source_url": "https://ambientcg.com/view?id=PaintedMetal015",
+  "original_download_url": "https://ambientcg.com/get?file=PaintedMetal015_2K-JPG.zip",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'PaintedMetal015 PBR Material' by Lennart Demes (ambientCG) via ambientCG (https://ambientcg.com/view?id=PaintedMetal015) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'PaintedMetal015 PBR Material' by Lennart Demes (ambientCG) via ambientCG (https://ambientcg.com/view?id=PaintedMetal015) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 31,599,936 B (8,832 tris) -> WEB 1,016,832 B (8,832 tris, meshopt) / VR 852,336 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "ee9e000b1e0e79b023091a426855838dd8aeba05b8873801bdbebf2fdcdd13c0",
+  "downloaded_at": "2026-12-27T05:30:34Z",
+  "verified_at": "2026-12-27T05:30:34Z",
+  "tags": [
+    "재질",
+    "ambientcg",
+    "painted",
+    "pbr",
+    "metal",
+    "texture",
+    "텍스처",
+    "4k",
+    "rust",
+    "cc0",
+    "15"
+  ],
+  "preview_image": "assets/pbr_material/acg_paintedmetal015/preview.png",
+  "turntable_image": "assets/pbr_material/acg_paintedmetal015/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/acg_paintedmetal015/acg_paintedmetal015_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_paintedmetal015/acg_paintedmetal015_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1520196,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "0ccb642386dcd0256654533a803da9b391c5d7ef3cd4dfeed1ae9e51478fcc8d"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5864200,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "ada7360ad027600bcc652d6619f0e4c192fa5633e25362be478b9f8e7150db7a"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 31599936,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "ee9e000b1e0e79b023091a426855838dd8aeba05b8873801bdbebf2fdcdd13c0"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 852336,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "d726fc8c590e4f688cbf8e623ef9cfdc993461f1c2758dd63cf916fb56ee686d",
+      "repo_file": "assets/pbr_material/acg_paintedmetal015/acg_paintedmetal015_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_paintedmetal015/acg_paintedmetal015_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1016832,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "f5878fc7602ccfdbefc870cff1f90703e076b3dc45e2a8bb91a2ad99e0f06cf0",
+      "repo_file": "assets/pbr_material/acg_paintedmetal015/acg_paintedmetal015_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_paintedmetal015/acg_paintedmetal015_web.glb"
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_anodonta_gracilis_anodon",
+  "name": "Anodonta gracilis",
+  "name_ko": "Anodonta gracilis (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Anodonta gracilis).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Anodonta gracilis).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:5217f42a-5128-4b6b-8fab-83f27c9a88f5/Anodonta_gracilis-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Anodonta gracilis' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Anodonta gracilis' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 35286,
+    "triangles": 66454,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0415,
+        0,
+        -0.0138
+      ],
+      "max": [
+        0.0415,
+        0.0397,
+        0.0138
+      ],
+      "size": [
+        0.083,
+        0.0397,
+        0.0275
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 852,492 B (66,454 tris) -> WEB 579,020 B (35,000 tris, meshopt) / VR 237,344 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "2ffd923acc55bc669cc4e9b8f21ac281798e2dc4235e8341084984cf9a5436ee",
+  "downloaded_at": "2026-12-27T06:46:47Z",
+  "verified_at": "2026-12-27T06:46:47Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_anodonta_gracilis_anodon/preview.png",
+  "turntable_image": "assets/nature/si3d_anodonta_gracilis_anodon/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 6104,
+      "vertices": 666,
+      "triangles": 1328,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "92dfa6826f9fc119dbfe7093826335fe046eb591173f16b0c622c948bfe8ffd9",
+      "repo_file": "assets/nature/si3d_anodonta_gracilis_anodon/si3d_anodonta_gracilis_anodon_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_anodonta_gracilis_anodon/si3d_anodonta_gracilis_anodon_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 659312,
+      "vertices": 35284,
+      "triangles": 66454,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "752386d3993ae3b64eff1b21451821bbc281649453f1109cbebf8dd0f96cdaf5"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 897496,
+      "vertices": 35284,
+      "triangles": 66454,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "47446d3f8ec8e97e665dfeaeca8d38f10f6056975306479a45d10974ca951c67"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 852492,
+      "vertices": 35286,
+      "triangles": 66454,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "2ffd923acc55bc669cc4e9b8f21ac281798e2dc4235e8341084984cf9a5436ee"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 237344,
+      "vertices": 7537,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "1bf9d9c7a662351641efdf13fa0e8c9877c06dad6c88ad1c9d024046dadbb4f6",
+      "repo_file": "assets/nature/si3d_anodonta_gracilis_anodon/si3d_anodonta_gracilis_anodon_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_anodonta_gracilis_anodon/si3d_anodonta_gracilis_anodon_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 579020,
+      "vertices": 19478,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "305264ec7b8ae22fca4dc7efa6de03e4b509a881410e179d7b1fa790b0d6eb55",
+      "repo_file": "assets/nature/si3d_anodonta_gracilis_anodon/si3d_anodonta_gracilis_anodon_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_anodonta_gracilis_anodon/si3d_anodonta_gracilis_anodon_web.glb"
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_conus_gloriamaris_conus_",
+  "name": "Conus gloriamaris",
+  "name_ko": "Conus gloriamaris (스미소니언 고양이과·포유류 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Conus gloriamaris).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Conus gloriamaris).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:60b09a62-614b-4c95-8a5a-70f2b3c1b02c/Conus_gloriamaris-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Conus gloriamaris' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Conus gloriamaris' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 11169,
+    "triangles": 20000,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0262,
+        0,
+        -0.0231
+      ],
+      "max": [
+        0.0262,
+        0.1345,
+        0.0231
+      ],
+      "size": [
+        0.0523,
+        0.1345,
+        0.0463
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 101,904 B (20,000 tris) -> WEB 301,724 B (20,000 tris, meshopt) / VR 218,688 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "5530b9b70c72847b8c63f5f6ff1ed489a9ded4811fa88447080235cc889e9a1d",
+  "downloaded_at": "2026-12-27T05:54:18Z",
+  "verified_at": "2026-12-27T05:54:18Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "고양이과·포유류 표본"
+  ],
+  "preview_image": "assets/nature/si3d_conus_gloriamaris_conus_/preview.png",
+  "turntable_image": "assets/nature/si3d_conus_gloriamaris_conus_/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 3356,
+      "vertices": 302,
+      "triangles": 600,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "bf3f4c2604b632c53b04b6df574a1fa636515fa344e7376826cbd842f2efa1af",
+      "repo_file": "assets/nature/si3d_conus_gloriamaris_conus_/si3d_conus_gloriamaris_conus__collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_conus_gloriamaris_conus_/si3d_conus_gloriamaris_conus__collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 125184,
+      "vertices": 11169,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "d04b987c2675bfa48bda0f37c38d4faf08855cd44e966dccf0da9b625623499c"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 117048,
+      "vertices": 11169,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "14ca0396dee3ce9b397d510b17dd7ed0ff6aff7264061e73cbe3242a1b55ba55"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 101904,
+      "vertices": 11169,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "5530b9b70c72847b8c63f5f6ff1ed489a9ded4811fa88447080235cc889e9a1d"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 218688,
+      "vertices": 7145,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "053ee4abbd6b2f7a614a51b48311ff8a9ab79ebbfdd0ca3bb4563d35a845e5f9",
+      "repo_file": "assets/nature/si3d_conus_gloriamaris_conus_/si3d_conus_gloriamaris_conus__vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_conus_gloriamaris_conus_/si3d_conus_gloriamaris_conus__vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 301724,
+      "vertices": 11169,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "5627cc69ce1054689ab0b8c61c98db00af57bf8fa83d419ecc03619abef06956",
+      "repo_file": "assets/nature/si3d_conus_gloriamaris_conus_/si3d_conus_gloriamaris_conus__web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_conus_gloriamaris_conus_/si3d_conus_gloriamaris_conus__web.glb"
+    }
+  }
+}

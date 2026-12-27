@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_caelatura_sp_caelat",
+  "name": "Caelatura sp.",
+  "name_ko": "Caelatura sp. (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Caelatura sp.).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Caelatura sp.).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:715cb7ae-1f41-4c9a-a21c-4895c95dac96/Caelatura_sp-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Caelatura sp.' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Caelatura sp.' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 72845,
+    "triangles": 138354,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0141,
+        0,
+        -0.0032
+      ],
+      "max": [
+        0.0141,
+        0.0384,
+        0.0032
+      ],
+      "size": [
+        0.0282,
+        0.0384,
+        0.0065
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 850,120 B (138,354 tris) -> WEB 563,836 B (35,000 tris, meshopt) / VR 228,888 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "7164b8d360b87a269515d92faf99577b16c910960f41cb5b0c3bc009a1e5b1b8",
+  "downloaded_at": "2026-12-27T06:59:24Z",
+  "verified_at": "2026-12-27T06:59:24Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_caelatura_sp_caelat/preview.png",
+  "turntable_image": "assets/nature/si3d_caelatura_sp_caelat/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10720,
+      "vertices": 1385,
+      "triangles": 2766,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "8b42d741698874c17c735c996c34ec1afc8b5e3c7f03842f6594b0dfa0d77084",
+      "repo_file": "assets/nature/si3d_caelatura_sp_caelat/si3d_caelatura_sp_caelat_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_caelatura_sp_caelat/si3d_caelatura_sp_caelat_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 639100,
+      "vertices": 53508,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "2be43cd7db4e8eb3122c02a5d95c8cd077bb42cb9123cd71ca8c493b3283a4e4"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 952200,
+      "vertices": 72845,
+      "triangles": 138354,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "dcf34d3bcfa1d14ada29a37aaff1727f1583b5049be64ca3fd79c5ec80609cf6"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 850120,
+      "vertices": 72845,
+      "triangles": 138354,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "7164b8d360b87a269515d92faf99577b16c910960f41cb5b0c3bc009a1e5b1b8"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 228888,
+      "vertices": 7569,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "fdec960dbf8f445c67e7ff71232a613f47bb241a48c2ae62482364261d1330b5",
+      "repo_file": "assets/nature/si3d_caelatura_sp_caelat/si3d_caelatura_sp_caelat_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_caelatura_sp_caelat/si3d_caelatura_sp_caelat_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 563836,
+      "vertices": 20070,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "0054bbc9147b53c9b034ff443d132ec8e32f5ec099007b7f30770a96f2583734",
+      "repo_file": "assets/nature/si3d_caelatura_sp_caelat/si3d_caelatura_sp_caelat_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_caelatura_sp_caelat/si3d_caelatura_sp_caelat_web.glb"
+    }
+  }
+}

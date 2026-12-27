@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_ctenodesma_borneensis_ctenod",
+  "name": "Ctenodesma borneensis",
+  "name_ko": "Ctenodesma borneensis (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Ctenodesma borneensis).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Ctenodesma borneensis).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:e8552f5f-7542-426a-8f07-a239e12f5c3f/resources/Ctenodesma_borneensis-100k-2048_std_draco.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Ctenodesma borneensis' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Ctenodesma borneensis' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 73402,
+    "triangles": 141742,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0205,
+        0,
+        -0.003
+      ],
+      "max": [
+        0.0205,
+        0.0218,
+        0.003
+      ],
+      "size": [
+        0.0409,
+        0.0218,
+        0.0061
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 685,452 B (141,742 tris) -> WEB 518,048 B (35,000 tris, meshopt) / VR 204,800 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "43dd947f1a9ed0d32396470cde0099c92b3f4b6d8af68cab47b1663417ce0bac",
+  "downloaded_at": "2026-12-27T06:31:55Z",
+  "verified_at": "2026-12-27T06:31:55Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_ctenodesma_borneensis_ctenod/preview.png",
+  "turntable_image": "assets/nature/si3d_ctenodesma_borneensis_ctenod/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10976,
+      "vertices": 1419,
+      "triangles": 2834,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "86c6b609d91175302e2f9781d4eb2a89ae77db2386b4430e04b85824c296dcfe",
+      "repo_file": "assets/nature/si3d_ctenodesma_borneensis_ctenod/si3d_ctenodesma_borneensis_ctenod_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_ctenodesma_borneensis_ctenod/si3d_ctenodesma_borneensis_ctenod_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 563020,
+      "vertices": 52471,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "ec88df93ebe61666a8950fe103c5157db092b9d280709fbba3bea620f6d52cb3"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 792648,
+      "vertices": 73402,
+      "triangles": 141742,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "356df22000b4c443de57ba199eaecd47c5ecbf8ae19b2ed9eaf69aefaef1a22f"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 685452,
+      "vertices": 73402,
+      "triangles": 141742,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "43dd947f1a9ed0d32396470cde0099c92b3f4b6d8af68cab47b1663417ce0bac"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 204800,
+      "vertices": 7155,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "f9b526957fa434849a5dc27c61bb5dbc1458bd8d5a836cbc1b93265f4461acd5",
+      "repo_file": "assets/nature/si3d_ctenodesma_borneensis_ctenod/si3d_ctenodesma_borneensis_ctenod_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_ctenodesma_borneensis_ctenod/si3d_ctenodesma_borneensis_ctenod_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 518048,
+      "vertices": 19360,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "f556f04913ca731c51f15342ea860a69ffa05bf335c60b78b2e8b9e83ee4352f",
+      "repo_file": "assets/nature/si3d_ctenodesma_borneensis_ctenod/si3d_ctenodesma_borneensis_ctenod_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_ctenodesma_borneensis_ctenod/si3d_ctenodesma_borneensis_ctenod_web.glb"
+    }
+  }
+}

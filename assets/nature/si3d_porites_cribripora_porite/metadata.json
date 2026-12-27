@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_porites_cribripora_porite",
+  "name": "Porites cribripora",
+  "name_ko": "Porites cribripora (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Porites cribripora).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Porites cribripora).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:05f678ae-0a4b-4d20-bb8f-b7326c61fd54/Porites_cribripora-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Porites cribripora' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Porites cribripora' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 81315,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0259,
+        0,
+        -0.016
+      ],
+      "max": [
+        0.0259,
+        0.05,
+        0.016
+      ],
+      "size": [
+        0.0517,
+        0.05,
+        0.0319
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,464,088 B (150,000 tris) -> WEB 762,340 B (35,000 tris, meshopt) / VR 295,072 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "ef316416c50a29410adbe5a109584c9846fe9f877fcc142a7236ed44289f781d",
+  "downloaded_at": "2026-12-27T06:38:17Z",
+  "verified_at": "2026-12-27T06:38:17Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_porites_cribripora_porite/preview.png",
+  "turntable_image": "assets/nature/si3d_porites_cribripora_porite/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 12088,
+      "vertices": 1501,
+      "triangles": 2998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "9ba98670796305ae3c30885fc2cc4415ab255b307cd292f2b4e07ca34adb287e",
+      "repo_file": "assets/nature/si3d_porites_cribripora_porite/si3d_porites_cribripora_porite_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_porites_cribripora_porite/si3d_porites_cribripora_porite_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1143508,
+      "vertices": 56036,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "54acd294a8f097ae144434625eef644c4144b2158463c1ca70fb7d37f60596fe"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1550372,
+      "vertices": 81312,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "6dac81e9223b36d539242d02fd98fffbc307ca229df2d4aeae67ecd0280cf4c1"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1464088,
+      "vertices": 81315,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "ef316416c50a29410adbe5a109584c9846fe9f877fcc142a7236ed44289f781d"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 295072,
+      "vertices": 8297,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "b81cee6de57b6c4d97b37d93976194a1f32da53895eab242371a007de84f5506",
+      "repo_file": "assets/nature/si3d_porites_cribripora_porite/si3d_porites_cribripora_porite_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_porites_cribripora_porite/si3d_porites_cribripora_porite_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 762340,
+      "vertices": 22196,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "bfa3d2f89100cd444e7c76e284c7c09a56c645ba98b4f8e7033ea916614566b3",
+      "repo_file": "assets/nature/si3d_porites_cribripora_porite/si3d_porites_cribripora_porite_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_porites_cribripora_porite/si3d_porites_cribripora_porite_web.glb"
+    }
+  }
+}

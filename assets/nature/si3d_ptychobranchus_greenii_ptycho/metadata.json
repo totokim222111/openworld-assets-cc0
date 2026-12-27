@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_ptychobranchus_greenii_ptycho",
+  "name": "Ptychobranchus greenii",
+  "name_ko": "Ptychobranchus greenii (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Ptychobranchus greenii).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Ptychobranchus greenii).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:3e74ba7f-ac76-49e2-947c-cc0faae17429/Ptychobranchus_greenii-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Ptychobranchus greenii' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Ptychobranchus greenii' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 78489,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.018,
+        0,
+        -0.026
+      ],
+      "max": [
+        0.018,
+        0.0125,
+        0.026
+      ],
+      "size": [
+        0.0361,
+        0.0125,
+        0.052
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 973,132 B (150,000 tris) -> WEB 605,548 B (35,000 tris, meshopt) / VR 248,760 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "f6f5cfb9c18314ff2b3912524adce38c6e414a39ffff939709bd6f1d820f5334",
+  "downloaded_at": "2026-12-27T07:02:35Z",
+  "verified_at": "2026-12-27T07:02:35Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_ptychobranchus_greenii_ptycho/preview.png",
+  "turntable_image": "assets/nature/si3d_ptychobranchus_greenii_ptycho/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 11532,
+      "vertices": 1502,
+      "triangles": 3000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b34a0b767721159f35a47217b1bc18b5c04b1bef133594c6c4ea005773cf0f4c",
+      "repo_file": "assets/nature/si3d_ptychobranchus_greenii_ptycho/si3d_ptychobranchus_greenii_ptycho_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_ptychobranchus_greenii_ptycho/si3d_ptychobranchus_greenii_ptycho_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 715988,
+      "vertices": 53416,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "7f15870ca6bb869b59aeac3e09d3c05fc26eaba296326bcf3777e41891a103cd"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1085372,
+      "vertices": 78489,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "1cb2184b27f0264f88f6849f149a6f51eb87648c2c11b9e12c897504b3458c94"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 973132,
+      "vertices": 78489,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "f6f5cfb9c18314ff2b3912524adce38c6e414a39ffff939709bd6f1d820f5334"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 248760,
+      "vertices": 7867,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "e24f42356a3ac1fc62e4b74c3ab1b508cb5f134cfac9a0f6f8fb82cdff6887d8",
+      "repo_file": "assets/nature/si3d_ptychobranchus_greenii_ptycho/si3d_ptychobranchus_greenii_ptycho_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_ptychobranchus_greenii_ptycho/si3d_ptychobranchus_greenii_ptycho_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 605548,
+      "vertices": 20404,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "6c98dbeea85e82f8e6699c2face02af55bb4ff7845fe78797d723834962645e4",
+      "repo_file": "assets/nature/si3d_ptychobranchus_greenii_ptycho/si3d_ptychobranchus_greenii_ptycho_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_ptychobranchus_greenii_ptycho/si3d_ptychobranchus_greenii_ptycho_web.glb"
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_nephronaias_scamnatus_nephro",
+  "name": "Nephronaias scamnatus",
+  "name_ko": "Nephronaias scamnatus (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Nephronaias scamnatus).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Nephronaias scamnatus).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:1588aa62-67d6-4194-984c-e5c53eb73889/Nephronaias_scamnatus-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Nephronaias scamnatus' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Nephronaias scamnatus' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 57885,
+    "triangles": 110444,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0169,
+        0,
+        -0.0048
+      ],
+      "max": [
+        0.0169,
+        0.0511,
+        0.0048
+      ],
+      "size": [
+        0.0338,
+        0.0511,
+        0.0096
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 792,184 B (110,444 tris) -> WEB 560,948 B (35,000 tris, meshopt) / VR 232,948 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "bf80a644b3d8ec4eca60deb44f46d614d89217e3c170dfdb773fd6cfdd5e370a",
+  "downloaded_at": "2026-12-27T07:03:33Z",
+  "verified_at": "2026-12-27T07:03:33Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_nephronaias_scamnatus_nephro/preview.png",
+  "turntable_image": "assets/nature/si3d_nephronaias_scamnatus_nephro/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 8912,
+      "vertices": 1106,
+      "triangles": 2208,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "7b009d6d729aebb74a91c3a53f7f11ab81417f14691ae91491ab76f250c43585",
+      "repo_file": "assets/nature/si3d_nephronaias_scamnatus_nephro/si3d_nephronaias_scamnatus_nephro_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_nephronaias_scamnatus_nephro/si3d_nephronaias_scamnatus_nephro_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 629360,
+      "vertices": 52658,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "bf326c153ede4d8d07365d7da9b702ee163069cef91b0c6635fed0f5e492bd15"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 876236,
+      "vertices": 57885,
+      "triangles": 110444,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "6c8aba751f21dbc1c5e159a486e39df1a1c13188a2fd8718bb737cd943976704"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 792184,
+      "vertices": 57885,
+      "triangles": 110444,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "bf80a644b3d8ec4eca60deb44f46d614d89217e3c170dfdb773fd6cfdd5e370a"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 232948,
+      "vertices": 7655,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "5491b30a755d35836202441057c764688229df47f65322f756139492a47a735c",
+      "repo_file": "assets/nature/si3d_nephronaias_scamnatus_nephro/si3d_nephronaias_scamnatus_nephro_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_nephronaias_scamnatus_nephro/si3d_nephronaias_scamnatus_nephro_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 560948,
+      "vertices": 19755,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "29c4809fecef903fc0e0f0b18b12661bbbbd82129896b4caa5cd1e87d553bd56",
+      "repo_file": "assets/nature/si3d_nephronaias_scamnatus_nephro/si3d_nephronaias_scamnatus_nephro_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_nephronaias_scamnatus_nephro/si3d_nephronaias_scamnatus_nephro_web.glb"
+    }
+  }
+}

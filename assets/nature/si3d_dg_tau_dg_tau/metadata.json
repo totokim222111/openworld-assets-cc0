@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_dg_tau_dg_tau",
+  "name": "DG Tau",
+  "name_ko": "DG Tau (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (DG Tau).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (DG Tau).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:c3d10433-1b0a-44f3-9308-97d623195468/DGTAU_p2-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'DG Tau' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'DG Tau' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 108008,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -68.9857,
+        0,
+        -65.2858
+      ],
+      "max": [
+        68.9857,
+        296.405,
+        65.2858
+      ],
+      "size": [
+        137.9713,
+        296.405,
+        130.5716
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,817,212 B (150,000 tris) -> WEB 1,105,496 B (35,000 tris, meshopt) / VR 464,504 B (11,998 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "2a52c78a5a750337af719c35ea9887004ffa9ee2bda9fadbbd73e3a76fa95ef6",
+  "downloaded_at": "2026-12-27T06:16:24Z",
+  "verified_at": "2026-12-27T06:16:24Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_dg_tau_dg_tau/preview.png",
+  "turntable_image": "assets/nature/si3d_dg_tau_dg_tau/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 31100,
+      "vertices": 2615,
+      "triangles": 2506,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "e9f7107a67d9cc5b6b9b1cb70a1304234a65aefce3dd07b8ad183ba0697548f5",
+      "repo_file": "assets/nature/si3d_dg_tau_dg_tau/si3d_dg_tau_dg_tau_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_dg_tau_dg_tau/si3d_dg_tau_dg_tau_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1347372,
+      "vertices": 76941,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "0fe6ee9ac382b10a6f453dc8bd171a2c7edff117db3a12b6a84b2af04e335a2d"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1772864,
+      "vertices": 108008,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "62fedb06b10c90be4b19743356f90d4657b74b0655e1a0da2c595251122ff617"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1817212,
+      "vertices": 108008,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "2a52c78a5a750337af719c35ea9887004ffa9ee2bda9fadbbd73e3a76fa95ef6"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 464504,
+      "vertices": 13761,
+      "triangles": 11998,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "bf7e4e8196c2db3943faf681565aee56f6f3c074082088ac6911a3c2fa1a51ff",
+      "repo_file": "assets/nature/si3d_dg_tau_dg_tau/si3d_dg_tau_dg_tau_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_dg_tau_dg_tau/si3d_dg_tau_dg_tau_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1105496,
+      "vertices": 34335,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "d73b3cb37b33a89dbc5b70a01fff35bad61813ff40c6a6f87e839c617e70001c",
+      "repo_file": "assets/nature/si3d_dg_tau_dg_tau/si3d_dg_tau_dg_tau_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_dg_tau_dg_tau/si3d_dg_tau_dg_tau_web.glb"
+    }
+  }
+}

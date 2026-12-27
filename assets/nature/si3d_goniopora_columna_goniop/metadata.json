@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_goniopora_columna_goniop",
+  "name": "Goniopora columna",
+  "name_ko": "Goniopora columna (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Goniopora columna).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Goniopora columna).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:d85d7078-a2fd-4872-8a81-9d87ba2045cc/USNM_5781-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Goniopora columna' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Goniopora columna' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 85335,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -52.4619,
+        0,
+        -50.5672
+      ],
+      "max": [
+        52.4619,
+        135.8438,
+        50.5672
+      ],
+      "size": [
+        104.9238,
+        135.8438,
+        101.1345
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,635,948 B (150,000 tris) -> WEB 1,087,924 B (34,998 tris, meshopt) / VR 393,564 B (11,998 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "b4a9575cad6675ddb7529102034f3a36b0747cf38852a17ccc478de71a017e04",
+  "downloaded_at": "2026-12-27T06:22:43Z",
+  "verified_at": "2026-12-27T06:22:43Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_goniopora_columna_goniop/preview.png",
+  "turntable_image": "assets/nature/si3d_goniopora_columna_goniop/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 12792,
+      "vertices": 1501,
+      "triangles": 2998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4adf6bd083cf6eea79ef4b96f2b512e789c8933b4c43ddf5c8e59d2b3a5eebef",
+      "repo_file": "assets/nature/si3d_goniopora_columna_goniop/si3d_goniopora_columna_goniop_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_goniopora_columna_goniop/si3d_goniopora_columna_goniop_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2101572,
+      "vertices": 59915,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "ed1f88f9a7ec2bb63dfa490b778a7c0048ce04b28ed406f7bd1dbdeb049c3684"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2701772,
+      "vertices": 85335,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "7afe77e4a606391d7a083356f2e0919c8e1652d13e61bb6022178f39e390b411"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 2635948,
+      "vertices": 85335,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "b4a9575cad6675ddb7529102034f3a36b0747cf38852a17ccc478de71a017e04"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 393564,
+      "vertices": 9620,
+      "triangles": 11998,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "7ff498485c9ec7d56f9368596c1a35837c267a12df42989c12086ed587ff67db",
+      "repo_file": "assets/nature/si3d_goniopora_columna_goniop/si3d_goniopora_columna_goniop_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_goniopora_columna_goniop/si3d_goniopora_columna_goniop_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1087924,
+      "vertices": 24202,
+      "triangles": 34998,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "f2408870a5899152dc1c80490b9662c546d36ff3acce11a1cb72774f495da424",
+      "repo_file": "assets/nature/si3d_goniopora_columna_goniop/si3d_goniopora_columna_goniop_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_goniopora_columna_goniop/si3d_goniopora_columna_goniop_web.glb"
+    }
+  }
+}

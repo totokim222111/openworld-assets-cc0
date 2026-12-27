@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_gorilla_beringei_beringei_radius_r_gorill",
+  "name": "Gorilla beringei beringei: Radius Right",
+  "name_ko": "Gorilla beringei beringei: Radius Right (스미소니언 역사 말안장·마구)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Gorilla beringei beringei: Radius Right).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Gorilla beringei beringei: Radius Right).",
+  "category": "prop",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:04efd617-5b65-4bae-92ab-d676d15085e1/USNM397351_radius_right_-400-150k-4096-high.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Gorilla beringei beringei: Radius Right' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Gorilla beringei beringei: Radius Right' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 136986,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 4096,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -29.6781,
+        0,
+        -182.1037
+      ],
+      "max": [
+        29.6781,
+        43.8836,
+        182.1037
+      ],
+      "size": [
+        59.3563,
+        43.8836,
+        364.2074
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 85.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 5,260,552 B (150,000 tris) -> WEB 1,560,732 B (46,430 tris, meshopt) / VR 1,330,320 B (46,430 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "b38f9d95b1383a14d1a4a704fa87905aea47cfdc8621a935eb4c322ac966edb4",
+  "downloaded_at": "2026-12-27T05:42:58Z",
+  "verified_at": "2026-12-27T05:42:58Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "prop",
+    "역사 말안장·마구"
+  ],
+  "preview_image": "assets/prop/si3d_gorilla_beringei_beringei_radius_r_gorill/preview.png",
+  "turntable_image": "assets/prop/si3d_gorilla_beringei_beringei_radius_r_gorill/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 21024,
+      "vertices": 986,
+      "triangles": 2750,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "3e8b3607e222e773637943b6400c2bc4bfd67cd49a84067218e13b27b3ddecbb",
+      "repo_file": "assets/prop/si3d_gorilla_beringei_beringei_radius_r_gorill/si3d_gorilla_beringei_beringei_radius_r_gorill_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/si3d_gorilla_beringei_beringei_radius_r_gorill/si3d_gorilla_beringei_beringei_radius_r_gorill_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1382916,
+      "vertices": 63077,
+      "triangles": 46392,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "da64979770beecdc81af9b58b4fee41bd10fb3adc47ce2c91e87bfec83f79b71"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5064068,
+      "vertices": 136961,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "2593aee04c56ebe878e962cb47f056a77d0cd3c1617fa85bbfa8c51a3b91653a"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 5260552,
+      "vertices": 136986,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "original",
+      "checksum": "b38f9d95b1383a14d1a4a704fa87905aea47cfdc8621a935eb4c322ac966edb4"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1330320,
+      "vertices": 63107,
+      "triangles": 46430,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "116374b10d7ffa1af4a69b7b8e7fcaabc81484fedbad6c4101156ac22ab64f6e",
+      "repo_file": "assets/prop/si3d_gorilla_beringei_beringei_radius_r_gorill/si3d_gorilla_beringei_beringei_radius_r_gorill_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/si3d_gorilla_beringei_beringei_radius_r_gorill/si3d_gorilla_beringei_beringei_radius_r_gorill_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1560732,
+      "vertices": 63111,
+      "triangles": 46430,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "9705cdbc70f724b9944eb9b1c90472c4d147438a78c7a0b24604508473d98cb6",
+      "repo_file": "assets/prop/si3d_gorilla_beringei_beringei_radius_r_gorill/si3d_gorilla_beringei_beringei_radius_r_gorill_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/si3d_gorilla_beringei_beringei_radius_r_gorill/si3d_gorilla_beringei_beringei_radius_r_gorill_web.glb"
+    }
+  }
+}

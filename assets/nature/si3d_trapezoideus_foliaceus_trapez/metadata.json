@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_trapezoideus_foliaceus_trapez",
+  "name": "Trapezoideus foliaceus",
+  "name_ko": "Trapezoideus foliaceus (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Trapezoideus foliaceus).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Trapezoideus foliaceus).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:4ee354a2-56af-44fc-8bd4-e5b4634cc64d/Trapezoideus_foliaceus-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Trapezoideus foliaceus' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Trapezoideus foliaceus' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 66213,
+    "triangles": 128014,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0246,
+        0,
+        -0.0045
+      ],
+      "max": [
+        0.0246,
+        0.0385,
+        0.0045
+      ],
+      "size": [
+        0.0491,
+        0.0385,
+        0.009
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 737,004 B (128,014 tris) -> WEB 538,612 B (35,000 tris, meshopt) / VR 220,700 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "4721aaaff3a8a8b4aed10fd35b13330e74402a391785ec028654075eb52d7308",
+  "downloaded_at": "2026-12-27T06:44:32Z",
+  "verified_at": "2026-12-27T06:44:32Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_trapezoideus_foliaceus_trapez/preview.png",
+  "turntable_image": "assets/nature/si3d_trapezoideus_foliaceus_trapez/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10112,
+      "vertices": 1282,
+      "triangles": 2560,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d92c91492c04d9dc2ab87ab34422b502adbba8ad8164273db8d36eaf59fae869",
+      "repo_file": "assets/nature/si3d_trapezoideus_foliaceus_trapez/si3d_trapezoideus_foliaceus_trapez_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_trapezoideus_foliaceus_trapez/si3d_trapezoideus_foliaceus_trapez_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 590864,
+      "vertices": 52198,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "a967956f5f6264caebde5d9701c26d75c69e739d965da3aff8f8a392ecadee99"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 835288,
+      "vertices": 66213,
+      "triangles": 128014,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "74155f797d44351593160ad8c51dd86f873968d90c45e341d80cb6a5ee29f8f6"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 737004,
+      "vertices": 66213,
+      "triangles": 128014,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "4721aaaff3a8a8b4aed10fd35b13330e74402a391785ec028654075eb52d7308"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 220700,
+      "vertices": 7383,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "929dbbfb7f2247937af7166d273ccebc133fdc26bf49463f82ce8ca15122f2bf",
+      "repo_file": "assets/nature/si3d_trapezoideus_foliaceus_trapez/si3d_trapezoideus_foliaceus_trapez_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_trapezoideus_foliaceus_trapez/si3d_trapezoideus_foliaceus_trapez_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 538612,
+      "vertices": 19403,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "808436f522c5b632a073691c3377e765887401c4e32e19a19fe7372ccbdda180",
+      "repo_file": "assets/nature/si3d_trapezoideus_foliaceus_trapez/si3d_trapezoideus_foliaceus_trapez_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_trapezoideus_foliaceus_trapez/si3d_trapezoideus_foliaceus_trapez_web.glb"
+    }
+  }
+}

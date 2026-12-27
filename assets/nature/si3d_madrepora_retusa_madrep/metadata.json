@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_madrepora_retusa_madrep",
+  "name": "Madrepora retusa",
+  "name_ko": "Madrepora retusa (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Madrepora retusa).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Madrepora retusa).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:f60def07-6fb5-4bff-8f58-23a670046a4d/Madrepora_retusa-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Madrepora retusa' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Madrepora retusa' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 102422,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0527,
+        0,
+        -0.0478
+      ],
+      "max": [
+        0.0527,
+        0.1139,
+        0.0478
+      ],
+      "size": [
+        0.1054,
+        0.1139,
+        0.0956
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,897,856 B (150,000 tris) -> WEB 1,370,620 B (34,996 tris, meshopt) / VR 541,016 B (11,998 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "1acd30a18c0dddd540d62b1bc769f54e71846626a7ecbc0b8a37e45d303dd2b5",
+  "downloaded_at": "2026-12-27T06:46:41Z",
+  "verified_at": "2026-12-27T06:46:41Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_madrepora_retusa_madrep/preview.png",
+  "turntable_image": "assets/nature/si3d_madrepora_retusa_madrep/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 14464,
+      "vertices": 1502,
+      "triangles": 3000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d2697b91b2a811d575fe0ba1320f29e7ffba879cb69f709356919e7e2f20b002",
+      "repo_file": "assets/nature/si3d_madrepora_retusa_madrep/si3d_madrepora_retusa_madrep_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_madrepora_retusa_madrep/si3d_madrepora_retusa_madrep_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2230916,
+      "vertices": 75814,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "4590912ef78c581c1623a474946384c515093359d50842a031e2d64295363573"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2841680,
+      "vertices": 102415,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "cc6a08082885a9f1588dd60b5d32357309e575b6222fe5c233f8a87c33e5a838"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 2897856,
+      "vertices": 102422,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "1acd30a18c0dddd540d62b1bc769f54e71846626a7ecbc0b8a37e45d303dd2b5"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 541016,
+      "vertices": 14488,
+      "triangles": 11998,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "aaed09890bc4418337c46da772617460f2f49ac103987c04b02325ebad2b61a7",
+      "repo_file": "assets/nature/si3d_madrepora_retusa_madrep/si3d_madrepora_retusa_madrep_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_madrepora_retusa_madrep/si3d_madrepora_retusa_madrep_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1370620,
+      "vertices": 33473,
+      "triangles": 34996,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "33931a00cdbae2078fc9d5804ecf45c767285ed9d7395dc0fc17f12b6567b89c",
+      "repo_file": "assets/nature/si3d_madrepora_retusa_madrep/si3d_madrepora_retusa_madrep_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_madrepora_retusa_madrep/si3d_madrepora_retusa_madrep_web.glb"
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_luria_isabella_luria_",
+  "name": "Luria isabella",
+  "name_ko": "Luria isabella (스미소니언 역사 공예·소품)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Luria isabella).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Luria isabella).",
+  "category": "prop",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:909a77cc-2a60-40f8-8ed7-1dee95a13200/Luria_isabella-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Luria isabella' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Luria isabella' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 5681,
+    "triangles": 10258,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.2243,
+        0,
+        -0.2816
+      ],
+      "max": [
+        0.2243,
+        0.737,
+        0.2816
+      ],
+      "size": [
+        0.4486,
+        0.737,
+        0.5633
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 467,080 B (10,258 tris) -> WEB 225,828 B (10,258 tris, meshopt) / VR 120,068 B (5,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "d1402f57f925547086ad1f1fac3fad37290db745faf19d9cba969c891b3921eb",
+  "downloaded_at": "2026-12-27T06:12:13Z",
+  "verified_at": "2026-12-27T06:12:13Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "prop",
+    "역사 공예·소품"
+  ],
+  "preview_image": "assets/prop/si3d_luria_isabella_luria_/preview.png",
+  "turntable_image": "assets/prop/si3d_luria_isabella_luria_/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 2832,
+      "vertices": 202,
+      "triangles": 400,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "2e37a587ceb9102401f8ae1c0ff9412771ecbfed89b10efbf1979bc33b426ec1",
+      "repo_file": "assets/prop/si3d_luria_isabella_luria_/si3d_luria_isabella_luria__collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/si3d_luria_isabella_luria_/si3d_luria_isabella_luria__collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 279436,
+      "vertices": 5681,
+      "triangles": 10258,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "1384dff5f3cb4ff3d036d2f6a657dcf9dab7de1daa3a251796bfcd6608c34d66"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 474028,
+      "vertices": 5681,
+      "triangles": 10258,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "a7b5f69017f6f0f094a28bd9f23b41611b7ddc6bcf4572ec63d388ddf97536c3"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 467080,
+      "vertices": 5681,
+      "triangles": 10258,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "d1402f57f925547086ad1f1fac3fad37290db745faf19d9cba969c891b3921eb"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 120068,
+      "vertices": 2995,
+      "triangles": 5000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "358a672d92d47b960edfa1508a6da1a3a1cd76b9c977e5865e8d0e7680222a6e",
+      "repo_file": "assets/prop/si3d_luria_isabella_luria_/si3d_luria_isabella_luria__vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/si3d_luria_isabella_luria_/si3d_luria_isabella_luria__vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 225828,
+      "vertices": 5681,
+      "triangles": 10258,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "4c7eead99227fe4e66222e2250ebc1a4efcdcf68296164f18377fcad2a654c03",
+      "repo_file": "assets/prop/si3d_luria_isabella_luria_/si3d_luria_isabella_luria__web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/si3d_luria_isabella_luria_/si3d_luria_isabella_luria__web.glb"
+    }
+  }
+}

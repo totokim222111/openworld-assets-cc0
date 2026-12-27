@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_opisthotrochopodus_marianus_opisth",
+  "name": "Opisthotrochopodus marianus",
+  "name_ko": "Opisthotrochopodus marianus (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Opisthotrochopodus marianus).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Opisthotrochopodus marianus).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:fc0b5569-7a48-4c70-a8e3-30c46a49f828/Opisthotrochopodus_marianus-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Opisthotrochopodus marianus' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Opisthotrochopodus marianus' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 121382,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.0548,
+        0,
+        -1.0235
+      ],
+      "max": [
+        1.0548,
+        4.4383,
+        1.0235
+      ],
+      "size": [
+        2.1096,
+        4.4383,
+        2.047
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 3,110,600 B (150,000 tris) -> WEB 1,609,092 B (34,996 tris, meshopt) / VR 1,005,356 B (28,202 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "5d263d1b5951546dc63427f74a659bc48a9f6da6485641ab349b89e2136b6ebe",
+  "downloaded_at": "2026-12-27T06:28:54Z",
+  "verified_at": "2026-12-27T06:28:54Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_opisthotrochopodus_marianus_opisth/preview.png",
+  "turntable_image": "assets/nature/si3d_opisthotrochopodus_marianus_opisth/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 16480,
+      "vertices": 1251,
+      "triangles": 2876,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "6ba4600918881740151696e9efdb17fce0e4d5657f262f44b63e941d9a9bfb3d",
+      "repo_file": "assets/nature/si3d_opisthotrochopodus_marianus_opisth/si3d_opisthotrochopodus_marianus_opisth_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_opisthotrochopodus_marianus_opisth/si3d_opisthotrochopodus_marianus_opisth_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2555736,
+      "vertices": 92209,
+      "triangles": 99986,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "97cd550e346eb1cf7c3786532aec3cf4bc001c6bd3aa4d604a0da93e4412f221"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2981456,
+      "vertices": 121382,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "f9613b1e4079dddd53eed14c29a84e149623edd0d7cff478d07c9486082945b8"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 3110600,
+      "vertices": 121382,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "5d263d1b5951546dc63427f74a659bc48a9f6da6485641ab349b89e2136b6ebe"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1005356,
+      "vertices": 39369,
+      "triangles": 28202,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "fdcc7e272edea2a3ae7be1809f87eb40cedf91e42fefe4e55b33d86f30b65cc0",
+      "repo_file": "assets/nature/si3d_opisthotrochopodus_marianus_opisth/si3d_opisthotrochopodus_marianus_opisth_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_opisthotrochopodus_marianus_opisth/si3d_opisthotrochopodus_marianus_opisth_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1609092,
+      "vertices": 45295,
+      "triangles": 34996,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "ae9b73ad6719c99438d68dca738b8b2b259700dd3c146b5bb81a1deb4187b4bc",
+      "repo_file": "assets/nature/si3d_opisthotrochopodus_marianus_opisth/si3d_opisthotrochopodus_marianus_opisth_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_opisthotrochopodus_marianus_opisth/si3d_opisthotrochopodus_marianus_opisth_web.glb"
+    }
+  }
+}

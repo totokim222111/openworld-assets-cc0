@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_chonelasma_oreia_chonel",
+  "name": "Chonelasma oreia",
+  "name_ko": "Chonelasma oreia (스미소니언 해면·해양 생물)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Chonelasma oreia).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Chonelasma oreia).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:ea941ed0-326b-4c21-b9d4-e03a07495453/Chonelasma_oreia-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Chonelasma oreia' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Chonelasma oreia' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 13122,
+    "triangles": 20000,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8184,
+        0,
+        -0.4195
+      ],
+      "max": [
+        0.8184,
+        1.1685,
+        0.4195
+      ],
+      "size": [
+        1.6368,
+        1.1685,
+        0.839
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 153,600 B (20,000 tris) -> WEB 381,160 B (20,000 tris, meshopt) / VR 281,628 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "dcb9926ca04399b82d74486b6b01dd643679f97ec663b3e06921524c4a32f84f",
+  "downloaded_at": "2026-12-27T05:50:14Z",
+  "verified_at": "2026-12-27T05:50:14Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "해면·해양 생물"
+  ],
+  "preview_image": "assets/nature/si3d_chonelasma_oreia_chonel/preview.png",
+  "turntable_image": "assets/nature/si3d_chonelasma_oreia_chonel/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 3568,
+      "vertices": 304,
+      "triangles": 600,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "aa87a407f72b267d3c8ea5775121e0e3be3c884df8c5fc9f2ab565167fa713a9",
+      "repo_file": "assets/nature/si3d_chonelasma_oreia_chonel/si3d_chonelasma_oreia_chonel_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_chonelasma_oreia_chonel/si3d_chonelasma_oreia_chonel_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 165736,
+      "vertices": 13122,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "4629f5073853ea525248e23c8ebec2f8fe3a6b4a803f141b45e77a24d2b75e51"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 151356,
+      "vertices": 13122,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "d8e7ac97822441d807b4b79eae11c011b06d2df7feea5e44a504bf4de9c2c5a3"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 153600,
+      "vertices": 13122,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "dcb9926ca04399b82d74486b6b01dd643679f97ec663b3e06921524c4a32f84f"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 281628,
+      "vertices": 8797,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "44aa5270f03372c73dc5a18b599c26fefeba4dd303cba85381c1d61fd6d09459",
+      "repo_file": "assets/nature/si3d_chonelasma_oreia_chonel/si3d_chonelasma_oreia_chonel_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_chonelasma_oreia_chonel/si3d_chonelasma_oreia_chonel_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 381160,
+      "vertices": 13122,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "e5168956449d0d9e901f1de3294416d3f695b5a56ea38fba76dcf231058c87fe",
+      "repo_file": "assets/nature/si3d_chonelasma_oreia_chonel/si3d_chonelasma_oreia_chonel_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_chonelasma_oreia_chonel/si3d_chonelasma_oreia_chonel_web.glb"
+    }
+  }
+}

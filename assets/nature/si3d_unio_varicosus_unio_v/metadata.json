@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_unio_varicosus_unio_v",
+  "name": "Unio varicosus",
+  "name_ko": "Unio varicosus (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Unio varicosus).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Unio varicosus).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:9f298df1-1670-4e80-84ba-1999ef364f01/Unio_varicosus-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Unio varicosus' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Unio varicosus' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 79495,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0505,
+        0,
+        -0.0249
+      ],
+      "max": [
+        0.0505,
+        0.0735,
+        0.0249
+      ],
+      "size": [
+        0.1011,
+        0.0735,
+        0.0498
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,287,820 B (150,000 tris) -> WEB 677,168 B (35,000 tris, meshopt) / VR 272,748 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "4d780e010d611fea48483c78aa2774e887655f160717c15ace25e5c1c4fca5ee",
+  "downloaded_at": "2026-12-27T06:48:17Z",
+  "verified_at": "2026-12-27T06:48:17Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_unio_varicosus_unio_v/preview.png",
+  "turntable_image": "assets/nature/si3d_unio_varicosus_unio_v/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 11904,
+      "vertices": 1502,
+      "triangles": 3000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "fa3c3ad2ef748e56a4d7d52b0708b0f8cef80a98ec2673d26d09449a4e12a4c7",
+      "repo_file": "assets/nature/si3d_unio_varicosus_unio_v/si3d_unio_varicosus_unio_v_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_unio_varicosus_unio_v/si3d_unio_varicosus_unio_v_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 956076,
+      "vertices": 54360,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "6352c223fa65a7636a10c9613f9a41a6391481ba5769afe9ceb54c218cbd78f9"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1380972,
+      "vertices": 79495,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "8cd5544e5eebbf3e8ff96ff63b8b9c540d8b55ecb43dc81fd2d6494727896899"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1287820,
+      "vertices": 79495,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "4d780e010d611fea48483c78aa2774e887655f160717c15ace25e5c1c4fca5ee"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 272748,
+      "vertices": 8198,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "2451b5bdd7b93cefe1e6061f51d8890491d33204025da722f187a37cb6cbecb8",
+      "repo_file": "assets/nature/si3d_unio_varicosus_unio_v/si3d_unio_varicosus_unio_v_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_unio_varicosus_unio_v/si3d_unio_varicosus_unio_v_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 677168,
+      "vertices": 21147,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "a7ff58cf84cb6a093d1bd03ac813f1143934a0c449ee6fdc4a705abe362fad9b",
+      "repo_file": "assets/nature/si3d_unio_varicosus_unio_v/si3d_unio_varicosus_unio_v_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_unio_varicosus_unio_v/si3d_unio_varicosus_unio_v_web.glb"
+    }
+  }
+}

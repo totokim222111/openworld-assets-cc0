@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_manopora_nodosa_manopo",
+  "name": "Manopora nodosa",
+  "name_ko": "Manopora nodosa (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Manopora nodosa).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Manopora nodosa).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:8032a691-24cc-4aa4-a385-4c7f4303bb3b/Manopora_nodosa-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Manopora nodosa' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Manopora nodosa' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 88012,
+    "triangles": 149999,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0488,
+        0,
+        -0.043
+      ],
+      "max": [
+        0.0488,
+        0.1425,
+        0.043
+      ],
+      "size": [
+        0.0976,
+        0.1425,
+        0.0861
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,515,248 B (149,999 tris) -> WEB 1,149,620 B (34,998 tris, meshopt) / VR 436,020 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "9c9c2dac2b03b5dc2ea52944e13092b0f25b38724e1f1b1a60344c68e1a1436b",
+  "downloaded_at": "2026-12-27T06:42:14Z",
+  "verified_at": "2026-12-27T06:42:14Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_manopora_nodosa_manopo/preview.png",
+  "turntable_image": "assets/nature/si3d_manopora_nodosa_manopo/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 12288,
+      "vertices": 1501,
+      "triangles": 2998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "ed81458e4f670b450ac7d0cd1724bdca2fd85c7ffe36b667ce171e68f64c05e3",
+      "repo_file": "assets/nature/si3d_manopora_nodosa_manopo/si3d_manopora_nodosa_manopo_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_manopora_nodosa_manopo/si3d_manopora_nodosa_manopo_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1976040,
+      "vertices": 62514,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "e9776ba0fc8b374fc7b3e37c8634dd4de60fe70243c12c296a0331087c41a0b3"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2558912,
+      "vertices": 88011,
+      "triangles": 149999,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "2f536c4630fa29c65ebf90a7f138cc5e8fa05ff88e2a313f379c6ce6a38bff80"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 2515248,
+      "vertices": 88012,
+      "triangles": 149999,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "9c9c2dac2b03b5dc2ea52944e13092b0f25b38724e1f1b1a60344c68e1a1436b"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 436020,
+      "vertices": 10413,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "5e5ec229aecf77923fe467d913d8ef92c213dfeb9f590bdba984ed1a9926fdf4",
+      "repo_file": "assets/nature/si3d_manopora_nodosa_manopo/si3d_manopora_nodosa_manopo_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_manopora_nodosa_manopo/si3d_manopora_nodosa_manopo_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1149620,
+      "vertices": 26180,
+      "triangles": 34998,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "3bc3177733764941f22323e2fe401ac051ed4a418dabd97df90d7ca0adf38da4",
+      "repo_file": "assets/nature/si3d_manopora_nodosa_manopo/si3d_manopora_nodosa_manopo_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_manopora_nodosa_manopo/si3d_manopora_nodosa_manopo_web.glb"
+    }
+  }
+}

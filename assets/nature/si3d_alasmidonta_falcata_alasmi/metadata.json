@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_alasmidonta_falcata_alasmi",
+  "name": "Alasmidonta falcata",
+  "name_ko": "Alasmidonta falcata (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Alasmidonta falcata).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Alasmidonta falcata).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:2ab9a610-c161-49bc-878b-9dde7349c88a/Alasmidonta_falcata-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Alasmidonta falcata' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Alasmidonta falcata' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 79905,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0428,
+        0,
+        -0.015
+      ],
+      "max": [
+        0.0428,
+        0.0636,
+        0.015
+      ],
+      "size": [
+        0.0856,
+        0.0636,
+        0.03
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,193,816 B (150,000 tris) -> WEB 661,656 B (35,000 tris, meshopt) / VR 268,444 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "5dc5b24fb3451df35f5044a0380d9f90f515eac9c687d474b05e3ab3bc15ded3",
+  "downloaded_at": "2026-12-27T06:41:17Z",
+  "verified_at": "2026-12-27T06:41:17Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_alasmidonta_falcata_alasmi/preview.png",
+  "turntable_image": "assets/nature/si3d_alasmidonta_falcata_alasmi/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 11820,
+      "vertices": 1502,
+      "triangles": 3000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "7aff4809d9c28196d322660d5679276078785cafdd2d77826c87618f5e3eedc8",
+      "repo_file": "assets/nature/si3d_alasmidonta_falcata_alasmi/si3d_alasmidonta_falcata_alasmi_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_alasmidonta_falcata_alasmi/si3d_alasmidonta_falcata_alasmi_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 861532,
+      "vertices": 54758,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "52fd306455809eb09190ba36e6ca6eb29f08ff276fee79d54c683d138ad50d1f"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1284320,
+      "vertices": 79905,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "f9e71b9a0aee26809c94cf6fd77901bc2126d661d8cf11786652a773a48d742b"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1193816,
+      "vertices": 79905,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "5dc5b24fb3451df35f5044a0380d9f90f515eac9c687d474b05e3ab3bc15ded3"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 268444,
+      "vertices": 8234,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "cef1440016a3cbd79067189780845b331be67fa06d41a5726a49cef214052ce3",
+      "repo_file": "assets/nature/si3d_alasmidonta_falcata_alasmi/si3d_alasmidonta_falcata_alasmi_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_alasmidonta_falcata_alasmi/si3d_alasmidonta_falcata_alasmi_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 661656,
+      "vertices": 21393,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "0c13e9419729f1b5c7f7fabdd896472d3b62253be4dbe731aec346f788c44195",
+      "repo_file": "assets/nature/si3d_alasmidonta_falcata_alasmi/si3d_alasmidonta_falcata_alasmi_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_alasmidonta_falcata_alasmi/si3d_alasmidonta_falcata_alasmi_web.glb"
+    }
+  }
+}

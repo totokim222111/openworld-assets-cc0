@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_balanus_evermanni_balanu",
+  "name": "Balanus evermanni",
+  "name_ko": "Balanus evermanni (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Balanus evermanni).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Balanus evermanni).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:a7597049-2dd6-419e-b6ee-0371e9b0c7ff/Balanus_evermanni-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Balanus evermanni' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Balanus evermanni' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 87538,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0135,
+        0,
+        -0.0079
+      ],
+      "max": [
+        0.0135,
+        0.0214,
+        0.0079
+      ],
+      "size": [
+        0.0271,
+        0.0214,
+        0.0159
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,888,684 B (150,000 tris) -> WEB 952,188 B (35,000 tris, meshopt) / VR 383,856 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "0182f2b7a5668fa4bed8f00d7c8735f0052a1340db2813117a7e6ad3c7415b4e",
+  "downloaded_at": "2026-12-27T06:17:45Z",
+  "verified_at": "2026-12-27T06:17:45Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_balanus_evermanni_balanu/preview.png",
+  "turntable_image": "assets/nature/si3d_balanus_evermanni_balanu/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 12620,
+      "vertices": 1477,
+      "triangles": 2996,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "3d9dabefd66b3e2ad1b562b9bb05fc632941be05a54dcef783fe854992e2be15",
+      "repo_file": "assets/nature/si3d_balanus_evermanni_balanu/si3d_balanus_evermanni_balanu_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_balanus_evermanni_balanu/si3d_balanus_evermanni_balanu_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1425864,
+      "vertices": 62078,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "fa2ec514ba7f4bc765dfdb15eb55737ca6530b37f6d67453a3bc1233eeb27e53"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1955864,
+      "vertices": 87533,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "44efdd4e0b75af301a0b436b6c2a28618db97b9ca3b61846a1e59a6dfdd2916a"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1888684,
+      "vertices": 87538,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "0182f2b7a5668fa4bed8f00d7c8735f0052a1340db2813117a7e6ad3c7415b4e"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 383856,
+      "vertices": 10391,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "27daef48b1fa20b047b22bf9cd0ae2a587cc595aa54149db6546e0d554f41294",
+      "repo_file": "assets/nature/si3d_balanus_evermanni_balanu/si3d_balanus_evermanni_balanu_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_balanus_evermanni_balanu/si3d_balanus_evermanni_balanu_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 952188,
+      "vertices": 26158,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "2a5f5d2464ce544f975c153013e13e35598310583edaf47abca1f99d4212c600",
+      "repo_file": "assets/nature/si3d_balanus_evermanni_balanu/si3d_balanus_evermanni_balanu_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_balanus_evermanni_balanu/si3d_balanus_evermanni_balanu_web.glb"
+    }
+  }
+}

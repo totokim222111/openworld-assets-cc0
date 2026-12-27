@@ -1,0 +1,156 @@
+{
+  "asset_id": "acg_tiles083",
+  "name": "Tiles083 PBR Material",
+  "name_ko": "Tiles083 PBR 재질 (4K CC0)",
+  "description": "Seamless CC0 PBR material set from ambientCG (Material; tags: 83, broken, grey, medieval, stone, tiles).",
+  "description_ko": "ambientCG 공개 CC0 PBR 텍스처 세트 (Material).",
+  "category": "pbr_material",
+  "subcategory": "material",
+  "asset_tier": "B",
+  "country": "DE",
+  "region": "Europe",
+  "location": "",
+  "provider": "ambientCG",
+  "author": "Lennart Demes (ambientCG)",
+  "source_url": "https://ambientcg.com/view?id=Tiles083",
+  "original_download_url": "https://ambientcg.com/get?file=Tiles083_2K-JPG.zip",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Tiles083 PBR Material' by Lennart Demes (ambientCG) via ambientCG (https://ambientcg.com/view?id=Tiles083) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Tiles083 PBR Material' by Lennart Demes (ambientCG) via ambientCG (https://ambientcg.com/view?id=Tiles083) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 33,400,256 B (8,832 tris) -> WEB 1,184,540 B (8,832 tris, meshopt) / VR 1,019,984 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "a5a3defb5a13c06eb380fa4871504e05cd8d5e7f334bc310e2e0ea9009c05a6e",
+  "downloaded_at": "2026-12-27T05:44:09Z",
+  "verified_at": "2026-12-27T05:44:09Z",
+  "tags": [
+    "grey",
+    "재질",
+    "ambientcg",
+    "pbr",
+    "texture",
+    "broken",
+    "4k",
+    "텍스처",
+    "tiles",
+    "medieval",
+    "83",
+    "cc0",
+    "stone"
+  ],
+  "preview_image": "assets/pbr_material/acg_tiles083/preview.png",
+  "turntable_image": "assets/pbr_material/acg_tiles083/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/acg_tiles083/acg_tiles083_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_tiles083/acg_tiles083_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1687900,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "92ca49ed871aaee13caf0caba505b85f5cdcf9b1ea1a516be63e81a85fd0c951"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 6323784,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "71bdc95dcf03e576543a8cefb5e1cf82b4ddf5a51089b2854a64117dae373167"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 33400256,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "a5a3defb5a13c06eb380fa4871504e05cd8d5e7f334bc310e2e0ea9009c05a6e"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1019984,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "e7d59281ee4ee0159abaaa1d62cf6d90645aa57434481324e0d49cb184eda2a0",
+      "repo_file": "assets/pbr_material/acg_tiles083/acg_tiles083_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_tiles083/acg_tiles083_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1184540,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "61d528e3f0383495f83db31c1341ae8b9521147e53fe0644c85d9b8ee3b563a4",
+      "repo_file": "assets/pbr_material/acg_tiles083/acg_tiles083_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_tiles083/acg_tiles083_web.glb"
+    }
+  }
+}

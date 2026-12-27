@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_cyclonaias_micronaias_fallaciosa_cyclon",
+  "name": "Cyclonaias (Micronaias) fallaciosa",
+  "name_ko": "Cyclonaias (Micronaias) fallaciosa (스미소니언 역사 교량·건축)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Cyclonaias (Micronaias) fallaciosa).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Cyclonaias (Micronaias) fallaciosa).",
+  "category": "architecture",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "S",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:28c3e9a5-d125-442d-8305-25116829166d/Cyclonaias_-Micronaias-_fallaciosa-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Cyclonaias (Micronaias) fallaciosa' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Cyclonaias (Micronaias) fallaciosa' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 11314,
+    "triangles": 20000,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.013,
+        0,
+        -0.0042
+      ],
+      "max": [
+        0.013,
+        0.0316,
+        0.0042
+      ],
+      "size": [
+        0.026,
+        0.0316,
+        0.0083
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 100,836 B (20,000 tris) -> WEB 309,492 B (20,000 tris, meshopt) / VR 302,100 B (20,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "ddf85e9ae4ac20c606202b73521f9c30e63610c80f1d77a66ac20e013e884ab6",
+  "downloaded_at": "2026-12-27T05:54:34Z",
+  "verified_at": "2026-12-27T05:54:34Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "architecture",
+    "역사 교량·건축"
+  ],
+  "preview_image": "assets/architecture/si3d_cyclonaias_micronaias_fallaciosa_cyclon/preview.png",
+  "turntable_image": "assets/architecture/si3d_cyclonaias_micronaias_fallaciosa_cyclon/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 6536,
+      "vertices": 752,
+      "triangles": 1500,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "336540e8078ff01e99575c7f00d1c86832da4dd20bc57adce87c36c0a6b7798d",
+      "repo_file": "assets/architecture/si3d_cyclonaias_micronaias_fallaciosa_cyclon/si3d_cyclonaias_micronaias_fallaciosa_cyclon_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/architecture/si3d_cyclonaias_micronaias_fallaciosa_cyclon/si3d_cyclonaias_micronaias_fallaciosa_cyclon_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 118860,
+      "vertices": 11314,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "95490f670c762eedd125fe6e9d08a0142f657c032d0cbd580d04a9ce669da3c9"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 114424,
+      "vertices": 11314,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "0665e89bab2ca4f7c1c6df3349d2187e9097663536ee9b20d9b73401e7faad28"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 100836,
+      "vertices": 11314,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "ddf85e9ae4ac20c606202b73521f9c30e63610c80f1d77a66ac20e013e884ab6"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 302100,
+      "vertices": 11314,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "53af9294cfae5b747d158c15ea4c774895a648659e21ec15e847d9b327db1354",
+      "repo_file": "assets/architecture/si3d_cyclonaias_micronaias_fallaciosa_cyclon/si3d_cyclonaias_micronaias_fallaciosa_cyclon_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/architecture/si3d_cyclonaias_micronaias_fallaciosa_cyclon/si3d_cyclonaias_micronaias_fallaciosa_cyclon_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 309492,
+      "vertices": 11314,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "9fb611d0ced111e144074ae56c1b430b82d8c541e68bb9df194b8d688332e034",
+      "repo_file": "assets/architecture/si3d_cyclonaias_micronaias_fallaciosa_cyclon/si3d_cyclonaias_micronaias_fallaciosa_cyclon_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/architecture/si3d_cyclonaias_micronaias_fallaciosa_cyclon/si3d_cyclonaias_micronaias_fallaciosa_cyclon_web.glb"
+    }
+  }
+}

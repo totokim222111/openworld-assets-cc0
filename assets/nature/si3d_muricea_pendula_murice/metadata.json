@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_muricea_pendula_murice",
+  "name": "Muricea pendula",
+  "name_ko": "Muricea pendula (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Muricea pendula).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Muricea pendula).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:1420bb06-146f-4fc6-b81f-245cf9efb819/Muricea_pendula-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Muricea pendula' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Muricea pendula' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 89662,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.049,
+        0,
+        -0.0279
+      ],
+      "max": [
+        0.049,
+        0.0464,
+        0.0279
+      ],
+      "size": [
+        0.098,
+        0.0464,
+        0.0558
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,667,564 B (150,000 tris) -> WEB 853,532 B (35,000 tris, meshopt) / VR 335,920 B (11,998 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "32f869a88939047a36c86f7cdd89fc5aa314f0f09505757e089867ac6f891fdb",
+  "downloaded_at": "2026-12-27T06:56:50Z",
+  "verified_at": "2026-12-27T06:56:50Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_muricea_pendula_murice/preview.png",
+  "turntable_image": "assets/nature/si3d_muricea_pendula_murice/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 12140,
+      "vertices": 1508,
+      "triangles": 3000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "89678a91f6014091f1a45e7ba0ce290e62d675e4b62a5847f8a8db464cfe9e10",
+      "repo_file": "assets/nature/si3d_muricea_pendula_murice/si3d_muricea_pendula_murice_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_muricea_pendula_murice/si3d_muricea_pendula_murice_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1215960,
+      "vertices": 63899,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "282c455825375cd844caaabc9da9bf9ad2c23cbf70a0bc16e1f8a68d6fbb8bde"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1732108,
+      "vertices": 89659,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "dc2908e86508daed6a8e622418168da29b76a3b725129b459b0aff67668917f3"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1667564,
+      "vertices": 89662,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "32f869a88939047a36c86f7cdd89fc5aa314f0f09505757e089867ac6f891fdb"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 335920,
+      "vertices": 10447,
+      "triangles": 11998,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "40fb8b33c985808dcae12964a8ae67ee3ffb069c527c9a77c0d03e311f39a0c2",
+      "repo_file": "assets/nature/si3d_muricea_pendula_murice/si3d_muricea_pendula_murice_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_muricea_pendula_murice/si3d_muricea_pendula_murice_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 853532,
+      "vertices": 26821,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "1f1242be53a144e23fb2e3fe0598f0fafbb0f5058cbc948af61e2c66541c8231",
+      "repo_file": "assets/nature/si3d_muricea_pendula_murice/si3d_muricea_pendula_murice_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_muricea_pendula_murice/si3d_muricea_pendula_murice_web.glb"
+    }
+  }
+}

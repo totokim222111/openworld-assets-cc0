@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_nephronaias_gundlachi_nephro",
+  "name": "Nephronaias gundlachi",
+  "name_ko": "Nephronaias gundlachi (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Nephronaias gundlachi).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Nephronaias gundlachi).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:615e70d3-94a9-4b45-bb1d-df5230b0c98e/Nephronaias_gundlachi-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Nephronaias gundlachi' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Nephronaias gundlachi' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 54759,
+    "triangles": 107134,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.02,
+        0,
+        -0.004
+      ],
+      "max": [
+        0.02,
+        0.0382,
+        0.004
+      ],
+      "size": [
+        0.0401,
+        0.0382,
+        0.008
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 560,192 B (107,134 tris) -> WEB 492,496 B (35,000 tris, meshopt) / VR 194,316 B (11,996 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "f66898c14ded768db824e82bccc42f06138d428b00650611dd6a4314bff86d18",
+  "downloaded_at": "2026-12-27T07:04:00Z",
+  "verified_at": "2026-12-27T07:04:00Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_nephronaias_gundlachi_nephro/preview.png",
+  "turntable_image": "assets/nature/si3d_nephronaias_gundlachi_nephro/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 8684,
+      "vertices": 1073,
+      "triangles": 2142,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "9855b9f20b694caa9baf771c3adb26bb1459f6cddfae0ff82a21d98e7a682d16",
+      "repo_file": "assets/nature/si3d_nephronaias_gundlachi_nephro/si3d_nephronaias_gundlachi_nephro_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_nephronaias_gundlachi_nephro/si3d_nephronaias_gundlachi_nephro_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 492700,
+      "vertices": 51192,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "831444f3d40fb238c7e34da6186a7058742154e8c87a7952e8ac4d078658d3b4"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 644960,
+      "vertices": 54759,
+      "triangles": 107134,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "f10afae6b576548950c1924290980ec196a634f991e993c576bb6da41c10a044"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 560192,
+      "vertices": 54759,
+      "triangles": 107134,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "f66898c14ded768db824e82bccc42f06138d428b00650611dd6a4314bff86d18"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 194316,
+      "vertices": 6677,
+      "triangles": 11996,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "62f73e55ad506c0795ecf97411411a621e7be4949b775b89a1094e7520f124b5",
+      "repo_file": "assets/nature/si3d_nephronaias_gundlachi_nephro/si3d_nephronaias_gundlachi_nephro_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_nephronaias_gundlachi_nephro/si3d_nephronaias_gundlachi_nephro_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 492496,
+      "vertices": 18516,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "2f8362a975a291493f04c244f1dd7aa7f4b084b93a75288204f24f720dbf82a5",
+      "repo_file": "assets/nature/si3d_nephronaias_gundlachi_nephro/si3d_nephronaias_gundlachi_nephro_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_nephronaias_gundlachi_nephro/si3d_nephronaias_gundlachi_nephro_web.glb"
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_porites_lichen_porite",
+  "name": "Porites lichen",
+  "name_ko": "Porites lichen (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Porites lichen).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Porites lichen).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:5cefaa5e-556c-44df-bcc9-cf05c385ca04/Porites_lichen-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Porites lichen' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Porites lichen' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 83858,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0174,
+        0,
+        -0.0076
+      ],
+      "max": [
+        0.0174,
+        0.031,
+        0.0076
+      ],
+      "size": [
+        0.0348,
+        0.031,
+        0.0153
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,097,184 B (150,000 tris) -> WEB 956,808 B (34,997 tris, meshopt) / VR 380,616 B (11,999 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "dc7076fbea92425515cac88240bcacd55d1ed807554754d00edf77930b969b27",
+  "downloaded_at": "2026-12-27T06:46:56Z",
+  "verified_at": "2026-12-27T06:46:56Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_porites_lichen_porite/preview.png",
+  "turntable_image": "assets/nature/si3d_porites_lichen_porite/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 12304,
+      "vertices": 1499,
+      "triangles": 3000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "60fb486b02d4e12406a08efa8e7a89cbc0f7fa2e7ac9fb5c37ff839560c93197",
+      "repo_file": "assets/nature/si3d_porites_lichen_porite/si3d_porites_lichen_porite_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_porites_lichen_porite/si3d_porites_lichen_porite_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1559680,
+      "vertices": 58511,
+      "triangles": 99999,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "6c8b29e7a0b3952b442fd83cd772bcb86f7d9372f10869e63a72f51b41ec85ee"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2164560,
+      "vertices": 83856,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "6ff6776845e9f7ca4068e8cf2622d495e113b2b926888b4613fe2c5cb44778e5"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 2097184,
+      "vertices": 83858,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "dc7076fbea92425515cac88240bcacd55d1ed807554754d00edf77930b969b27"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 380616,
+      "vertices": 9015,
+      "triangles": 11999,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "20ef6207dcfd8a0f72c0366c35c3eecdbe7e8e0a11498eb254bf8fed6393da17",
+      "repo_file": "assets/nature/si3d_porites_lichen_porite/si3d_porites_lichen_porite_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_porites_lichen_porite/si3d_porites_lichen_porite_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 956808,
+      "vertices": 23529,
+      "triangles": 34997,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "5b6d4f4e535cadeea557b036b3dbcaa80ce93d0334541d4002099df5fd231662",
+      "repo_file": "assets/nature/si3d_porites_lichen_porite/si3d_porites_lichen_porite_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_porites_lichen_porite/si3d_porites_lichen_porite_web.glb"
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_mycetopoda_siliquosa_myceto",
+  "name": "Mycetopoda siliquosa",
+  "name_ko": "Mycetopoda siliquosa (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Mycetopoda siliquosa).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Mycetopoda siliquosa).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:d7018bc5-c368-4587-9f32-1e1d6760ca9b/Mycetopoda_siliquosa-100k-2048_std_draco.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Mycetopoda siliquosa' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Mycetopoda siliquosa' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 56632,
+    "triangles": 107304,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0491,
+        0,
+        -0.005
+      ],
+      "max": [
+        0.0491,
+        0.0319,
+        0.005
+      ],
+      "size": [
+        0.0983,
+        0.0319,
+        0.01
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 570,052 B (107,304 tris) -> WEB 501,740 B (35,000 tris, meshopt) / VR 205,176 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "2d591487ce224661ed93e50d55df12aa06729702fd0653d961213c1efaf3b10f",
+  "downloaded_at": "2026-12-27T06:58:36Z",
+  "verified_at": "2026-12-27T06:58:36Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_mycetopoda_siliquosa_myceto/preview.png",
+  "turntable_image": "assets/nature/si3d_mycetopoda_siliquosa_myceto/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 8520,
+      "vertices": 1075,
+      "triangles": 2146,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "922ca1b6c5370125e5b62b1e80744d7ca0543d7b31dc4edf70a57a223127af73",
+      "repo_file": "assets/nature/si3d_mycetopoda_siliquosa_myceto/si3d_mycetopoda_siliquosa_myceto_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_mycetopoda_siliquosa_myceto/si3d_mycetopoda_siliquosa_myceto_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 496848,
+      "vertices": 52974,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "e400980eae144bea2223df90c25af01036de0c2127c666276d1c1d7d6f5b8cf9"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 644956,
+      "vertices": 56632,
+      "triangles": 107304,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "9c95b269db5c688fcaae4440e8db27bcda410460ffcd0a93dd474b0494697d12"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 570052,
+      "vertices": 56632,
+      "triangles": 107304,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "2d591487ce224661ed93e50d55df12aa06729702fd0653d961213c1efaf3b10f"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 205176,
+      "vertices": 7789,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "2c0336e559d308ad1a356e794c1b4398eed41a846cffd97deb76d4a76cea48b9",
+      "repo_file": "assets/nature/si3d_mycetopoda_siliquosa_myceto/si3d_mycetopoda_siliquosa_myceto_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_mycetopoda_siliquosa_myceto/si3d_mycetopoda_siliquosa_myceto_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 501740,
+      "vertices": 20059,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "eba8d816dc8d14d1f535be48526deef608c7631643d148c664b78260d500d6c9",
+      "repo_file": "assets/nature/si3d_mycetopoda_siliquosa_myceto/si3d_mycetopoda_siliquosa_myceto_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_mycetopoda_siliquosa_myceto/si3d_mycetopoda_siliquosa_myceto_web.glb"
+    }
+  }
+}

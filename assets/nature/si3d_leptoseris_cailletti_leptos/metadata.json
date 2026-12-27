@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_leptoseris_cailletti_leptos",
+  "name": "Leptoseris cailletti",
+  "name_ko": "Leptoseris cailletti (스미소니언 해면·해양 생물)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Leptoseris cailletti).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Leptoseris cailletti).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:09580634-e966-4411-88df-31f37dc9ee0f/USNM_83771-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Leptoseris cailletti' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Leptoseris cailletti' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 16436,
+    "triangles": 20000,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -42.1666,
+        0,
+        -39.5336
+      ],
+      "max": [
+        42.1666,
+        50.359,
+        39.5336
+      ],
+      "size": [
+        84.3331,
+        50.359,
+        79.0672
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 222,000 B (20,000 tris) -> WEB 500,680 B (20,000 tris, meshopt) / VR 392,176 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "48e8cb1d282b434e913bfc16880f64b84b1af773f63ccc466aa2836be9dd52f7",
+  "downloaded_at": "2026-12-27T05:52:08Z",
+  "verified_at": "2026-12-27T05:52:08Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "해면·해양 생물"
+  ],
+  "preview_image": "assets/nature/si3d_leptoseris_cailletti_leptos/preview.png",
+  "turntable_image": "assets/nature/si3d_leptoseris_cailletti_leptos/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 4088,
+      "vertices": 270,
+      "triangles": 592,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "715ce557f7fd502a577411e8b65b300f1b6e421801d737cbe166de31ba90840a",
+      "repo_file": "assets/nature/si3d_leptoseris_cailletti_leptos/si3d_leptoseris_cailletti_leptos_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_leptoseris_cailletti_leptos/si3d_leptoseris_cailletti_leptos_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 242132,
+      "vertices": 16436,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "2fd5f4fe04b9a0066079679ba3269aa4fd64c0f2ad16f3ddb863ef820342d470"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 199640,
+      "vertices": 16436,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "da94ba5c9e38f634ce71b184a8a7adb5c8b232dc10f766b4ee16c4b4e18c7632"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 222000,
+      "vertices": 16436,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "48e8cb1d282b434e913bfc16880f64b84b1af773f63ccc466aa2836be9dd52f7"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 392176,
+      "vertices": 11552,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "70caacce46e769d74dc6ec5c49ab45993355c607667904a97b0f1b2893dadfe2",
+      "repo_file": "assets/nature/si3d_leptoseris_cailletti_leptos/si3d_leptoseris_cailletti_leptos_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_leptoseris_cailletti_leptos/si3d_leptoseris_cailletti_leptos_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 500680,
+      "vertices": 16436,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "a1f4ea463c286f26b08224fb8d0b1afa98f0c37f3e2b5001c9b1b7772b73c44c",
+      "repo_file": "assets/nature/si3d_leptoseris_cailletti_leptos/si3d_leptoseris_cailletti_leptos_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_leptoseris_cailletti_leptos/si3d_leptoseris_cailletti_leptos_web.glb"
+    }
+  }
+}

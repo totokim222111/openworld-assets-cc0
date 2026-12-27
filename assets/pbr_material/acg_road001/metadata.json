@@ -1,0 +1,155 @@
+{
+  "asset_id": "acg_road001",
+  "name": "Road001 PBR Material",
+  "name_ko": "Road001 PBR 재질 (4K CC0)",
+  "description": "Seamless CC0 PBR material set from ambientCG (Material; tags: 1, asphalt, patches, road, street).",
+  "description_ko": "ambientCG 공개 CC0 PBR 텍스처 세트 (Material).",
+  "category": "pbr_material",
+  "subcategory": "material",
+  "asset_tier": "B",
+  "country": "DE",
+  "region": "Europe",
+  "location": "",
+  "provider": "ambientCG",
+  "author": "Lennart Demes (ambientCG)",
+  "source_url": "https://ambientcg.com/view?id=Road001",
+  "original_download_url": "https://ambientcg.com/get?file=Road001_2K-JPG.zip",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Road001 PBR Material' by Lennart Demes (ambientCG) via ambientCG (https://ambientcg.com/view?id=Road001) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Road001 PBR Material' by Lennart Demes (ambientCG) via ambientCG (https://ambientcg.com/view?id=Road001) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 28,257,797 B (8,832 tris) -> WEB 947,432 B (8,832 tris, meshopt) / VR 778,376 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "f81646cb423b4e21e154dca22ad77e6a306b2bdccde49d49b340abb74fa5d461",
+  "downloaded_at": "2026-12-27T05:57:33Z",
+  "verified_at": "2026-12-27T05:57:33Z",
+  "tags": [
+    "재질",
+    "cc0",
+    "ambientcg",
+    "pbr",
+    "texture",
+    "텍스처",
+    "4k",
+    "patches",
+    "street",
+    "asphalt",
+    "1",
+    "road"
+  ],
+  "preview_image": "assets/pbr_material/acg_road001/preview.png",
+  "turntable_image": "assets/pbr_material/acg_road001/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/acg_road001/acg_road001_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_road001/acg_road001_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1450796,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "2f82f8f2d2bb1d17b470507c092c777b14df6720abc7263321e35c7bf13826ff"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5422712,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "9d8425663133991310a37c0954c859c738b3e3a69e18debfbe8fab56cd285d80"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 28257797,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "f81646cb423b4e21e154dca22ad77e6a306b2bdccde49d49b340abb74fa5d461"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 778376,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "b658a4c079959a1cdb4cab07a34b15235473058cea1935bf66602cb30cbd0ee9",
+      "repo_file": "assets/pbr_material/acg_road001/acg_road001_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_road001/acg_road001_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 947432,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "e83e70fca55fa25b99a51500d007320bc0225b852eb5fece5ecfa6ba74969a6a",
+      "repo_file": "assets/pbr_material/acg_road001/acg_road001_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_road001/acg_road001_web.glb"
+    }
+  }
+}

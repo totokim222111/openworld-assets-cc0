@@ -1,0 +1,153 @@
+{
+  "asset_id": "acg_pavingstones093",
+  "name": "PavingStones093 PBR Material",
+  "name_ko": "PavingStones093 PBR 재질 (4K CC0)",
+  "description": "Seamless CC0 PBR material set from ambientCG (Material; tags: pavement, paving, stones).",
+  "description_ko": "ambientCG 공개 CC0 PBR 텍스처 세트 (Material).",
+  "category": "pbr_material",
+  "subcategory": "material",
+  "asset_tier": "B",
+  "country": "DE",
+  "region": "Europe",
+  "location": "",
+  "provider": "ambientCG",
+  "author": "Lennart Demes (ambientCG)",
+  "source_url": "https://ambientcg.com/view?id=PavingStones093",
+  "original_download_url": "https://ambientcg.com/get?file=PavingStones093_2K-JPG.zip",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'PavingStones093 PBR Material' by Lennart Demes (ambientCG) via ambientCG (https://ambientcg.com/view?id=PavingStones093) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'PavingStones093 PBR Material' by Lennart Demes (ambientCG) via ambientCG (https://ambientcg.com/view?id=PavingStones093) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 28,622,718 B (8,832 tris) -> WEB 776,928 B (8,832 tris, meshopt) / VR 679,476 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "ed058735782fb86da582262c4c2a4e1edb0da05d2cc37097f1e24cd28d1ba56d",
+  "downloaded_at": "2026-12-27T06:21:49Z",
+  "verified_at": "2026-12-27T06:21:49Z",
+  "tags": [
+    "ambientcg",
+    "4k",
+    "재질",
+    "pbr",
+    "paving",
+    "pavement",
+    "stones",
+    "텍스처",
+    "cc0",
+    "texture"
+  ],
+  "preview_image": "assets/pbr_material/acg_pavingstones093/preview.png",
+  "turntable_image": "assets/pbr_material/acg_pavingstones093/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/acg_pavingstones093/acg_pavingstones093_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_pavingstones093/acg_pavingstones093_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1280292,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "39e4ce5ffeb0cfb0b70bd503a5e076f0aee65bf92a532eb6d8596b0a50aa2f12"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5358048,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "bb27d24af07292c49992804533c9888699668d46added4ab1e0232f4ede00556"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 28622718,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "ed058735782fb86da582262c4c2a4e1edb0da05d2cc37097f1e24cd28d1ba56d"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 679476,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "d1ca60a3f6a459989a0d06a8fb27307bf6f02d35d6d50e06d3bc9738d6b1085d",
+      "repo_file": "assets/pbr_material/acg_pavingstones093/acg_pavingstones093_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_pavingstones093/acg_pavingstones093_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 776928,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "b73cb4f3620db07235d77c7991e394615041143dc64c1a6324573b5a89e8f86f",
+      "repo_file": "assets/pbr_material/acg_pavingstones093/acg_pavingstones093_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_pavingstones093/acg_pavingstones093_web.glb"
+    }
+  }
+}

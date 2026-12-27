@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_lortiella_froggatti_lortie",
+  "name": "Lortiella froggatti",
+  "name_ko": "Lortiella froggatti (스미소니언 역사 교량·건축)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Lortiella froggatti).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Lortiella froggatti).",
+  "category": "architecture",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "S",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:af2b9e5f-879b-46c6-8f63-9f1e87dde4e7/Lortiella_froggatti-20k-thumb.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Lortiella froggatti' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Lortiella froggatti' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 11136,
+    "triangles": 20000,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0364,
+        0,
+        -0.0062
+      ],
+      "max": [
+        0.0364,
+        0.0401,
+        0.0062
+      ],
+      "size": [
+        0.0727,
+        0.0401,
+        0.0124
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 99,780 B (20,000 tris) -> WEB 303,488 B (20,000 tris, meshopt) / VR 294,800 B (20,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "afd87e6321c4932b4349c0fc53744d6e3b841d7e6fd3239a159d78ec6c5a76e7",
+  "downloaded_at": "2026-12-27T05:54:39Z",
+  "verified_at": "2026-12-27T05:54:39Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "architecture",
+    "역사 교량·건축"
+  ],
+  "preview_image": "assets/architecture/si3d_lortiella_froggatti_lortie/preview.png",
+  "turntable_image": "assets/architecture/si3d_lortiella_froggatti_lortie/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 6544,
+      "vertices": 752,
+      "triangles": 1500,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "dd751b013a582f2c70dcfe1b73dd25bfe7829163e20cf6151788f9119895b8c2",
+      "repo_file": "assets/architecture/si3d_lortiella_froggatti_lortie/si3d_lortiella_froggatti_lortie_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/architecture/si3d_lortiella_froggatti_lortie/si3d_lortiella_froggatti_lortie_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 119684,
+      "vertices": 11134,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "3ffaba47765518bf9c87a2fca8b51074d13fb6fe94db6d45ea6c0b9086b969e7"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 113888,
+      "vertices": 11134,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "4b2dc6a9274f5c00bdeac8b9c9e3d01009da93f97b03bbd524dda57abf23d124"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 99780,
+      "vertices": 11136,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "afd87e6321c4932b4349c0fc53744d6e3b841d7e6fd3239a159d78ec6c5a76e7"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 294800,
+      "vertices": 11134,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "da9e942575136a97eb79e00e0541aec84527b61bb751440a04993ea687b8e658",
+      "repo_file": "assets/architecture/si3d_lortiella_froggatti_lortie/si3d_lortiella_froggatti_lortie_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/architecture/si3d_lortiella_froggatti_lortie/si3d_lortiella_froggatti_lortie_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 303488,
+      "vertices": 11134,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "8a92410e504ccabf3c09ef3e7ab180be3738ce4a87c05d564db1d8d5e51f3c56",
+      "repo_file": "assets/architecture/si3d_lortiella_froggatti_lortie/si3d_lortiella_froggatti_lortie_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/architecture/si3d_lortiella_froggatti_lortie/si3d_lortiella_froggatti_lortie_web.glb"
+    }
+  }
+}

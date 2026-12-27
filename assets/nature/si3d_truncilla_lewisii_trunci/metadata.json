@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_truncilla_lewisii_trunci",
+  "name": "Truncilla lewisii",
+  "name_ko": "Truncilla lewisii (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Truncilla lewisii).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Truncilla lewisii).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:425d5344-ae0c-4869-8c9c-ce0eb0fbfb6e/Truncilla_lewisii-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Truncilla lewisii' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Truncilla lewisii' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 66265,
+    "triangles": 124010,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0255,
+        0,
+        -0.0224
+      ],
+      "max": [
+        0.0255,
+        0.0269,
+        0.0224
+      ],
+      "size": [
+        0.051,
+        0.0269,
+        0.0448
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,071,648 B (124,010 tris) -> WEB 660,856 B (35,000 tris, meshopt) / VR 268,472 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "55d7fe311257bcb390080e8463f78d8330033ec7fe9c4dddd2fce56fc2c0ef09",
+  "downloaded_at": "2026-12-27T06:50:48Z",
+  "verified_at": "2026-12-27T06:50:48Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_truncilla_lewisii_trunci/preview.png",
+  "turntable_image": "assets/nature/si3d_truncilla_lewisii_trunci/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10288,
+      "vertices": 1242,
+      "triangles": 2480,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "82e59cfbea7fc2970f66254fa6c21b6d057e469ad25b175d84286e43912ba7e9",
+      "repo_file": "assets/nature/si3d_truncilla_lewisii_trunci/si3d_truncilla_lewisii_trunci_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_truncilla_lewisii_trunci/si3d_truncilla_lewisii_trunci_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 870488,
+      "vertices": 54188,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "dfbbdbd7b248851708a2126213bdb8c75cf1527f0f0979879335a1933b90c249"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1149864,
+      "vertices": 66259,
+      "triangles": 124010,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "5847725ee247a51ad238b25c98cfacbf1d365f39db1a3fa83334654ba627c1b7"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1071648,
+      "vertices": 66265,
+      "triangles": 124010,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "55d7fe311257bcb390080e8463f78d8330033ec7fe9c4dddd2fce56fc2c0ef09"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 268472,
+      "vertices": 8190,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "eab9d4eef0844a5f55495018f3c492c086f4a2e61e02f2225d1ca4ae121e2bba",
+      "repo_file": "assets/nature/si3d_truncilla_lewisii_trunci/si3d_truncilla_lewisii_trunci_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_truncilla_lewisii_trunci/si3d_truncilla_lewisii_trunci_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 660856,
+      "vertices": 20971,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "33c14bf84385525c6d3306a5d19ad1ad17943e91e1d83d7e7bbead4c9f63f461",
+      "repo_file": "assets/nature/si3d_truncilla_lewisii_trunci/si3d_truncilla_lewisii_trunci_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_truncilla_lewisii_trunci/si3d_truncilla_lewisii_trunci_web.glb"
+    }
+  }
+}

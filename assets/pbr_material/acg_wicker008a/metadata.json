@@ -1,0 +1,154 @@
+{
+  "asset_id": "acg_wicker008a",
+  "name": "Wicker008A PBR Material",
+  "name_ko": "Wicker008A PBR 재질 (4K CC0)",
+  "description": "Seamless CC0 PBR material set from ambientCG (Material; tags: 8, brown, light, wicker).",
+  "description_ko": "ambientCG 공개 CC0 PBR 텍스처 세트 (Material).",
+  "category": "pbr_material",
+  "subcategory": "material",
+  "asset_tier": "B",
+  "country": "DE",
+  "region": "Europe",
+  "location": "",
+  "provider": "ambientCG",
+  "author": "Lennart Demes (ambientCG)",
+  "source_url": "https://ambientcg.com/view?id=Wicker008A",
+  "original_download_url": "https://ambientcg.com/get?file=Wicker008A_2K-JPG.zip",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Wicker008A PBR Material' by Lennart Demes (ambientCG) via ambientCG (https://ambientcg.com/view?id=Wicker008A) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Wicker008A PBR Material' by Lennart Demes (ambientCG) via ambientCG (https://ambientcg.com/view?id=Wicker008A) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 23,400,473 B (8,832 tris) -> WEB 643,276 B (8,832 tris, meshopt) / VR 588,484 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "e69da2c03b131e9e1d3caa6dbf722061c445afd9316926710c5eb5e9be7bc030",
+  "downloaded_at": "2026-12-27T06:53:37Z",
+  "verified_at": "2026-12-27T06:53:37Z",
+  "tags": [
+    "ambientcg",
+    "wicker",
+    "4k",
+    "재질",
+    "8",
+    "pbr",
+    "텍스처",
+    "cc0",
+    "texture",
+    "light",
+    "brown"
+  ],
+  "preview_image": "assets/pbr_material/acg_wicker008a/preview.png",
+  "turntable_image": "assets/pbr_material/acg_wicker008a/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/acg_wicker008a/acg_wicker008a_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_wicker008a/acg_wicker008a_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1146640,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "cdf7f22a426dbabcb2f72addb1bdb9dda81e64d19e7567e52ae0a194a4dbd23b"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 4141640,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "2de553fe25ee3c36f3e11f8cebeb4c0f5f6778f7dd402bb60db14e72f50ccf5e"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 23400473,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "e69da2c03b131e9e1d3caa6dbf722061c445afd9316926710c5eb5e9be7bc030"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 588484,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "349faebb25a95272df044d054377c1e02dec5358cf9d623754cfd2365ab98cb4",
+      "repo_file": "assets/pbr_material/acg_wicker008a/acg_wicker008a_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_wicker008a/acg_wicker008a_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 643276,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "f58bc1e0e40f6b7446ff52dcf2b2a2e3515e189d705983ec3b347e405161959f",
+      "repo_file": "assets/pbr_material/acg_wicker008a/acg_wicker008a_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_wicker008a/acg_wicker008a_web.glb"
+    }
+  }
+}

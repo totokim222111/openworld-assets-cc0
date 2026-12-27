@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_bos_taurus_bos_ta",
+  "name": "Bos taurus",
+  "name_ko": "Bos taurus (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Bos taurus).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Bos taurus).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:46687699-4ac8-453f-bca9-6a99286f2211/Bos_taurus-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Bos taurus' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Bos taurus' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 82391,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.1812,
+        0,
+        -0.0606
+      ],
+      "max": [
+        0.1812,
+        0.2263,
+        0.0606
+      ],
+      "size": [
+        0.3625,
+        0.2263,
+        0.1212
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,567,500 B (150,000 tris) -> WEB 777,900 B (35,000 tris, meshopt) / VR 312,648 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "935ec687fdacb5a24567cba55ef3a2ddba1aaeb901dbf6df6377bf5ced716229",
+  "downloaded_at": "2026-12-27T06:26:35Z",
+  "verified_at": "2026-12-27T06:26:35Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_bos_taurus_bos_ta/preview.png",
+  "turntable_image": "assets/nature/si3d_bos_taurus_bos_ta/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 11444,
+      "vertices": 1501,
+      "triangles": 2998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "0441f4758eb2aff1e12cea4c41882a750f1d81b6dfa5458bfe423470f0c69531",
+      "repo_file": "assets/nature/si3d_bos_taurus_bos_ta/si3d_bos_taurus_bos_ta_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_bos_taurus_bos_ta/si3d_bos_taurus_bos_ta_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1124680,
+      "vertices": 57245,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "fd1d3e3d51b71d4235c9593e0b96666e27fe77a3a06cdeca638c5b91679bf885"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1666476,
+      "vertices": 82390,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "d58fbe3437aedd5b1b3de975e5302350087059d11f2d9a2ebf555fc2f79bad3a"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1567500,
+      "vertices": 82391,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "935ec687fdacb5a24567cba55ef3a2ddba1aaeb901dbf6df6377bf5ced716229"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 312648,
+      "vertices": 9112,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "d9c1ba24883b99fd3195d8a70de4361e321eb84cc2829cd0af94c097a877dbb1",
+      "repo_file": "assets/nature/si3d_bos_taurus_bos_ta/si3d_bos_taurus_bos_ta_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_bos_taurus_bos_ta/si3d_bos_taurus_bos_ta_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 777900,
+      "vertices": 23411,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "914f2bb231baf260decba60835f49ede2b13dd8b36375c6a78eed223b17ccb46",
+      "repo_file": "assets/nature/si3d_bos_taurus_bos_ta/si3d_bos_taurus_bos_ta_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_bos_taurus_bos_ta/si3d_bos_taurus_bos_ta_web.glb"
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_parreysia_nagpoorensis_parrey",
+  "name": "Parreysia nagpoorensis",
+  "name_ko": "Parreysia nagpoorensis (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Parreysia nagpoorensis).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Parreysia nagpoorensis).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:c6ccbfc5-eb4e-45fa-b32c-07785a6141f7/Parreysia_favidens-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Parreysia nagpoorensis' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Parreysia nagpoorensis' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 78840,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0298,
+        0,
+        -0.0086
+      ],
+      "max": [
+        0.0298,
+        0.0465,
+        0.0086
+      ],
+      "size": [
+        0.0596,
+        0.0465,
+        0.0172
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 929,892 B (150,000 tris) -> WEB 585,968 B (35,000 tris, meshopt) / VR 243,216 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "68f0f77aeff098ba2d3273f78fdfbe525ee1e2044ad7ce59629da14fb0622607",
+  "downloaded_at": "2026-12-27T06:44:44Z",
+  "verified_at": "2026-12-27T06:44:44Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_parreysia_nagpoorensis_parrey/preview.png",
+  "turntable_image": "assets/nature/si3d_parreysia_nagpoorensis_parrey/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 11544,
+      "vertices": 1502,
+      "triangles": 3000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "072ab4a3b5ab74fcd13904dd27dda862f2a188ccfc55f55e29d9432c44584882",
+      "repo_file": "assets/nature/si3d_parreysia_nagpoorensis_parrey/si3d_parreysia_nagpoorensis_parrey_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_parreysia_nagpoorensis_parrey/si3d_parreysia_nagpoorensis_parrey_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 683032,
+      "vertices": 53751,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "14bc861842e6b3ca36fbaff9a14175642cd874707d4e0b2c01d8f8702bcb0ca7"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1039236,
+      "vertices": 78830,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "be50e2fac21ec3f392cec21b482d98000bb842a86406152410e38bea17aa1865"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 929892,
+      "vertices": 78840,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "68f0f77aeff098ba2d3273f78fdfbe525ee1e2044ad7ce59629da14fb0622607"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 243216,
+      "vertices": 8064,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "c42eb5110534f00522341e50f9c8b6a43a5ad520ccb44ba11d458925cdb14553",
+      "repo_file": "assets/nature/si3d_parreysia_nagpoorensis_parrey/si3d_parreysia_nagpoorensis_parrey_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_parreysia_nagpoorensis_parrey/si3d_parreysia_nagpoorensis_parrey_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 585968,
+      "vertices": 20686,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "2722dd931eccff063c582619cec1ddd63878db6390cc7955eb2b846c1a8620b5",
+      "repo_file": "assets/nature/si3d_parreysia_nagpoorensis_parrey/si3d_parreysia_nagpoorensis_parrey_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_parreysia_nagpoorensis_parrey/si3d_parreysia_nagpoorensis_parrey_web.glb"
+    }
+  }
+}

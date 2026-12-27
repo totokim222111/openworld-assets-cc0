@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_spondylus_americanus_spondy",
+  "name": "Spondylus americanus",
+  "name_ko": "Spondylus americanus (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Spondylus americanus).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Spondylus americanus).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:05b86c6e-788c-4517-9702-bb01d292d990/Spondylus_americanus-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Spondylus americanus' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Spondylus americanus' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 89246,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.0108,
+        0,
+        -0.7529
+      ],
+      "max": [
+        1.0108,
+        2.095,
+        0.7529
+      ],
+      "size": [
+        2.0217,
+        2.095,
+        1.5057
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,770,156 B (150,000 tris) -> WEB 897,640 B (35,000 tris, meshopt) / VR 361,328 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "71b781755e875f484dd89bc10a95ccb170f54b4e5b62a02c86e1af156661b25e",
+  "downloaded_at": "2026-12-27T06:52:26Z",
+  "verified_at": "2026-12-27T06:52:26Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_spondylus_americanus_spondy/preview.png",
+  "turntable_image": "assets/nature/si3d_spondylus_americanus_spondy/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 13112,
+      "vertices": 1494,
+      "triangles": 2988,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "629c9603eacab31590add3c48751b3364c2835411976caa7c1ed17b97d361412",
+      "repo_file": "assets/nature/si3d_spondylus_americanus_spondy/si3d_spondylus_americanus_spondy_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_spondylus_americanus_spondy/si3d_spondylus_americanus_spondy_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1281116,
+      "vertices": 63635,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "c235820347c34d9c1a72a6bca63441aa4e95c028c42c30b3dc26a278b41a17fd"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1815732,
+      "vertices": 89245,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "6e89a1e9b03fb2b8fe9b1722d4ac0d6960eff61b2ee127c069c432e063eb2811"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1770156,
+      "vertices": 89246,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "71b781755e875f484dd89bc10a95ccb170f54b4e5b62a02c86e1af156661b25e"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 361328,
+      "vertices": 10947,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "2262c94e66ebb8a1a106d8eab3dbbd01667c555d02fdbb774d81a72c1b8e5bff",
+      "repo_file": "assets/nature/si3d_spondylus_americanus_spondy/si3d_spondylus_americanus_spondy_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_spondylus_americanus_spondy/si3d_spondylus_americanus_spondy_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 897640,
+      "vertices": 27121,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "40de80cb95b3bb873cad913796a3bc0058a4e5a75ce7baf723b8841987abbe69",
+      "repo_file": "assets/nature/si3d_spondylus_americanus_spondy/si3d_spondylus_americanus_spondy_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_spondylus_americanus_spondy/si3d_spondylus_americanus_spondy_web.glb"
+    }
+  }
+}

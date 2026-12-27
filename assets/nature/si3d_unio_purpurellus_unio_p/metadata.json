@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_unio_purpurellus_unio_p",
+  "name": "Unio purpurellus",
+  "name_ko": "Unio purpurellus (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Unio purpurellus).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Unio purpurellus).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:65e9d3e2-4fd6-4ae1-b3e1-bf03b9f1b0af/Unio_purpurellus-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Unio purpurellus' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Unio purpurellus' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 29691,
+    "triangles": 53092,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.018,
+        0,
+        -0.0078
+      ],
+      "max": [
+        0.018,
+        0.0147,
+        0.0078
+      ],
+      "size": [
+        0.036,
+        0.0147,
+        0.0157
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 875,024 B (53,092 tris) -> WEB 621,372 B (34,998 tris, meshopt) / VR 263,584 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "b57847a9a472e933861b937f249a3f5953b4f7e3f965022e48c28bd0ce9ace17",
+  "downloaded_at": "2026-12-27T06:41:37Z",
+  "verified_at": "2026-12-27T06:41:37Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_unio_purpurellus_unio_p/preview.png",
+  "turntable_image": "assets/nature/si3d_unio_purpurellus_unio_p/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 5148,
+      "vertices": 534,
+      "triangles": 1060,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "f003219852617cb8e67664207bdb183a7e80029809b6b7fc5905d77f7845fdae",
+      "repo_file": "assets/nature/si3d_unio_purpurellus_unio_p/si3d_unio_purpurellus_unio_p_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_unio_purpurellus_unio_p/si3d_unio_purpurellus_unio_p_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 654532,
+      "vertices": 29691,
+      "triangles": 53090,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "737314b7581333f32c7ed036e1ad2c48fee23610bcf5924d3cb52b075f31821d"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 904756,
+      "vertices": 29691,
+      "triangles": 53090,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "a077bc389515753fe28bf4f31fd293a220faae4ada991cd7dde80a6928c684b3"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 875024,
+      "vertices": 29691,
+      "triangles": 53092,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "b57847a9a472e933861b937f249a3f5953b4f7e3f965022e48c28bd0ce9ace17"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 263584,
+      "vertices": 8462,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "b333736b6974306730ef2e964b890e3a7224723e1d990913aa54153cd621415d",
+      "repo_file": "assets/nature/si3d_unio_purpurellus_unio_p/si3d_unio_purpurellus_unio_p_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_unio_purpurellus_unio_p/si3d_unio_purpurellus_unio_p_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 621372,
+      "vertices": 20518,
+      "triangles": 34998,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "66bd67e2ae178918912b2c450e4fe104ee6706e2298a948af2e1368ddc182164",
+      "repo_file": "assets/nature/si3d_unio_purpurellus_unio_p/si3d_unio_purpurellus_unio_p_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_unio_purpurellus_unio_p/si3d_unio_purpurellus_unio_p_web.glb"
+    }
+  }
+}

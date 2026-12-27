@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_lampsilis_cariosa_lampsi",
+  "name": "Lampsilis cariosa",
+  "name_ko": "Lampsilis cariosa (스미소니언 역사 공예·소품)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Lampsilis cariosa).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Lampsilis cariosa).",
+  "category": "prop",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:2be3e075-1be5-431b-9ced-69afade22cc7/Lampsilis_cariosa-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Lampsilis cariosa' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Lampsilis cariosa' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 62443,
+    "triangles": 116896,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0348,
+        0,
+        -0.0231
+      ],
+      "max": [
+        0.0348,
+        0.0226,
+        0.0231
+      ],
+      "size": [
+        0.0697,
+        0.0226,
+        0.0462
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 889,092 B (116,896 tris) -> WEB 365,368 B (15,000 tris, meshopt) / VR 153,884 B (5,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "454a8d206840f6ef8887e35d11408daee8e16beb3b941be953415ae1cbdd7ab7",
+  "downloaded_at": "2026-12-27T07:00:41Z",
+  "verified_at": "2026-12-27T07:00:41Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "prop",
+    "역사 공예·소품"
+  ],
+  "preview_image": "assets/prop/si3d_lampsilis_cariosa_lampsi/preview.png",
+  "turntable_image": "assets/prop/si3d_lampsilis_cariosa_lampsi/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 9364,
+      "vertices": 1170,
+      "triangles": 2336,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "f705294db0d348048fca64296bc25c1137a28e543acb1b964628f2ea5155a674",
+      "repo_file": "assets/prop/si3d_lampsilis_cariosa_lampsi/si3d_lampsilis_cariosa_lampsi_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/si3d_lampsilis_cariosa_lampsi/si3d_lampsilis_cariosa_lampsi_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 534508,
+      "vertices": 23537,
+      "triangles": 40000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "1279075e9d5fbe993151f159f3f45423ce5b5f754c03d3badf3afd966234a6c2"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 976108,
+      "vertices": 62434,
+      "triangles": 116894,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "2d679af321b7a3fa6ec86b42f166cf267ee17ab49f8ce0f8e07b5c0619577327"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 889092,
+      "vertices": 62443,
+      "triangles": 116896,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "454a8d206840f6ef8887e35d11408daee8e16beb3b941be953415ae1cbdd7ab7"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 153884,
+      "vertices": 3948,
+      "triangles": 5000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "a0a6e0b4ab604de2c702c9c3a2f0190d795c0051389866323abc26656bc22d6c",
+      "repo_file": "assets/prop/si3d_lampsilis_cariosa_lampsi/si3d_lampsilis_cariosa_lampsi_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/si3d_lampsilis_cariosa_lampsi/si3d_lampsilis_cariosa_lampsi_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 365368,
+      "vertices": 10195,
+      "triangles": 15000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "53970e36dc0a712f9d7382edf260501768f5ff8ac13cf5c2bf6da6ce62937d2b",
+      "repo_file": "assets/prop/si3d_lampsilis_cariosa_lampsi/si3d_lampsilis_cariosa_lampsi_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/si3d_lampsilis_cariosa_lampsi/si3d_lampsilis_cariosa_lampsi_web.glb"
+    }
+  }
+}

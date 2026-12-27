@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_vanda_coerulea_vanda_",
+  "name": "Vanda coerulea",
+  "name_ko": "Vanda coerulea (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Vanda coerulea).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Vanda coerulea).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:5b4f1c68-b5c1-4932-92ca-3119afa8af18/Vanda_coerulea-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Vanda coerulea' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Vanda coerulea' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 122722,
+    "triangles": 149999,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -3.6715,
+        0,
+        -2.9676
+      ],
+      "max": [
+        3.6715,
+        6.1283,
+        2.9676
+      ],
+      "size": [
+        7.3429,
+        6.1283,
+        5.9351
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 3,551,128 B (149,999 tris) -> WEB 1,754,320 B (34,977 tris, meshopt) / VR 1,049,880 B (26,843 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "dfcb865a962ba23deb22a22e2e95293763834f533055bda140ae742c5e5d24b3",
+  "downloaded_at": "2026-12-27T06:54:59Z",
+  "verified_at": "2026-12-27T06:54:59Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_vanda_coerulea_vanda_/preview.png",
+  "turntable_image": "assets/nature/si3d_vanda_coerulea_vanda_/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 20896,
+      "vertices": 1296,
+      "triangles": 2826,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "6705e39b68dc6ce537f320c462c640b42aab8de552da19bc7dde24d615280fb7",
+      "repo_file": "assets/nature/si3d_vanda_coerulea_vanda_/si3d_vanda_coerulea_vanda__collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_vanda_coerulea_vanda_/si3d_vanda_coerulea_vanda__collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2836152,
+      "vertices": 92948,
+      "triangles": 99993,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "8c4e3e5b3315a37946f0e853bb897ee0fe858efc531ee5cf3c457f2be2d4a207"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 3397752,
+      "vertices": 122701,
+      "triangles": 149987,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "72b412ec94a42cf4ceecc5787e14f74b7e7c5466509be74ae0c33e885e83efd5"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 3551128,
+      "vertices": 122722,
+      "triangles": 149999,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "dfcb865a962ba23deb22a22e2e95293763834f533055bda140ae742c5e5d24b3"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1049880,
+      "vertices": 37529,
+      "triangles": 26843,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "b8a6a994051e7742da4642b9cf40f7492289ff6559b6c53ca2c415bc1092ab27",
+      "repo_file": "assets/nature/si3d_vanda_coerulea_vanda_/si3d_vanda_coerulea_vanda__vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_vanda_coerulea_vanda_/si3d_vanda_coerulea_vanda__vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1754320,
+      "vertices": 44972,
+      "triangles": 34977,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "d0091c3800fb9f258fbddc5a16853a074077a3f137c9201d7e3ef2394575dbda",
+      "repo_file": "assets/nature/si3d_vanda_coerulea_vanda_/si3d_vanda_coerulea_vanda__web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_vanda_coerulea_vanda_/si3d_vanda_coerulea_vanda__web.glb"
+    }
+  }
+}

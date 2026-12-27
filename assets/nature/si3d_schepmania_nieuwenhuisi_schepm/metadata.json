@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_schepmania_nieuwenhuisi_schepm",
+  "name": "Schepmania nieuwenhuisi",
+  "name_ko": "Schepmania nieuwenhuisi (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Schepmania nieuwenhuisi).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Schepmania nieuwenhuisi).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:264781b2-b3d5-4b80-a4b3-ebd4bd5bd6f1/Schepmania_nieuwenhuisi-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Schepmania nieuwenhuisi' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Schepmania nieuwenhuisi' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 49589,
+    "triangles": 94606,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0282,
+        0,
+        -0.004
+      ],
+      "max": [
+        0.0282,
+        0.0334,
+        0.004
+      ],
+      "size": [
+        0.0564,
+        0.0334,
+        0.008
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 774,156 B (94,606 tris) -> WEB 554,424 B (35,000 tris, meshopt) / VR 226,936 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "6bdc10ec9f16f5e22579b1737aa38bbe59f9cb5d0b480c48aec2b766b30f096d",
+  "downloaded_at": "2026-12-27T06:44:21Z",
+  "verified_at": "2026-12-27T06:44:21Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_schepmania_nieuwenhuisi_schepm/preview.png",
+  "turntable_image": "assets/nature/si3d_schepmania_nieuwenhuisi_schepm/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 7816,
+      "vertices": 948,
+      "triangles": 1892,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "2eb04f7afac66053722edac2fc75533804a05bdc6ee24a91a7ab93fc8e9b7d20",
+      "repo_file": "assets/nature/si3d_schepmania_nieuwenhuisi_schepm/si3d_schepmania_nieuwenhuisi_schepm_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_schepmania_nieuwenhuisi_schepm/si3d_schepmania_nieuwenhuisi_schepm_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 627012,
+      "vertices": 49589,
+      "triangles": 94606,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "ac01e0e6cd9307e4b2093b349fa24695fda8ec436e3247e90dc903721c39fa9c"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 848588,
+      "vertices": 49589,
+      "triangles": 94606,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "b72c67639525886e752251cef64016668a80f0584ed163116e8bd58c4a9a3b33"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 774156,
+      "vertices": 49589,
+      "triangles": 94606,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "6bdc10ec9f16f5e22579b1737aa38bbe59f9cb5d0b480c48aec2b766b30f096d"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 226936,
+      "vertices": 7382,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "d86ff1dfc9b78ed45a2bdf9de71dfe95142e23bbfcb9674d9bf995011b18365b",
+      "repo_file": "assets/nature/si3d_schepmania_nieuwenhuisi_schepm/si3d_schepmania_nieuwenhuisi_schepm_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_schepmania_nieuwenhuisi_schepm/si3d_schepmania_nieuwenhuisi_schepm_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 554424,
+      "vertices": 19447,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "d4977d9cfa09d14fc0eaca5a451e39a0a7bfc6fd5d0a237f51ae2c60c58ec3dc",
+      "repo_file": "assets/nature/si3d_schepmania_nieuwenhuisi_schepm/si3d_schepmania_nieuwenhuisi_schepm_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_schepmania_nieuwenhuisi_schepm/si3d_schepmania_nieuwenhuisi_schepm_web.glb"
+    }
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "asset_id": "acg_bricks021",
+  "name": "Bricks021 PBR Material",
+  "name_ko": "Bricks021 PBR 재질 (4K CC0)",
+  "description": "Seamless CC0 PBR material set from ambientCG (Material; tags: 21, bricks, industrial, mortar, orange, wall).",
+  "description_ko": "ambientCG 공개 CC0 PBR 텍스처 세트 (Material).",
+  "category": "pbr_material",
+  "subcategory": "material",
+  "asset_tier": "B",
+  "country": "DE",
+  "region": "Europe",
+  "location": "",
+  "provider": "ambientCG",
+  "author": "Lennart Demes (ambientCG)",
+  "source_url": "https://ambientcg.com/view?id=Bricks021",
+  "original_download_url": "https://ambientcg.com/get?file=Bricks021_2K-JPG.zip",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Bricks021 PBR Material' by Lennart Demes (ambientCG) via ambientCG (https://ambientcg.com/view?id=Bricks021) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Bricks021 PBR Material' by Lennart Demes (ambientCG) via ambientCG (https://ambientcg.com/view?id=Bricks021) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 25,178,078 B (8,832 tris) -> WEB 851,200 B (8,832 tris, meshopt) / VR 740,804 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "5497aabea104266ef21ccf0faf1f2a2e8d2ae5b1f2865d2b36e50959025c318e",
+  "downloaded_at": "2026-12-27T06:22:02Z",
+  "verified_at": "2026-12-27T06:22:02Z",
+  "tags": [
+    "ambientcg",
+    "4k",
+    "재질",
+    "orange",
+    "pbr",
+    "bricks",
+    "wall",
+    "텍스처",
+    "industrial",
+    "mortar",
+    "21",
+    "texture",
+    "cc0"
+  ],
+  "preview_image": "assets/pbr_material/acg_bricks021/preview.png",
+  "turntable_image": "assets/pbr_material/acg_bricks021/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/acg_bricks021/acg_bricks021_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_bricks021/acg_bricks021_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1354564,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "ad52aaef08d689f8b0d0cd8dd560a3d09da5da0b517b1e5d2f338c89e7226dec"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5368992,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "2874b343d1dc79a8ed91a401af59c31eed93f024df271985550d2336e6a8153c"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 25178078,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "5497aabea104266ef21ccf0faf1f2a2e8d2ae5b1f2865d2b36e50959025c318e"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 740804,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "52b544f5a83128d4fdbc9bc988c6925d324fe90aeaf0d69157cbcf14f703d9ce",
+      "repo_file": "assets/pbr_material/acg_bricks021/acg_bricks021_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_bricks021/acg_bricks021_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 851200,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "3c17176946021813765c11b54cacb4f83a42fdf54fdef8219ea4845f1d7a1bf7",
+      "repo_file": "assets/pbr_material/acg_bricks021/acg_bricks021_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_bricks021/acg_bricks021_web.glb"
+    }
+  }
+}

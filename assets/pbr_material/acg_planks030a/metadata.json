@@ -1,0 +1,154 @@
+{
+  "asset_id": "acg_planks030a",
+  "name": "Planks030A PBR Material",
+  "name_ko": "Planks030A PBR 재질 (4K CC0)",
+  "description": "Seamless CC0 PBR material set from ambientCG (Material; tags: 30, plank, planks, wood).",
+  "description_ko": "ambientCG 공개 CC0 PBR 텍스처 세트 (Material).",
+  "category": "pbr_material",
+  "subcategory": "material",
+  "asset_tier": "B",
+  "country": "DE",
+  "region": "Europe",
+  "location": "",
+  "provider": "ambientCG",
+  "author": "Lennart Demes (ambientCG)",
+  "source_url": "https://ambientcg.com/view?id=Planks030A",
+  "original_download_url": "https://ambientcg.com/get?file=Planks030A_2K-JPG.zip",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Planks030A PBR Material' by Lennart Demes (ambientCG) via ambientCG (https://ambientcg.com/view?id=Planks030A) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Planks030A PBR Material' by Lennart Demes (ambientCG) via ambientCG (https://ambientcg.com/view?id=Planks030A) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 30,705,151 B (8,832 tris) -> WEB 841,304 B (8,832 tris, meshopt) / VR 714,772 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "514f9602b644c31b2eeaa03fc1efdea1a7055ed2d90b8e4c87bf42c5e89d0640",
+  "downloaded_at": "2026-12-27T05:38:06Z",
+  "verified_at": "2026-12-27T05:38:06Z",
+  "tags": [
+    "재질",
+    "ambientcg",
+    "planks",
+    "pbr",
+    "texture",
+    "텍스처",
+    "4k",
+    "wood",
+    "plank",
+    "cc0",
+    "30"
+  ],
+  "preview_image": "assets/pbr_material/acg_planks030a/preview.png",
+  "turntable_image": "assets/pbr_material/acg_planks030a/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/acg_planks030a/acg_planks030a_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_planks030a/acg_planks030a_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1344668,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "921c55fc70dbb1bb35f8a99d41c091f2de50465932bc3f1fba8ceb35276220e1"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5353752,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "5b300c5135ae9e36c5e0c711156b62a1cfd7ed294bf968219997e7e98cafb3de"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 30705151,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "514f9602b644c31b2eeaa03fc1efdea1a7055ed2d90b8e4c87bf42c5e89d0640"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 714772,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "4f5e85df93561a8286122ec6534c59804d6f962889fe9ef6ffa034c8f1a446b7",
+      "repo_file": "assets/pbr_material/acg_planks030a/acg_planks030a_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_planks030a/acg_planks030a_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 841304,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "90acd66cb13b828a363e3b9703a3b99459661ea5df41a79b8177bd7c7cc8018b",
+      "repo_file": "assets/pbr_material/acg_planks030a/acg_planks030a_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_planks030a/acg_planks030a_web.glb"
+    }
+  }
+}

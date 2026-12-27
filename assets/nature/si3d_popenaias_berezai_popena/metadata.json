@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_popenaias_berezai_popena",
+  "name": "Popenaias berezai",
+  "name_ko": "Popenaias berezai (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Popenaias berezai).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Popenaias berezai).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:a4f18389-f7f2-4657-9cdd-17545e715153/Popenaias_berezai-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Popenaias berezai' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Popenaias berezai' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 60700,
+    "triangles": 116204,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0267,
+        0,
+        -0.004
+      ],
+      "max": [
+        0.0267,
+        0.0288,
+        0.004
+      ],
+      "size": [
+        0.0533,
+        0.0288,
+        0.008
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 724,656 B (116,204 tris) -> WEB 534,092 B (35,000 tris, meshopt) / VR 218,588 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "2a4f331f19483df57220920f4b66c80523e87a3e21af72dba219e1da2ba9203a",
+  "downloaded_at": "2026-12-27T06:58:52Z",
+  "verified_at": "2026-12-27T06:58:52Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_popenaias_berezai_popena/preview.png",
+  "turntable_image": "assets/nature/si3d_popenaias_berezai_popena/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 9204,
+      "vertices": 1164,
+      "triangles": 2324,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "045bf4ec90b8236b968fdf02bef5334421eceb65ba3141a331b82d68676b8f2d",
+      "repo_file": "assets/nature/si3d_popenaias_berezai_popena/si3d_popenaias_berezai_popena_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_popenaias_berezai_popena/si3d_popenaias_berezai_popena_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 578856,
+      "vertices": 52593,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "12d02cd807bf6870c3645e542038148a24c47fc1f8c99b755c69e2c3b81d9d94"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 810080,
+      "vertices": 60694,
+      "triangles": 116202,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "4998ad8e6c8a403bc4eef05e1a1c1666dee6dd87a43ad261b17ce8f16a9881b6"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 724656,
+      "vertices": 60700,
+      "triangles": 116204,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "2a4f331f19483df57220920f4b66c80523e87a3e21af72dba219e1da2ba9203a"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 218588,
+      "vertices": 7417,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "7949317a83288642d526a5ee7f5eb85b764c03d2e6e7cea6879e8ebe71e90cd8",
+      "repo_file": "assets/nature/si3d_popenaias_berezai_popena/si3d_popenaias_berezai_popena_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_popenaias_berezai_popena/si3d_popenaias_berezai_popena_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 534092,
+      "vertices": 19597,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "326b82cf960a52b5102a86bf6b0462352ea4c140512958470d080855ec0da147",
+      "repo_file": "assets/nature/si3d_popenaias_berezai_popena/si3d_popenaias_berezai_popena_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_popenaias_berezai_popena/si3d_popenaias_berezai_popena_web.glb"
+    }
+  }
+}

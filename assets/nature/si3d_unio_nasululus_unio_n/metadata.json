@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_unio_nasululus_unio_n",
+  "name": "Unio nasululus",
+  "name_ko": "Unio nasululus (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Unio nasululus).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Unio nasululus).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:1d8849e3-5cd7-42e2-b475-a052bc8e2332/Unio_nasululus-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Unio nasululus' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Unio nasululus' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 27291,
+    "triangles": 50596,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0214,
+        0,
+        -0.0048
+      ],
+      "max": [
+        0.0214,
+        0.0173,
+        0.0048
+      ],
+      "size": [
+        0.0427,
+        0.0173,
+        0.0095
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 715,440 B (50,596 tris) -> WEB 555,472 B (35,000 tris, meshopt) / VR 224,828 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "522c7ab67abb69599dc02313aee9ec55083449d60486ccf9ca5179332cc10645",
+  "downloaded_at": "2026-12-27T06:50:23Z",
+  "verified_at": "2026-12-27T06:50:23Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_unio_nasululus_unio_n/preview.png",
+  "turntable_image": "assets/nature/si3d_unio_nasululus_unio_n/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 4948,
+      "vertices": 507,
+      "triangles": 1010,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "0be3b1f049c923d82e975d05e4d4f1045e3018c37a488b846119b8e4b11d7af2",
+      "repo_file": "assets/nature/si3d_unio_nasululus_unio_n/si3d_unio_nasululus_unio_n_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_unio_nasululus_unio_n/si3d_unio_nasululus_unio_n_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 528136,
+      "vertices": 27291,
+      "triangles": 50596,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "d8dfcce49f7dd723415ecb7002615486ea476756c1d6f0b799a473878c7304fa"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 748272,
+      "vertices": 27291,
+      "triangles": 50596,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "474efa2786129723107a662ad54c5407503cb4a10a9d007165602e46c586203d"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 715440,
+      "vertices": 27291,
+      "triangles": 50596,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "522c7ab67abb69599dc02313aee9ec55083449d60486ccf9ca5179332cc10645"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 224828,
+      "vertices": 7324,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "d192a74bab34f8eb4a6cd729fe814018931cce536e50db412c3818fe96e5636a",
+      "repo_file": "assets/nature/si3d_unio_nasululus_unio_n/si3d_unio_nasululus_unio_n_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_unio_nasululus_unio_n/si3d_unio_nasululus_unio_n_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 555472,
+      "vertices": 19357,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "e1727be06f2a357e1034f9231b85f2d34f898efa7bd30b55b3988a1cb33bd6b4",
+      "repo_file": "assets/nature/si3d_unio_nasululus_unio_n/si3d_unio_nasululus_unio_n_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_unio_nasululus_unio_n/si3d_unio_nasululus_unio_n_web.glb"
+    }
+  }
+}
