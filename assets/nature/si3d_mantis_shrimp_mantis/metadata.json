@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_mantis_shrimp_mantis",
+  "name": "Mantis shrimp",
+  "name_ko": "Mantis shrimp (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Mantis shrimp).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Mantis shrimp).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:62040f38-ba84-413b-9a24-5b9054e64759/mantis_shrimp-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Mantis shrimp' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Mantis shrimp' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 84715,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -4.9058,
+        0,
+        -3.7897
+      ],
+      "max": [
+        4.9058,
+        14.4826,
+        3.7897
+      ],
+      "size": [
+        9.8115,
+        14.4826,
+        7.5794
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 974,900 B (150,000 tris) -> WEB 675,228 B (35,000 tris, meshopt) / VR 279,484 B (11,999 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "c503dd17cf56fb5a33db6c0c9be524f5279947330a8333716c50bc47f98cd790",
+  "downloaded_at": "2026-12-27T15:14:33Z",
+  "verified_at": "2026-12-27T15:14:33Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_mantis_shrimp_mantis/preview.png",
+  "turntable_image": "assets/nature/si3d_mantis_shrimp_mantis/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 12008,
+      "vertices": 1514,
+      "triangles": 2995,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "266dd48f07fb6bd1505ab2d4eddf83ebd52600350754304c30f70147d354669c",
+      "repo_file": "assets/nature/si3d_mantis_shrimp_mantis/si3d_mantis_shrimp_mantis_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_mantis_shrimp_mantis/si3d_mantis_shrimp_mantis_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 722156,
+      "vertices": 59360,
+      "triangles": 99999,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "e037048ddb06c338ffacabced231db0b2ab7a28789cf749f2a35e8ce922b32c7"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1065636,
+      "vertices": 84697,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "c62bb03b7c95eaee3b5d11fd4b584c12d6395e5360c130a98f0eae499c7a3a65"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 974900,
+      "vertices": 84715,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "c503dd17cf56fb5a33db6c0c9be524f5279947330a8333716c50bc47f98cd790"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 279484,
+      "vertices": 9769,
+      "triangles": 11999,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "fa79d76b6fca3d6f8e553ed52afde29bb0046cc0e6c140da6904685d105c1cc5",
+      "repo_file": "assets/nature/si3d_mantis_shrimp_mantis/si3d_mantis_shrimp_mantis_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_mantis_shrimp_mantis/si3d_mantis_shrimp_mantis_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 675228,
+      "vertices": 24882,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "fb562ac26fbe10bbd351e2a9ee3606b2c5b20530540ea1a65eb42a16ad98b69f",
+      "repo_file": "assets/nature/si3d_mantis_shrimp_mantis/si3d_mantis_shrimp_mantis_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_mantis_shrimp_mantis/si3d_mantis_shrimp_mantis_web.glb"
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_mimachlamys_asperrima_mimach",
+  "name": "Mimachlamys asperrima",
+  "name_ko": "Mimachlamys asperrima (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Mimachlamys asperrima).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Mimachlamys asperrima).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:407a5ff5-c40b-414b-babc-39b51f7692cb/Mimachlamys_asperrima-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Mimachlamys asperrima' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Mimachlamys asperrima' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 78686,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0424,
+        0,
+        -0.009
+      ],
+      "max": [
+        0.0424,
+        0.0917,
+        0.009
+      ],
+      "size": [
+        0.0847,
+        0.0917,
+        0.0179
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,284,808 B (150,000 tris) -> WEB 661,012 B (35,000 tris, meshopt) / VR 261,676 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "487fccd7ded0554c3cc9106ddf0714700c6c616fc749881e3acdbbd510a01c03",
+  "downloaded_at": "2026-12-27T15:51:12Z",
+  "verified_at": "2026-12-27T15:51:12Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_mimachlamys_asperrima_mimach/preview.png",
+  "turntable_image": "assets/nature/si3d_mimachlamys_asperrima_mimach/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 11952,
+      "vertices": 1502,
+      "triangles": 3000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "1140deb4ffedda61d52bdc66ce8db7a8c95f25624cf18c39e7b41a6bfe644af9",
+      "repo_file": "assets/nature/si3d_mimachlamys_asperrima_mimach/si3d_mimachlamys_asperrima_mimach_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_mimachlamys_asperrima_mimach/si3d_mimachlamys_asperrima_mimach_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 888444,
+      "vertices": 53583,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "895f0355897cca1328f9b0672e8b8b8f9752c170139091227a533f3c122db30a"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1380684,
+      "vertices": 78682,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "08f03434fc1d65d32f911e4a33591c3163d2a5e38b2af06d3790187a659af3ec"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1284808,
+      "vertices": 78686,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "487fccd7ded0554c3cc9106ddf0714700c6c616fc749881e3acdbbd510a01c03"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 261676,
+      "vertices": 7548,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "6451eb22f20db94784f0cfa3e651166a224cae7e2313595a94fdf0b246980dc0",
+      "repo_file": "assets/nature/si3d_mimachlamys_asperrima_mimach/si3d_mimachlamys_asperrima_mimach_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_mimachlamys_asperrima_mimach/si3d_mimachlamys_asperrima_mimach_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 661012,
+      "vertices": 20348,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "a2b6bfacfe886020afc74da785e27692beb6c57bbc6c60f117e661fd7d11f8ca",
+      "repo_file": "assets/nature/si3d_mimachlamys_asperrima_mimach/si3d_mimachlamys_asperrima_mimach_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_mimachlamys_asperrima_mimach/si3d_mimachlamys_asperrima_mimach_web.glb"
+    }
+  }
+}

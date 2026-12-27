@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_plagiobrissus_grandis_plagio",
+  "name": "Plagiobrissus grandis",
+  "name_ko": "Plagiobrissus grandis (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Plagiobrissus grandis).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Plagiobrissus grandis).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:016da88d-1ec4-4df4-a72f-e3557131ec7a/Plagiobrissus_grandis-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Plagiobrissus grandis' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Plagiobrissus grandis' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 76863,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0841,
+        0,
+        -0.0326
+      ],
+      "max": [
+        0.0841,
+        0.1778,
+        0.0326
+      ],
+      "size": [
+        0.1682,
+        0.1778,
+        0.0652
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,418,276 B (150,000 tris) -> WEB 672,696 B (35,000 tris, meshopt) / VR 255,532 B (11,984 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "0f8e42914d92994dedddc076a3b1400be0dff5be0d4d50f3928cb8cee3a45c11",
+  "downloaded_at": "2026-12-27T15:51:21Z",
+  "verified_at": "2026-12-27T15:51:21Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_plagiobrissus_grandis_plagio/preview.png",
+  "turntable_image": "assets/nature/si3d_plagiobrissus_grandis_plagio/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 13352,
+      "vertices": 1501,
+      "triangles": 2989,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "e182af078193acc5e3cd7273e7a77bde59d0cd4a07454c5c1a0562da63f6aad6",
+      "repo_file": "assets/nature/si3d_plagiobrissus_grandis_plagio/si3d_plagiobrissus_grandis_plagio_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_plagiobrissus_grandis_plagio/si3d_plagiobrissus_grandis_plagio_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1012920,
+      "vertices": 51747,
+      "triangles": 99999,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "8695b1162f138a164a9d2394506cc93b8efb5de9d1f26b55ab7bc2b57da404d9"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1520720,
+      "vertices": 76863,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "788d2335ba00008c242cbbedd5957cdf1bb9a3cefaa998ab8a7eeaf0415297e5"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1418276,
+      "vertices": 76863,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "0f8e42914d92994dedddc076a3b1400be0dff5be0d4d50f3928cb8cee3a45c11"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 255532,
+      "vertices": 6538,
+      "triangles": 11984,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "59cb727d1ba54d4601ac188f1c38c616fd42a443259e74cc4b6ae19d4b32c6df",
+      "repo_file": "assets/nature/si3d_plagiobrissus_grandis_plagio/si3d_plagiobrissus_grandis_plagio_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_plagiobrissus_grandis_plagio/si3d_plagiobrissus_grandis_plagio_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 672696,
+      "vertices": 18690,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "a48fb7d5b5ebe6f54ef1ae9d62c140272d8dc4b915136d3fa2b307ce2c6f4d9a",
+      "repo_file": "assets/nature/si3d_plagiobrissus_grandis_plagio/si3d_plagiobrissus_grandis_plagio_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_plagiobrissus_grandis_plagio/si3d_plagiobrissus_grandis_plagio_web.glb"
+    }
+  }
+}

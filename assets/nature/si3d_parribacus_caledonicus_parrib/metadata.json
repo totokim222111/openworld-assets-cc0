@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_parribacus_caledonicus_parrib",
+  "name": "Parribacus caledonicus",
+  "name_ko": "Parribacus caledonicus (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Parribacus caledonicus).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Parribacus caledonicus).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:7b4311d2-e571-4f4b-8951-cd6776b97411/Parribacus_caledonicus-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Parribacus caledonicus' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Parribacus caledonicus' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 89714,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0717,
+        0,
+        -0.0487
+      ],
+      "max": [
+        0.0717,
+        0.0908,
+        0.0487
+      ],
+      "size": [
+        0.1435,
+        0.0908,
+        0.0974
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,841,076 B (150,000 tris) -> WEB 1,290,876 B (35,000 tris, meshopt) / VR 484,596 B (11,992 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "6e54a63546f019ad14b0cf80ba7b875f57c2f53bd00c8927c6a9e921735c2277",
+  "downloaded_at": "2026-12-27T15:21:37Z",
+  "verified_at": "2026-12-27T15:21:37Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_parribacus_caledonicus_parrib/preview.png",
+  "turntable_image": "assets/nature/si3d_parribacus_caledonicus_parrib/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 12952,
+      "vertices": 1446,
+      "triangles": 2968,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "fd7bce3ab3a07996a654334748f1799d526c0e6a6a2435a72f0e46bdcadbc80d",
+      "repo_file": "assets/nature/si3d_parribacus_caledonicus_parrib/si3d_parribacus_caledonicus_parrib_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_parribacus_caledonicus_parrib/si3d_parribacus_caledonicus_parrib_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2348204,
+      "vertices": 64259,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "896e9f7c80aadae9fb254a786d17f322fb83e550f3bfb23d4c339506803eaf7d"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2888892,
+      "vertices": 89712,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "ba92d32403cabb1483cc94e5273eb595694313964314db291afa928a8bf8cd96"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 2841076,
+      "vertices": 89714,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "6e54a63546f019ad14b0cf80ba7b875f57c2f53bd00c8927c6a9e921735c2277"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 484596,
+      "vertices": 11359,
+      "triangles": 11992,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "f52c9bba69bd3b5dabaf6a9c5b4b1ef90b0ca7f4dce3a79203e8c81731adc617",
+      "repo_file": "assets/nature/si3d_parribacus_caledonicus_parrib/si3d_parribacus_caledonicus_parrib_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_parribacus_caledonicus_parrib/si3d_parribacus_caledonicus_parrib_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1290876,
+      "vertices": 27783,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "61881f5e9efc72d48f14be7ae1f6b6217a0e70380d7fffb8823627947ce9f79d",
+      "repo_file": "assets/nature/si3d_parribacus_caledonicus_parrib/si3d_parribacus_caledonicus_parrib_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_parribacus_caledonicus_parrib/si3d_parribacus_caledonicus_parrib_web.glb"
+    }
+  }
+}

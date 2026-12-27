@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_quadrula_archeri_quadru",
+  "name": "Quadrula archeri",
+  "name_ko": "Quadrula archeri (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Quadrula archeri).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Quadrula archeri).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:5b1f4465-a7e7-48cd-8bff-45f85a842156/Quadrula_archeri-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Quadrula archeri' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Quadrula archeri' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 78264,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.017,
+        0,
+        -0.0187
+      ],
+      "max": [
+        0.017,
+        0.0111,
+        0.0187
+      ],
+      "size": [
+        0.034,
+        0.0111,
+        0.0374
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,011,316 B (150,000 tris) -> WEB 624,572 B (35,000 tris, meshopt) / VR 258,368 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "48d935fb49f5b6ce2e59c1b68b85dff41616060ada9b7a983957476bf5028c9b",
+  "downloaded_at": "2026-12-27T15:31:24Z",
+  "verified_at": "2026-12-27T15:31:24Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_quadrula_archeri_quadru/preview.png",
+  "turntable_image": "assets/nature/si3d_quadrula_archeri_quadru/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 11720,
+      "vertices": 1502,
+      "triangles": 3000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "25e360a6380c90b3dc9ddbcf46c8b044d512687078b69c56818b20f5de378977",
+      "repo_file": "assets/nature/si3d_quadrula_archeri_quadru/si3d_quadrula_archeri_quadru_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_quadrula_archeri_quadru/si3d_quadrula_archeri_quadru_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 762596,
+      "vertices": 53230,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "c1f63c7668ac2d3f591f4b262703d533deb8d481eb7ceaef0c880cf55e7a4947"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1126964,
+      "vertices": 78264,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "64537ac5980af8c46d6d60ff76e18ee4393f340c848db96401fa0e9f6185b0ae"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1011316,
+      "vertices": 78264,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "48d935fb49f5b6ce2e59c1b68b85dff41616060ada9b7a983957476bf5028c9b"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 258368,
+      "vertices": 7926,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "5f38d22e098c4906f0394a031faec4d4b4f01961b667d438e91028ddad5229fa",
+      "repo_file": "assets/nature/si3d_quadrula_archeri_quadru/si3d_quadrula_archeri_quadru_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_quadrula_archeri_quadru/si3d_quadrula_archeri_quadru_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 624572,
+      "vertices": 20353,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "e812ea308cd6b3993c4722150d58ddef32804ac692361632c2c405d29d3c9a0b",
+      "repo_file": "assets/nature/si3d_quadrula_archeri_quadru/si3d_quadrula_archeri_quadru_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_quadrula_archeri_quadru/si3d_quadrula_archeri_quadru_web.glb"
+    }
+  }
+}

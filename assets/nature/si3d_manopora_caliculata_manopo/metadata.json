@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_manopora_caliculata_manopo",
+  "name": "Manopora caliculata",
+  "name_ko": "Manopora caliculata (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Manopora caliculata).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Manopora caliculata).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:424151af-3e7d-4b5e-ab98-acb3e2bc34f3/Manopora_caliculata-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Manopora caliculata' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Manopora caliculata' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 89733,
+    "triangles": 149979,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0411,
+        0,
+        -0.062
+      ],
+      "max": [
+        0.0411,
+        0.1233,
+        0.062
+      ],
+      "size": [
+        0.0821,
+        0.1233,
+        0.1241
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,622,196 B (149,979 tris) -> WEB 1,183,684 B (34,991 tris, meshopt) / VR 450,972 B (11,999 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "63085e6368ed11e0361701503323ee4c11b727ca07b7a3c83000e47d0944dc01",
+  "downloaded_at": "2026-12-27T15:32:27Z",
+  "verified_at": "2026-12-27T15:32:27Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_manopora_caliculata_manopo/preview.png",
+  "turntable_image": "assets/nature/si3d_manopora_caliculata_manopo/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 13188,
+      "vertices": 1495,
+      "triangles": 2994,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "7e1daf03059a9b1ae2c70b0d7201c974fd1d7a73ef294b5e2a4930731068b334",
+      "repo_file": "assets/nature/si3d_manopora_caliculata_manopo/si3d_manopora_caliculata_manopo_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_manopora_caliculata_manopo/si3d_manopora_caliculata_manopo_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2034804,
+      "vertices": 64333,
+      "triangles": 99995,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "12c4f1b2615d5f5d88b0b5b5f1f966cf76cce74f65745781a9362e91aaf3f4e9"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2649488,
+      "vertices": 89730,
+      "triangles": 149978,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "29190f01f5c12bd0677b05f3e9606f26b0c8e9ca9fcc2b04810018f151fd7424"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 2622196,
+      "vertices": 89733,
+      "triangles": 149979,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "63085e6368ed11e0361701503323ee4c11b727ca07b7a3c83000e47d0944dc01"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 450972,
+      "vertices": 11431,
+      "triangles": 11999,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "83e52efd07e4939df93415a050502094ad8c67fce3544806018eeaea758182e6",
+      "repo_file": "assets/nature/si3d_manopora_caliculata_manopo/si3d_manopora_caliculata_manopo_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_manopora_caliculata_manopo/si3d_manopora_caliculata_manopo_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1183684,
+      "vertices": 27317,
+      "triangles": 34991,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "3579655032e6ffb48baedabf72b3647f64fd8b0ec8629f0509cdef0dabd57421",
+      "repo_file": "assets/nature/si3d_manopora_caliculata_manopo/si3d_manopora_caliculata_manopo_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_manopora_caliculata_manopo/si3d_manopora_caliculata_manopo_web.glb"
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_unio_fibrosus_unio_f",
+  "name": "Unio fibrosus",
+  "name_ko": "Unio fibrosus (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Unio fibrosus).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Unio fibrosus).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:cb149e54-41d6-4686-8bf5-1916cc578cbc/Unio_fibrosus-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Unio fibrosus' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Unio fibrosus' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 81264,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0437,
+        0,
+        -0.0172
+      ],
+      "max": [
+        0.0437,
+        0.0599,
+        0.0172
+      ],
+      "size": [
+        0.0875,
+        0.0599,
+        0.0343
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,249,668 B (150,000 tris) -> WEB 686,944 B (35,000 tris, meshopt) / VR 280,992 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "3751927ca55b63ffcfb1b2ab8b5da9bc7f2ca3d2fdd2227746a9a98b1ac5dc2d",
+  "downloaded_at": "2026-12-27T15:35:03Z",
+  "verified_at": "2026-12-27T15:35:03Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_unio_fibrosus_unio_f/preview.png",
+  "turntable_image": "assets/nature/si3d_unio_fibrosus_unio_f/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 12112,
+      "vertices": 1498,
+      "triangles": 3000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "82be6627f07a31aef79fad11856cc083b6f31e3137ac345005d901b273e1c628",
+      "repo_file": "assets/nature/si3d_unio_fibrosus_unio_f/si3d_unio_fibrosus_unio_f_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_unio_fibrosus_unio_f/si3d_unio_fibrosus_unio_f_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 857832,
+      "vertices": 56122,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "ba4ad1c151335af022f83021b5e1c76d489ca7e0502396550473d90ec2903929"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1334208,
+      "vertices": 81254,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "1dbeade86a0e817b1a02f39c5cc1ae6061f916b7d7081238d8155d02edd52c30"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1249668,
+      "vertices": 81264,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "3751927ca55b63ffcfb1b2ab8b5da9bc7f2ca3d2fdd2227746a9a98b1ac5dc2d"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 280992,
+      "vertices": 8700,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "8e6e0e0847f9930db6a7561f47bd4112f7d5d927cd628cdf8439e9aff34a728d",
+      "repo_file": "assets/nature/si3d_unio_fibrosus_unio_f/si3d_unio_fibrosus_unio_f_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_unio_fibrosus_unio_f/si3d_unio_fibrosus_unio_f_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 686944,
+      "vertices": 22466,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "9474a891bbf94e555dde6eb48422e4b457347b41b35e1b1b6cbe35651b2f8561",
+      "repo_file": "assets/nature/si3d_unio_fibrosus_unio_f/si3d_unio_fibrosus_unio_f_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_unio_fibrosus_unio_f/si3d_unio_fibrosus_unio_f_web.glb"
+    }
+  }
+}

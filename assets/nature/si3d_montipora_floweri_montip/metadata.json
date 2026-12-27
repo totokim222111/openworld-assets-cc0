@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_montipora_floweri_montip",
+  "name": "Montipora floweri",
+  "name_ko": "Montipora floweri (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Montipora floweri).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Montipora floweri).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:3733c44c-f97e-4441-9de5-0f92d6944edb/Montipora_floweri-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Montipora floweri' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Montipora floweri' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 84836,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0658,
+        0,
+        -0.0656
+      ],
+      "max": [
+        0.0658,
+        0.1001,
+        0.0656
+      ],
+      "size": [
+        0.1315,
+        0.1001,
+        0.1312
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,486,004 B (150,000 tris) -> WEB 1,100,408 B (35,000 tris, meshopt) / VR 423,220 B (11,998 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "3ee17bfa386ed01252a61d99222ea8999920a6cdb9aed1e9aa72a1a4d2075730",
+  "downloaded_at": "2026-12-27T15:21:24Z",
+  "verified_at": "2026-12-27T15:21:24Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_montipora_floweri_montip/preview.png",
+  "turntable_image": "assets/nature/si3d_montipora_floweri_montip/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 12396,
+      "vertices": 1492,
+      "triangles": 2998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "21d96dd95492e39bfacf07ab0dee5d9783be266dece0949c3d3ecd45244e7473",
+      "repo_file": "assets/nature/si3d_montipora_floweri_montip/si3d_montipora_floweri_montip_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_montipora_floweri_montip/si3d_montipora_floweri_montip_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1939724,
+      "vertices": 59441,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "ae458db557aa13904234c7a037e9d4bdbe3468e57f9ec0c4bb92297061439c0f"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2545504,
+      "vertices": 84835,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "f22d8c46db16f10d78f8e8587372e2ca9e2485c44fb27d169041662f853f39d4"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 2486004,
+      "vertices": 84836,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "3ee17bfa386ed01252a61d99222ea8999920a6cdb9aed1e9aa72a1a4d2075730"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 423220,
+      "vertices": 9262,
+      "triangles": 11998,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "cbe0d557d1cc70079b8b0339fecc8789fd538a36e25266a8e70c6429e1646607",
+      "repo_file": "assets/nature/si3d_montipora_floweri_montip/si3d_montipora_floweri_montip_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_montipora_floweri_montip/si3d_montipora_floweri_montip_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1100408,
+      "vertices": 23948,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "ce8141b8c1c36f9fe082ea648733b514f8828b90c744d0c6680ab0f1d7faa315",
+      "repo_file": "assets/nature/si3d_montipora_floweri_montip/si3d_montipora_floweri_montip_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_montipora_floweri_montip/si3d_montipora_floweri_montip_web.glb"
+    }
+  }
+}

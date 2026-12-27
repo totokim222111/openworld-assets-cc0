@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_scaphella_junonia_scaphe",
+  "name": "Scaphella junonia",
+  "name_ko": "Scaphella junonia (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Scaphella junonia).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Scaphella junonia).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:cdc9810f-2a5a-4a53-98ab-dfc3b6c90d42/Scaphella_junonia-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Scaphella junonia' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Scaphella junonia' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 79242,
+    "triangles": 149999,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0212,
+        0,
+        -0.0185
+      ],
+      "max": [
+        0.0212,
+        0.1141,
+        0.0185
+      ],
+      "size": [
+        0.0423,
+        0.1141,
+        0.037
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 949,204 B (149,999 tris) -> WEB 595,332 B (34,999 tris, meshopt) / VR 250,188 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "bb97f5adaac77c9df171c63c2bc45697eed0fc24919d38869be99ec1e1041cd1",
+  "downloaded_at": "2026-12-27T15:51:28Z",
+  "verified_at": "2026-12-27T15:51:28Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_scaphella_junonia_scaphe/preview.png",
+  "turntable_image": "assets/nature/si3d_scaphella_junonia_scaphe/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 11668,
+      "vertices": 1509,
+      "triangles": 2998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "0499f5a29d5681f3a445ba26f5ce59232339349cdb3d3059c4f6ca844cf02df2",
+      "repo_file": "assets/nature/si3d_scaphella_junonia_scaphe/si3d_scaphella_junonia_scaphe_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_scaphella_junonia_scaphe/si3d_scaphella_junonia_scaphe_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 656528,
+      "vertices": 54173,
+      "triangles": 99999,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "294a216a247bd1dd2d64c7013bfe782f7894f982b7977a958ed679e750d17be0"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1043084,
+      "vertices": 79238,
+      "triangles": 149999,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "8658fafbba6a0017c2825a6e619b121fe0872e0b05bdf13c11614d996606a86c"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 949204,
+      "vertices": 79242,
+      "triangles": 149999,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "bb97f5adaac77c9df171c63c2bc45697eed0fc24919d38869be99ec1e1041cd1"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 250188,
+      "vertices": 8308,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "98eca3d525d34426a7556ba34a9add9129fc2fc811c01e34f662b7721f5e9a43",
+      "repo_file": "assets/nature/si3d_scaphella_junonia_scaphe/si3d_scaphella_junonia_scaphe_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_scaphella_junonia_scaphe/si3d_scaphella_junonia_scaphe_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 595332,
+      "vertices": 21173,
+      "triangles": 34999,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "c4a44352c63fdea515e8757e5234e1fc79d0a584897706521a0d1c814fbbf40e",
+      "repo_file": "assets/nature/si3d_scaphella_junonia_scaphe/si3d_scaphella_junonia_scaphe_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_scaphella_junonia_scaphe/si3d_scaphella_junonia_scaphe_web.glb"
+    }
+  }
+}

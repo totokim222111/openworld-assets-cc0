@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_psammocora_columna_psammo",
+  "name": "Psammocora columna",
+  "name_ko": "Psammocora columna (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Psammocora columna).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Psammocora columna).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:1cc58b54-3543-44d7-9fec-6aa89a74c087/usnm_188-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Psammocora columna' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Psammocora columna' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 87270,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -116.3188,
+        0,
+        -173.6989
+      ],
+      "max": [
+        116.3188,
+        150.6807,
+        173.6989
+      ],
+      "size": [
+        232.6376,
+        150.6807,
+        347.3979
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 3,157,756 B (150,000 tris) -> WEB 1,328,220 B (34,976 tris, meshopt) / VR 474,476 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "e40f7d48614c5309c639da2f0d99fa8530887bb10f9fc97e3d483dc1fa720d97",
+  "downloaded_at": "2026-12-27T15:31:44Z",
+  "verified_at": "2026-12-27T15:31:44Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_psammocora_columna_psammo/preview.png",
+  "turntable_image": "assets/nature/si3d_psammocora_columna_psammo/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 12224,
+      "vertices": 1496,
+      "triangles": 2998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "322883e6a4ec1c6c6f6d8631a20f0d5bb79dfa569349fdb396a281f9911ba5db",
+      "repo_file": "assets/nature/si3d_psammocora_columna_psammo/si3d_psammocora_columna_psammo_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_psammocora_columna_psammo/si3d_psammocora_columna_psammo_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2636264,
+      "vertices": 61375,
+      "triangles": 99996,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "fa21d0aa2bcaa273ceb5e4311834391219d6723226800f81fc5c55ef08dec593"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 3212700,
+      "vertices": 87269,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "e276991223193a17166f28ff7bfdf01a68fc756b9087591219aff5cb7bb8f01c"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 3157756,
+      "vertices": 87270,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "e40f7d48614c5309c639da2f0d99fa8530887bb10f9fc97e3d483dc1fa720d97"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 474476,
+      "vertices": 10056,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "add0d69dab8de657174a96820c045500c1f6ffb52deda103f003306bff6661f2",
+      "repo_file": "assets/nature/si3d_psammocora_columna_psammo/si3d_psammocora_columna_psammo_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_psammocora_columna_psammo/si3d_psammocora_columna_psammo_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1328220,
+      "vertices": 24684,
+      "triangles": 34976,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "8ea81ce41429f59dcd21c4bfea983e8d817bb7f85d9f8a4972a54f73e587adc7",
+      "repo_file": "assets/nature/si3d_psammocora_columna_psammo/si3d_psammocora_columna_psammo_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_psammocora_columna_psammo/si3d_psammocora_columna_psammo_web.glb"
+    }
+  }
+}

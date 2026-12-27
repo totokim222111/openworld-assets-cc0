@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_u_scorpii_u_scor",
+  "name": "U Scorpii",
+  "name_ko": "U Scorpii (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (U Scorpii).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (U Scorpii).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:b9faba9c-71f0-4c31-8b3e-8e01d22195ca/UScorpii-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'U Scorpii' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'U Scorpii' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 91893,
+    "triangles": 149991,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -35.4775,
+        0,
+        -26.767
+      ],
+      "max": [
+        35.4775,
+        75.4449,
+        26.767
+      ],
+      "size": [
+        70.955,
+        75.4449,
+        53.534
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,493,888 B (149,991 tris) -> WEB 892,424 B (35,000 tris, meshopt) / VR 382,480 B (11,999 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "d409133ee2ef1de4353321fa654c3bc84de5e994df939094857d13cea9c024a1",
+  "downloaded_at": "2026-12-27T15:20:45Z",
+  "verified_at": "2026-12-27T15:20:45Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_u_scorpii_u_scor/preview.png",
+  "turntable_image": "assets/nature/si3d_u_scorpii_u_scor/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 12912,
+      "vertices": 1524,
+      "triangles": 2996,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "2f88239b106e16b5bafe6399fd2d67741b828f07ed74f6f0e0cbeaf56ab944af",
+      "repo_file": "assets/nature/si3d_u_scorpii_u_scor/si3d_u_scorpii_u_scor_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_u_scorpii_u_scor/si3d_u_scorpii_u_scor_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1072620,
+      "vertices": 65590,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "9603f14bd9a9ab364267dfd19129a6e7a0bb4e9b82ce727afd31d7daf379b9f1"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1533440,
+      "vertices": 91867,
+      "triangles": 149921,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "302e5422cff3021f336956f8a7fdc54d601bae719bb1b5970aa62f040b8fa048"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1493888,
+      "vertices": 91893,
+      "triangles": 149991,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "d409133ee2ef1de4353321fa654c3bc84de5e994df939094857d13cea9c024a1"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 382480,
+      "vertices": 12319,
+      "triangles": 11999,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "c7545afdb8bdf3adda3b66017d6ac98bd77931d985ad72933629c7c056cfbe71",
+      "repo_file": "assets/nature/si3d_u_scorpii_u_scor/si3d_u_scorpii_u_scor_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_u_scorpii_u_scor/si3d_u_scorpii_u_scor_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 892424,
+      "vertices": 29004,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "848b363b089f1578160eb7243bfc0e85cec7ed180289233d2153d541e556d440",
+      "repo_file": "assets/nature/si3d_u_scorpii_u_scor/si3d_u_scorpii_u_scor_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_u_scorpii_u_scor/si3d_u_scorpii_u_scor_web.glb"
+    }
+  }
+}

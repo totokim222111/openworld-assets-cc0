@@ -1,0 +1,155 @@
+{
+  "asset_id": "acg_carpet010",
+  "name": "Carpet010 PBR Material",
+  "name_ko": "Carpet010 PBR 재질 (4K CC0)",
+  "description": "Seamless CC0 PBR material set from ambientCG (Material; tags: 10, carpet, green, light, stripes).",
+  "description_ko": "ambientCG 공개 CC0 PBR 텍스처 세트 (Material).",
+  "category": "pbr_material",
+  "subcategory": "material",
+  "asset_tier": "B",
+  "country": "DE",
+  "region": "Europe",
+  "location": "",
+  "provider": "ambientCG",
+  "author": "Lennart Demes (ambientCG)",
+  "source_url": "https://ambientcg.com/view?id=Carpet010",
+  "original_download_url": "https://ambientcg.com/get?file=Carpet010_1K-JPG.zip",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Carpet010 PBR Material' by Lennart Demes (ambientCG) via ambientCG (https://ambientcg.com/view?id=Carpet010) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Carpet010 PBR Material' by Lennart Demes (ambientCG) via ambientCG (https://ambientcg.com/view?id=Carpet010) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 11,456,095 B (8,832 tris) -> WEB 1,606,652 B (8,832 tris, meshopt) / VR 1,445,516 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "2107b9fe6ec408ac8cce897ff5665839f3c77a3171e5f330ac613bdd8fda7705",
+  "downloaded_at": "2026-12-27T15:08:27Z",
+  "verified_at": "2026-12-27T15:08:27Z",
+  "tags": [
+    "pbr",
+    "light",
+    "4k",
+    "ambientcg",
+    "텍스처",
+    "cc0",
+    "texture",
+    "carpet",
+    "10",
+    "stripes",
+    "green",
+    "재질"
+  ],
+  "preview_image": "assets/pbr_material/acg_carpet010/preview.png",
+  "turntable_image": "assets/pbr_material/acg_carpet010/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/acg_carpet010/acg_carpet010_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_carpet010/acg_carpet010_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2110012,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "242edfa68a4a058b7ddabeb7e85a5b87e22636a028e65209b69f33bdcf21819f"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 7294208,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "f0763f0ef3c6f684a358183c051559dcbd0dce28f3fed9b1048d4ce762509530"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 11456095,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "2107b9fe6ec408ac8cce897ff5665839f3c77a3171e5f330ac613bdd8fda7705"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1445516,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "82fcdea5c7959ababe4ac5459bb050c309495276307cd8a56bc183d27d1f42fa",
+      "repo_file": "assets/pbr_material/acg_carpet010/acg_carpet010_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_carpet010/acg_carpet010_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1606652,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "3df67ecb60eb5a192007b421eae90f6055b87f19f54a7fce110d690b8f1c9b76",
+      "repo_file": "assets/pbr_material/acg_carpet010/acg_carpet010_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_carpet010/acg_carpet010_web.glb"
+    }
+  }
+}

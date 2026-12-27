@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_uniomerus_declivis_uniome",
+  "name": "Uniomerus declivis",
+  "name_ko": "Uniomerus declivis (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Uniomerus declivis).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Uniomerus declivis).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:e6359a85-7ba3-46e8-8114-3c84ba60d020/Uniomerus_declivis-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Uniomerus declivis' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Uniomerus declivis' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 23492,
+    "triangles": 44482,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0278,
+        0,
+        -0.0292
+      ],
+      "max": [
+        0.0278,
+        0.0131,
+        0.0292
+      ],
+      "size": [
+        0.0555,
+        0.0131,
+        0.0583
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 637,700 B (44,482 tris) -> WEB 539,836 B (35,000 tris, meshopt) / VR 220,372 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "62df4614dde1eefde9af42fef2a69e1e8ef13d4b1f4805083892c60336efc70d",
+  "downloaded_at": "2026-12-27T15:30:54Z",
+  "verified_at": "2026-12-27T15:30:54Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_uniomerus_declivis_uniome/preview.png",
+  "turntable_image": "assets/nature/si3d_uniomerus_declivis_uniome/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 4460,
+      "vertices": 446,
+      "triangles": 888,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "fbd473e6b2f1e1c2de16e0f77310e7eb9d524e2395aaa11c501da5fee4ee52cd",
+      "repo_file": "assets/nature/si3d_uniomerus_declivis_uniome/si3d_uniomerus_declivis_uniome_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_uniomerus_declivis_uniome/si3d_uniomerus_declivis_uniome_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 489868,
+      "vertices": 23487,
+      "triangles": 44482,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "9c7d8cf6c1ca55061a980fab2a0903f949105055c3412c369fa9fa1f53f9baeb"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 674076,
+      "vertices": 23487,
+      "triangles": 44482,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "5307f3b063fe29a18609ec01d315c0496122143dfab2fa0f314ba84ce8dcf3d9"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 637700,
+      "vertices": 23492,
+      "triangles": 44482,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "62df4614dde1eefde9af42fef2a69e1e8ef13d4b1f4805083892c60336efc70d"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 220372,
+      "vertices": 7139,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "75eecc25ae4a6ccef9ee215ee26f101a9fab5c3a73e2890a33bae700e1ca8a3f",
+      "repo_file": "assets/nature/si3d_uniomerus_declivis_uniome/si3d_uniomerus_declivis_uniome_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_uniomerus_declivis_uniome/si3d_uniomerus_declivis_uniome_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 539836,
+      "vertices": 18737,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "b8b2ffbf1f575817dabf00750075b3c979d147e3c3e0790d0cb97a34a3fb7f2c",
+      "repo_file": "assets/nature/si3d_uniomerus_declivis_uniome/si3d_uniomerus_declivis_uniome_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_uniomerus_declivis_uniome/si3d_uniomerus_declivis_uniome_web.glb"
+    }
+  }
+}

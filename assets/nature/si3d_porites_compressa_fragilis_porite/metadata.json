@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_porites_compressa_fragilis_porite",
+  "name": "Porites compressa fragilis",
+  "name_ko": "Porites compressa fragilis (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Porites compressa fragilis).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Porites compressa fragilis).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:687c4003-dcf0-41c2-995d-fa19f52889e3/Porites_compressa_fragilis-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Porites compressa fragilis' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Porites compressa fragilis' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 79169,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0229,
+        0,
+        -0.0174
+      ],
+      "max": [
+        0.0229,
+        0.0394,
+        0.0174
+      ],
+      "size": [
+        0.0459,
+        0.0394,
+        0.0347
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,590,384 B (150,000 tris) -> WEB 774,348 B (35,000 tris, meshopt) / VR 278,236 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "686fec5579155039a32d19ac8533fa475f3e7a9209a58bfaadbd25638823c009",
+  "downloaded_at": "2026-12-27T15:20:24Z",
+  "verified_at": "2026-12-27T15:20:24Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_porites_compressa_fragilis_porite/preview.png",
+  "turntable_image": "assets/nature/si3d_porites_compressa_fragilis_porite/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 12136,
+      "vertices": 1502,
+      "triangles": 3000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "8dc8d667f6fa85d53adacb76a0b145cb0c41e44bf9df0d2ad3982426c1e327e9",
+      "repo_file": "assets/nature/si3d_porites_compressa_fragilis_porite/si3d_porites_compressa_fragilis_porite_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_porites_compressa_fragilis_porite/si3d_porites_compressa_fragilis_porite_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1266984,
+      "vertices": 53995,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "ef59d1aade40852c885aac66c38aa8876d7a907803070831ae6a4af6339d59f5"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1681848,
+      "vertices": 79169,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "490793448e6f1cf28ace6c852a8943f5eef0bba6961e39d6c637a7beb6fe0389"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1590384,
+      "vertices": 79169,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "686fec5579155039a32d19ac8533fa475f3e7a9209a58bfaadbd25638823c009"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 278236,
+      "vertices": 7447,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "7288358fafd432f066424d625bbe55ba660c1485afdb5b12150bc11038d83363",
+      "repo_file": "assets/nature/si3d_porites_compressa_fragilis_porite/si3d_porites_compressa_fragilis_porite_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_porites_compressa_fragilis_porite/si3d_porites_compressa_fragilis_porite_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 774348,
+      "vertices": 20552,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "9dadeec34a720eae4df0e67679274ebe4e19bba03c3783ade5d8afce3beca21b",
+      "repo_file": "assets/nature/si3d_porites_compressa_fragilis_porite/si3d_porites_compressa_fragilis_porite_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_porites_compressa_fragilis_porite/si3d_porites_compressa_fragilis_porite_web.glb"
+    }
+  }
+}

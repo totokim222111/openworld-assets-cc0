@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_microporella_hyadesi_microp",
+  "name": "Microporella hyadesi",
+  "name_ko": "Microporella hyadesi (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Microporella hyadesi).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Microporella hyadesi).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:13610d76-04c4-494c-88a1-8d957df8c01e/Microporella_hyadesi-150k-1024-low.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Microporella hyadesi' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Microporella hyadesi' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 85995,
+    "triangles": 149999,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0491,
+        0,
+        -0.0301
+      ],
+      "max": [
+        0.0491,
+        0.0899,
+        0.0301
+      ],
+      "size": [
+        0.0982,
+        0.0899,
+        0.0602
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 97.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 941,344 B (149,999 tris) -> WEB 916,680 B (34,999 tris, meshopt) / VR 372,404 B (11,999 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "e4eac0f0566fe65b1fcd30d4c0032b26d5e9019acd6a094d597807d10265213c",
+  "downloaded_at": "2026-12-27T15:21:52Z",
+  "verified_at": "2026-12-27T15:21:52Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_microporella_hyadesi_microp/preview.png",
+  "turntable_image": "assets/nature/si3d_microporella_hyadesi_microp/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 12488,
+      "vertices": 1472,
+      "triangles": 2990,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "3c18280a3aade8aa56f68074db0bd200f87d303395a82b2a037bc0e7a9133956",
+      "repo_file": "assets/nature/si3d_microporella_hyadesi_microp/si3d_microporella_hyadesi_microp_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_microporella_hyadesi_microp/si3d_microporella_hyadesi_microp_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 778348,
+      "vertices": 60720,
+      "triangles": 99999,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "7107b7d0a0d03c15c448dabac155dc97f4f81812dfe27767e121cf8a1d126cd3"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1016216,
+      "vertices": 85975,
+      "triangles": 149999,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "f6a8a85776f157dc1e84a8b11a8d2c21da9a6fe0593e1a880385872240b76649"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 941344,
+      "vertices": 85995,
+      "triangles": 149999,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "e4eac0f0566fe65b1fcd30d4c0032b26d5e9019acd6a094d597807d10265213c"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 372404,
+      "vertices": 10256,
+      "triangles": 11999,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "be3a9c3c86ae1faba52277c9be62a6a113526b6f810acef4796681f7ca1a2a82",
+      "repo_file": "assets/nature/si3d_microporella_hyadesi_microp/si3d_microporella_hyadesi_microp_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_microporella_hyadesi_microp/si3d_microporella_hyadesi_microp_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 916680,
+      "vertices": 25745,
+      "triangles": 34999,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "c7c3fc96f47f5a0cb112e310d4942ba2057e002a602c59dce0fb6e6893942044",
+      "repo_file": "assets/nature/si3d_microporella_hyadesi_microp/si3d_microporella_hyadesi_microp_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_microporella_hyadesi_microp/si3d_microporella_hyadesi_microp_web.glb"
+    }
+  }
+}

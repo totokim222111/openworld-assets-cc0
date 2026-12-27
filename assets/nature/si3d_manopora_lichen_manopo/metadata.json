@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_manopora_lichen_manopo",
+  "name": "Manopora lichen",
+  "name_ko": "Manopora lichen (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Manopora lichen).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Manopora lichen).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:b7144484-d99d-46a3-9793-73bf0990b8a4/USNM_336-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Manopora lichen' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Manopora lichen' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 89922,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0556,
+        0,
+        -0.0639
+      ],
+      "max": [
+        0.0556,
+        0.1313,
+        0.0639
+      ],
+      "size": [
+        0.1111,
+        0.1313,
+        0.1278
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,745,268 B (150,000 tris) -> WEB 1,196,136 B (35,000 tris, meshopt) / VR 450,968 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "4a336a00fde6590783aafe1fc1901e086d6f9cfd90223e444f5bafeaa6c01891",
+  "downloaded_at": "2026-12-27T15:19:54Z",
+  "verified_at": "2026-12-27T15:19:54Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_manopora_lichen_manopo/preview.png",
+  "turntable_image": "assets/nature/si3d_manopora_lichen_manopo/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 12588,
+      "vertices": 1469,
+      "triangles": 2996,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "83fe10d72c82f100105e7f82732a8769c2db911736867625c337c6c2bfe9c176",
+      "repo_file": "assets/nature/si3d_manopora_lichen_manopo/si3d_manopora_lichen_manopo_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_manopora_lichen_manopo/si3d_manopora_lichen_manopo_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2154516,
+      "vertices": 64288,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "3193acf0fb1c68e8fa7f7142de0380f249a4061da1468d467c2323613a68ddf4"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2794820,
+      "vertices": 89921,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "f30ea4a719297cf2f63ee0c019c53b7a4c4fadab156bd3b8f09a3cf6fb426c7e"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 2745268,
+      "vertices": 89922,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "4a336a00fde6590783aafe1fc1901e086d6f9cfd90223e444f5bafeaa6c01891"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 450968,
+      "vertices": 10869,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "d3e582803d824c23efc321570df1c89ccc88d997b551e223b27b366b8ce874db",
+      "repo_file": "assets/nature/si3d_manopora_lichen_manopo/si3d_manopora_lichen_manopo_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_manopora_lichen_manopo/si3d_manopora_lichen_manopo_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1196136,
+      "vertices": 27017,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "6744f3641833f9d3b9282b61bc8a82d4a36f0249455f095a8e3fe8fc97bf7f66",
+      "repo_file": "assets/nature/si3d_manopora_lichen_manopo/si3d_manopora_lichen_manopo_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_manopora_lichen_manopo/si3d_manopora_lichen_manopo_web.glb"
+    }
+  }
+}

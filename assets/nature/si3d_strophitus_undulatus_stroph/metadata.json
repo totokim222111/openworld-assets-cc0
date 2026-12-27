@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_strophitus_undulatus_stroph",
+  "name": "Strophitus undulatus",
+  "name_ko": "Strophitus undulatus (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Strophitus undulatus).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Strophitus undulatus).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:f8d223d1-cc5c-4549-8076-c44abf9a030f/Strophitus_undulatus-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Strophitus undulatus' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Strophitus undulatus' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 78299,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0184,
+        0,
+        -0.029
+      ],
+      "max": [
+        0.0184,
+        0.016,
+        0.029
+      ],
+      "size": [
+        0.0368,
+        0.016,
+        0.0579
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,079,828 B (150,000 tris) -> WEB 607,752 B (35,000 tris, meshopt) / VR 242,536 B (11,992 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "ed339bff9d47091a970b812b49da68df22067f08fdddc0d8ae4e1719b29ee74c",
+  "downloaded_at": "2026-12-27T15:38:28Z",
+  "verified_at": "2026-12-27T15:38:28Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_strophitus_undulatus_stroph/preview.png",
+  "turntable_image": "assets/nature/si3d_strophitus_undulatus_stroph/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 11408,
+      "vertices": 1502,
+      "triangles": 3000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "f1e23d8407b9b63e5268f6d63518b8f0b710b95ff4be5cb4fa1730a9b97c445a",
+      "repo_file": "assets/nature/si3d_strophitus_undulatus_stroph/si3d_strophitus_undulatus_stroph_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_strophitus_undulatus_stroph/si3d_strophitus_undulatus_stroph_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 761012,
+      "vertices": 53221,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "11a293b1953cb67b3fa9250d9a44652ab69545621a4d77d64e2733149bb7f4e9"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1184704,
+      "vertices": 78299,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "53d0c07d60f3bd52fec005a051517b6545159cf3c9caa042fbee67465eb3dda4"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1079828,
+      "vertices": 78299,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "ed339bff9d47091a970b812b49da68df22067f08fdddc0d8ae4e1719b29ee74c"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 242536,
+      "vertices": 7432,
+      "triangles": 11992,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "3eb6854baa1cb96327037f2907843722c9aa4fd56ab5b4afa3d233c855b3242f",
+      "repo_file": "assets/nature/si3d_strophitus_undulatus_stroph/si3d_strophitus_undulatus_stroph_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_strophitus_undulatus_stroph/si3d_strophitus_undulatus_stroph_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 607752,
+      "vertices": 20016,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "114386ca356ee57c61a983b6bcf383e5e07d3924575757b6e0dd7569faa71ff1",
+      "repo_file": "assets/nature/si3d_strophitus_undulatus_stroph/si3d_strophitus_undulatus_stroph_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_strophitus_undulatus_stroph/si3d_strophitus_undulatus_stroph_web.glb"
+    }
+  }
+}

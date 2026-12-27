@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_stylaster_sanguineus_stylas",
+  "name": "Stylaster sanguineus",
+  "name_ko": "Stylaster sanguineus (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Stylaster sanguineus).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Stylaster sanguineus).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:6e2f027e-f89b-484b-b6c8-4a8df886ba8b/USNM_76600-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Stylaster sanguineus' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Stylaster sanguineus' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 103011,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -47.5862,
+        0,
+        -85.2773
+      ],
+      "max": [
+        47.5862,
+        38.4771,
+        85.2773
+      ],
+      "size": [
+        95.1725,
+        38.4771,
+        170.5547
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 3,382,220 B (150,000 tris) -> WEB 1,538,904 B (34,996 tris, meshopt) / VR 588,468 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "940ac835c4f639a070406ad8a4f968d7c2b6a395e85ebd968b725b25059f85c9",
+  "downloaded_at": "2026-12-27T15:49:18Z",
+  "verified_at": "2026-12-27T15:49:18Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_stylaster_sanguineus_stylas/preview.png",
+  "turntable_image": "assets/nature/si3d_stylaster_sanguineus_stylas/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 17536,
+      "vertices": 1321,
+      "triangles": 2956,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "04638b81b00f7dd1d964f0bd7d14e991403b8d64dea0c57848df53b4e0efdd8b",
+      "repo_file": "assets/nature/si3d_stylaster_sanguineus_stylas/si3d_stylaster_sanguineus_stylas_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_stylaster_sanguineus_stylas/si3d_stylaster_sanguineus_stylas_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2824112,
+      "vertices": 75963,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "2e568e04fc9cb5d742207d03d9e9c619c9aac828ef26ef924d49dafc8f7f8e09"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 3353504,
+      "vertices": 103010,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "cbb0e877bae6cdf6b50311c769e791ecfc1ae645a752a782eba64c964af8f66a"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 3382220,
+      "vertices": 103011,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "940ac835c4f639a070406ad8a4f968d7c2b6a395e85ebd968b725b25059f85c9"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 588468,
+      "vertices": 14825,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "a6a62373f628d16813ff4114fb3305dc2fbf35dc635d241d52d5ba70a9f3fa4a",
+      "repo_file": "assets/nature/si3d_stylaster_sanguineus_stylas/si3d_stylaster_sanguineus_stylas_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_stylaster_sanguineus_stylas/si3d_stylaster_sanguineus_stylas_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1538904,
+      "vertices": 33506,
+      "triangles": 34996,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "5049beffb197c6574c8c1effe8dfbb661625a2de53527446b58ea9269e61e7f0",
+      "repo_file": "assets/nature/si3d_stylaster_sanguineus_stylas/si3d_stylaster_sanguineus_stylas_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_stylaster_sanguineus_stylas/si3d_stylaster_sanguineus_stylas_web.glb"
+    }
+  }
+}

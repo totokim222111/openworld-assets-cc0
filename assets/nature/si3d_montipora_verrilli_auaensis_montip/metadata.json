@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_montipora_verrilli_auaensis_montip",
+  "name": "Montipora verrilli auaensis",
+  "name_ko": "Montipora verrilli auaensis (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Montipora verrilli auaensis).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Montipora verrilli auaensis).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:55a132d0-545e-4494-83bc-c641ebee8121/Montipora_verrilli_auaensis-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Montipora verrilli auaensis' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Montipora verrilli auaensis' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 86651,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0486,
+        0,
+        -0.0331
+      ],
+      "max": [
+        0.0486,
+        0.0856,
+        0.0331
+      ],
+      "size": [
+        0.0972,
+        0.0856,
+        0.0663
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,354,836 B (150,000 tris) -> WEB 1,072,464 B (35,000 tris, meshopt) / VR 419,040 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "cc7582812705434fd2bd405fb38771010af39f3d924bdafb0acc97d14bbf964b",
+  "downloaded_at": "2026-12-27T15:21:08Z",
+  "verified_at": "2026-12-27T15:21:08Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_montipora_verrilli_auaensis_montip/preview.png",
+  "turntable_image": "assets/nature/si3d_montipora_verrilli_auaensis_montip/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 12524,
+      "vertices": 1498,
+      "triangles": 2998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "563aa905089a8c18d2c9f47963caa941b14ad1641c5ccef74db7fcf63a055dcc",
+      "repo_file": "assets/nature/si3d_montipora_verrilli_auaensis_montip/si3d_montipora_verrilli_auaensis_montip_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_montipora_verrilli_auaensis_montip/si3d_montipora_verrilli_auaensis_montip_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1783904,
+      "vertices": 61123,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "03164a8be44b92ca2e9af4e3a175fa37249298e9e0853649201d03243c44683c"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2401456,
+      "vertices": 86647,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "19505ec32bec57e24521d380d03ace9293cadc46c14c128c718400b8a01bf750"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 2354836,
+      "vertices": 86651,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "cc7582812705434fd2bd405fb38771010af39f3d924bdafb0acc97d14bbf964b"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 419040,
+      "vertices": 9854,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "750a18898adbb0753cf520f0f8451af9ebc7fdacf843a86e2009b5b29b16eff0",
+      "repo_file": "assets/nature/si3d_montipora_verrilli_auaensis_montip/si3d_montipora_verrilli_auaensis_montip_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_montipora_verrilli_auaensis_montip/si3d_montipora_verrilli_auaensis_montip_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1072464,
+      "vertices": 25146,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "0f74c3c748657529f0cb045a42346a74bdb627ae8a6a4a40f1518ea79352ee74",
+      "repo_file": "assets/nature/si3d_montipora_verrilli_auaensis_montip/si3d_montipora_verrilli_auaensis_montip_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_montipora_verrilli_auaensis_montip/si3d_montipora_verrilli_auaensis_montip_web.glb"
+    }
+  }
+}

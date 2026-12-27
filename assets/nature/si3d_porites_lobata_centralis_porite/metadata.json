@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_porites_lobata_centralis_porite",
+  "name": "Porites lobata centralis",
+  "name_ko": "Porites lobata centralis (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Porites lobata centralis).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Porites lobata centralis).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:b979a3f8-64bf-4d83-ac76-e67d126a94be/Porites_lobata_centralis-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Porites lobata centralis' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Porites lobata centralis' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 81757,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0454,
+        0,
+        -0.0373
+      ],
+      "max": [
+        0.0454,
+        0.056,
+        0.0373
+      ],
+      "size": [
+        0.0908,
+        0.056,
+        0.0747
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,285,464 B (150,000 tris) -> WEB 975,600 B (35,000 tris, meshopt) / VR 373,156 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "eaebbd3046a7b4109c3401d2fcd4fe5aafbf398bda9e667b570eb833783efa34",
+  "downloaded_at": "2026-12-27T15:25:43Z",
+  "verified_at": "2026-12-27T15:25:43Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_porites_lobata_centralis_porite/preview.png",
+  "turntable_image": "assets/nature/si3d_porites_lobata_centralis_porite/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 12276,
+      "vertices": 1499,
+      "triangles": 2996,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "387518cad5797b42ef56d7d3c179e2f76bbfa76d630001be3423c5ed91ef1959",
+      "repo_file": "assets/nature/si3d_porites_lobata_centralis_porite/si3d_porites_lobata_centralis_porite_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_porites_lobata_centralis_porite/si3d_porites_lobata_centralis_porite_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1836408,
+      "vertices": 56491,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "91f0ce2121b77084a98340346ea8d514e92e74758693099b01189c601ea0b2d0"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2362344,
+      "vertices": 81757,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "37806615b5fc1e46ee72c056712216fb1b5b65e896488bf19e5e018934edd6ef"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 2285464,
+      "vertices": 81757,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "eaebbd3046a7b4109c3401d2fcd4fe5aafbf398bda9e667b570eb833783efa34"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 373156,
+      "vertices": 8331,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "bf074fc4b1a298713cd81a838ee1566470b73c2f08518c879ce7116f331ff64c",
+      "repo_file": "assets/nature/si3d_porites_lobata_centralis_porite/si3d_porites_lobata_centralis_porite_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_porites_lobata_centralis_porite/si3d_porites_lobata_centralis_porite_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 975600,
+      "vertices": 22067,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "6a6176ce33a63ebed3d6f8bbd8b68dad46d9a53c7e93e784469aac0173fcc177",
+      "repo_file": "assets/nature/si3d_porites_lobata_centralis_porite/si3d_porites_lobata_centralis_porite_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_porites_lobata_centralis_porite/si3d_porites_lobata_centralis_porite_web.glb"
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_obovaria_jacksoniana_obovar",
+  "name": "Obovaria jacksoniana",
+  "name_ko": "Obovaria jacksoniana (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Obovaria jacksoniana).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Obovaria jacksoniana).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:7f4c55b3-c109-44f1-9662-fc29a3deacdc/Obovaria_jacksoniana-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Obovaria jacksoniana' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Obovaria jacksoniana' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 30130,
+    "triangles": 57060,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0164,
+        0,
+        -0.0129
+      ],
+      "max": [
+        0.0164,
+        0.0121,
+        0.0129
+      ],
+      "size": [
+        0.0327,
+        0.0121,
+        0.0257
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 764,460 B (57,060 tris) -> WEB 578,744 B (35,000 tris, meshopt) / VR 238,436 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "655192c142cd651dcc0a2de22f0290630d140f6741775d73005d347b9b9d452f",
+  "downloaded_at": "2026-12-27T15:43:50Z",
+  "verified_at": "2026-12-27T15:43:50Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_obovaria_jacksoniana_obovar/preview.png",
+  "turntable_image": "assets/nature/si3d_obovaria_jacksoniana_obovar/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 5320,
+      "vertices": 572,
+      "triangles": 1140,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b98f6c6012654eed8264c3effa18d29b97645d46778858ee00a8bbb01e444b5a",
+      "repo_file": "assets/nature/si3d_obovaria_jacksoniana_obovar/si3d_obovaria_jacksoniana_obovar_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_obovaria_jacksoniana_obovar/si3d_obovaria_jacksoniana_obovar_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 585152,
+      "vertices": 30130,
+      "triangles": 57060,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "90a10a10a4679c22ca76998b03a3af8f0959ba10c81779faea749b2b01a9c262"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 813880,
+      "vertices": 30130,
+      "triangles": 57060,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "b0eb4ea2472bd45ac853ad14e50c79fa49363319cf2755fb345b9b2b817c70bc"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 764460,
+      "vertices": 30130,
+      "triangles": 57060,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "655192c142cd651dcc0a2de22f0290630d140f6741775d73005d347b9b9d452f"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 238436,
+      "vertices": 7340,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "21845aec460765737f5d24c51461b19fd145f92bbdb475edfa60b767a66674e2",
+      "repo_file": "assets/nature/si3d_obovaria_jacksoniana_obovar/si3d_obovaria_jacksoniana_obovar_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_obovaria_jacksoniana_obovar/si3d_obovaria_jacksoniana_obovar_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 578744,
+      "vertices": 19066,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "29aa478f881526d10e85dfd810a6e77e13f4d7538887c205362d35cf5dfe3d81",
+      "repo_file": "assets/nature/si3d_obovaria_jacksoniana_obovar/si3d_obovaria_jacksoniana_obovar_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_obovaria_jacksoniana_obovar/si3d_obovaria_jacksoniana_obovar_web.glb"
+    }
+  }
+}

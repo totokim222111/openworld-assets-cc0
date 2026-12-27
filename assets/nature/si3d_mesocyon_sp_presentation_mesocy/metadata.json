@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_mesocyon_sp_presentation_mesocy",
+  "name": "Mesocyon sp: presentation",
+  "name_ko": "Mesocyon sp: presentation (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Mesocyon sp: presentation).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Mesocyon sp: presentation).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:e56fbb2f-b902-4b54-a897-15bb4fda97fd/Mesocyon_sp-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Mesocyon sp: presentation' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Mesocyon sp: presentation' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 82831,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0766,
+        0,
+        -0.0296
+      ],
+      "max": [
+        0.0766,
+        0.0801,
+        0.0296
+      ],
+      "size": [
+        0.1533,
+        0.0801,
+        0.0592
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,904,436 B (150,000 tris) -> WEB 896,380 B (35,000 tris, meshopt) / VR 351,148 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "f8d36f79386c6fa92657a561c3fec7547aae1b12155ecfa1fd22dc0d56e82d71",
+  "downloaded_at": "2026-12-27T15:53:57Z",
+  "verified_at": "2026-12-27T15:53:57Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_mesocyon_sp_presentation_mesocy/preview.png",
+  "turntable_image": "assets/nature/si3d_mesocyon_sp_presentation_mesocy/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 11900,
+      "vertices": 1494,
+      "triangles": 3000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "bd3d6698b0b082e265d4f73a4a6c0c4a5df02915fa9a4ae42998cd107b6fe6c5",
+      "repo_file": "assets/nature/si3d_mesocyon_sp_presentation_mesocy/si3d_mesocyon_sp_presentation_mesocy_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_mesocyon_sp_presentation_mesocy/si3d_mesocyon_sp_presentation_mesocy_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1424700,
+      "vertices": 57647,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "665f99dafbc546eea5fd58b542f16053baffca403863961ea1b7b552f9e1ae3c"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1983696,
+      "vertices": 82827,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "0a6fac26bf9359bbe7b6157d1b1875e7a450836fb6778b0f502ff4314f024cb5"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1904436,
+      "vertices": 82831,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "f8d36f79386c6fa92657a561c3fec7547aae1b12155ecfa1fd22dc0d56e82d71"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 351148,
+      "vertices": 9152,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "2eff9fa237d332b0f9963e3d13c10d3566da5a86b27b93cac172c69da9fcd372",
+      "repo_file": "assets/nature/si3d_mesocyon_sp_presentation_mesocy/si3d_mesocyon_sp_presentation_mesocy_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_mesocyon_sp_presentation_mesocy/si3d_mesocyon_sp_presentation_mesocy_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 896380,
+      "vertices": 23567,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "18e9027ed49775c4fc166d52aae6ef9da38a7722d67ed9d43a35e3e8c67774c0",
+      "repo_file": "assets/nature/si3d_mesocyon_sp_presentation_mesocy/si3d_mesocyon_sp_presentation_mesocy_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_mesocyon_sp_presentation_mesocy/si3d_mesocyon_sp_presentation_mesocy_web.glb"
+    }
+  }
+}

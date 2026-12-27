@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_modellnaia_siamensis_modell",
+  "name": "Modellnaia siamensis",
+  "name_ko": "Modellnaia siamensis (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Modellnaia siamensis).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Modellnaia siamensis).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:4aab609c-304d-40e0-b3a3-93d16ae1f732/Modellnaia_siamensis-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Modellnaia siamensis' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Modellnaia siamensis' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 61935,
+    "triangles": 112320,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0211,
+        0,
+        -0.0064
+      ],
+      "max": [
+        0.0211,
+        0.0331,
+        0.0064
+      ],
+      "size": [
+        0.0421,
+        0.0331,
+        0.0128
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,104,552 B (112,320 tris) -> WEB 697,500 B (35,000 tris, meshopt) / VR 294,028 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "1b7bf997ab17030915b9357287ec6b0751d0c22624bdd63895cb095204240e42",
+  "downloaded_at": "2026-12-27T15:35:19Z",
+  "verified_at": "2026-12-27T15:35:19Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_modellnaia_siamensis_modell/preview.png",
+  "turntable_image": "assets/nature/si3d_modellnaia_siamensis_modell/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 9204,
+      "vertices": 1125,
+      "triangles": 2246,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "51b07a196207d083aeec7add12187858c492109806fa49cf8cc2f1f1caeb2635",
+      "repo_file": "assets/nature/si3d_modellnaia_siamensis_modell/si3d_modellnaia_siamensis_modell_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_modellnaia_siamensis_modell/si3d_modellnaia_siamensis_modell_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 865628,
+      "vertices": 55691,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "779b008b23d49abb98ba36eaca147d2f62e1e50fb0b7cf23804a4db1342536ad"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1177668,
+      "vertices": 61930,
+      "triangles": 112320,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "4447898c3b5ebc9bd60c093dd73b2180be324a0640e82caa192b93ac5345d898"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1104552,
+      "vertices": 61935,
+      "triangles": 112320,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "1b7bf997ab17030915b9357287ec6b0751d0c22624bdd63895cb095204240e42"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 294028,
+      "vertices": 8614,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "f97d892c06941c2efccf0a7042a8d159accd1200c950780157432989869c048c",
+      "repo_file": "assets/nature/si3d_modellnaia_siamensis_modell/si3d_modellnaia_siamensis_modell_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_modellnaia_siamensis_modell/si3d_modellnaia_siamensis_modell_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 697500,
+      "vertices": 22061,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "fdb7b5284431ad8bf5e5c29df6450d02307a8b6ca69c26eeaf70b97abe4aebc0",
+      "repo_file": "assets/nature/si3d_modellnaia_siamensis_modell/si3d_modellnaia_siamensis_modell_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_modellnaia_siamensis_modell/si3d_modellnaia_siamensis_modell_web.glb"
+    }
+  }
+}

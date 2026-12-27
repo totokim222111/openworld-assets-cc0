@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_unio_biemarginatus_unio_b",
+  "name": "Unio biemarginatus",
+  "name_ko": "Unio biemarginatus (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Unio biemarginatus).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Unio biemarginatus).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:e2652616-0df2-4774-89dd-d0bbf61903b0/Unio_biemarginatus-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Unio biemarginatus' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Unio biemarginatus' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 21372,
+    "triangles": 38264,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0136,
+        0,
+        -0.0098
+      ],
+      "max": [
+        0.0136,
+        0.0312,
+        0.0098
+      ],
+      "size": [
+        0.0272,
+        0.0312,
+        0.0195
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 832,512 B (38,264 tris) -> WEB 615,636 B (35,000 tris, meshopt) / VR 258,360 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "1a74bb9458bc8d8a718553909b6f690045923e63e4b32bc19d3b66e1e401ab54",
+  "downloaded_at": "2026-12-27T15:36:15Z",
+  "verified_at": "2026-12-27T15:36:15Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_unio_biemarginatus_unio_b/preview.png",
+  "turntable_image": "assets/nature/si3d_unio_biemarginatus_unio_b/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 4188,
+      "vertices": 385,
+      "triangles": 764,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c7c3596ef9d5c3f65f2d2015bf711375b561f46899946176316f6bb96418c9f9",
+      "repo_file": "assets/nature/si3d_unio_biemarginatus_unio_b/si3d_unio_biemarginatus_unio_b_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_unio_biemarginatus_unio_b/si3d_unio_biemarginatus_unio_b_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 601308,
+      "vertices": 21372,
+      "triangles": 38262,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "eed03c4b186e6f8d3f794dd05ef2ba8ff57b2bfef0fa8b19a55cdc9e1ea67523"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 854812,
+      "vertices": 21372,
+      "triangles": 38262,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "93a2d7ebaa1df0aa9caa59d452c5072aaf8338ceb634b716703394201b85e975"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 832512,
+      "vertices": 21372,
+      "triangles": 38264,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "1a74bb9458bc8d8a718553909b6f690045923e63e4b32bc19d3b66e1e401ab54"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 258360,
+      "vertices": 7779,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "2f6b62e1f65ecb5ab118662d1046ca9296f0c072766a0c23444175831cd899d3",
+      "repo_file": "assets/nature/si3d_unio_biemarginatus_unio_b/si3d_unio_biemarginatus_unio_b_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_unio_biemarginatus_unio_b/si3d_unio_biemarginatus_unio_b_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 615636,
+      "vertices": 19720,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "ddf385bb902f4f49d79ffb509b16187271b97554d0bcf539426f276a9c139b13",
+      "repo_file": "assets/nature/si3d_unio_biemarginatus_unio_b/si3d_unio_biemarginatus_unio_b_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_unio_biemarginatus_unio_b/si3d_unio_biemarginatus_unio_b_web.glb"
+    }
+  }
+}

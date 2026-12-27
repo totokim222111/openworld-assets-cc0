@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_pleurobema_coccineum_pleuro",
+  "name": "Pleurobema coccineum",
+  "name_ko": "Pleurobema coccineum (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Pleurobema coccineum).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Pleurobema coccineum).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:5e4d4f93-db26-4b5a-9407-a952117286ec/Pleurobema_coccineum-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Pleurobema coccineum' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Pleurobema coccineum' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 79223,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0368,
+        0,
+        -0.0298
+      ],
+      "max": [
+        0.0368,
+        0.0195,
+        0.0298
+      ],
+      "size": [
+        0.0736,
+        0.0195,
+        0.0596
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,050,712 B (150,000 tris) -> WEB 633,800 B (35,000 tris, meshopt) / VR 258,888 B (11,996 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "70a349592ca76efee6a1f586b7404f21edbd13223f387b9deb6aec66f9b279e4",
+  "downloaded_at": "2026-12-27T15:31:05Z",
+  "verified_at": "2026-12-27T15:31:05Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_pleurobema_coccineum_pleuro/preview.png",
+  "turntable_image": "assets/nature/si3d_pleurobema_coccineum_pleuro/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 11684,
+      "vertices": 1502,
+      "triangles": 3000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "7dba4d20be5ccc4a6aa2f01722c959332696c0025284ec2e1a465b879c93f982",
+      "repo_file": "assets/nature/si3d_pleurobema_coccineum_pleuro/si3d_pleurobema_coccineum_pleuro_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_pleurobema_coccineum_pleuro/si3d_pleurobema_coccineum_pleuro_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 777852,
+      "vertices": 54155,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "5d8448d9d4f96f4d6b7199ed011c180acc5efbce64a02d18977aaacccc6ca41d"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1159796,
+      "vertices": 79223,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "61e2dddb6bd0864eb978d3273749a353cd4adba41ab1ef612904934a3694f392"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1050712,
+      "vertices": 79223,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "70a349592ca76efee6a1f586b7404f21edbd13223f387b9deb6aec66f9b279e4"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 258888,
+      "vertices": 8185,
+      "triangles": 11996,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "7755670f9d31795e9af939ded3aced25fd0a3049ed8dac749158da111de860b3",
+      "repo_file": "assets/nature/si3d_pleurobema_coccineum_pleuro/si3d_pleurobema_coccineum_pleuro_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_pleurobema_coccineum_pleuro/si3d_pleurobema_coccineum_pleuro_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 633800,
+      "vertices": 21057,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "1e4a48e84595545727473c6b06761aee07c43eeabc35d73bd5fa2fff06caad5a",
+      "repo_file": "assets/nature/si3d_pleurobema_coccineum_pleuro/si3d_pleurobema_coccineum_pleuro_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_pleurobema_coccineum_pleuro/si3d_pleurobema_coccineum_pleuro_web.glb"
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_smittina_antarctica_smitti",
+  "name": "Smittina antarctica",
+  "name_ko": "Smittina antarctica (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Smittina antarctica).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Smittina antarctica).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:6b671075-c388-4579-9f3a-2f5423c85c7e/Smittina_antarctica-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Smittina antarctica' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Smittina antarctica' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 77843,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0398,
+        0,
+        -0.0125
+      ],
+      "max": [
+        0.0398,
+        0.0752,
+        0.0125
+      ],
+      "size": [
+        0.0796,
+        0.0752,
+        0.025
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,294,476 B (150,000 tris) -> WEB 648,592 B (35,000 tris, meshopt) / VR 254,980 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "bdcacd3bc68bb94952a03391b602d7473e6e6c4a0a9c9ae3c03167d50cf339ff",
+  "downloaded_at": "2026-12-27T15:22:02Z",
+  "verified_at": "2026-12-27T15:22:02Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_smittina_antarctica_smitti/preview.png",
+  "turntable_image": "assets/nature/si3d_smittina_antarctica_smitti/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 11600,
+      "vertices": 1502,
+      "triangles": 3000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "031d0fab2ed8d5a48eb234619689f0104514b0a8b57e57e4c2482f2ccebee211",
+      "repo_file": "assets/nature/si3d_smittina_antarctica_smitti/si3d_smittina_antarctica_smitti_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_smittina_antarctica_smitti/si3d_smittina_antarctica_smitti_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 913440,
+      "vertices": 52782,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "cda4146aafdf097c15fa8a8d68a738743dcafd67d8d2f025869b1cc811daf4f5"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1410412,
+      "vertices": 77842,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "5d955abcbb3ef7d2dfa8869030255b77329ed7ae81df1fa7f57017ec00b5ed86"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1294476,
+      "vertices": 77843,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "bdcacd3bc68bb94952a03391b602d7473e6e6c4a0a9c9ae3c03167d50cf339ff"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 254980,
+      "vertices": 7490,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "9ba3b066bf8f394eaeac69e3da23de0d33ed459b842bac330643a688eadc6dbe",
+      "repo_file": "assets/nature/si3d_smittina_antarctica_smitti/si3d_smittina_antarctica_smitti_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_smittina_antarctica_smitti/si3d_smittina_antarctica_smitti_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 648592,
+      "vertices": 19874,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "47a96ea94b5c40ce2f6a6fcfe94e7fea1623ea797fd8d171b205ae971e108016",
+      "repo_file": "assets/nature/si3d_smittina_antarctica_smitti/si3d_smittina_antarctica_smitti_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_smittina_antarctica_smitti/si3d_smittina_antarctica_smitti_web.glb"
+    }
+  }
+}

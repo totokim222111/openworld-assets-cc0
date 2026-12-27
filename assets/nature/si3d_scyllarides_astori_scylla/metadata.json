@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_scyllarides_astori_scylla",
+  "name": "Scyllarides astori",
+  "name_ko": "Scyllarides astori (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Scyllarides astori).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Scyllarides astori).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:7f602ad1-7a6c-4b5e-b096-88d4b5a047f7/Scyllarides_astori-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Scyllarides astori' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Scyllarides astori' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 86140,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0705,
+        0,
+        -0.0382
+      ],
+      "max": [
+        0.0705,
+        0.1496,
+        0.0382
+      ],
+      "size": [
+        0.141,
+        0.1496,
+        0.0765
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,218,480 B (150,000 tris) -> WEB 1,022,192 B (35,000 tris, meshopt) / VR 396,160 B (11,998 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "8163fc632291854829ff52c3a9aa574ea6830e9ec285454f74a538b8142f58a7",
+  "downloaded_at": "2026-12-27T15:20:52Z",
+  "verified_at": "2026-12-27T15:20:52Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_scyllarides_astori_scylla/preview.png",
+  "turntable_image": "assets/nature/si3d_scyllarides_astori_scylla/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 12600,
+      "vertices": 1485,
+      "triangles": 2996,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "ea5af75e892c9795d2693ef4b8f35dd5a07043906b820bf3f15fa7dfb7494858",
+      "repo_file": "assets/nature/si3d_scyllarides_astori_scylla/si3d_scyllarides_astori_scylla_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_scyllarides_astori_scylla/si3d_scyllarides_astori_scylla_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1722112,
+      "vertices": 60792,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "531519188391199aaf77b3f5f82dce8ca5a73e05a1f6c6956ddb1613a6bda133"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2274872,
+      "vertices": 86138,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "99a9dcfd378ba685bec708a1cd0630f4c163ab5a04ac9c50f8475455204084c6"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 2218480,
+      "vertices": 86140,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "8163fc632291854829ff52c3a9aa574ea6830e9ec285454f74a538b8142f58a7"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 396160,
+      "vertices": 10062,
+      "triangles": 11998,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "cc9e74ac68f4afda9903f7f2de43c737f6573689a85df0c234a34311e046adf1",
+      "repo_file": "assets/nature/si3d_scyllarides_astori_scylla/si3d_scyllarides_astori_scylla_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_scyllarides_astori_scylla/si3d_scyllarides_astori_scylla_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1022192,
+      "vertices": 25460,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "d2045fb2e7d01befcc7869ac49089005b82d5279b3a6414d42fffc2ea8c0bd11",
+      "repo_file": "assets/nature/si3d_scyllarides_astori_scylla/si3d_scyllarides_astori_scylla_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_scyllarides_astori_scylla/si3d_scyllarides_astori_scylla_web.glb"
+    }
+  }
+}

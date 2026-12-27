@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_pseudocorystes_armatus_pseudo",
+  "name": "Pseudocorystes armatus",
+  "name_ko": "Pseudocorystes armatus (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Pseudocorystes armatus).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Pseudocorystes armatus).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:6e014893-aa6f-42c0-ae95-ae8600e2546c/Pseudocorystes_armatus-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Pseudocorystes armatus' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Pseudocorystes armatus' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 88293,
+    "triangles": 149999,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.033,
+        0,
+        -0.0363
+      ],
+      "max": [
+        0.033,
+        0.0306,
+        0.0363
+      ],
+      "size": [
+        0.066,
+        0.0306,
+        0.0727
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,409,908 B (149,999 tris) -> WEB 1,128,276 B (35,000 tris, meshopt) / VR 432,420 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "06bc05ede0109a0972a4b64c5a74d9cacc0b89e91e1784494ad0238a7547d3a3",
+  "downloaded_at": "2026-12-27T15:21:21Z",
+  "verified_at": "2026-12-27T15:21:21Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_pseudocorystes_armatus_pseudo/preview.png",
+  "turntable_image": "assets/nature/si3d_pseudocorystes_armatus_pseudo/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 12940,
+      "vertices": 1484,
+      "triangles": 2992,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "6d9273d9c8e26f026d5ff7b516c24b2ffd2c8c41261564baad3d071aeb9d0bed",
+      "repo_file": "assets/nature/si3d_pseudocorystes_armatus_pseudo/si3d_pseudocorystes_armatus_pseudo_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_pseudocorystes_armatus_pseudo/si3d_pseudocorystes_armatus_pseudo_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1903712,
+      "vertices": 62927,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "cdb53bd39b933901db6d9896849a796ad21366ef41bcba15492f641d464d1627"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2453460,
+      "vertices": 88293,
+      "triangles": 149999,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "365c1579e9c609193a8f0dd29ee102969afbee25dc6f57066a9c1bff8cf9e9e9"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 2409908,
+      "vertices": 88293,
+      "triangles": 149999,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "06bc05ede0109a0972a4b64c5a74d9cacc0b89e91e1784494ad0238a7547d3a3"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 432420,
+      "vertices": 10812,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "9bda53f874854b2295f01892a2202e3188791d0eb82bdcdb0299d76b72366e05",
+      "repo_file": "assets/nature/si3d_pseudocorystes_armatus_pseudo/si3d_pseudocorystes_armatus_pseudo_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_pseudocorystes_armatus_pseudo/si3d_pseudocorystes_armatus_pseudo_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1128276,
+      "vertices": 26967,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "364c44d475c63fc0b249a50c19f79b0ced0a561f17aa36b32eb0887611ae864e",
+      "repo_file": "assets/nature/si3d_pseudocorystes_armatus_pseudo/si3d_pseudocorystes_armatus_pseudo_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_pseudocorystes_armatus_pseudo/si3d_pseudocorystes_armatus_pseudo_web.glb"
+    }
+  }
+}

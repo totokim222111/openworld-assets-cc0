@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_madrepora_formosa_madrep",
+  "name": "Madrepora formosa",
+  "name_ko": "Madrepora formosa (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Madrepora formosa).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Madrepora formosa).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:03d6b38a-bf7d-4334-90c9-1f7b4c3041a9/resources/usnm_292-100k-2048_std_draco.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Madrepora formosa' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Madrepora formosa' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 68006,
+    "triangles": 99996,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0937,
+        0,
+        -0.0972
+      ],
+      "max": [
+        0.0937,
+        0.1406,
+        0.0972
+      ],
+      "size": [
+        0.1874,
+        0.1406,
+        0.1944
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 3,538,400 B (99,996 tris) -> WEB 1,504,320 B (34,996 tris, meshopt) / VR 554,732 B (11,998 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "341467912a47308f928640b0cd8ca64c8f7905e3bb71b431e6b1eb6497289c29",
+  "downloaded_at": "2026-12-27T15:45:36Z",
+  "verified_at": "2026-12-27T15:45:36Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_madrepora_formosa_madrep/preview.png",
+  "turntable_image": "assets/nature/si3d_madrepora_formosa_madrep/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10700,
+      "vertices": 971,
+      "triangles": 1986,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "df418a0958c5c6bf483b1eab3c8345ae3529ac85aec99899e347d8d10be80ebd",
+      "repo_file": "assets/nature/si3d_madrepora_formosa_madrep/si3d_madrepora_formosa_madrep_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_madrepora_formosa_madrep/si3d_madrepora_formosa_madrep_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 3127688,
+      "vertices": 68007,
+      "triangles": 99994,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "cb3dfabcb699e994d770527cabb3fa87e81c0051326cc794550682978e376d3c"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 3517944,
+      "vertices": 68007,
+      "triangles": 99994,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "4025e9dae8c7e2c7d8ab60826f661b33fbabe5c0e3f5f71f01190bd3a0c4fb21"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 3538400,
+      "vertices": 68006,
+      "triangles": 99996,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "341467912a47308f928640b0cd8ca64c8f7905e3bb71b431e6b1eb6497289c29"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 554732,
+      "vertices": 12982,
+      "triangles": 11998,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "4003ec2a45175f91b72f846c6374a56f7ec9d1e28670876aaffdac9d4920612a",
+      "repo_file": "assets/nature/si3d_madrepora_formosa_madrep/si3d_madrepora_formosa_madrep_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_madrepora_formosa_madrep/si3d_madrepora_formosa_madrep_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1504320,
+      "vertices": 30374,
+      "triangles": 34996,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "8408fb290286ea2e9f9e92031642c06a213ef6ecb366beec5adef2d78ad6d2f7",
+      "repo_file": "assets/nature/si3d_madrepora_formosa_madrep/si3d_madrepora_formosa_madrep_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_madrepora_formosa_madrep/si3d_madrepora_formosa_madrep_web.glb"
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_stylaster_alaskanus_stylas",
+  "name": "Stylaster alaskanus",
+  "name_ko": "Stylaster alaskanus (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Stylaster alaskanus).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Stylaster alaskanus).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:83043304-8a8b-4d49-af51-9ddc323b5c91/usnm_1122454-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Stylaster alaskanus' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Stylaster alaskanus' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 100554,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -122.4902,
+        0,
+        -108.3743
+      ],
+      "max": [
+        122.4902,
+        84.0679,
+        108.3743
+      ],
+      "size": [
+        244.9805,
+        84.0679,
+        216.7486
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 3,651,732 B (150,000 tris) -> WEB 1,616,140 B (34,998 tris, meshopt) / VR 602,484 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "55ae393262d32bd351de1d82e1dec11fad918021bec712c51fd830725ff5a07a",
+  "downloaded_at": "2026-12-27T15:26:22Z",
+  "verified_at": "2026-12-27T15:26:22Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_stylaster_alaskanus_stylas/preview.png",
+  "turntable_image": "assets/nature/si3d_stylaster_alaskanus_stylas/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 14036,
+      "vertices": 1200,
+      "triangles": 2878,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "2598ea71b4895b4adc32f97927640ffb6e27d36889f6c667e8935bb28f2f7564",
+      "repo_file": "assets/nature/si3d_stylaster_alaskanus_stylas/si3d_stylaster_alaskanus_stylas_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_stylaster_alaskanus_stylas/si3d_stylaster_alaskanus_stylas_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 3157372,
+      "vertices": 73858,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "bef1a8bf7732245fb8245b3192e0ac1ffc19387ecf4543b773706c7824021779"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 3623940,
+      "vertices": 100554,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "b58658027042f0f7a41afc5c0896bb7b351ce1bbdb687fead99240af3cde3319"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 3651732,
+      "vertices": 100554,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "55ae393262d32bd351de1d82e1dec11fad918021bec712c51fd830725ff5a07a"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 602484,
+      "vertices": 14749,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "5f703634f559cb1251efab1a164116af95499c59b4b4ce57fa25c487daa5677d",
+      "repo_file": "assets/nature/si3d_stylaster_alaskanus_stylas/si3d_stylaster_alaskanus_stylas_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_stylaster_alaskanus_stylas/si3d_stylaster_alaskanus_stylas_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1616140,
+      "vertices": 32605,
+      "triangles": 34998,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "2bc578954107a8c97b1b3021de11f6841d12f10280c58bde39faeb95862aeb9f",
+      "repo_file": "assets/nature/si3d_stylaster_alaskanus_stylas/si3d_stylaster_alaskanus_stylas_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_stylaster_alaskanus_stylas/si3d_stylaster_alaskanus_stylas_web.glb"
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_villosa_iris_villos",
+  "name": "Villosa iris",
+  "name_ko": "Villosa iris (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Villosa iris).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Villosa iris).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:95adbac5-c00e-44e3-a55b-7c00f9f41777/Villosa_iris-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Villosa iris' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Villosa iris' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 16107,
+    "triangles": 30120,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0211,
+        0,
+        -0.0216
+      ],
+      "max": [
+        0.0211,
+        0.0103,
+        0.0216
+      ],
+      "size": [
+        0.0422,
+        0.0103,
+        0.0432
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 586,912 B (30,120 tris) -> WEB 465,216 B (30,120 tris, meshopt) / VR 216,428 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "57224c650575ea8120c2fe423b2f1f841476a4ac50da4854ab6a2725b29a751c",
+  "downloaded_at": "2026-12-27T15:40:21Z",
+  "verified_at": "2026-12-27T15:40:21Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_villosa_iris_villos/preview.png",
+  "turntable_image": "assets/nature/si3d_villosa_iris_villos/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 3448,
+      "vertices": 303,
+      "triangles": 602,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "f77585910431897540767dc9f0bbddddcb92addaac18048e3449e29e6cf301fe",
+      "repo_file": "assets/nature/si3d_villosa_iris_villos/si3d_villosa_iris_villos_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_villosa_iris_villos/si3d_villosa_iris_villos_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 413612,
+      "vertices": 16106,
+      "triangles": 30120,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "7374d50f6ddad7129a7c1b72006a8a2670b4dd89e9afef7ad94f775e674cf293"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 612052,
+      "vertices": 16106,
+      "triangles": 30120,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "15427953b2d8728e230d1196b30f7a60d875337f226a33af22b2f8f150454a37"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 586912,
+      "vertices": 16107,
+      "triangles": 30120,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "57224c650575ea8120c2fe423b2f1f841476a4ac50da4854ab6a2725b29a751c"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 216428,
+      "vertices": 7015,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "b8e1662cbaad8a91fffdeb5d4f1cb0ddd8699024a320deee69fcf11f48ee53d5",
+      "repo_file": "assets/nature/si3d_villosa_iris_villos/si3d_villosa_iris_villos_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_villosa_iris_villos/si3d_villosa_iris_villos_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 465216,
+      "vertices": 16106,
+      "triangles": 30120,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "adb741b24fb71502946da0d568134522f44bc112b82d06034d8dfdefedd4aff9",
+      "repo_file": "assets/nature/si3d_villosa_iris_villos/si3d_villosa_iris_villos_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_villosa_iris_villos/si3d_villosa_iris_villos_web.glb"
+    }
+  }
+}

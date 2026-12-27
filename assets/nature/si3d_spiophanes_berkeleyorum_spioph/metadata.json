@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_spiophanes_berkeleyorum_spioph",
+  "name": "Spiophanes berkeleyorum",
+  "name_ko": "Spiophanes berkeleyorum (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Spiophanes berkeleyorum).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Spiophanes berkeleyorum).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:e42f3070-218d-45d0-bc64-7ed88406c9d7/Spiophanes_berkeleyorum-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Spiophanes berkeleyorum' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Spiophanes berkeleyorum' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 112089,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -2.1747,
+        0,
+        -1.7122
+      ],
+      "max": [
+        2.1747,
+        21.3725,
+        1.7122
+      ],
+      "size": [
+        4.3494,
+        21.3725,
+        3.4245
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,867,884 B (150,000 tris) -> WEB 1,478,004 B (34,982 tris, meshopt) / VR 662,768 B (15,932 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "ce0da09e32bc3f0c208cb06377ead96e6816734580beb0203421af92bcd054c2",
+  "downloaded_at": "2026-12-27T15:20:38Z",
+  "verified_at": "2026-12-27T15:20:38Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_spiophanes_berkeleyorum_spioph/preview.png",
+  "turntable_image": "assets/nature/si3d_spiophanes_berkeleyorum_spioph/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 13736,
+      "vertices": 1412,
+      "triangles": 2924,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c7990d3e2fed00a1af78413e0ab6b512b0ec35ab6c1b045041bdcf1a15269b25",
+      "repo_file": "assets/nature/si3d_spiophanes_berkeleyorum_spioph/si3d_spiophanes_berkeleyorum_spioph_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_spiophanes_berkeleyorum_spioph/si3d_spiophanes_berkeleyorum_spioph_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2407648,
+      "vertices": 83295,
+      "triangles": 99992,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "c6642c21d7cf73c452bb98339820ec5c49bde94e3c49b33b4b04f9643d5ca462"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2802976,
+      "vertices": 112089,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "3b2d4a5c9ba89b37e85ac503a5f619d06ceaf41098a15bb71a9fe792ad3e4f0b"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 2867884,
+      "vertices": 112089,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "ce0da09e32bc3f0c208cb06377ead96e6816734580beb0203421af92bcd054c2"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 662768,
+      "vertices": 22483,
+      "triangles": 15932,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "023d2f93325bbf0b23f0f2112835140a7658a7d6743e963f1170a3bb5c6d6a57",
+      "repo_file": "assets/nature/si3d_spiophanes_berkeleyorum_spioph/si3d_spiophanes_berkeleyorum_spioph_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_spiophanes_berkeleyorum_spioph/si3d_spiophanes_berkeleyorum_spioph_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1478004,
+      "vertices": 38409,
+      "triangles": 34982,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "a36cac58a128e6a0d3a4d31a6e3c7399ce19c4f2901497d7a1abe140661256cf",
+      "repo_file": "assets/nature/si3d_spiophanes_berkeleyorum_spioph/si3d_spiophanes_berkeleyorum_spioph_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_spiophanes_berkeleyorum_spioph/si3d_spiophanes_berkeleyorum_spioph_web.glb"
+    }
+  }
+}

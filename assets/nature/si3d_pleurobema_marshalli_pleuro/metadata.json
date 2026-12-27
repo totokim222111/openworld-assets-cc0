@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_pleurobema_marshalli_pleuro",
+  "name": "Pleurobema marshalli",
+  "name_ko": "Pleurobema marshalli (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Pleurobema marshalli).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Pleurobema marshalli).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:3f3a41c8-8b3b-4f4d-ae38-1af0b7474bf3/Pleurobema_marshalli-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Pleurobema marshalli' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Pleurobema marshalli' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 36069,
+    "triangles": 68460,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0265,
+        0,
+        -0.0309
+      ],
+      "max": [
+        0.0265,
+        0.0195,
+        0.0309
+      ],
+      "size": [
+        0.053,
+        0.0195,
+        0.0618
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 760,208 B (68,460 tris) -> WEB 571,040 B (35,000 tris, meshopt) / VR 235,784 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "221eea44d67ca8b7dc3f260374428ca3fbb6a535e43d330ec6ec13db2c1c5a7a",
+  "downloaded_at": "2026-12-27T15:30:42Z",
+  "verified_at": "2026-12-27T15:30:42Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_pleurobema_marshalli_pleuro/preview.png",
+  "turntable_image": "assets/nature/si3d_pleurobema_marshalli_pleuro/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 6124,
+      "vertices": 686,
+      "triangles": 1368,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "424e5be74fa09b34c226d295aa8f3d10b1be53583a1dc37270a764110a15697b",
+      "repo_file": "assets/nature/si3d_pleurobema_marshalli_pleuro/si3d_pleurobema_marshalli_pleuro_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_pleurobema_marshalli_pleuro/si3d_pleurobema_marshalli_pleuro_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 588836,
+      "vertices": 36069,
+      "triangles": 68460,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "3ec6d15cd306b136a841127c5f1c6562ebad7dfcb3c41a37e2b827519ea88848"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 815900,
+      "vertices": 36069,
+      "triangles": 68460,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "ccf8fa53f0ef1677b880eabd5956eee0adacf7f7a0b664c33ef4f1e52ad09c87"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 760208,
+      "vertices": 36069,
+      "triangles": 68460,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "221eea44d67ca8b7dc3f260374428ca3fbb6a535e43d330ec6ec13db2c1c5a7a"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 235784,
+      "vertices": 7465,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "a37329552bf1c3d48c5087c09adc678639b906cd232ac8a83cb269d52f4d8bf7",
+      "repo_file": "assets/nature/si3d_pleurobema_marshalli_pleuro/si3d_pleurobema_marshalli_pleuro_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_pleurobema_marshalli_pleuro/si3d_pleurobema_marshalli_pleuro_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 571040,
+      "vertices": 19298,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "d4126f88a688866ca4b16446ef85cb016916ce5c4b1807672edcb90dd3976ad8",
+      "repo_file": "assets/nature/si3d_pleurobema_marshalli_pleuro/si3d_pleurobema_marshalli_pleuro_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_pleurobema_marshalli_pleuro/si3d_pleurobema_marshalli_pleuro_web.glb"
+    }
+  }
+}

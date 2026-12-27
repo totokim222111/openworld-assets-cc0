@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_thesea_nivea_thesea",
+  "name": "Thesea nivea",
+  "name_ko": "Thesea nivea (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Thesea nivea).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Thesea nivea).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:a23097bb-09bd-4ee2-b224-f6766602911b/Thesea_nivea-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Thesea nivea' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Thesea nivea' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 85342,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0585,
+        0,
+        -0.0292
+      ],
+      "max": [
+        0.0585,
+        0.0363,
+        0.0292
+      ],
+      "size": [
+        0.1171,
+        0.0363,
+        0.0585
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,484,320 B (150,000 tris) -> WEB 805,292 B (35,000 tris, meshopt) / VR 316,384 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "6765cc6146c1d1677be9443bd7f8d127781f4857e0351b91fcf62218baf2c7e4",
+  "downloaded_at": "2026-12-27T15:35:49Z",
+  "verified_at": "2026-12-27T15:35:49Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_thesea_nivea_thesea/preview.png",
+  "turntable_image": "assets/nature/si3d_thesea_nivea_thesea/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 11120,
+      "vertices": 1502,
+      "triangles": 3000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "398b58f2168a50fb5c51799ffd94828f58415f3464ea44d4fbd0ff37d5c86038",
+      "repo_file": "assets/nature/si3d_thesea_nivea_thesea/si3d_thesea_nivea_thesea_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_thesea_nivea_thesea/si3d_thesea_nivea_thesea_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1153804,
+      "vertices": 59816,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "2cc86212b53721b3c6fdf75e596dcae603dfec635471e59388bc93881b6513aa"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1573224,
+      "vertices": 85327,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "db10053b17beb55ce3f2890fbc3df4071e0005d6e22c8c31945f3816fc1b553b"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1484320,
+      "vertices": 85342,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "6765cc6146c1d1677be9443bd7f8d127781f4857e0351b91fcf62218baf2c7e4"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 316384,
+      "vertices": 9467,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "6eb02f893767a3a12c84e008cc4ece06483f67e67eed82b34e7fe47f813a7b12",
+      "repo_file": "assets/nature/si3d_thesea_nivea_thesea/si3d_thesea_nivea_thesea_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_thesea_nivea_thesea/si3d_thesea_nivea_thesea_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 805292,
+      "vertices": 24686,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "35be98e6e2a52e7ac627b58d5ea8895d65284813b42ec379d319496a1d2e6873",
+      "repo_file": "assets/nature/si3d_thesea_nivea_thesea/si3d_thesea_nivea_thesea_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_thesea_nivea_thesea/si3d_thesea_nivea_thesea_web.glb"
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_stylaster_brochi_stylas",
+  "name": "Stylaster brochi",
+  "name_ko": "Stylaster brochi (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Stylaster brochi).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Stylaster brochi).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:86591cb1-4b38-4dde-9554-aa9e7d0ba68b/usnm_1122540-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Stylaster brochi' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Stylaster brochi' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 100754,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -58.3895,
+        0,
+        -77.9685
+      ],
+      "max": [
+        58.3895,
+        74.8417,
+        77.9685
+      ],
+      "size": [
+        116.779,
+        74.8417,
+        155.9369
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 3,075,352 B (150,000 tris) -> WEB 1,377,972 B (34,996 tris, meshopt) / VR 530,480 B (11,996 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "e473a5fd1d8830ebaa46fcd1b81e8a2b931102e4819b74f53a5828b0f4ee73b4",
+  "downloaded_at": "2026-12-27T15:26:38Z",
+  "verified_at": "2026-12-27T15:26:38Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_stylaster_brochi_stylas/preview.png",
+  "turntable_image": "assets/nature/si3d_stylaster_brochi_stylas/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 15988,
+      "vertices": 1443,
+      "triangles": 2970,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "43ce7386f9d78703a1440125f80d8a67220605e4930dbe3ab09c1f7169abbb05",
+      "repo_file": "assets/nature/si3d_stylaster_brochi_stylas/si3d_stylaster_brochi_stylas_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_stylaster_brochi_stylas/si3d_stylaster_brochi_stylas_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2461916,
+      "vertices": 73958,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "d5e23da4dbb53b0384546b82d0d20a9f1ec71b3a36a47e78621930dfdb4940cd"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 3057912,
+      "vertices": 100753,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "1c52d9147e61f662656dda469813bbb1effb38ed3ddd43c053ad2399629851a3"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 3075352,
+      "vertices": 100754,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "e473a5fd1d8830ebaa46fcd1b81e8a2b931102e4819b74f53a5828b0f4ee73b4"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 530480,
+      "vertices": 13883,
+      "triangles": 11996,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "5aa4a772a7bd45c89dedade261574c1e80d3114dd30965cdeeae48bd9b0a8a4f",
+      "repo_file": "assets/nature/si3d_stylaster_brochi_stylas/si3d_stylaster_brochi_stylas_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_stylaster_brochi_stylas/si3d_stylaster_brochi_stylas_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1377972,
+      "vertices": 32183,
+      "triangles": 34996,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "e0578888f9f65ff6007c984b7d12d1845900afdb848da507ffc0db684fb8c03c",
+      "repo_file": "assets/nature/si3d_stylaster_brochi_stylas/si3d_stylaster_brochi_stylas_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_stylaster_brochi_stylas/si3d_stylaster_brochi_stylas_web.glb"
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_pan_paniscus_mandible_pan_pa",
+  "name": "Pan paniscus: Mandible",
+  "name_ko": "Pan paniscus: Mandible (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Pan paniscus: Mandible).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Pan paniscus: Mandible).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:2f871aa5-f668-4a71-84f6-a1067ce00e31/USNM398227_mandible_-600-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Pan paniscus: Mandible' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Pan paniscus: Mandible' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 98906,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -32.9105,
+        0,
+        -34.9908
+      ],
+      "max": [
+        32.9105,
+        33.2544,
+        34.9908
+      ],
+      "size": [
+        65.8211,
+        33.2544,
+        69.9816
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,315,632 B (150,000 tris) -> WEB 875,768 B (35,000 tris, meshopt) / VR 382,388 B (11,998 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "a1922778c64a24e657b55f46ce1ef58e4f78162db57d90645a4aef241c2cb272",
+  "downloaded_at": "2026-12-27T15:02:56Z",
+  "verified_at": "2026-12-27T15:02:56Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_pan_paniscus_mandible_pan_pa/preview.png",
+  "turntable_image": "assets/nature/si3d_pan_paniscus_mandible_pan_pa/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 16124,
+      "vertices": 1407,
+      "triangles": 2958,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "1bf0e3f17ebc786e99c58e4a2c9236a7fff10544859ea484a66a61f26d3a2e14",
+      "repo_file": "assets/nature/si3d_pan_paniscus_mandible_pan_pa/si3d_pan_paniscus_mandible_pan_pa_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_pan_paniscus_mandible_pan_pa/si3d_pan_paniscus_mandible_pan_pa_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 909168,
+      "vertices": 72802,
+      "triangles": 99998,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "50e19d5ae267e38eefc8c8ef0afbaa464a6c174c2e47915080884ce30ecb890c"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1350136,
+      "vertices": 98902,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "da3d181f8201b3bd89d139ecf2e2eade62316feffa1ca34657c183a3c99d9a93"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1315632,
+      "vertices": 98906,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "a1922778c64a24e657b55f46ce1ef58e4f78162db57d90645a4aef241c2cb272"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 382388,
+      "vertices": 13931,
+      "triangles": 11998,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "51e515488449014c53781933a74064173524bda3d2707c602e270043de0ccb17",
+      "repo_file": "assets/nature/si3d_pan_paniscus_mandible_pan_pa/si3d_pan_paniscus_mandible_pan_pa_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_pan_paniscus_mandible_pan_pa/si3d_pan_paniscus_mandible_pan_pa_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 875768,
+      "vertices": 32461,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "bf9d4d8994414f4e2f25e9e33cd7724349890460e9580afd7eb924aa84b13d41",
+      "repo_file": "assets/nature/si3d_pan_paniscus_mandible_pan_pa/si3d_pan_paniscus_mandible_pan_pa_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_pan_paniscus_mandible_pan_pa/si3d_pan_paniscus_mandible_pan_pa_web.glb"
+    }
+  }
+}

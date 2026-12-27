@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_shirtwaist_shirtw",
+  "name": "shirtwaist",
+  "name_ko": "shirtwaist (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (shirtwaist).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (shirtwaist).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:3f809c4d-1786-47bf-aa97-6be7ee8e58b7/NMAH-cs_306101_002-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'shirtwaist' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'shirtwaist' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 91926,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.2772,
+        0,
+        -0.3252
+      ],
+      "max": [
+        0.2772,
+        0.4033,
+        0.3252
+      ],
+      "size": [
+        0.5545,
+        0.4033,
+        0.6504
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,363,168 B (150,000 tris) -> WEB 1,073,456 B (34,999 tris, meshopt) / VR 417,904 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "4d5a9ef0f1a83fda674395d9a38ecc6e55a71a956c7c4bf7dec92bcd10095b43",
+  "downloaded_at": "2026-12-27T15:27:00Z",
+  "verified_at": "2026-12-27T15:27:00Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_shirtwaist_shirtw/preview.png",
+  "turntable_image": "assets/nature/si3d_shirtwaist_shirtw/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 13116,
+      "vertices": 1630,
+      "triangles": 3000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "187f5efcd9a092fd50dc1290bb6548f936e0d912b4496798c1a7df0a50a90d42",
+      "repo_file": "assets/nature/si3d_shirtwaist_shirtw/si3d_shirtwaist_shirtw_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_shirtwaist_shirtw/si3d_shirtwaist_shirtw_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1830656,
+      "vertices": 64683,
+      "triangles": 99999,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "59636316cf3db0593e93195215cb8c58b5ac8726aeab15868f91008f844f6380"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2434800,
+      "vertices": 91888,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "6662e93282b842b5910dbceae32c719462c3de51db315b41d86bffadac2e8e40"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 2363168,
+      "vertices": 91926,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "4d5a9ef0f1a83fda674395d9a38ecc6e55a71a956c7c4bf7dec92bcd10095b43"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 417904,
+      "vertices": 11298,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "3b4c9242a4fba7a324ed43e12f11bd3da58be7c9d12fc952b1e32a72c0984de8",
+      "repo_file": "assets/nature/si3d_shirtwaist_shirtw/si3d_shirtwaist_shirtw_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_shirtwaist_shirtw/si3d_shirtwaist_shirtw_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1073456,
+      "vertices": 27800,
+      "triangles": 34999,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "0148c8c5795112fc415b65824dc2be9773a693f97fc01095adecfabb6ea009ba",
+      "repo_file": "assets/nature/si3d_shirtwaist_shirtw/si3d_shirtwaist_shirtw_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_shirtwaist_shirtw/si3d_shirtwaist_shirtw_web.glb"
+    }
+  }
+}

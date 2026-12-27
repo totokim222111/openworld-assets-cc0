@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_madrepora_florida_madrep",
+  "name": "Madrepora florida",
+  "name_ko": "Madrepora florida (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Madrepora florida).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Madrepora florida).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:48ab7d3b-c724-4f89-904b-b5b71f57157f/USNM_282-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Madrepora florida' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Madrepora florida' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 90573,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.1897,
+        0,
+        -0.185
+      ],
+      "max": [
+        0.1897,
+        0.162,
+        0.185
+      ],
+      "size": [
+        0.3794,
+        0.162,
+        0.37
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 3,269,652 B (150,000 tris) -> WEB 1,346,172 B (35,000 tris, meshopt) / VR 460,800 B (11,998 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "b1d1c9797aed1fce33e32c2d39f42fdd4a2aa66277aac6e7924616eb245825b2",
+  "downloaded_at": "2026-12-27T15:31:56Z",
+  "verified_at": "2026-12-27T15:31:56Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_madrepora_florida_madrep/preview.png",
+  "turntable_image": "assets/nature/si3d_madrepora_florida_madrep/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 13080,
+      "vertices": 1502,
+      "triangles": 3000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4955dea0665e048f874017ec873238a0be5c78f880204e7effc4504495be33d9",
+      "repo_file": "assets/nature/si3d_madrepora_florida_madrep/si3d_madrepora_florida_madrep_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_madrepora_florida_madrep/si3d_madrepora_florida_madrep_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2723344,
+      "vertices": 64872,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "fa0d19c4b79eeccee96c02999322ec219cd9c63856985832296289fe1e2b2dde"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 3312352,
+      "vertices": 90573,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "726170abf855a73df12ea80288df6d98d93a77c672ede2827dae361b782f2c45"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 3269652,
+      "vertices": 90573,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "b1d1c9797aed1fce33e32c2d39f42fdd4a2aa66277aac6e7924616eb245825b2"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 460800,
+      "vertices": 10793,
+      "triangles": 11998,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "c2bf794952eb4afc7866de36040226d6f629c145f2d33584baee6dc2b4983195",
+      "repo_file": "assets/nature/si3d_madrepora_florida_madrep/si3d_madrepora_florida_madrep_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_madrepora_florida_madrep/si3d_madrepora_florida_madrep_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1346172,
+      "vertices": 27058,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "8d5eb637c798a5d64129631b87df6f4bf0880f6eaf58e12636494aaca0aab7a5",
+      "repo_file": "assets/nature/si3d_madrepora_florida_madrep/si3d_madrepora_florida_madrep_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_madrepora_florida_madrep/si3d_madrepora_florida_madrep_web.glb"
+    }
+  }
+}

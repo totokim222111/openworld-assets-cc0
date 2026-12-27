@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_spondylus_regius_spondy",
+  "name": "Spondylus regius",
+  "name_ko": "Spondylus regius (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Spondylus regius).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Spondylus regius).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:fa18b8b6-b717-410b-babe-1e892cf25735/Spondylus_regius-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Spondylus regius' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Spondylus regius' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 87308,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0728,
+        0,
+        -0.0546
+      ],
+      "max": [
+        0.0728,
+        0.1213,
+        0.0546
+      ],
+      "size": [
+        0.1457,
+        0.1213,
+        0.1093
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,731,848 B (150,000 tris) -> WEB 888,696 B (35,000 tris, meshopt) / VR 357,160 B (11,996 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "5751536fcea45ef3fca0b8c69f9ab9ea7330ac09f8aa416275c397cfc6b5a795",
+  "downloaded_at": "2026-12-27T15:20:02Z",
+  "verified_at": "2026-12-27T15:20:02Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_spondylus_regius_spondy/preview.png",
+  "turntable_image": "assets/nature/si3d_spondylus_regius_spondy/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 12996,
+      "vertices": 1494,
+      "triangles": 2984,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "3dcb8d5379b3600331c1491ba3d72cc309b687907adf514dc654b5d5e406bba9",
+      "repo_file": "assets/nature/si3d_spondylus_regius_spondy/si3d_spondylus_regius_spondy_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_spondylus_regius_spondy/si3d_spondylus_regius_spondy_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1264132,
+      "vertices": 61962,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "40644fdb251bb173eab1940e7d592af5669b2c283315111ca0355f77f6607d93"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1786308,
+      "vertices": 87305,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "0bb7a76671b4204193a944dced90a369feb494ddd88218db1eb8bb051caeb963"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1731848,
+      "vertices": 87308,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "5751536fcea45ef3fca0b8c69f9ab9ea7330ac09f8aa416275c397cfc6b5a795"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 357160,
+      "vertices": 10678,
+      "triangles": 11996,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "a526506834f442f3586e413657f7ad58b4cc6cef089f3b45737ae4ab603b9804",
+      "repo_file": "assets/nature/si3d_spondylus_regius_spondy/si3d_spondylus_regius_spondy_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_spondylus_regius_spondy/si3d_spondylus_regius_spondy_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 888696,
+      "vertices": 26649,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "14a8f271b7d8e0a24a88eb7fdbdb61e33447298b703c028d40aef68ae7160e0d",
+      "repo_file": "assets/nature/si3d_spondylus_regius_spondy/si3d_spondylus_regius_spondy_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_spondylus_regius_spondy/si3d_spondylus_regius_spondy_web.glb"
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_pleurobema_gibberum_pleuro",
+  "name": "Pleurobema gibberum",
+  "name_ko": "Pleurobema gibberum (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Pleurobema gibberum).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Pleurobema gibberum).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:8c8c23cf-9545-4985-ac86-a7ccac5bbb62/Pleurobema_gibberum-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Pleurobema gibberum' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Pleurobema gibberum' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 22331,
+    "triangles": 41610,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0143,
+        0,
+        -0.0213
+      ],
+      "max": [
+        0.0143,
+        0.0091,
+        0.0213
+      ],
+      "size": [
+        0.0287,
+        0.0091,
+        0.0425
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 732,152 B (41,610 tris) -> WEB 571,092 B (35,000 tris, meshopt) / VR 241,884 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "8d702dfc404d3437d9ebe2624bee40e0f114d509ae1f4c9d46ec69825dd0549e",
+  "downloaded_at": "2026-12-27T15:35:08Z",
+  "verified_at": "2026-12-27T15:35:08Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_pleurobema_gibberum_pleuro/preview.png",
+  "turntable_image": "assets/nature/si3d_pleurobema_gibberum_pleuro/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 4220,
+      "vertices": 418,
+      "triangles": 832,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "ec0b8abb2825bb3eb36f24420f1510a7fae36d17e612eebfc17b956ec4bbebff",
+      "repo_file": "assets/nature/si3d_pleurobema_gibberum_pleuro/si3d_pleurobema_gibberum_pleuro_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_pleurobema_gibberum_pleuro/si3d_pleurobema_gibberum_pleuro_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 531760,
+      "vertices": 22331,
+      "triangles": 41610,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "07299c9df144b4b07943b8eb01a2bc9d51b325317f8841c9586b53dfeeafdb41"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 766592,
+      "vertices": 22331,
+      "triangles": 41610,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "6044126ada31ee71f88064743b90f3916152e1aa3dec4651649342c1a5a57588"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 732152,
+      "vertices": 22331,
+      "triangles": 41610,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "8d702dfc404d3437d9ebe2624bee40e0f114d509ae1f4c9d46ec69825dd0549e"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 241884,
+      "vertices": 7355,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "ec83398865a8d2957fdc6fe8b57766c0dce8e79c94ad5a964a0ba177661e9de5",
+      "repo_file": "assets/nature/si3d_pleurobema_gibberum_pleuro/si3d_pleurobema_gibberum_pleuro_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_pleurobema_gibberum_pleuro/si3d_pleurobema_gibberum_pleuro_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 571092,
+      "vertices": 19021,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "24a031f908e186d44152d7da8532975ad4abe8650b663b992acfd3a386f18a12",
+      "repo_file": "assets/nature/si3d_pleurobema_gibberum_pleuro/si3d_pleurobema_gibberum_pleuro_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_pleurobema_gibberum_pleuro/si3d_pleurobema_gibberum_pleuro_web.glb"
+    }
+  }
+}

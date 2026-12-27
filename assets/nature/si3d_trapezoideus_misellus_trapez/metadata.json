@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_trapezoideus_misellus_trapez",
+  "name": "Trapezoideus misellus",
+  "name_ko": "Trapezoideus misellus (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Trapezoideus misellus).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Trapezoideus misellus).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:f9c0c2ba-1eb0-4569-a826-1ed22581765c/Trapezoideus_misellus-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Trapezoideus misellus' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Trapezoideus misellus' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 67116,
+    "triangles": 130436,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0297,
+        0,
+        -0.0045
+      ],
+      "max": [
+        0.0297,
+        0.0355,
+        0.0045
+      ],
+      "size": [
+        0.0594,
+        0.0355,
+        0.009
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 718,968 B (130,436 tris) -> WEB 511,280 B (35,000 tris, meshopt) / VR 201,364 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "dac4dba1b67efcf1e32320622575ccdaab7d61d5f618302469e03073a59b0da6",
+  "downloaded_at": "2026-12-27T15:39:16Z",
+  "verified_at": "2026-12-27T15:39:16Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_trapezoideus_misellus_trapez/preview.png",
+  "turntable_image": "assets/nature/si3d_trapezoideus_misellus_trapez/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10328,
+      "vertices": 1306,
+      "triangles": 2608,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "015fbd6d9065f2d59f28eac169164569162447e310c28bba5bc77727fca9a392",
+      "repo_file": "assets/nature/si3d_trapezoideus_misellus_trapez/si3d_trapezoideus_misellus_trapez_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_trapezoideus_misellus_trapez/si3d_trapezoideus_misellus_trapez_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 563444,
+      "vertices": 51806,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "546d1afcf13680a18c8ef2a94c5ff48345a0f254207c2424bc8b14056b876c20"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 804160,
+      "vertices": 67114,
+      "triangles": 130436,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "e7fb47744a86ced60225d20febf9e0de769849d695117c432716553326161d8a"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 718968,
+      "vertices": 67116,
+      "triangles": 130436,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "dac4dba1b67efcf1e32320622575ccdaab7d61d5f618302469e03073a59b0da6"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 201364,
+      "vertices": 6854,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "26b460e593d6ea169658e7d98c70fc7af043b1504f87d8f1697061ff8ccb233d",
+      "repo_file": "assets/nature/si3d_trapezoideus_misellus_trapez/si3d_trapezoideus_misellus_trapez_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_trapezoideus_misellus_trapez/si3d_trapezoideus_misellus_trapez_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 511280,
+      "vertices": 18878,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "0bf09aac3e56df3c1734976f2160945e79644acd72cf291ddde7ca5b22929dfe",
+      "repo_file": "assets/nature/si3d_trapezoideus_misellus_trapez/si3d_trapezoideus_misellus_trapez_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_trapezoideus_misellus_trapez/si3d_trapezoideus_misellus_trapez_web.glb"
+    }
+  }
+}

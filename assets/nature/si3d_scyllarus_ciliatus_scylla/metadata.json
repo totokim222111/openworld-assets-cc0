@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_scyllarus_ciliatus_scylla",
+  "name": "Scyllarus ciliatus",
+  "name_ko": "Scyllarus ciliatus (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Scyllarus ciliatus).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Scyllarus ciliatus).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:38595f2e-2ad3-433a-b1fe-171fe82df909/Scyllarus_ciliatus-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Scyllarus ciliatus' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Scyllarus ciliatus' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 90526,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0643,
+        0,
+        -0.0391
+      ],
+      "max": [
+        0.0643,
+        0.1072,
+        0.0391
+      ],
+      "size": [
+        0.1287,
+        0.1072,
+        0.0783
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,508,172 B (150,000 tris) -> WEB 1,167,648 B (34,996 tris, meshopt) / VR 452,372 B (11,996 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "6245afed801efda5467d013dd7f4787a7cd404b3d0bdbb82d08aa641d68566b4",
+  "downloaded_at": "2026-12-27T15:18:34Z",
+  "verified_at": "2026-12-27T15:18:34Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_scyllarus_ciliatus_scylla/preview.png",
+  "turntable_image": "assets/nature/si3d_scyllarus_ciliatus_scylla/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 13244,
+      "vertices": 1449,
+      "triangles": 2966,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "64d92c6567a9e2ee3cff9723273a114bdf92eb99209ca6dfbc135a792f163d4d",
+      "repo_file": "assets/nature/si3d_scyllarus_ciliatus_scylla/si3d_scyllarus_ciliatus_scylla_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_scyllarus_ciliatus_scylla/si3d_scyllarus_ciliatus_scylla_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1991092,
+      "vertices": 65235,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "be75e736c9ff0a32830b033f104639d063f538d94662bf571c175fee714ba156"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2536712,
+      "vertices": 90522,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "9809bbcc49f06a3dfce3fb63ec355581a8137f1a5ae6bde28310781424bc1f73"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 2508172,
+      "vertices": 90526,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "6245afed801efda5467d013dd7f4787a7cd404b3d0bdbb82d08aa641d68566b4"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 452372,
+      "vertices": 11844,
+      "triangles": 11996,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "09f86a0a4297daef5cb8bd9da5c8b2e8a6734227872e6c3a6e3e4d4609ab5848",
+      "repo_file": "assets/nature/si3d_scyllarus_ciliatus_scylla/si3d_scyllarus_ciliatus_scylla_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_scyllarus_ciliatus_scylla/si3d_scyllarus_ciliatus_scylla_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1167648,
+      "vertices": 28807,
+      "triangles": 34996,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "51981ffdf9271327b3ac92a11c35b4fbefed392c9fbb4550b618340985599fa6",
+      "repo_file": "assets/nature/si3d_scyllarus_ciliatus_scylla/si3d_scyllarus_ciliatus_scylla_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_scyllarus_ciliatus_scylla/si3d_scyllarus_ciliatus_scylla_web.glb"
+    }
+  }
+}

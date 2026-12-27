@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_nycticebus_javanicus_cranium_nyctic",
+  "name": "Nycticebus javanicus: Cranium",
+  "name_ko": "Nycticebus javanicus: Cranium (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Nycticebus javanicus: Cranium).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Nycticebus javanicus: Cranium).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:8fd50abb-9e31-469a-9a34-9d65cdb2149b/USNM521835_cranium_-500-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Nycticebus javanicus: Cranium' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Nycticebus javanicus: Cranium' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 91183,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -19.1879,
+        0,
+        -29.1042
+      ],
+      "max": [
+        19.1879,
+        29.2304,
+        29.1042
+      ],
+      "size": [
+        38.3758,
+        29.2304,
+        58.2085
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,121,196 B (150,000 tris) -> WEB 756,940 B (34,999 tris, meshopt) / VR 315,588 B (11,995 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "03108ed90f5b397a457ce0ec810be46b1808d5fae27cc8a80b102651f0caf141",
+  "downloaded_at": "2026-12-27T14:54:18Z",
+  "verified_at": "2026-12-27T14:54:18Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_nycticebus_javanicus_cranium_nyctic/preview.png",
+  "turntable_image": "assets/nature/si3d_nycticebus_javanicus_cranium_nyctic/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 14036,
+      "vertices": 1355,
+      "triangles": 2960,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "5152c6f55b4767af29193534f0ea3f8809951dc4c4b043206a315c65c2553f26",
+      "repo_file": "assets/nature/si3d_nycticebus_javanicus_cranium_nyctic/si3d_nycticebus_javanicus_cranium_nyctic_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_nycticebus_javanicus_cranium_nyctic/si3d_nycticebus_javanicus_cranium_nyctic_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 794632,
+      "vertices": 65662,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "92e32d036a2eb3e3b2af1603a55768f92be41dbe52936d856f0265a63262c17c"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1207280,
+      "vertices": 91183,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "59f19b2eec9320c1f8dbf8b8b54ed0f22396a9deecd248ad7524aeb2d146365b"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1121196,
+      "vertices": 91183,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "03108ed90f5b397a457ce0ec810be46b1808d5fae27cc8a80b102651f0caf141"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 315588,
+      "vertices": 11563,
+      "triangles": 11995,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "29b8f3f79f1c7e962da2c486b23f1e4dadba8b1acf92f42ebb976246e0ca6dde",
+      "repo_file": "assets/nature/si3d_nycticebus_javanicus_cranium_nyctic/si3d_nycticebus_javanicus_cranium_nyctic_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_nycticebus_javanicus_cranium_nyctic/si3d_nycticebus_javanicus_cranium_nyctic_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 756940,
+      "vertices": 28233,
+      "triangles": 34999,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "671aa570c26aa65990610778309aea0842d0e3353d36c7328a39c0a34d22c213",
+      "repo_file": "assets/nature/si3d_nycticebus_javanicus_cranium_nyctic/si3d_nycticebus_javanicus_cranium_nyctic_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_nycticebus_javanicus_cranium_nyctic/si3d_nycticebus_javanicus_cranium_nyctic_web.glb"
+    }
+  }
+}

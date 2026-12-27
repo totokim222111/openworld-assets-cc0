@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_unio_congaraeus_unio_c",
+  "name": "Unio congaraeus",
+  "name_ko": "Unio congaraeus (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Unio congaraeus).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Unio congaraeus).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:7d161823-ed95-4db2-aff4-d54f10ed0afc/Unio_congaraeus-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Unio congaraeus' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Unio congaraeus' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 14012,
+    "triangles": 26176,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0208,
+        0,
+        -0.0114
+      ],
+      "max": [
+        0.0208,
+        0.0153,
+        0.0114
+      ],
+      "size": [
+        0.0416,
+        0.0153,
+        0.0227
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 559,296 B (26,176 tris) -> WEB 424,144 B (26,176 tris, meshopt) / VR 206,740 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "1a34f6a7ff663ee3451689c87f9de3b1def19b89e0ef0b9ada6f7e46ef54449f",
+  "downloaded_at": "2026-12-27T15:30:29Z",
+  "verified_at": "2026-12-27T15:30:29Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_unio_congaraeus_unio_c/preview.png",
+  "turntable_image": "assets/nature/si3d_unio_congaraeus_unio_c/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 3540,
+      "vertices": 302,
+      "triangles": 600,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "f7ccee7d7e4de1f7598279c36e5f34e79a7a0f0edbc5fbad8b7a7e7653bc4657",
+      "repo_file": "assets/nature/si3d_unio_congaraeus_unio_c/si3d_unio_congaraeus_unio_c_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_unio_congaraeus_unio_c/si3d_unio_congaraeus_unio_c_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 401248,
+      "vertices": 14012,
+      "triangles": 26176,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "3940cb2501a27ab5683b3929c7b82c27a4f5d26dcc5823ec59db121fc0503e83"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 576920,
+      "vertices": 14012,
+      "triangles": 26176,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "1d6117ae8e6b0ace9ca9da8e57c7f31e671ad3424a96060f792b5d538707d6b8"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 559296,
+      "vertices": 14012,
+      "triangles": 26176,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "1a34f6a7ff663ee3451689c87f9de3b1def19b89e0ef0b9ada6f7e46ef54449f"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 206740,
+      "vertices": 6757,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "cc36e67acc94f1e0dc62e9a9fad4553fa7f29f2f40ff5edc80f0ade543b3353b",
+      "repo_file": "assets/nature/si3d_unio_congaraeus_unio_c/si3d_unio_congaraeus_unio_c_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_unio_congaraeus_unio_c/si3d_unio_congaraeus_unio_c_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 424144,
+      "vertices": 14012,
+      "triangles": 26176,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "60be2de8250274d864d6737f38e9f9913f8df82eebb767df75276f9092b514b7",
+      "repo_file": "assets/nature/si3d_unio_congaraeus_unio_c/si3d_unio_congaraeus_unio_c_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_unio_congaraeus_unio_c/si3d_unio_congaraeus_unio_c_web.glb"
+    }
+  }
+}

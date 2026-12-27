@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_stegomastodon_sp_stegom",
+  "name": "Stegomastodon sp",
+  "name_ko": "Stegomastodon sp (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Stegomastodon sp).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Stegomastodon sp).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:399d22c5-fffe-4853-af8f-ab794ac3645a/PAL341755-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Stegomastodon sp' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Stegomastodon sp' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 83877,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -118.0699,
+        0,
+        -41.5259
+      ],
+      "max": [
+        118.0699,
+        96.471,
+        41.5259
+      ],
+      "size": [
+        236.1399,
+        96.471,
+        83.0518
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,343,940 B (150,000 tris) -> WEB 740,572 B (34,998 tris, meshopt) / VR 291,296 B (11,996 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "864d46688bd20637247dcafa2525a8a21aa36be7d73d4beb0db14196535f665d",
+  "downloaded_at": "2026-12-27T15:19:50Z",
+  "verified_at": "2026-12-27T15:19:50Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_stegomastodon_sp_stegom/preview.png",
+  "turntable_image": "assets/nature/si3d_stegomastodon_sp_stegom/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 11740,
+      "vertices": 1502,
+      "triangles": 3000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "af5d476de3f9416572febb8205fc7e9c7433db19fa67e5c10776b4362f769994",
+      "repo_file": "assets/nature/si3d_stegomastodon_sp_stegom/si3d_stegomastodon_sp_stegom_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_stegomastodon_sp_stegom/si3d_stegomastodon_sp_stegom_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 967716,
+      "vertices": 58464,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "4ad2fb5213cc2539c5c232544a6d65416324964e650e83fb0c9befb8a1c2dd47"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1427964,
+      "vertices": 83875,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "d18cca13abb5947a900ecc476d8aecaefecaff6394915cc48adac0eab9e0b3fc"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1343940,
+      "vertices": 83877,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "864d46688bd20637247dcafa2525a8a21aa36be7d73d4beb0db14196535f665d"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 291296,
+      "vertices": 9041,
+      "triangles": 11996,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "2dc5edb41a7c9c6b6c931efd4a880f136fc5d8ed3978c97f0e705f5579d83cff",
+      "repo_file": "assets/nature/si3d_stegomastodon_sp_stegom/si3d_stegomastodon_sp_stegom_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_stegomastodon_sp_stegom/si3d_stegomastodon_sp_stegom_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 740572,
+      "vertices": 23376,
+      "triangles": 34998,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "9ff547702b0dc0f5b403aeeacb344191de46cb72de87f30ccd95e880852eeb85",
+      "repo_file": "assets/nature/si3d_stegomastodon_sp_stegom/si3d_stegomastodon_sp_stegom_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_stegomastodon_sp_stegom/si3d_stegomastodon_sp_stegom_web.glb"
+    }
+  }
+}

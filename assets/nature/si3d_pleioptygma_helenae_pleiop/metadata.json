@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_pleioptygma_helenae_pleiop",
+  "name": "Pleioptygma helenae",
+  "name_ko": "Pleioptygma helenae (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Pleioptygma helenae).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Pleioptygma helenae).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:ba574226-bcec-4d7f-8dc5-f5be58ee5f74/Pleioptygma_helenae-150k-4096-high.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Pleioptygma helenae' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Pleioptygma helenae' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 78461,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 4096,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0456,
+        0,
+        -0.0146
+      ],
+      "max": [
+        0.0456,
+        0.036,
+        0.0146
+      ],
+      "size": [
+        0.0912,
+        0.036,
+        0.0292
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,036,712 B (150,000 tris) -> WEB 572,108 B (35,000 tris, meshopt) / VR 231,444 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "58f9493e7a230bcac0b66d34a1b016d6f7a76e0c037a0e0f2414aad5d54de229",
+  "downloaded_at": "2026-12-27T15:16:30Z",
+  "verified_at": "2026-12-27T15:16:30Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_pleioptygma_helenae_pleiop/preview.png",
+  "turntable_image": "assets/nature/si3d_pleioptygma_helenae_pleiop/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 11528,
+      "vertices": 1502,
+      "triangles": 3000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "8f944a3048918353c77e978ea903d7a4675382b6fd1979e11a660aa7c98db9c3",
+      "repo_file": "assets/nature/si3d_pleioptygma_helenae_pleiop/si3d_pleioptygma_helenae_pleiop_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_pleioptygma_helenae_pleiop/si3d_pleioptygma_helenae_pleiop_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 668664,
+      "vertices": 53405,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "2ccef6d13132617eccec4fce3d6c71984e6b6d5ad68a7966c2fd3c87c3854916"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2131916,
+      "vertices": 78461,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "none",
+      "checksum": "54414002ac07f37b5935d963cd94cf7530167f685186859ce763adc4f4215f05"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 2036712,
+      "vertices": 78461,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 4096,
+      "compression": "original",
+      "checksum": "58f9493e7a230bcac0b66d34a1b016d6f7a76e0c037a0e0f2414aad5d54de229"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 231444,
+      "vertices": 7913,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "a86bddae09f8ab243c39b5f603a014ff3ff4201c571e851f543218c4a9edb186",
+      "repo_file": "assets/nature/si3d_pleioptygma_helenae_pleiop/si3d_pleioptygma_helenae_pleiop_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_pleioptygma_helenae_pleiop/si3d_pleioptygma_helenae_pleiop_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 572108,
+      "vertices": 20473,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "4679e7d374a744f55b6fff653c9520f19901a355d4436cbdd9f68dda25abe1f0",
+      "repo_file": "assets/nature/si3d_pleioptygma_helenae_pleiop/si3d_pleioptygma_helenae_pleiop_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_pleioptygma_helenae_pleiop/si3d_pleioptygma_helenae_pleiop_web.glb"
+    }
+  }
+}

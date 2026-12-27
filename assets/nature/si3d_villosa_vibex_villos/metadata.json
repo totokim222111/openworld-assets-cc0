@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_villosa_vibex_villos",
+  "name": "Villosa vibex",
+  "name_ko": "Villosa vibex (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Villosa vibex).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Villosa vibex).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:8f21eadd-74c7-4937-bce4-933c37491504/Villosa_vibex-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Villosa vibex' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Villosa vibex' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 26592,
+    "triangles": 50470,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0164,
+        0,
+        -0.0286
+      ],
+      "max": [
+        0.0164,
+        0.0118,
+        0.0286
+      ],
+      "size": [
+        0.0328,
+        0.0118,
+        0.0571
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 683,840 B (50,470 tris) -> WEB 541,644 B (35,000 tris, meshopt) / VR 226,040 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "88c4492f0cea2fce9195037942c173c84e30d8a95424cea1573e3f97fbcac4c4",
+  "downloaded_at": "2026-12-27T15:39:01Z",
+  "verified_at": "2026-12-27T15:39:01Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_villosa_vibex_villos/preview.png",
+  "turntable_image": "assets/nature/si3d_villosa_vibex_villos/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 4768,
+      "vertices": 506,
+      "triangles": 1008,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "020d8310ab8b29283dd96bdac070e773597f92f24dc212304412920e7e2f8e19",
+      "repo_file": "assets/nature/si3d_villosa_vibex_villos/si3d_villosa_vibex_villos_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_villosa_vibex_villos/si3d_villosa_vibex_villos_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 508972,
+      "vertices": 26589,
+      "triangles": 50470,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "2476fb22b2b72bca59dd670139264b410eac97d0c2ccf166bfe866c191c4eb40"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 725868,
+      "vertices": 26589,
+      "triangles": 50470,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "f7145b264793fd21e57b82e24e9d9f45076855d4d27474e001998306faf4b611"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 683840,
+      "vertices": 26592,
+      "triangles": 50470,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "88c4492f0cea2fce9195037942c173c84e30d8a95424cea1573e3f97fbcac4c4"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 226040,
+      "vertices": 7287,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "be330ef746fa5dd8a41dc326534992b0407d97ce2912385dce72674fdbb56f1b",
+      "repo_file": "assets/nature/si3d_villosa_vibex_villos/si3d_villosa_vibex_villos_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_villosa_vibex_villos/si3d_villosa_vibex_villos_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 541644,
+      "vertices": 18851,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "012f43133bf747e818a0dec3e981b46ff084385022111acf1cf5e95a21e1ddb6",
+      "repo_file": "assets/nature/si3d_villosa_vibex_villos/si3d_villosa_vibex_villos_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_villosa_vibex_villos/si3d_villosa_vibex_villos_web.glb"
+    }
+  }
+}

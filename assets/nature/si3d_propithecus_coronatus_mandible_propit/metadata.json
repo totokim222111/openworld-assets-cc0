@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_propithecus_coronatus_mandible_propit",
+  "name": "Propithecus coronatus: Mandible",
+  "name_ko": "Propithecus coronatus: Mandible (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Propithecus coronatus: Mandible).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Propithecus coronatus: Mandible).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:a43a7c0a-bac5-4654-b65c-81afbcc096f3/USNM83964_Mandible_-100-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Propithecus coronatus: Mandible' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Propithecus coronatus: Mandible' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 90512,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -21.7545,
+        0,
+        -31.2937
+      ],
+      "max": [
+        21.7545,
+        37.771,
+        31.2937
+      ],
+      "size": [
+        43.5091,
+        37.771,
+        62.5875
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 750,552 B (150,000 tris) -> WEB 700,028 B (35,000 tris, meshopt) / VR 299,688 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "69c2309ce9a7cfdba366888ccd3c4abf2bc25fe7401aee0708669ef7eee96349",
+  "downloaded_at": "2026-12-27T15:43:49Z",
+  "verified_at": "2026-12-27T15:43:49Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_propithecus_coronatus_mandible_propit/preview.png",
+  "turntable_image": "assets/nature/si3d_propithecus_coronatus_mandible_propit/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 13148,
+      "vertices": 1360,
+      "triangles": 2924,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "8eae0688cedbcb2d36c596fa161ea7d49e8eb5aa8f3f4625d700e806fbb56fdb",
+      "repo_file": "assets/nature/si3d_propithecus_coronatus_mandible_propit/si3d_propithecus_coronatus_mandible_propit_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_propithecus_coronatus_mandible_propit/si3d_propithecus_coronatus_mandible_propit_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 581100,
+      "vertices": 65212,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "50ccc95e56b0a7a34e56c901e14aebfaff51f9a1f5bf8dc2f17f04953530bf23"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 838568,
+      "vertices": 90503,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "d0b65e87323690af88320c5a3fab1d2e693538bed9301b783bd0d04fff25ce64"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 750552,
+      "vertices": 90512,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "69c2309ce9a7cfdba366888ccd3c4abf2bc25fe7401aee0708669ef7eee96349"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 299688,
+      "vertices": 11641,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "a4e9e5191e91dcd686555da1be1b9eecc108b19b253e67870f1dd9f8573a4f0f",
+      "repo_file": "assets/nature/si3d_propithecus_coronatus_mandible_propit/si3d_propithecus_coronatus_mandible_propit_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_propithecus_coronatus_mandible_propit/si3d_propithecus_coronatus_mandible_propit_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 700028,
+      "vertices": 28609,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "fbf0ccf4db85304f49027f6dea17324ef1b9f226fd404108ac4956ad40c24c7f",
+      "repo_file": "assets/nature/si3d_propithecus_coronatus_mandible_propit/si3d_propithecus_coronatus_mandible_propit_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_propithecus_coronatus_mandible_propit/si3d_propithecus_coronatus_mandible_propit_web.glb"
+    }
+  }
+}

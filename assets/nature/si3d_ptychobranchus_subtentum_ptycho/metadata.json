@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_ptychobranchus_subtentum_ptycho",
+  "name": "Ptychobranchus subtentum",
+  "name_ko": "Ptychobranchus subtentum (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Ptychobranchus subtentum).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Ptychobranchus subtentum).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:949c8aa7-0118-48da-ba9f-6d27d923d17a/Ptychobranchus_subtentum-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Ptychobranchus subtentum' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Ptychobranchus subtentum' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 77794,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0203,
+        0,
+        -0.0366
+      ],
+      "max": [
+        0.0203,
+        0.0134,
+        0.0366
+      ],
+      "size": [
+        0.0406,
+        0.0134,
+        0.0733
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 798,528 B (150,000 tris) -> WEB 557,572 B (35,000 tris, meshopt) / VR 228,280 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "9124728a6524f08c94a3855d2be8e90fc4f55309a3c23e317b282af292419aba",
+  "downloaded_at": "2026-12-27T15:37:04Z",
+  "verified_at": "2026-12-27T15:37:04Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_ptychobranchus_subtentum_ptycho/preview.png",
+  "turntable_image": "assets/nature/si3d_ptychobranchus_subtentum_ptycho/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 11524,
+      "vertices": 1502,
+      "triangles": 3000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "82ce47e8ab392e28e01bcae9f00b3af5e3c2d8e15533ac70cffbf755b44ab693",
+      "repo_file": "assets/nature/si3d_ptychobranchus_subtentum_ptycho/si3d_ptychobranchus_subtentum_ptycho_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_ptychobranchus_subtentum_ptycho/si3d_ptychobranchus_subtentum_ptycho_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 618060,
+      "vertices": 52759,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "b57e89c3eb46aface84fd861d9b839244a79dcfb86824a81439db007edf80769"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 918124,
+      "vertices": 77794,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "ab23b7bd156c48f0d8174be8ec3a217b6f5d81551b09559f7a6cc44d07c5cb56"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 798528,
+      "vertices": 77794,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "9124728a6524f08c94a3855d2be8e90fc4f55309a3c23e317b282af292419aba"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 228280,
+      "vertices": 7698,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "41d6b5319a3956fcb3e2baa8c9d5040b473ce0b0ff30420610bd5b74d210d438",
+      "repo_file": "assets/nature/si3d_ptychobranchus_subtentum_ptycho/si3d_ptychobranchus_subtentum_ptycho_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_ptychobranchus_subtentum_ptycho/si3d_ptychobranchus_subtentum_ptycho_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 557572,
+      "vertices": 19975,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "d532efd03d437c361f42bba015ce1a9aa46ebd21485a8b12f09ca3eb4e06c89d",
+      "repo_file": "assets/nature/si3d_ptychobranchus_subtentum_ptycho/si3d_ptychobranchus_subtentum_ptycho_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_ptychobranchus_subtentum_ptycho/si3d_ptychobranchus_subtentum_ptycho_web.glb"
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_scolymia_australis_scolym",
+  "name": "Scolymia australis",
+  "name_ko": "Scolymia australis (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Scolymia australis).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Scolymia australis).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:46322c16-a04a-477c-b540-50e9ddf9e9d0/usnm_79493-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Scolymia australis' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Scolymia australis' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 99783,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0706,
+        0,
+        -0.032
+      ],
+      "max": [
+        0.0706,
+        0.1689,
+        0.032
+      ],
+      "size": [
+        0.1412,
+        0.1689,
+        0.064
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 3,875,604 B (150,000 tris) -> WEB 1,696,292 B (34,990 tris, meshopt) / VR 608,160 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "139c90ff0ce804ca067e9a2ffd931edc7c8d5a8770e54839f7856750ff7b626b",
+  "downloaded_at": "2026-12-27T15:19:37Z",
+  "verified_at": "2026-12-27T15:19:37Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_scolymia_australis_scolym/preview.png",
+  "turntable_image": "assets/nature/si3d_scolymia_australis_scolym/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 12808,
+      "vertices": 1496,
+      "triangles": 3000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "544c83b363b9727ffb45e73aa4b219a146a92d344eef1e4f5681300c65bf33bc",
+      "repo_file": "assets/nature/si3d_scolymia_australis_scolym/si3d_scolymia_australis_scolym_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_scolymia_australis_scolym/si3d_scolymia_australis_scolym_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 3336276,
+      "vertices": 72939,
+      "triangles": 99994,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "342d565f9343a76fd3681809d779321c59a05ba4ece74da337cd134a9728c587"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 3853236,
+      "vertices": 99783,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "bf53a5c234bda15759d2b7ea8e16a74f20195020c945376ed8cd739990dce11d"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 3875604,
+      "vertices": 99783,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "139c90ff0ce804ca067e9a2ffd931edc7c8d5a8770e54839f7856750ff7b626b"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 608160,
+      "vertices": 13785,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "5ab6e9e658aa10deea5d112f37651dd1ff42c977911257f8e94ddfe9543e29e1",
+      "repo_file": "assets/nature/si3d_scolymia_australis_scolym/si3d_scolymia_australis_scolym_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_scolymia_australis_scolym/si3d_scolymia_australis_scolym_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1696292,
+      "vertices": 31548,
+      "triangles": 34990,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "90565c62bd888922e539ed90688be7c224ba2be789ab443c27b45bb59f856167",
+      "repo_file": "assets/nature/si3d_scolymia_australis_scolym/si3d_scolymia_australis_scolym_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_scolymia_australis_scolym/si3d_scolymia_australis_scolym_web.glb"
+    }
+  }
+}

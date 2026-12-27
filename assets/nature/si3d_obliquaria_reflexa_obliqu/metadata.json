@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_obliquaria_reflexa_obliqu",
+  "name": "Obliquaria reflexa",
+  "name_ko": "Obliquaria reflexa (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Obliquaria reflexa).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Obliquaria reflexa).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:567904b9-6a9f-4ff9-8f33-2e776172a4ec/Obliquaria_reflexa-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Obliquaria reflexa' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Obliquaria reflexa' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 42432,
+    "triangles": 78580,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0272,
+        0,
+        -0.0151
+      ],
+      "max": [
+        0.0272,
+        0.0471,
+        0.0151
+      ],
+      "size": [
+        0.0544,
+        0.0471,
+        0.0302
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 888,472 B (78,580 tris) -> WEB 627,376 B (35,000 tris, meshopt) / VR 259,640 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "fc5280012f372de67a9bba576484416493b66107bcb90ee5db234f04ebc01c8f",
+  "downloaded_at": "2026-12-27T15:32:56Z",
+  "verified_at": "2026-12-27T15:32:56Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_obliquaria_reflexa_obliqu/preview.png",
+  "turntable_image": "assets/nature/si3d_obliquaria_reflexa_obliqu/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 6824,
+      "vertices": 787,
+      "triangles": 1570,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d208edf26649de0b1caece8626cb7c3670dafe6ad6a5c7de9c1fca9d57929850",
+      "repo_file": "assets/nature/si3d_obliquaria_reflexa_obliqu/si3d_obliquaria_reflexa_obliqu_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_obliquaria_reflexa_obliqu/si3d_obliquaria_reflexa_obliqu_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 707932,
+      "vertices": 42432,
+      "triangles": 78580,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "42c9af55833bafecec0771cc36f2b0bdd76f3f29b18e8d0ce8920463075964d1"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 945368,
+      "vertices": 42432,
+      "triangles": 78580,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "39d0e1786a82ce88abfc1cde29f6da4e4d9659aa069bef53459e579c6497e806"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 888472,
+      "vertices": 42432,
+      "triangles": 78580,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "fc5280012f372de67a9bba576484416493b66107bcb90ee5db234f04ebc01c8f"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 259640,
+      "vertices": 7964,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "ffc3ea28967191b5fa612bf22b70607d069c13d2c02ab8fa3a890d7637760814",
+      "repo_file": "assets/nature/si3d_obliquaria_reflexa_obliqu/si3d_obliquaria_reflexa_obliqu_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_obliquaria_reflexa_obliqu/si3d_obliquaria_reflexa_obliqu_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 627376,
+      "vertices": 20253,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "fab8ecdb5bc24b0126b9331a241119adb1afcfae7e727ffc7b583310fd85e24e",
+      "repo_file": "assets/nature/si3d_obliquaria_reflexa_obliqu/si3d_obliquaria_reflexa_obliqu_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_obliquaria_reflexa_obliqu/si3d_obliquaria_reflexa_obliqu_web.glb"
+    }
+  }
+}

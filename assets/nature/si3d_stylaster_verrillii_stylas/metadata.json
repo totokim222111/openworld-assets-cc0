@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_stylaster_verrillii_stylas",
+  "name": "Stylaster verrillii",
+  "name_ko": "Stylaster verrillii (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Stylaster verrillii).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Stylaster verrillii).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:d28c1233-8a08-41e5-a23f-6635b043bb69/usnm_1027819-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Stylaster verrillii' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Stylaster verrillii' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 86058,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.031,
+        0,
+        -0.0282
+      ],
+      "max": [
+        0.031,
+        0.0656,
+        0.0282
+      ],
+      "size": [
+        0.0621,
+        0.0656,
+        0.0564
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,206,604 B (150,000 tris) -> WEB 1,014,704 B (35,000 tris, meshopt) / VR 388,472 B (11,998 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "40e59a26e4b223809645d55e0a84b3da8217969edc0bdf9fb2f667b80a5dd234",
+  "downloaded_at": "2026-12-27T15:26:10Z",
+  "verified_at": "2026-12-27T15:26:10Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_stylaster_verrillii_stylas/preview.png",
+  "turntable_image": "assets/nature/si3d_stylaster_verrillii_stylas/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 12200,
+      "vertices": 1497,
+      "triangles": 2998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "f164c5fbdaee5573150864d77884d3d4c042791370c6e2e5f67b336d0e06ad52",
+      "repo_file": "assets/nature/si3d_stylaster_verrillii_stylas/si3d_stylaster_verrillii_stylas_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_stylaster_verrillii_stylas/si3d_stylaster_verrillii_stylas_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1676940,
+      "vertices": 60750,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "4c9b85138baa30b84ea97d3e793d7242c7fd9d37f22de08ee3b29242a8cf954c"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2289356,
+      "vertices": 86046,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "10f69f8f3823ef3c923fa4480703cf93d4e687249fcd647aadf1987f51047ff4"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 2206604,
+      "vertices": 86058,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "40e59a26e4b223809645d55e0a84b3da8217969edc0bdf9fb2f667b80a5dd234"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 388472,
+      "vertices": 10057,
+      "triangles": 11998,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "e8ee92b59f0f036d6ae105aa9baf46e52de9d090e6e3167116e5c93dfe6a63ba",
+      "repo_file": "assets/nature/si3d_stylaster_verrillii_stylas/si3d_stylaster_verrillii_stylas_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_stylaster_verrillii_stylas/si3d_stylaster_verrillii_stylas_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1014704,
+      "vertices": 25603,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "6b4763dae4d07dd6b731e62058bfd014cfd24edc0acad9170ca3d94bde9a5961",
+      "repo_file": "assets/nature/si3d_stylaster_verrillii_stylas/si3d_stylaster_verrillii_stylas_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_stylaster_verrillii_stylas/si3d_stylaster_verrillii_stylas_web.glb"
+    }
+  }
+}

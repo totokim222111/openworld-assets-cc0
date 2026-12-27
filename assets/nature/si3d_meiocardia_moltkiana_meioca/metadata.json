@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_meiocardia_moltkiana_meioca",
+  "name": "Meiocardia moltkiana",
+  "name_ko": "Meiocardia moltkiana (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Meiocardia moltkiana).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Meiocardia moltkiana).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:481ca036-e68d-4431-a149-d3c844f45901/Meiocardia_moltkiana-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Meiocardia moltkiana' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Meiocardia moltkiana' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 78307,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0145,
+        0,
+        -0.0138
+      ],
+      "max": [
+        0.0145,
+        0.0376,
+        0.0138
+      ],
+      "size": [
+        0.0289,
+        0.0376,
+        0.0276
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,002,688 B (150,000 tris) -> WEB 586,060 B (35,000 tris, meshopt) / VR 237,676 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "1a76ee9b12c158515faf55f12b922e8eda223f0d519e5b3ffd67237f392bcfe6",
+  "downloaded_at": "2026-12-27T15:23:12Z",
+  "verified_at": "2026-12-27T15:23:12Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_meiocardia_moltkiana_meioca/preview.png",
+  "turntable_image": "assets/nature/si3d_meiocardia_moltkiana_meioca/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 11860,
+      "vertices": 1506,
+      "triangles": 3000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "757d726522ccc19a0a7851d07c2284365591e3d429dce84e8201c14fba556ff4",
+      "repo_file": "assets/nature/si3d_meiocardia_moltkiana_meioca/si3d_meiocardia_moltkiana_meioca_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_meiocardia_moltkiana_meioca/si3d_meiocardia_moltkiana_meioca_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 677920,
+      "vertices": 53218,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "146164d049ecc9dd81fcd10dd7fbd9ca8b74bbd135b7d3f2107dfae9dd33eb8d"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1100332,
+      "vertices": 78307,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "7e8684e1df5858e65dc016e5ff6792e89e529f818df8fd65a054abc1c46d748e"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1002688,
+      "vertices": 78307,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "1a76ee9b12c158515faf55f12b922e8eda223f0d519e5b3ffd67237f392bcfe6"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 237676,
+      "vertices": 7643,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "c9a4d377922d4f5332f1d7b26e7ad982dff3a160a3f33f63a41f4a0d07fd85a1",
+      "repo_file": "assets/nature/si3d_meiocardia_moltkiana_meioca/si3d_meiocardia_moltkiana_meioca_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_meiocardia_moltkiana_meioca/si3d_meiocardia_moltkiana_meioca_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 586060,
+      "vertices": 20243,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "46798258cebfa71418bcda3fa1a3b4f975ae8fdd4ae512aad2995bdabc40ae0e",
+      "repo_file": "assets/nature/si3d_meiocardia_moltkiana_meioca/si3d_meiocardia_moltkiana_meioca_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_meiocardia_moltkiana_meioca/si3d_meiocardia_moltkiana_meioca_web.glb"
+    }
+  }
+}

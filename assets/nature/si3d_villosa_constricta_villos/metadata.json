@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_villosa_constricta_villos",
+  "name": "Villosa constricta",
+  "name_ko": "Villosa constricta (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Villosa constricta).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Villosa constricta).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:d3a4f850-3058-478e-959b-c0713630ce69/Villosa_constricta-100k-2048_std_draco.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Villosa constricta' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Villosa constricta' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 78136,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0057,
+        0,
+        -0.0226
+      ],
+      "max": [
+        0.0057,
+        0.0293,
+        0.0226
+      ],
+      "size": [
+        0.0114,
+        0.0293,
+        0.0451
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 806,952 B (150,000 tris) -> WEB 554,560 B (35,000 tris, meshopt) / VR 220,628 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "56937ecd046e061d8752fc2b7f44df8f527fcfb1af65e3e862624b3cf4121339",
+  "downloaded_at": "2026-12-27T15:33:31Z",
+  "verified_at": "2026-12-27T15:33:31Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_villosa_constricta_villos/preview.png",
+  "turntable_image": "assets/nature/si3d_villosa_constricta_villos/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 11520,
+      "vertices": 1502,
+      "triangles": 3000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "5869c4d5aff75fc9559f897919d64918072ce980564e04794e7032b044c8d060",
+      "repo_file": "assets/nature/si3d_villosa_constricta_villos/si3d_villosa_constricta_villos_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_villosa_constricta_villos/si3d_villosa_constricta_villos_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 626268,
+      "vertices": 53058,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "8d317f3dcdf0cd63e72e115651613d1cffec990644dbfc6a9b2f9055fde0c24d"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 915744,
+      "vertices": 78136,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "c29186bcbbd99ced35a0f9c04ea700bd0088b44361e420d97aee997cb6f47d63"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 806952,
+      "vertices": 78136,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "56937ecd046e061d8752fc2b7f44df8f527fcfb1af65e3e862624b3cf4121339"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 220628,
+      "vertices": 7649,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "04ec69aaf6e6b1795983a47ff1c66556af8b0603f893477d58d095764aa43234",
+      "repo_file": "assets/nature/si3d_villosa_constricta_villos/si3d_villosa_constricta_villos_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_villosa_constricta_villos/si3d_villosa_constricta_villos_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 554560,
+      "vertices": 20126,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "d133b5181ca0755f753abc33c322cd8a6e88245825fb21339ca131ca9589115f",
+      "repo_file": "assets/nature/si3d_villosa_constricta_villos/si3d_villosa_constricta_villos_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_villosa_constricta_villos/si3d_villosa_constricta_villos_web.glb"
+    }
+  }
+}

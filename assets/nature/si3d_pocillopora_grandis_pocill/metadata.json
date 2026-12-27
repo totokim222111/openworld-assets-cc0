@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_pocillopora_grandis_pocill",
+  "name": "Pocillopora grandis",
+  "name_ko": "Pocillopora grandis (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Pocillopora grandis).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Pocillopora grandis).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:11012409-827d-4b43-ad7a-1a693645d306/USNM_700-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Pocillopora grandis' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Pocillopora grandis' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 97031,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -125.9549,
+        0,
+        -106.6653
+      ],
+      "max": [
+        125.9549,
+        208.8101,
+        106.6653
+      ],
+      "size": [
+        251.9098,
+        208.8101,
+        213.3307
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 3,695,416 B (150,000 tris) -> WEB 1,568,088 B (35,000 tris, meshopt) / VR 594,084 B (13,130 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "b5941f1d4abd13ff2a0423f02062fa2fb8eac64b7e24840ffba2066dd0ed10e6",
+  "downloaded_at": "2026-12-27T15:31:27Z",
+  "verified_at": "2026-12-27T15:31:27Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_pocillopora_grandis_pocill/preview.png",
+  "turntable_image": "assets/nature/si3d_pocillopora_grandis_pocill/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 12500,
+      "vertices": 1495,
+      "triangles": 3000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "8efff84dcdb45d84820bb027cf9606ed0a2e139f8c91f956508c4ce236520f5a",
+      "repo_file": "assets/nature/si3d_pocillopora_grandis_pocill/si3d_pocillopora_grandis_pocill_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_pocillopora_grandis_pocill/si3d_pocillopora_grandis_pocill_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 3107988,
+      "vertices": 69979,
+      "triangles": 99994,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "fc5b2d4cfaf1be657cca31ac1d7c6e0b76bb7fdfafb5905d7b56b6a75a583b5e"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 3666404,
+      "vertices": 97031,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "e1375930aae8c7d8201cd82f2f5ccfcfc29e0dcf8870357ead5e705b71ead3ba"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 3695416,
+      "vertices": 97031,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "b5941f1d4abd13ff2a0423f02062fa2fb8eac64b7e24840ffba2066dd0ed10e6"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 594084,
+      "vertices": 14096,
+      "triangles": 13130,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "935fd4013de6f4cfae119b2a1a4b3b2b11974a38075acc0166c3a95b28f351ff",
+      "repo_file": "assets/nature/si3d_pocillopora_grandis_pocill/si3d_pocillopora_grandis_pocill_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_pocillopora_grandis_pocill/si3d_pocillopora_grandis_pocill_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1568088,
+      "vertices": 29761,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "8d8477d7aedbd0be1d4583d08efb93368ffa64fef5a0874f344a4f6581fd4f0a",
+      "repo_file": "assets/nature/si3d_pocillopora_grandis_pocill/si3d_pocillopora_grandis_pocill_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_pocillopora_grandis_pocill/si3d_pocillopora_grandis_pocill_web.glb"
+    }
+  }
+}

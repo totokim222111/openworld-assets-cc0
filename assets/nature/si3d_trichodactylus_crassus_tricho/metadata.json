@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_trichodactylus_crassus_tricho",
+  "name": "Trichodactylus crassus",
+  "name_ko": "Trichodactylus crassus (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Trichodactylus crassus).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Trichodactylus crassus).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:0dffe3a7-3bf0-4c57-80a3-7aba59f2e884/Trichodactylus_crassus-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Trichodactylus crassus' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Trichodactylus crassus' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 84333,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0408,
+        0,
+        -0.0247
+      ],
+      "max": [
+        0.0408,
+        0.0326,
+        0.0247
+      ],
+      "size": [
+        0.0816,
+        0.0326,
+        0.0495
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,721,932 B (150,000 tris) -> WEB 863,692 B (35,000 tris, meshopt) / VR 345,012 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "b6c122ab21aee66a24ec2ab60ebcf45ca0d7a897b2f064c9c99253c0dfd019ac",
+  "downloaded_at": "2026-12-27T15:21:45Z",
+  "verified_at": "2026-12-27T15:21:45Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_trichodactylus_crassus_tricho/preview.png",
+  "turntable_image": "assets/nature/si3d_trichodactylus_crassus_tricho/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 11672,
+      "vertices": 1492,
+      "triangles": 2998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "bb15772b44d34a546fe5bb071351ca54baf5247c4f5a9cc8b2c7be36ab4ab4c3",
+      "repo_file": "assets/nature/si3d_trichodactylus_crassus_tricho/si3d_trichodactylus_crassus_tricho_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_trichodactylus_crassus_tricho/si3d_trichodactylus_crassus_tricho_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1291424,
+      "vertices": 59052,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "d575f782d6deb8b2cf4c040229a603a5342d62661881b3166b2bddbba4d098d5"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1795952,
+      "vertices": 84323,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "95af698e808c32d36f0be53b82a319ffcb881d354dee39fdf37711111d6493e0"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1721932,
+      "vertices": 84333,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "b6c122ab21aee66a24ec2ab60ebcf45ca0d7a897b2f064c9c99253c0dfd019ac"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 345012,
+      "vertices": 9622,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "2a16e9b6ada1b6c9a07001eb82716ef6c8757c022e22944fd916228b347f3c77",
+      "repo_file": "assets/nature/si3d_trichodactylus_crassus_tricho/si3d_trichodactylus_crassus_tricho_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_trichodactylus_crassus_tricho/si3d_trichodactylus_crassus_tricho_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 863692,
+      "vertices": 24587,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "1177b3e3acabe712a1a672acbd3fb5b9b3575ea03bfbcadbb4ea2ea05515040e",
+      "repo_file": "assets/nature/si3d_trichodactylus_crassus_tricho/si3d_trichodactylus_crassus_tricho_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_trichodactylus_crassus_tricho/si3d_trichodactylus_crassus_tricho_web.glb"
+    }
+  }
+}

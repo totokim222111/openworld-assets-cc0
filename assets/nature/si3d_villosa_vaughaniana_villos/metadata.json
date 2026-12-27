@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_villosa_vaughaniana_villos",
+  "name": "Villosa vaughaniana",
+  "name_ko": "Villosa vaughaniana (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Villosa vaughaniana).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Villosa vaughaniana).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:42dfb869-8cf5-4396-b569-c1338ec33612/Villosa_vaughaniana-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Villosa vaughaniana' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Villosa vaughaniana' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 78488,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0246,
+        0,
+        -0.0152
+      ],
+      "max": [
+        0.0246,
+        0.0113,
+        0.0152
+      ],
+      "size": [
+        0.0491,
+        0.0113,
+        0.0304
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 979,080 B (150,000 tris) -> WEB 606,024 B (35,000 tris, meshopt) / VR 253,744 B (11,999 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "f607b8db9cab84f6caacee9cfcf9436e3f259125d2b58444e527cba9b688fdac",
+  "downloaded_at": "2026-12-27T15:36:50Z",
+  "verified_at": "2026-12-27T15:36:50Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_villosa_vaughaniana_villos/preview.png",
+  "turntable_image": "assets/nature/si3d_villosa_vaughaniana_villos/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 11504,
+      "vertices": 1506,
+      "triangles": 3000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "f6c20da9b89fd44b1353fdddaf3294dd7a95edb8b38e894633ea083f673ef53d",
+      "repo_file": "assets/nature/si3d_villosa_vaughaniana_villos/si3d_villosa_vaughaniana_villos_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_villosa_vaughaniana_villos/si3d_villosa_vaughaniana_villos_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 733972,
+      "vertices": 53398,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "ba8c5e28a94413ee6fba32c54ff3ac09905b8493fd0a70d56c17c117ccee928c"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1095444,
+      "vertices": 78486,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "865b8f26bc3f6c595b3e7ad4a8304d14bb8e82b9e64112bcbd6c66a7e59e9eff"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 979080,
+      "vertices": 78488,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "f607b8db9cab84f6caacee9cfcf9436e3f259125d2b58444e527cba9b688fdac"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 253744,
+      "vertices": 8262,
+      "triangles": 11999,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "20b4530f7ee573a300ded38a945ed25ac40bdca4c1ae587836955e34b1df8af9",
+      "repo_file": "assets/nature/si3d_villosa_vaughaniana_villos/si3d_villosa_vaughaniana_villos_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_villosa_vaughaniana_villos/si3d_villosa_vaughaniana_villos_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 606024,
+      "vertices": 20648,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "503550c7973950a22d265feeca0dd1be236dcc3068d7e133f75293c358ddc59b",
+      "repo_file": "assets/nature/si3d_villosa_vaughaniana_villos/si3d_villosa_vaughaniana_villos_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_villosa_vaughaniana_villos/si3d_villosa_vaughaniana_villos_web.glb"
+    }
+  }
+}

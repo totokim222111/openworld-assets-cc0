@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_pan_troglodytes_verus_cranium_pan_tr",
+  "name": "Pan troglodytes verus: Cranium",
+  "name_ko": "Pan troglodytes verus: Cranium (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Pan troglodytes verus: Cranium).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Pan troglodytes verus: Cranium).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:2e16fefd-829f-4dfc-aa61-edca83f18042/USNM481803_Cranium_-500_dec-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Pan troglodytes verus: Cranium' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Pan troglodytes verus: Cranium' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 136904,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -63.9407,
+        0,
+        -98.8059
+      ],
+      "max": [
+        63.9407,
+        103.7815,
+        98.8059
+      ],
+      "size": [
+        127.8814,
+        103.7815,
+        197.6119
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 85.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,554,140 B (150,000 tris) -> WEB 1,722,696 B (48,516 tris, meshopt) / VR 1,444,088 B (48,462 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "8efdd552f38e330f02536b3de4f3e3e53e5f8451c1091e2fdc2fe79486d43ada",
+  "downloaded_at": "2026-12-27T15:08:33Z",
+  "verified_at": "2026-12-27T15:08:33Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_pan_troglodytes_verus_cranium_pan_tr/preview.png",
+  "turntable_image": "assets/nature/si3d_pan_troglodytes_verus_cranium_pan_tr/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 20904,
+      "vertices": 1045,
+      "triangles": 2906,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "12b02340cc2b7a38c5cc662923bffc7c0875c0c017a8b38f6cb5190f4eced7b4",
+      "repo_file": "assets/nature/si3d_pan_troglodytes_verus_cranium_pan_tr/si3d_pan_troglodytes_verus_cranium_pan_tr_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_pan_troglodytes_verus_cranium_pan_tr/si3d_pan_troglodytes_verus_cranium_pan_tr_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1740308,
+      "vertices": 107692,
+      "triangles": 99956,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "10819d1304818a5cecc0de52e06277037d8db30ac84ea6c6cebf1708cfec4989"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2311780,
+      "vertices": 136904,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "acc7a6bc2c58067626a3ef297e35237931b6fd356531d0fa3b3794b7da9aefb8"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 2554140,
+      "vertices": 136904,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "8efdd552f38e330f02536b3de4f3e3e53e5f8451c1091e2fdc2fe79486d43ada"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1444088,
+      "vertices": 65792,
+      "triangles": 48462,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "c8a0d241071c4406faeddb64104f492303ec42cf4d57a955cf4fc2002608622d",
+      "repo_file": "assets/nature/si3d_pan_troglodytes_verus_cranium_pan_tr/si3d_pan_troglodytes_verus_cranium_pan_tr_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_pan_troglodytes_verus_cranium_pan_tr/si3d_pan_troglodytes_verus_cranium_pan_tr_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1722696,
+      "vertices": 65838,
+      "triangles": 48516,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "3395d61a0fa01780371ea6b6ddd6f64ac1c9f01840bee5b5dcc83bd2690d6f09",
+      "repo_file": "assets/nature/si3d_pan_troglodytes_verus_cranium_pan_tr/si3d_pan_troglodytes_verus_cranium_pan_tr_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_pan_troglodytes_verus_cranium_pan_tr/si3d_pan_troglodytes_verus_cranium_pan_tr_web.glb"
+    }
+  }
+}

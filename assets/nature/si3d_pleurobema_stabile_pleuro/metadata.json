@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_pleurobema_stabile_pleuro",
+  "name": "Pleurobema stabile",
+  "name_ko": "Pleurobema stabile (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Pleurobema stabile).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Pleurobema stabile).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:9bdf48df-23ef-4a40-98a3-975ac41bbd9d/Pleurobema_stabile-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Pleurobema stabile' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Pleurobema stabile' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 30856,
+    "triangles": 58570,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0145,
+        0,
+        -0.0169
+      ],
+      "max": [
+        0.0145,
+        0.0126,
+        0.0169
+      ],
+      "size": [
+        0.0291,
+        0.0126,
+        0.0339
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 725,568 B (58,570 tris) -> WEB 572,532 B (35,000 tris, meshopt) / VR 238,744 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "71c013b6aee7e072efe1bc1f072cfaf8303d52386a4e0e8213b39ab4c4047762",
+  "downloaded_at": "2026-12-27T15:40:57Z",
+  "verified_at": "2026-12-27T15:40:57Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_pleurobema_stabile_pleuro/preview.png",
+  "turntable_image": "assets/nature/si3d_pleurobema_stabile_pleuro/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 5512,
+      "vertices": 587,
+      "triangles": 1170,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "9323abaf4881381b3ebdecd831e451bc42d2325e12711f1e6292bca7ca9a6e16",
+      "repo_file": "assets/nature/si3d_pleurobema_stabile_pleuro/si3d_pleurobema_stabile_pleuro_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_pleurobema_stabile_pleuro/si3d_pleurobema_stabile_pleuro_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 546544,
+      "vertices": 30856,
+      "triangles": 58570,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "2be0d56c2f792ce783fc5b9bd4a06994452b668ad353f0cebf670c418ff4fd78"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 773088,
+      "vertices": 30856,
+      "triangles": 58570,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "3aec06599424706cf9874ff7a6c6ee210bd8f208aadb897d7cea18860097de36"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 725568,
+      "vertices": 30856,
+      "triangles": 58570,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "71c013b6aee7e072efe1bc1f072cfaf8303d52386a4e0e8213b39ab4c4047762"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 238744,
+      "vertices": 7253,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "771eef4513b9f1a203c063a4eca1fd24768033f22902c093acd34b0339c93bf3",
+      "repo_file": "assets/nature/si3d_pleurobema_stabile_pleuro/si3d_pleurobema_stabile_pleuro_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_pleurobema_stabile_pleuro/si3d_pleurobema_stabile_pleuro_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 572532,
+      "vertices": 19026,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "e222460505727b593b738bd2b8a9680169691744b9f5537e85ea507e44e6af2e",
+      "repo_file": "assets/nature/si3d_pleurobema_stabile_pleuro/si3d_pleurobema_stabile_pleuro_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_pleurobema_stabile_pleuro/si3d_pleurobema_stabile_pleuro_web.glb"
+    }
+  }
+}

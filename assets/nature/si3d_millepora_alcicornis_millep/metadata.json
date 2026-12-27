@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_millepora_alcicornis_millep",
+  "name": "Millepora alcicornis",
+  "name_ko": "Millepora alcicornis (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Millepora alcicornis).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Millepora alcicornis).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:92c491e7-d31d-403d-b091-316d45dfbc2c/resources/usnm_1494038-100k-2048_std_draco.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Millepora alcicornis' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Millepora alcicornis' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 79086,
+    "triangles": 99999,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.1421,
+        0,
+        -0.2785
+      ],
+      "max": [
+        0.1421,
+        0.3689,
+        0.2785
+      ],
+      "size": [
+        0.2842,
+        0.3689,
+        0.5571
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 3,393,928 B (99,999 tris) -> WEB 1,614,292 B (34,974 tris, meshopt) / VR 776,520 B (17,792 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "efee94a6c4a7c17df269006f4cd7fdfd65f6b27846e773fd933df486557b1ff8",
+  "downloaded_at": "2026-12-27T14:59:30Z",
+  "verified_at": "2026-12-27T14:59:30Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_millepora_alcicornis_millep/preview.png",
+  "turntable_image": "assets/nature/si3d_millepora_alcicornis_millep/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 12648,
+      "vertices": 807,
+      "triangles": 1884,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "13c4c4694d7c2d988efabd773b08c2a10e3a665d8efdc4ff380e4208ebc92960",
+      "repo_file": "assets/nature/si3d_millepora_alcicornis_millep/si3d_millepora_alcicornis_millep_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_millepora_alcicornis_millep/si3d_millepora_alcicornis_millep_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2888372,
+      "vertices": 79080,
+      "triangles": 99995,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "487240c6f6f1d25f37911da5eec89aec489af2136d386e341992b68c7953d9c5"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 3302144,
+      "vertices": 79080,
+      "triangles": 99995,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "36b4c567795a7d100e6a48ea74ea3325991ec68a95bd7b0f6e581eebbfe82182"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 3393928,
+      "vertices": 79086,
+      "triangles": 99999,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "efee94a6c4a7c17df269006f4cd7fdfd65f6b27846e773fd933df486557b1ff8"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 776520,
+      "vertices": 23987,
+      "triangles": 17792,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "63bbcf3f938786874b85bce28595a74f2e761d6fa11152c3581256831f255b89",
+      "repo_file": "assets/nature/si3d_millepora_alcicornis_millep/si3d_millepora_alcicornis_millep_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_millepora_alcicornis_millep/si3d_millepora_alcicornis_millep_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1614292,
+      "vertices": 39364,
+      "triangles": 34974,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "8633dc87a423d98cd374adfc46446fc89f4dda6ccbfbd38b137a24d01abbf537",
+      "repo_file": "assets/nature/si3d_millepora_alcicornis_millep/si3d_millepora_alcicornis_millep_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_millepora_alcicornis_millep/si3d_millepora_alcicornis_millep_web.glb"
+    }
+  }
+}

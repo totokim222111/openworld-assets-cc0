@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_orbicella_hispidula_orbice",
+  "name": "Orbicella hispidula",
+  "name_ko": "Orbicella hispidula (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Orbicella hispidula).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Orbicella hispidula).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:65ac86b2-69f8-4e06-81cd-9a23ee17b92c/Orbicella_hispidula-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Orbicella hispidula' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Orbicella hispidula' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 83142,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0138,
+        0,
+        -0.011
+      ],
+      "max": [
+        0.0138,
+        0.0347,
+        0.011
+      ],
+      "size": [
+        0.0275,
+        0.0347,
+        0.022
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,364,552 B (150,000 tris) -> WEB 774,864 B (35,000 tris, meshopt) / VR 312,152 B (11,998 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "ca05bcd1ceb7ccf6a6c3d5ad9395f55d4ff72bee0905ae0ccada3911097892db",
+  "downloaded_at": "2026-12-27T15:26:49Z",
+  "verified_at": "2026-12-27T15:26:49Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_orbicella_hispidula_orbice/preview.png",
+  "turntable_image": "assets/nature/si3d_orbicella_hispidula_orbice/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 12208,
+      "vertices": 1502,
+      "triangles": 3000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "a0974218bea3e7968d38f1564a1384825fe9bc5269af008e90ca05e84d010944",
+      "repo_file": "assets/nature/si3d_orbicella_hispidula_orbice/si3d_orbicella_hispidula_orbice_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_orbicella_hispidula_orbice/si3d_orbicella_hispidula_orbice_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1052600,
+      "vertices": 57745,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "99e6944aa7e0ca80384357cc8f109fc9c59409e459316563d92e643700ed6ce3"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1438432,
+      "vertices": 83138,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "027afcba8d8a1ac3428abca96afddc2c068f76336a7f6d38e9ee2a99824b5975"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1364552,
+      "vertices": 83142,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "ca05bcd1ceb7ccf6a6c3d5ad9395f55d4ff72bee0905ae0ccada3911097892db"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 312152,
+      "vertices": 8853,
+      "triangles": 11998,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "905505aa227757ac65ee7bca49cdfd585f21daac768f0ecad335f7afdb3e1f4c",
+      "repo_file": "assets/nature/si3d_orbicella_hispidula_orbice/si3d_orbicella_hispidula_orbice_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_orbicella_hispidula_orbice/si3d_orbicella_hispidula_orbice_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 774864,
+      "vertices": 23049,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "8055125803144eaf1c99b358eedde6542cff49528d90edff20d43b85861f5a14",
+      "repo_file": "assets/nature/si3d_orbicella_hispidula_orbice/si3d_orbicella_hispidula_orbice_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_orbicella_hispidula_orbice/si3d_orbicella_hispidula_orbice_web.glb"
+    }
+  }
+}

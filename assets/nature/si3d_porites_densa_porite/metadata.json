@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_porites_densa_porite",
+  "name": "Porites densa",
+  "name_ko": "Porites densa (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Porites densa).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Porites densa).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:63255b89-0afe-40f9-a674-07a3636ab22b/Porites_densa-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Porites densa' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Porites densa' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 84981,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0621,
+        0,
+        -0.0569
+      ],
+      "max": [
+        0.0621,
+        0.101,
+        0.0569
+      ],
+      "size": [
+        0.1242,
+        0.101,
+        0.1138
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,448,176 B (150,000 tris) -> WEB 1,097,748 B (34,998 tris, meshopt) / VR 426,604 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "c78f6f5ee2714907e6f94c295cc8acde76aa57ab649b88d8567130a5d54c49ef",
+  "downloaded_at": "2026-12-27T15:26:23Z",
+  "verified_at": "2026-12-27T15:26:23Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_porites_densa_porite/preview.png",
+  "turntable_image": "assets/nature/si3d_porites_densa_porite/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 12284,
+      "vertices": 1495,
+      "triangles": 2998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "35afac3b52cf0aad1420708860b91fba10fcd01c3f258a90927f13beb761e08a",
+      "repo_file": "assets/nature/si3d_porites_densa_porite/si3d_porites_densa_porite_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_porites_densa_porite/si3d_porites_densa_porite_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1913908,
+      "vertices": 59652,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "e219d8287006887563fa73280b8f8ad398ad9f8202cb989e894364035a42499e"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2508676,
+      "vertices": 84980,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "68c1776b71ad14302db9a32ba4908a8a4eb1c707c78786dc6e0f6fe6ca144c8f"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 2448176,
+      "vertices": 84981,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "c78f6f5ee2714907e6f94c295cc8acde76aa57ab649b88d8567130a5d54c49ef"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 426604,
+      "vertices": 9696,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "9610f714a0fd43a855cd674d9cef2cf1274e135bbb6da5447c8a7f48cd656022",
+      "repo_file": "assets/nature/si3d_porites_densa_porite/si3d_porites_densa_porite_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_porites_densa_porite/si3d_porites_densa_porite_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1097748,
+      "vertices": 24517,
+      "triangles": 34998,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "7650fc0d7f14fa70a353107a0eaabac60c6d04b5dce7983c9fd00eb4437b93ca",
+      "repo_file": "assets/nature/si3d_porites_densa_porite/si3d_porites_densa_porite_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_porites_densa_porite/si3d_porites_densa_porite_web.glb"
+    }
+  }
+}

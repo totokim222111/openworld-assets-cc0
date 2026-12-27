@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_quadrula_guatemalensis_quadru",
+  "name": "Quadrula guatemalensis",
+  "name_ko": "Quadrula guatemalensis (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Quadrula guatemalensis).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Quadrula guatemalensis).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:9547cb0d-e6bf-4ff4-86de-c5c98c08d2b9/Quadrula_guatemalensis-100k-2048_std_draco.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Quadrula guatemalensis' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Quadrula guatemalensis' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 19124,
+    "triangles": 35820,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0225,
+        0,
+        -0.0045
+      ],
+      "max": [
+        0.0225,
+        0.0278,
+        0.0045
+      ],
+      "size": [
+        0.0449,
+        0.0278,
+        0.0089
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 643,304 B (35,820 tris) -> WEB 544,180 B (34,028 tris, meshopt) / VR 217,756 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "9c1e983f0f383b122888a82f837db8424e16a86405aa083dbba4f0cb45aa7cc2",
+  "downloaded_at": "2026-12-27T15:33:09Z",
+  "verified_at": "2026-12-27T15:33:09Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_quadrula_guatemalensis_quadru/preview.png",
+  "turntable_image": "assets/nature/si3d_quadrula_guatemalensis_quadru/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 3972,
+      "vertices": 360,
+      "triangles": 716,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "8124cc6eaac9b992b27e652df641622690090544cf9e1aeebf376560cafc3dbc",
+      "repo_file": "assets/nature/si3d_quadrula_guatemalensis_quadru/si3d_quadrula_guatemalensis_quadru_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_quadrula_guatemalensis_quadru/si3d_quadrula_guatemalensis_quadru_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 507592,
+      "vertices": 19124,
+      "triangles": 35820,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "ac208c5241e72d9a7b7c6a4e657e27e75971ff6ca007608c5dfbda4745f44787"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 667912,
+      "vertices": 19124,
+      "triangles": 35820,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "983437afd49921a179ae180544b73e97e7e162b2ba28906b90cdd1a4caa7830a"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 643304,
+      "vertices": 19124,
+      "triangles": 35820,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "9c1e983f0f383b122888a82f837db8424e16a86405aa083dbba4f0cb45aa7cc2"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 217756,
+      "vertices": 6971,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "ad57df259cb0b55cb99339f83210d3c4d0cb449046f574a1f6b9a8759d42c393",
+      "repo_file": "assets/nature/si3d_quadrula_guatemalensis_quadru/si3d_quadrula_guatemalensis_quadru_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_quadrula_guatemalensis_quadru/si3d_quadrula_guatemalensis_quadru_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 544180,
+      "vertices": 18213,
+      "triangles": 34028,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "1c9597235405d472baa6513cf150c2a5c7f41705282629a37c6e957d2892fdf7",
+      "repo_file": "assets/nature/si3d_quadrula_guatemalensis_quadru/si3d_quadrula_guatemalensis_quadru_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_quadrula_guatemalensis_quadru/si3d_quadrula_guatemalensis_quadru_web.glb"
+    }
+  }
+}

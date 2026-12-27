@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_porites_murrayensis_porite",
+  "name": "Porites murrayensis",
+  "name_ko": "Porites murrayensis (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Porites murrayensis).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Porites murrayensis).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:4cd66f95-eacb-4602-99b8-83d0b4e45555/Porites_murrayensis-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Porites murrayensis' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Porites murrayensis' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 80347,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0386,
+        0,
+        -0.0361
+      ],
+      "max": [
+        0.0386,
+        0.0744,
+        0.0361
+      ],
+      "size": [
+        0.0772,
+        0.0744,
+        0.0722
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,134,548 B (150,000 tris) -> WEB 909,192 B (35,000 tris, meshopt) / VR 346,580 B (11,998 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "545773970f47e274640d5534e7fa6016a3b41d76f8cbff1778e6351d05540b53",
+  "downloaded_at": "2026-12-27T15:25:25Z",
+  "verified_at": "2026-12-27T15:25:25Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_porites_murrayensis_porite/preview.png",
+  "turntable_image": "assets/nature/si3d_porites_murrayensis_porite/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 12320,
+      "vertices": 1501,
+      "triangles": 2998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "e4898ffc070824e2714079358562022ba7b1102d0c464ce72f3e6c73eaca5f36",
+      "repo_file": "assets/nature/si3d_porites_murrayensis_porite/si3d_porites_murrayensis_porite_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_porites_murrayensis_porite/si3d_porites_murrayensis_porite_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1701396,
+      "vertices": 55164,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "6fd181c19f598a973184ecd6b8c60c272875c883a0d04ba17ffa06be2039d75a"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2220944,
+      "vertices": 80347,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "9d5dfae884e65779c0917e214c76c9b303d5ccba7a0715a559d143c4ef719762"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 2134548,
+      "vertices": 80347,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "545773970f47e274640d5534e7fa6016a3b41d76f8cbff1778e6351d05540b53"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 346580,
+      "vertices": 7947,
+      "triangles": 11998,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "96331f20bbf88f19b2087f5d29ff442f73c43b7e785d1aa654ade077e41feae9",
+      "repo_file": "assets/nature/si3d_porites_murrayensis_porite/si3d_porites_murrayensis_porite_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_porites_murrayensis_porite/si3d_porites_murrayensis_porite_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 909192,
+      "vertices": 21272,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "8deba353b8856a894bd4f61c46a0c0b7e8ebcc40a328c521bc9fe2f1ced73c83",
+      "repo_file": "assets/nature/si3d_porites_murrayensis_porite/si3d_porites_murrayensis_porite_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_porites_murrayensis_porite/si3d_porites_murrayensis_porite_web.glb"
+    }
+  }
+}

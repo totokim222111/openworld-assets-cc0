@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_the_peace_keeper_the_pe",
+  "name": "The Peace Keeper",
+  "name_ko": "The Peace Keeper (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (The Peace Keeper).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (The Peace Keeper).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:810500b5-0658-4c07-aa24-ab3dde408c94/bat-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'The Peace Keeper' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'The Peace Keeper' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 77835,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.2715,
+        0,
+        -0.0997
+      ],
+      "max": [
+        0.2715,
+        0.0767,
+        0.0997
+      ],
+      "size": [
+        0.5429,
+        0.0767,
+        0.1994
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 835,188 B (150,000 tris) -> WEB 521,744 B (35,000 tris, meshopt) / VR 204,348 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "e46415ba7d555a5a4cc6b54f532b98cb5e92efce4b3261ebbe56d854da3b6258",
+  "downloaded_at": "2026-12-27T15:29:56Z",
+  "verified_at": "2026-12-27T15:29:56Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_the_peace_keeper_the_pe/preview.png",
+  "turntable_image": "assets/nature/si3d_the_peace_keeper_the_pe/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 11032,
+      "vertices": 1502,
+      "triangles": 3000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "2924c4af2f6f903cbdeb559b3bd105b02252ed9a888889e0f700f56610e8c7c3",
+      "repo_file": "assets/nature/si3d_the_peace_keeper_the_pe/si3d_the_peace_keeper_the_pe_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_the_peace_keeper_the_pe/si3d_the_peace_keeper_the_pe_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 588532,
+      "vertices": 52801,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "2cfe3ea0185eae3e9c137cfcc8460245c46a2be25768e8eb038c02a546d12f4a"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 949228,
+      "vertices": 77834,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "7afc99f3358298099c15332ee373db1364ec0984ebc5ddaa93ca266627bdf037"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 835188,
+      "vertices": 77835,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "e46415ba7d555a5a4cc6b54f532b98cb5e92efce4b3261ebbe56d854da3b6258"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 204348,
+      "vertices": 7561,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "220f1c44e12c8188097f903eca67c99980b7c02f663f68f34a8e5267cdb03f42",
+      "repo_file": "assets/nature/si3d_the_peace_keeper_the_pe/si3d_the_peace_keeper_the_pe_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_the_peace_keeper_the_pe/si3d_the_peace_keeper_the_pe_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 521744,
+      "vertices": 19925,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "4c3f2a636a37dde5b38c25d726ecbe04b61af33bea4d3843a52929abadd49c65",
+      "repo_file": "assets/nature/si3d_the_peace_keeper_the_pe/si3d_the_peace_keeper_the_pe_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_the_peace_keeper_the_pe/si3d_the_peace_keeper_the_pe_web.glb"
+    }
+  }
+}

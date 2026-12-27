@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_mauritia_arabica_maurit",
+  "name": "Mauritia arabica",
+  "name_ko": "Mauritia arabica (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Mauritia arabica).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Mauritia arabica).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:002a4762-cc95-4bae-b129-fc75b71dc683/Mauritia_arabica-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Mauritia arabica' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Mauritia arabica' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 78283,
+    "triangles": 149999,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0261,
+        0,
+        -0.014
+      ],
+      "max": [
+        0.0261,
+        0.0354,
+        0.014
+      ],
+      "size": [
+        0.0521,
+        0.0354,
+        0.0279
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 907,988 B (149,999 tris) -> WEB 583,496 B (35,000 tris, meshopt) / VR 244,056 B (11,999 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "5f5c3edd145358cfe632d5701a0abfbf486ce6e38c018f1ed4779e4db8a55b86",
+  "downloaded_at": "2026-12-27T15:49:53Z",
+  "verified_at": "2026-12-27T15:49:53Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_mauritia_arabica_maurit/preview.png",
+  "turntable_image": "assets/nature/si3d_mauritia_arabica_maurit/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 11744,
+      "vertices": 1514,
+      "triangles": 2999,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "acfb50ffae5dd175e1555ab95714fbe8371bcf0054f05bddff0f471649383bbc",
+      "repo_file": "assets/nature/si3d_mauritia_arabica_maurit/si3d_mauritia_arabica_maurit_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_mauritia_arabica_maurit/si3d_mauritia_arabica_maurit_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 664888,
+      "vertices": 53233,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "aa2506f8981226d0d71665eac5788c28f1e085bb7e6a4bf01654105177f3ed5a"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1025632,
+      "vertices": 78281,
+      "triangles": 149999,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "390e4c2a98c123e4471994a3aa6488ef8ead3b30f4ea7ff1812fcb9cc1cf21ce"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 907988,
+      "vertices": 78283,
+      "triangles": 149999,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "5f5c3edd145358cfe632d5701a0abfbf486ce6e38c018f1ed4779e4db8a55b86"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 244056,
+      "vertices": 7806,
+      "triangles": 11999,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "f424d8cff3136c924a5b74b62820076f290e4b9224becb9054256f7e517de489",
+      "repo_file": "assets/nature/si3d_mauritia_arabica_maurit/si3d_mauritia_arabica_maurit_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_mauritia_arabica_maurit/si3d_mauritia_arabica_maurit_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 583496,
+      "vertices": 20308,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "11cb1c5334458e3495aea430fb936269c825908647cc5552c69e2e0d417a80b5",
+      "repo_file": "assets/nature/si3d_mauritia_arabica_maurit/si3d_mauritia_arabica_maurit_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_mauritia_arabica_maurit/si3d_mauritia_arabica_maurit_web.glb"
+    }
+  }
+}

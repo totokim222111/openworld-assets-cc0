@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_ocalina_floridana_rathbun_ocalin",
+  "name": "Ocalina floridana Rathbun",
+  "name_ko": "Ocalina floridana Rathbun (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Ocalina floridana Rathbun).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Ocalina floridana Rathbun).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:1b6e70b0-33bb-492e-af7a-67fe952d0c7b/Ocalina_floridana_Rathbun-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Ocalina floridana Rathbun' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Ocalina floridana Rathbun' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 83245,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0873,
+        0,
+        -0.0397
+      ],
+      "max": [
+        0.0873,
+        0.1949,
+        0.0397
+      ],
+      "size": [
+        0.1747,
+        0.1949,
+        0.0794
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,709,764 B (150,000 tris) -> WEB 1,154,964 B (35,000 tris, meshopt) / VR 418,388 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "d5225f147f08ad755a2643ee9a34326087ebdec675402460a1e54894484c9fe4",
+  "downloaded_at": "2026-12-27T14:45:58Z",
+  "verified_at": "2026-12-27T14:45:58Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_ocalina_floridana_rathbun_ocalin/preview.png",
+  "turntable_image": "assets/nature/si3d_ocalina_floridana_rathbun_ocalin/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 12128,
+      "vertices": 1502,
+      "triangles": 3000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "2168abc72c919ba793bcb63ec9b11a4059d3354bd4dc180c73382d6379e87ca5",
+      "repo_file": "assets/nature/si3d_ocalina_floridana_rathbun_ocalin/si3d_ocalina_floridana_rathbun_ocalin_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_ocalina_floridana_rathbun_ocalin/si3d_ocalina_floridana_rathbun_ocalin_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2169472,
+      "vertices": 57949,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "fda7f1156da2eda1ec8a26bb7c51c454d65c20d95f15618f874c82aae26701ae"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2776888,
+      "vertices": 83245,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "3801999bd0693cb9b6fc0e63c5a503163fa3837559f664c4617f42a8eb3a35dc"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 2709764,
+      "vertices": 83245,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "d5225f147f08ad755a2643ee9a34326087ebdec675402460a1e54894484c9fe4"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 418388,
+      "vertices": 8842,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "dbeaab1b364da55bb154f6502fafbb6a669efc2e0b581f28217bab79a46820c2",
+      "repo_file": "assets/nature/si3d_ocalina_floridana_rathbun_ocalin/si3d_ocalina_floridana_rathbun_ocalin_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_ocalina_floridana_rathbun_ocalin/si3d_ocalina_floridana_rathbun_ocalin_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1154964,
+      "vertices": 23146,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "473ae3f911a5cbeeaf8345ee1607f321f9a046c0c38fe6de732dd4ec19794b62",
+      "repo_file": "assets/nature/si3d_ocalina_floridana_rathbun_ocalin/si3d_ocalina_floridana_rathbun_ocalin_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_ocalina_floridana_rathbun_ocalin/si3d_ocalina_floridana_rathbun_ocalin_web.glb"
+    }
+  }
+}

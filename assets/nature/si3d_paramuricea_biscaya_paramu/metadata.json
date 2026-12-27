@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_paramuricea_biscaya_paramu",
+  "name": "Paramuricea biscaya",
+  "name_ko": "Paramuricea biscaya (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Paramuricea biscaya).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Paramuricea biscaya).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:c284255f-2d6b-47ef-8ca7-42b559d0deaa/Paramuricea_biscaya-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Paramuricea biscaya' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Paramuricea biscaya' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 91041,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.1136,
+        0,
+        -0.054
+      ],
+      "max": [
+        0.1136,
+        0.0951,
+        0.054
+      ],
+      "size": [
+        0.2272,
+        0.0951,
+        0.1081
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,763,884 B (150,000 tris) -> WEB 888,828 B (34,998 tris, meshopt) / VR 357,544 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "17a2b684a9f0abc5ac071cb50f3a4c68c22e6d4f7147576b520ede9156fe0e7d",
+  "downloaded_at": "2026-12-27T15:27:27Z",
+  "verified_at": "2026-12-27T15:27:27Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_paramuricea_biscaya_paramu/preview.png",
+  "turntable_image": "assets/nature/si3d_paramuricea_biscaya_paramu/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 13776,
+      "vertices": 1492,
+      "triangles": 2982,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "71817ca3cdd525aafa70ce4f002c7d9f9c461bfb5646691db150e6f5b61f980b",
+      "repo_file": "assets/nature/si3d_paramuricea_biscaya_paramu/si3d_paramuricea_biscaya_paramu_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_paramuricea_biscaya_paramu/si3d_paramuricea_biscaya_paramu_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1280980,
+      "vertices": 65275,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "54eb41b7aef05c1d9ee5255043ad3bab48bfd0bcd7f05654c74d83a4110cb4df"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1821072,
+      "vertices": 91040,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "d5a9a5093667f6626fd8fad9a0e47653eb476f32f981bfe31d9c8f58058cb418"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1763884,
+      "vertices": 91041,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "17a2b684a9f0abc5ac071cb50f3a4c68c22e6d4f7147576b520ede9156fe0e7d"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 357544,
+      "vertices": 11147,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "de44055fec79b8f8394b273be99a8cadd6838de660dc676d0e796b2c99729dd1",
+      "repo_file": "assets/nature/si3d_paramuricea_biscaya_paramu/si3d_paramuricea_biscaya_paramu_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_paramuricea_biscaya_paramu/si3d_paramuricea_biscaya_paramu_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 888828,
+      "vertices": 27927,
+      "triangles": 34998,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "e5300426ef23f07b3d0334ef6800e4586f67d5e3283c880fc6fe030039730f88",
+      "repo_file": "assets/nature/si3d_paramuricea_biscaya_paramu/si3d_paramuricea_biscaya_paramu_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_paramuricea_biscaya_paramu/si3d_paramuricea_biscaya_paramu_web.glb"
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_pavonia_decussata_pavoni",
+  "name": "Pavonia decussata",
+  "name_ko": "Pavonia decussata (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Pavonia decussata).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Pavonia decussata).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:694c63cd-aed0-4b01-b4bb-769fc8bec8e7/USNM_201-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Pavonia decussata' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Pavonia decussata' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 92017,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.064,
+        0,
+        -0.0433
+      ],
+      "max": [
+        0.064,
+        0.1843,
+        0.0433
+      ],
+      "size": [
+        0.128,
+        0.1843,
+        0.0866
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,947,136 B (150,000 tris) -> WEB 1,291,116 B (34,998 tris, meshopt) / VR 492,512 B (11,994 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "3cbd5777a7429c1a713fd10ac4c770569b235bfddfb3a6c45375f34fb75a4027",
+  "downloaded_at": "2026-12-27T15:34:52Z",
+  "verified_at": "2026-12-27T15:34:52Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_pavonia_decussata_pavoni/preview.png",
+  "turntable_image": "assets/nature/si3d_pavonia_decussata_pavoni/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 12500,
+      "vertices": 1452,
+      "triangles": 2992,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "8060adaf10aa36cbebdf006fb60dd8e8dccce0f035dccc8f7c99628590d3963d",
+      "repo_file": "assets/nature/si3d_pavonia_decussata_pavoni/si3d_pavonia_decussata_pavoni_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_pavonia_decussata_pavoni/si3d_pavonia_decussata_pavoni_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2403628,
+      "vertices": 65511,
+      "triangles": 99998,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "7baa54fe1402cceb3552eaa4ea830e3147a2098cb888166ef8718273da7be72e"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2983444,
+      "vertices": 92010,
+      "triangles": 149996,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "d5a68d486c9728eaa4fa9b9585f260ac32ffe6c5df3cc316ee2f41e4d524e37c"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 2947136,
+      "vertices": 92017,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "3cbd5777a7429c1a713fd10ac4c770569b235bfddfb3a6c45375f34fb75a4027"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 492512,
+      "vertices": 12997,
+      "triangles": 11994,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "2b4047510d18712d235c7aadaa5b300c5847b8df150b1f2f1e91da0e5d3feef2",
+      "repo_file": "assets/nature/si3d_pavonia_decussata_pavoni/si3d_pavonia_decussata_pavoni_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_pavonia_decussata_pavoni/si3d_pavonia_decussata_pavoni_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1291116,
+      "vertices": 29089,
+      "triangles": 34998,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "37567052a914f808275a9aeef8c9d056f9952ebc48b5574f5cf76be74a9163d4",
+      "repo_file": "assets/nature/si3d_pavonia_decussata_pavoni/si3d_pavonia_decussata_pavoni_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_pavonia_decussata_pavoni/si3d_pavonia_decussata_pavoni_web.glb"
+    }
+  }
+}

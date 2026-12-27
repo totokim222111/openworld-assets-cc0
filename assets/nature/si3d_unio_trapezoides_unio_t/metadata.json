@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_unio_trapezoides_unio_t",
+  "name": "Unio trapezoides",
+  "name_ko": "Unio trapezoides (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Unio trapezoides).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Unio trapezoides).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:b896289a-52b6-4890-ba54-71e1efd310b2/Unio_trapezoides-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Unio trapezoides' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Unio trapezoides' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 78472,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.048,
+        0,
+        -0.0302
+      ],
+      "max": [
+        0.048,
+        0.0713,
+        0.0302
+      ],
+      "size": [
+        0.0959,
+        0.0713,
+        0.0604
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,302,356 B (150,000 tris) -> WEB 666,908 B (35,000 tris, meshopt) / VR 266,716 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "3b69344d164d3ab76e0d3eab5bb1a3e7f21923cedfbaaf2d25055039575e7abd",
+  "downloaded_at": "2026-12-27T15:32:30Z",
+  "verified_at": "2026-12-27T15:32:30Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_unio_trapezoides_unio_t/preview.png",
+  "turntable_image": "assets/nature/si3d_unio_trapezoides_unio_t/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 11868,
+      "vertices": 1502,
+      "triangles": 3000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "84477f940e75725e8707f08bb64407179a904def61f5cbf19a26076a963c0e2b",
+      "repo_file": "assets/nature/si3d_unio_trapezoides_unio_t/si3d_unio_trapezoides_unio_t_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_unio_trapezoides_unio_t/si3d_unio_trapezoides_unio_t_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 940240,
+      "vertices": 53414,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "6e31ebd975566682b7635bb42dda32f9c5a4eae9d0b8066028e14484fed40a03"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1399344,
+      "vertices": 78472,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "49e819b9b1a86d52e0823f38d90f3604572811206cb6415c619facd8ce778148"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1302356,
+      "vertices": 78472,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "3b69344d164d3ab76e0d3eab5bb1a3e7f21923cedfbaaf2d25055039575e7abd"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 266716,
+      "vertices": 7851,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "69f3ef233926f314adad385283a2e2631cabbafb5aa3bd8f00ebcd45c73aa7c7",
+      "repo_file": "assets/nature/si3d_unio_trapezoides_unio_t/si3d_unio_trapezoides_unio_t_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_unio_trapezoides_unio_t/si3d_unio_trapezoides_unio_t_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 666908,
+      "vertices": 20476,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "be8efa4df2e00121123d33da9422bd30151e05690643f51b4ba8eb4055870929",
+      "repo_file": "assets/nature/si3d_unio_trapezoides_unio_t/si3d_unio_trapezoides_unio_t_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_unio_trapezoides_unio_t/si3d_unio_trapezoides_unio_t_web.glb"
+    }
+  }
+}

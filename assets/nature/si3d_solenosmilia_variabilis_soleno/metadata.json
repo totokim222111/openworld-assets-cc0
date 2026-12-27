@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_solenosmilia_variabilis_soleno",
+  "name": "Solenosmilia variabilis",
+  "name_ko": "Solenosmilia variabilis (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Solenosmilia variabilis).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Solenosmilia variabilis).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:2598439a-5989-442c-a124-54e54a5fcfa5/Solenosmilia_variabilis-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Solenosmilia variabilis' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Solenosmilia variabilis' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 96248,
+    "triangles": 149999,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0802,
+        0,
+        -0.0528
+      ],
+      "max": [
+        0.0802,
+        0.1775,
+        0.0528
+      ],
+      "size": [
+        0.1604,
+        0.1775,
+        0.1055
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,668,780 B (149,999 tris) -> WEB 1,263,616 B (34,996 tris, meshopt) / VR 504,616 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "6d2956c8ad19c31a8c5a84ac8c963ee0a7f7ff350d4d7d87a6a27c81d1d7affc",
+  "downloaded_at": "2026-12-27T15:27:55Z",
+  "verified_at": "2026-12-27T15:27:55Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_solenosmilia_variabilis_soleno/preview.png",
+  "turntable_image": "assets/nature/si3d_solenosmilia_variabilis_soleno/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 14452,
+      "vertices": 1444,
+      "triangles": 2988,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "cc23d5b445df72a890d5e06a8bce4d3e075e7acde26d109c4f2cb07330044ffe",
+      "repo_file": "assets/nature/si3d_solenosmilia_variabilis_soleno/si3d_solenosmilia_variabilis_soleno_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_solenosmilia_variabilis_soleno/si3d_solenosmilia_variabilis_soleno_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2073272,
+      "vertices": 69960,
+      "triangles": 99999,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "5f5278ae0de451d4ebe6517b7e8b795074b227b93d80f9b6bf50bd7da40c3f03"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2675884,
+      "vertices": 96248,
+      "triangles": 149999,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "a87e3394d9253e6ceed41359347e2ce949616363c087a95dd48b607a846738c8"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 2668780,
+      "vertices": 96248,
+      "triangles": 149999,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "6d2956c8ad19c31a8c5a84ac8c963ee0a7f7ff350d4d7d87a6a27c81d1d7affc"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 504616,
+      "vertices": 12631,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "5607934a321d3309b8dfde148c6b76743de919ce2138874e91f79d75f44c9a2a",
+      "repo_file": "assets/nature/si3d_solenosmilia_variabilis_soleno/si3d_solenosmilia_variabilis_soleno_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_solenosmilia_variabilis_soleno/si3d_solenosmilia_variabilis_soleno_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1263616,
+      "vertices": 30121,
+      "triangles": 34996,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "f82f6f52e24417ace5ff10e1775a62356c71b763656a5dafcdbc297f0c3acf7f",
+      "repo_file": "assets/nature/si3d_solenosmilia_variabilis_soleno/si3d_solenosmilia_variabilis_soleno_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_solenosmilia_variabilis_soleno/si3d_solenosmilia_variabilis_soleno_web.glb"
+    }
+  }
+}

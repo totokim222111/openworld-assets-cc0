@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_merulina_rigida_meruli",
+  "name": "Merulina rigida",
+  "name_ko": "Merulina rigida (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Merulina rigida).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Merulina rigida).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:43b6bd74-b625-4f52-8319-96398697825f/USNM_148-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Merulina rigida' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Merulina rigida' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 102585,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -142.4453,
+        0,
+        -86.6253
+      ],
+      "max": [
+        142.4453,
+        222.167,
+        86.6253
+      ],
+      "size": [
+        284.8905,
+        222.167,
+        173.2506
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 3,451,320 B (150,000 tris) -> WEB 1,501,080 B (34,996 tris, meshopt) / VR 563,696 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "d4c7bc8e26e1b3fc3c7db45acea44026519b26ac867818f4a4122d736a21f456",
+  "downloaded_at": "2026-12-27T15:17:46Z",
+  "verified_at": "2026-12-27T15:17:46Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_merulina_rigida_meruli/preview.png",
+  "turntable_image": "assets/nature/si3d_merulina_rigida_meruli/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 14824,
+      "vertices": 1267,
+      "triangles": 2960,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "93303ffb9507a5c01345434c463d69580becaa23c4f49dc34a995a8b0e81a396",
+      "repo_file": "assets/nature/si3d_merulina_rigida_meruli/si3d_merulina_rigida_meruli_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_merulina_rigida_meruli/si3d_merulina_rigida_meruli_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2818284,
+      "vertices": 74552,
+      "triangles": 99988,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "63cd77681e830adeef77abd4f22956658c662f5211bf894d4713c8820e4f4c02"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 3413968,
+      "vertices": 102580,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "6b31dda18dd14ab0ac39299ac0e07b7a72191fbc53061b506003a19ce5a10f26"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 3451320,
+      "vertices": 102585,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "d4c7bc8e26e1b3fc3c7db45acea44026519b26ac867818f4a4122d736a21f456"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 563696,
+      "vertices": 14562,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "a81fc73ec2c7b6639f128987e22b42a5ea0110b07e6534bcc378f9d4293d5efd",
+      "repo_file": "assets/nature/si3d_merulina_rigida_meruli/si3d_merulina_rigida_meruli_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_merulina_rigida_meruli/si3d_merulina_rigida_meruli_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1501080,
+      "vertices": 32736,
+      "triangles": 34996,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "371267f2b1ae199aba9e162548189377caed27f605278d8788f9ed7fbf83a6e6",
+      "repo_file": "assets/nature/si3d_merulina_rigida_meruli/si3d_merulina_rigida_meruli_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_merulina_rigida_meruli/si3d_merulina_rigida_meruli_web.glb"
+    }
+  }
+}

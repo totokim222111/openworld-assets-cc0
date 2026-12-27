@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_porites_haddoni_porite",
+  "name": "Porites haddoni",
+  "name_ko": "Porites haddoni (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Porites haddoni).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Porites haddoni).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:c004557e-c233-48fc-ace3-8a4916796060/Porites_haddoni-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Porites haddoni' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Porites haddoni' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 79172,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0422,
+        0,
+        -0.0446
+      ],
+      "max": [
+        0.0422,
+        0.0962,
+        0.0446
+      ],
+      "size": [
+        0.0845,
+        0.0962,
+        0.0892
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,795,792 B (150,000 tris) -> WEB 789,052 B (35,000 tris, meshopt) / VR 297,836 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "4a2de4e7f1223fae169e752061a565729f555234f66e0a8e5898e65726e28779",
+  "downloaded_at": "2026-12-27T15:26:13Z",
+  "verified_at": "2026-12-27T15:26:13Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_porites_haddoni_porite/preview.png",
+  "turntable_image": "assets/nature/si3d_porites_haddoni_porite/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 11996,
+      "vertices": 1502,
+      "triangles": 3000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "fdfa65f241ea71d3943706743d51783cd4e996acd5f13b4f3d163b37a499a41c",
+      "repo_file": "assets/nature/si3d_porites_haddoni_porite/si3d_porites_haddoni_porite_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_porites_haddoni_porite/si3d_porites_haddoni_porite_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1354120,
+      "vertices": 54072,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "68a6ce2060c695c9bf14a0d656aec41c9c5206be86c5615f5018acf18d1edb0b"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1881824,
+      "vertices": 79172,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "fe181b2088b85e0fb4a69946ac050fd24f441386aa4ee5c797c54d6b3c35b652"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1795792,
+      "vertices": 79172,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "4a2de4e7f1223fae169e752061a565729f555234f66e0a8e5898e65726e28779"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 297836,
+      "vertices": 7821,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "0da8259092a179196662aba70a6a4bcea2d5513ff502d8d3e20b863116904f8e",
+      "repo_file": "assets/nature/si3d_porites_haddoni_porite/si3d_porites_haddoni_porite_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_porites_haddoni_porite/si3d_porites_haddoni_porite_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 789052,
+      "vertices": 20803,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "5e718368ca193a5506a41dfff1de517b26aee2cfbbcd31c5d6268a479f59059e",
+      "repo_file": "assets/nature/si3d_porites_haddoni_porite/si3d_porites_haddoni_porite_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_porites_haddoni_porite/si3d_porites_haddoni_porite_web.glb"
+    }
+  }
+}

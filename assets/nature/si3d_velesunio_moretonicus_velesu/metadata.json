@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_velesunio_moretonicus_velesu",
+  "name": "Velesunio moretonicus",
+  "name_ko": "Velesunio moretonicus (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Velesunio moretonicus).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Velesunio moretonicus).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:382056be-b156-4edd-877d-62ac3739bbdf/Velesunio_moretonicus-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Velesunio moretonicus' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Velesunio moretonicus' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 79254,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0481,
+        0,
+        -0.0102
+      ],
+      "max": [
+        0.0481,
+        0.0594,
+        0.0102
+      ],
+      "size": [
+        0.0962,
+        0.0594,
+        0.0204
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,148,752 B (150,000 tris) -> WEB 633,508 B (35,000 tris, meshopt) / VR 257,828 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "925b0fae6438f3fc301f60f8783b1df71c3dd842d96adf1b52b2a158d3a10fc5",
+  "downloaded_at": "2026-12-27T15:34:20Z",
+  "verified_at": "2026-12-27T15:34:20Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_velesunio_moretonicus_velesu/preview.png",
+  "turntable_image": "assets/nature/si3d_velesunio_moretonicus_velesu/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 11620,
+      "vertices": 1502,
+      "triangles": 3000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "05abb34861c1fb1effa3a80e6401ac97e625c52fc365deb8882ba307caeeb6dc",
+      "repo_file": "assets/nature/si3d_velesunio_moretonicus_velesu/si3d_velesunio_moretonicus_velesu_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_velesunio_moretonicus_velesu/si3d_velesunio_moretonicus_velesu_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 812952,
+      "vertices": 54156,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "fc9ea949bf115e35056cf9c4293118dd663fe25beb223187eac7082d4ca22769"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1254040,
+      "vertices": 79254,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "e81fcec72545200cb825394513520651db8528a483c1f36eabc3566ab9370b84"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1148752,
+      "vertices": 79254,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "925b0fae6438f3fc301f60f8783b1df71c3dd842d96adf1b52b2a158d3a10fc5"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 257828,
+      "vertices": 8154,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "caa3c06643bfef8327ac2c35dac48662d82f7b2cdb947059d8c5135f3c9b735b",
+      "repo_file": "assets/nature/si3d_velesunio_moretonicus_velesu/si3d_velesunio_moretonicus_velesu_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_velesunio_moretonicus_velesu/si3d_velesunio_moretonicus_velesu_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 633508,
+      "vertices": 20995,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "046b0fd5c1d18ef5f25ad4c7380e420e5670099bc28a6fddfce247c77d4559f7",
+      "repo_file": "assets/nature/si3d_velesunio_moretonicus_velesu/si3d_velesunio_moretonicus_velesu_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_velesunio_moretonicus_velesu/si3d_velesunio_moretonicus_velesu_web.glb"
+    }
+  }
+}

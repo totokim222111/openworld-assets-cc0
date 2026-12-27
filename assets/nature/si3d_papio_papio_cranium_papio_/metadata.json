@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_papio_papio_cranium_papio_",
+  "name": "Papio papio: Cranium",
+  "name_ko": "Papio papio: Cranium (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Papio papio: Cranium).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Papio papio: Cranium).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:044ba989-0626-47b8-bf2f-f129565e2b81/USNM381430_cranium_-500_dec-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Papio papio: Cranium' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Papio papio: Cranium' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 144460,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -48.7309,
+        0,
+        -78.656
+      ],
+      "max": [
+        48.7309,
+        70.3165,
+        78.656
+      ],
+      "size": [
+        97.4618,
+        70.3165,
+        157.312
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 85.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,747,636 B (150,000 tris) -> WEB 2,012,824 B (59,672 tris, meshopt) / VR 1,708,352 B (59,674 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "914c7c817808a2befdf7d7b083b144fc75e872bd352b0d94ab30e1f82468edc1",
+  "downloaded_at": "2026-12-27T14:52:20Z",
+  "verified_at": "2026-12-27T14:52:20Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_papio_papio_cranium_papio_/preview.png",
+  "turntable_image": "assets/nature/si3d_papio_papio_cranium_papio_/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 22468,
+      "vertices": 893,
+      "triangles": 2928,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "13bab9ccbead0bdceec4fecf0a919f8870c466c3548aa9743d762831ca15735e",
+      "repo_file": "assets/nature/si3d_papio_papio_cranium_papio_/si3d_papio_papio_cranium_papio__collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_papio_papio_cranium_papio_/si3d_papio_papio_cranium_papio__collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1865812,
+      "vertices": 113092,
+      "triangles": 99924,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "429daaa27b4b36beee938cb27b9b9ffc1195dfe1f3b40d37c7ed746668778949"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2446144,
+      "vertices": 144460,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "8892918dddd0887da3b703b4763f6201319652b0bfd9e36d96e9c9163f7c9a1b"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 2747636,
+      "vertices": 144460,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "914c7c817808a2befdf7d7b083b144fc75e872bd352b0d94ab30e1f82468edc1"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1708352,
+      "vertices": 78767,
+      "triangles": 59674,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "b35e39636f8e90bb7569b0edcbb26c8dc7888c325ca91f6ab934e37a76a92d11",
+      "repo_file": "assets/nature/si3d_papio_papio_cranium_papio_/si3d_papio_papio_cranium_papio__vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_papio_papio_cranium_papio_/si3d_papio_papio_cranium_papio__vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 2012824,
+      "vertices": 78783,
+      "triangles": 59672,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "8cda35e59d03f4fb4cfbd8ea08d1639941d1fba117112ecfdc327e912c0edfe1",
+      "repo_file": "assets/nature/si3d_papio_papio_cranium_papio_/si3d_papio_papio_cranium_papio__web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_papio_papio_cranium_papio_/si3d_papio_papio_cranium_papio__web.glb"
+    }
+  }
+}

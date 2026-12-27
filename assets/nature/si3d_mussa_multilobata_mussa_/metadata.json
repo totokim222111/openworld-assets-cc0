@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_mussa_multilobata_mussa_",
+  "name": "Mussa multilobata",
+  "name_ko": "Mussa multilobata (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Mussa multilobata).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Mussa multilobata).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:fe338475-b4f9-4393-98a9-8a9fd98b2154/Mussa_multilobata-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Mussa multilobata' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Mussa multilobata' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 92271,
+    "triangles": 149995,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0548,
+        0,
+        -0.0566
+      ],
+      "max": [
+        0.0548,
+        0.0942,
+        0.0566
+      ],
+      "size": [
+        0.1096,
+        0.0942,
+        0.1132
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,678,564 B (149,995 tris) -> WEB 1,239,700 B (34,987 tris, meshopt) / VR 482,860 B (11,999 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "13b04e4fbd9964e1ee4258579cda4400c40e090e5ff15f5630c4e86c7ff4b950",
+  "downloaded_at": "2026-12-27T15:33:57Z",
+  "verified_at": "2026-12-27T15:33:57Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_mussa_multilobata_mussa_/preview.png",
+  "turntable_image": "assets/nature/si3d_mussa_multilobata_mussa_/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 12664,
+      "vertices": 1495,
+      "triangles": 2994,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "7b2d0ef6236513417957d63f8c3262acf230f94e3dde5970cec5f472b45a7a68",
+      "repo_file": "assets/nature/si3d_mussa_multilobata_mussa_/si3d_mussa_multilobata_mussa__collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_mussa_multilobata_mussa_/si3d_mussa_multilobata_mussa__collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2083344,
+      "vertices": 66550,
+      "triangles": 99999,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "6d8947923a088600b95ecf0fceaf9b6ceac2e2bd308c1912fd468aa324f98644"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2687368,
+      "vertices": 92269,
+      "triangles": 149995,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "0e630912ca531e6c599a70bd5cee21249c579a45071bdf4c2d179cca309a7b1d"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 2678564,
+      "vertices": 92271,
+      "triangles": 149995,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "13b04e4fbd9964e1ee4258579cda4400c40e090e5ff15f5630c4e86c7ff4b950"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 482860,
+      "vertices": 11813,
+      "triangles": 11999,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "810c3580ea5e834d766f11a5b6511616b11eff54d14945f8fe909cebdabc5334",
+      "repo_file": "assets/nature/si3d_mussa_multilobata_mussa_/si3d_mussa_multilobata_mussa__vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_mussa_multilobata_mussa_/si3d_mussa_multilobata_mussa__vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1239700,
+      "vertices": 28470,
+      "triangles": 34987,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "122862ed68aef978bb0a38eb60fd9c888afcc36c94e1560b5c41f460f3723531",
+      "repo_file": "assets/nature/si3d_mussa_multilobata_mussa_/si3d_mussa_multilobata_mussa__web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_mussa_multilobata_mussa_/si3d_mussa_multilobata_mussa__web.glb"
+    }
+  }
+}

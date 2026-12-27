@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_pleurobema_clava_pleuro",
+  "name": "Pleurobema clava",
+  "name_ko": "Pleurobema clava (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Pleurobema clava).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Pleurobema clava).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:ef2e7b4a-54bc-409d-a003-b2034990cec4/Pleurobema_clava-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Pleurobema clava' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Pleurobema clava' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 66516,
+    "triangles": 127814,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0152,
+        0,
+        -0.0235
+      ],
+      "max": [
+        0.0152,
+        0.0143,
+        0.0235
+      ],
+      "size": [
+        0.0304,
+        0.0143,
+        0.047
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 816,616 B (127,814 tris) -> WEB 566,480 B (34,998 tris, meshopt) / VR 233,104 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "a56d2e43dd83642fe8216c3d2f5d9b3da40433f5f0f8def94a8ddc3ae4abbfee",
+  "downloaded_at": "2026-12-27T15:27:18Z",
+  "verified_at": "2026-12-27T15:27:18Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_pleurobema_clava_pleuro/preview.png",
+  "turntable_image": "assets/nature/si3d_pleurobema_clava_pleuro/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10104,
+      "vertices": 1280,
+      "triangles": 2556,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "759a9aadbf74650115eea924f7df23762b3dde3781b19f198d8b845e271b6fe0",
+      "repo_file": "assets/nature/si3d_pleurobema_clava_pleuro/si3d_pleurobema_clava_pleuro_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_pleurobema_clava_pleuro/si3d_pleurobema_clava_pleuro_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 634216,
+      "vertices": 52569,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "ea352b6757d0937151a64c4102dce66864f95155fc2bdc97097dd324599ffdb0"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 916992,
+      "vertices": 66516,
+      "triangles": 127814,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "d2ed798ae799b0e957b38eca30c324dc9d6d32d0948e36c6d37c5ec1fb17140f"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 816616,
+      "vertices": 66516,
+      "triangles": 127814,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "a56d2e43dd83642fe8216c3d2f5d9b3da40433f5f0f8def94a8ddc3ae4abbfee"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 233104,
+      "vertices": 7477,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "4a8c038a11447b7bbaa76a5a29bc5e064e2025cbf2da8d8efb29c0e60fcabaeb",
+      "repo_file": "assets/nature/si3d_pleurobema_clava_pleuro/si3d_pleurobema_clava_pleuro_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_pleurobema_clava_pleuro/si3d_pleurobema_clava_pleuro_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 566480,
+      "vertices": 19767,
+      "triangles": 34998,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "1d55484e3a1e0c3c2cafd03bf8c8de4972bc414cdcf4ec75c6fb0e377a557266",
+      "repo_file": "assets/nature/si3d_pleurobema_clava_pleuro/si3d_pleurobema_clava_pleuro_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_pleurobema_clava_pleuro/si3d_pleurobema_clava_pleuro_web.glb"
+    }
+  }
+}

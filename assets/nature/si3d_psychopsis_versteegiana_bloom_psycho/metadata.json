@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_psychopsis_versteegiana_bloom_psycho",
+  "name": "Psychopsis versteegiana: Bloom",
+  "name_ko": "Psychopsis versteegiana: Bloom (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Psychopsis versteegiana: Bloom).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Psychopsis versteegiana: Bloom).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:c267a236-f623-4c08-8117-5bb0045b5535/Psychopsis_sanderae-100k-2048_std_draco.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Psychopsis versteegiana: Bloom' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Psychopsis versteegiana: Bloom' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 90722,
+    "triangles": 149980,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0388,
+        0,
+        -0.0345
+      ],
+      "max": [
+        0.0388,
+        0.1442,
+        0.0345
+      ],
+      "size": [
+        0.0777,
+        0.1442,
+        0.0691
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,017,096 B (149,980 tris) -> WEB 990,752 B (35,000 tris, meshopt) / VR 396,188 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "dfe49cb5c660bf31f0209ff521f16f565f8097a9108c1ee79a29e36ebc55485a",
+  "downloaded_at": "2026-12-27T15:35:41Z",
+  "verified_at": "2026-12-27T15:35:41Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_psychopsis_versteegiana_bloom_psycho/preview.png",
+  "turntable_image": "assets/nature/si3d_psychopsis_versteegiana_bloom_psycho/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 12856,
+      "vertices": 1476,
+      "triangles": 2986,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "511d21b03ef33522a00e6e1dc64c9055bafd52d5658cd069d3013b8b0e24d808",
+      "repo_file": "assets/nature/si3d_psychopsis_versteegiana_bloom_psycho/si3d_psychopsis_versteegiana_bloom_psycho_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_psychopsis_versteegiana_bloom_psycho/si3d_psychopsis_versteegiana_bloom_psycho_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1548992,
+      "vertices": 65142,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "362b8830d566f6cd0b01f39c96b2d91bf69bac742e8fed129ad2ddf959aa9483"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2070348,
+      "vertices": 90705,
+      "triangles": 149974,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "18d613ff6079ffb09c3630f4e97b5a69bbf887de89a2b0d41bcbe54e6a54fb4f"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 2017096,
+      "vertices": 90722,
+      "triangles": 149980,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "dfe49cb5c660bf31f0209ff521f16f565f8097a9108c1ee79a29e36ebc55485a"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 396188,
+      "vertices": 11598,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "509b9e5d38ce3beed5d4974eac513965f1c0c04b8569216f6763159128f8cdd7",
+      "repo_file": "assets/nature/si3d_psychopsis_versteegiana_bloom_psycho/si3d_psychopsis_versteegiana_bloom_psycho_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_psychopsis_versteegiana_bloom_psycho/si3d_psychopsis_versteegiana_bloom_psycho_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 990752,
+      "vertices": 28278,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "1a8566cdd9d2890bc0d68fcb48940f78306bdca0abec708642fe5ca6fa8f8ebf",
+      "repo_file": "assets/nature/si3d_psychopsis_versteegiana_bloom_psycho/si3d_psychopsis_versteegiana_bloom_psycho_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_psychopsis_versteegiana_bloom_psycho/si3d_psychopsis_versteegiana_bloom_psycho_web.glb"
+    }
+  }
+}

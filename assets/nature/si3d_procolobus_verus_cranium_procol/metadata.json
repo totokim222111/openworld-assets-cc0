@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_procolobus_verus_cranium_procol",
+  "name": "Procolobus verus: Cranium",
+  "name_ko": "Procolobus verus: Cranium (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Procolobus verus: Cranium).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Procolobus verus: Cranium).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:301bd781-c228-40f0-9bd5-0d4741a4cc04/USNM477331_cranium_-600_dec-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Procolobus verus: Cranium' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Procolobus verus: Cranium' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 121661,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -38.3522,
+        0,
+        -47.2887
+      ],
+      "max": [
+        38.3522,
+        53.763,
+        47.2887
+      ],
+      "size": [
+        76.7045,
+        53.763,
+        94.5773
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,087,336 B (150,000 tris) -> WEB 1,225,436 B (34,988 tris, meshopt) / VR 955,140 B (31,381 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "f8c9254067028ed98cff129dd221a9f2d9f8ac07097046ce26f37965186d2149",
+  "downloaded_at": "2026-12-27T15:42:48Z",
+  "verified_at": "2026-12-27T15:42:48Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_procolobus_verus_cranium_procol/preview.png",
+  "turntable_image": "assets/nature/si3d_procolobus_verus_cranium_procol/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 20116,
+      "vertices": 1015,
+      "triangles": 2815,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "73fb3be3488e7704aac29d74f2cd964fc7b2c61ed3d1d3fb353d8664c20d7321",
+      "repo_file": "assets/nature/si3d_procolobus_verus_cranium_procol/si3d_procolobus_verus_cranium_procol_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_procolobus_verus_cranium_procol/si3d_procolobus_verus_cranium_procol_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1390652,
+      "vertices": 93916,
+      "triangles": 99978,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "fa1dd52523ca43dd77ab98d7b0d36c4e14ba8394b8d7bfeacefd12eb7e6f8f79"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1955484,
+      "vertices": 121661,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "2d50c643b41c826213f4c306f84a26999db22642b4239d9bc5b67780e0461914"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 2087336,
+      "vertices": 121661,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "f8c9254067028ed98cff129dd221a9f2d9f8ac07097046ce26f37965186d2149"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 955140,
+      "vertices": 41203,
+      "triangles": 31381,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "0c1b33cc578e796f63fe09d537663f4bc0517a095e331fb575b84f69aafe29ff",
+      "repo_file": "assets/nature/si3d_procolobus_verus_cranium_procol/si3d_procolobus_verus_cranium_procol_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_procolobus_verus_cranium_procol/si3d_procolobus_verus_cranium_procol_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1225436,
+      "vertices": 44418,
+      "triangles": 34988,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "0a60e0f66b87aee29884e8d2bd58fd51afda0ae3f101dbc34e3460c4066d4c14",
+      "repo_file": "assets/nature/si3d_procolobus_verus_cranium_procol/si3d_procolobus_verus_cranium_procol_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_procolobus_verus_cranium_procol/si3d_procolobus_verus_cranium_procol_web.glb"
+    }
+  }
+}

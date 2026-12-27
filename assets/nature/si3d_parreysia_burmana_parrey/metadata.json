@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_parreysia_burmana_parrey",
+  "name": "Parreysia burmana",
+  "name_ko": "Parreysia burmana (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Parreysia burmana).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Parreysia burmana).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:2b2951dc-45ef-4129-ac5b-b07bed072906/Parreysia_burmana-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Parreysia burmana' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Parreysia burmana' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 27046,
+    "triangles": 50858,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.4313,
+        0,
+        -0.2748
+      ],
+      "max": [
+        0.4313,
+        0.2422,
+        0.2748
+      ],
+      "size": [
+        0.8627,
+        0.2422,
+        0.5496
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 593,344 B (50,858 tris) -> WEB 527,268 B (35,000 tris, meshopt) / VR 219,240 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "90bf93fedf5facea4d11025f77658ff39f2e0210c9ee3cdff7eab3d534a78643",
+  "downloaded_at": "2026-12-27T15:49:41Z",
+  "verified_at": "2026-12-27T15:49:41Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_parreysia_burmana_parrey/preview.png",
+  "turntable_image": "assets/nature/si3d_parreysia_burmana_parrey/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 4884,
+      "vertices": 510,
+      "triangles": 1016,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "0baccddfc24eec837fe16f757256ce4ce7e8965797b20fa465e4ab54a5e2715a",
+      "repo_file": "assets/nature/si3d_parreysia_burmana_parrey/si3d_parreysia_burmana_parrey_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_parreysia_burmana_parrey/si3d_parreysia_burmana_parrey_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 435468,
+      "vertices": 27046,
+      "triangles": 50858,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "d6c0653a35370cdd70c1bbb02f71e54337519d32f519a9b0bc468cc6a21e8e48"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 633660,
+      "vertices": 27046,
+      "triangles": 50858,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "c254abaa26643465b61484e84aac68f9b1e29fd5d97f7111bceb056ce0823d93"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 593344,
+      "vertices": 27046,
+      "triangles": 50858,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "90bf93fedf5facea4d11025f77658ff39f2e0210c9ee3cdff7eab3d534a78643"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 219240,
+      "vertices": 7232,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "c7ecb9dfdab57744f6c97c3247a3945f918d92a0060d00e32ab255980e923d09",
+      "repo_file": "assets/nature/si3d_parreysia_burmana_parrey/si3d_parreysia_burmana_parrey_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_parreysia_burmana_parrey/si3d_parreysia_burmana_parrey_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 527268,
+      "vertices": 19066,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "2df90203c9c9d32296144a84978c4300c05efdecb780a6df0c8a4e63e1bb9882",
+      "repo_file": "assets/nature/si3d_parreysia_burmana_parrey/si3d_parreysia_burmana_parrey_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_parreysia_burmana_parrey/si3d_parreysia_burmana_parrey_web.glb"
+    }
+  }
+}

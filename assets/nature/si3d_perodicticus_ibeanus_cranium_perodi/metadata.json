@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_perodicticus_ibeanus_cranium_perodi",
+  "name": "Perodicticus ibeanus: Cranium",
+  "name_ko": "Perodicticus ibeanus: Cranium (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Perodicticus ibeanus: Cranium).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Perodicticus ibeanus: Cranium).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:6abc51f3-215b-4dda-abc3-b3d708cacfeb/USNM184230_cranium_-400-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Perodicticus ibeanus: Cranium' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Perodicticus ibeanus: Cranium' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 91311,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -22.6621,
+        0,
+        -31.4
+      ],
+      "max": [
+        22.6621,
+        28.8528,
+        31.4
+      ],
+      "size": [
+        45.3242,
+        28.8528,
+        62.8
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,147,980 B (150,000 tris) -> WEB 767,724 B (34,997 tris, meshopt) / VR 320,360 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "db76968708c8a6c195fd5ccccee886552cc5464370ec6ace054796577c8b50c3",
+  "downloaded_at": "2026-12-27T15:00:47Z",
+  "verified_at": "2026-12-27T15:00:47Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_perodicticus_ibeanus_cranium_perodi/preview.png",
+  "turntable_image": "assets/nature/si3d_perodicticus_ibeanus_cranium_perodi/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 14076,
+      "vertices": 1365,
+      "triangles": 2965,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "8ad70f172a9657c5cc15eeb179fae0249e801d15a7e2cfa7943f3044a93896eb",
+      "repo_file": "assets/nature/si3d_perodicticus_ibeanus_cranium_perodi/si3d_perodicticus_ibeanus_cranium_perodi_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_perodicticus_ibeanus_cranium_perodi/si3d_perodicticus_ibeanus_cranium_perodi_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 810380,
+      "vertices": 65804,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "81807b9cc272c77c63e11cc3df08e4e771c16e6d965b43fb2035e3c3ab8c975f"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1233988,
+      "vertices": 91311,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "62e21d5c88fbba36347e072badb702f94d46b889a20c4d51e02f1dc2296fe9b2"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1147980,
+      "vertices": 91311,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "db76968708c8a6c195fd5ccccee886552cc5464370ec6ace054796577c8b50c3"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 320360,
+      "vertices": 11641,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "cec6e10c3f34fd469c003eed56fc3d27fe0ea635642fd3abc7008e1e044b03d8",
+      "repo_file": "assets/nature/si3d_perodicticus_ibeanus_cranium_perodi/si3d_perodicticus_ibeanus_cranium_perodi_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_perodicticus_ibeanus_cranium_perodi/si3d_perodicticus_ibeanus_cranium_perodi_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 767724,
+      "vertices": 28371,
+      "triangles": 34997,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "0230c4cb6b3ee2e8df4d1da93db41c1fd701bb99b4c27323928547c5db4f9a7d",
+      "repo_file": "assets/nature/si3d_perodicticus_ibeanus_cranium_perodi/si3d_perodicticus_ibeanus_cranium_perodi_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_perodicticus_ibeanus_cranium_perodi/si3d_perodicticus_ibeanus_cranium_perodi_web.glb"
+    }
+  }
+}

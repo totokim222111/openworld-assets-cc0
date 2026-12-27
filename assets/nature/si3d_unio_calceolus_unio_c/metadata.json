@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_unio_calceolus_unio_c",
+  "name": "Unio calceolus",
+  "name_ko": "Unio calceolus (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Unio calceolus).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Unio calceolus).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:17f496b5-3f0a-4d1c-aca8-a736454a2152/Unio_calceolus-100k-2048_std_draco.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Unio calceolus' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Unio calceolus' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 13291,
+    "triangles": 24688,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0187,
+        0,
+        -0.0049
+      ],
+      "max": [
+        0.0187,
+        0.0213,
+        0.0049
+      ],
+      "size": [
+        0.0374,
+        0.0213,
+        0.0099
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 526,248 B (24,688 tris) -> WEB 401,932 B (24,686 tris, meshopt) / VR 201,980 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "258414e1052de5ee0a5627cd65b3432950edb5be8963a16e82e90b10f16e7d4a",
+  "downloaded_at": "2026-12-27T15:30:12Z",
+  "verified_at": "2026-12-27T15:30:12Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_unio_calceolus_unio_c/preview.png",
+  "turntable_image": "assets/nature/si3d_unio_calceolus_unio_c/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 3524,
+      "vertices": 303,
+      "triangles": 600,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "a8628ee7e1b1e6713ea5217f5a69f84b4d8a2ebf818079df4e842f68f349acfb",
+      "repo_file": "assets/nature/si3d_unio_calceolus_unio_c/si3d_unio_calceolus_unio_c_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_unio_calceolus_unio_c/si3d_unio_calceolus_unio_c_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 392460,
+      "vertices": 13291,
+      "triangles": 24686,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "97bddab5faa030d87dbe9a005dcf09d24167c2046e7d454f9a484997266786b5"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 542652,
+      "vertices": 13291,
+      "triangles": 24686,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "f29599dbf5d28a0346a32c93a8ef074f3061c066c9c36d907215864b68c19f0c"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 526248,
+      "vertices": 13291,
+      "triangles": 24688,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "258414e1052de5ee0a5627cd65b3432950edb5be8963a16e82e90b10f16e7d4a"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 201980,
+      "vertices": 6769,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "763af69581419af72bc845d5d4181a9e2a1b7003fcb7be345765d03829d5e039",
+      "repo_file": "assets/nature/si3d_unio_calceolus_unio_c/si3d_unio_calceolus_unio_c_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_unio_calceolus_unio_c/si3d_unio_calceolus_unio_c_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 401932,
+      "vertices": 13291,
+      "triangles": 24686,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "c1038052ec78d331258788569765634568618a8f20880283095eb9affb293b67",
+      "repo_file": "assets/nature/si3d_unio_calceolus_unio_c/si3d_unio_calceolus_unio_c_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_unio_calceolus_unio_c/si3d_unio_calceolus_unio_c_web.glb"
+    }
+  }
+}

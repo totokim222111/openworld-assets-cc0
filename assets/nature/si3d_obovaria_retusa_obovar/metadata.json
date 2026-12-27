@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_obovaria_retusa_obovar",
+  "name": "Obovaria retusa",
+  "name_ko": "Obovaria retusa (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Obovaria retusa).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Obovaria retusa).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:1e292648-33e3-4859-a37c-c07a7cbe976d/Obovaria_retusa-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Obovaria retusa' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Obovaria retusa' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 39370,
+    "triangles": 73196,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0276,
+        0,
+        -0.0113
+      ],
+      "max": [
+        0.0276,
+        0.0554,
+        0.0113
+      ],
+      "size": [
+        0.0551,
+        0.0554,
+        0.0227
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 835,140 B (73,196 tris) -> WEB 600,204 B (35,000 tris, meshopt) / VR 246,112 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "fe008506b0a758fc87213f7ed88e6925a4f726d567e58b5ec9477a0f089d402c",
+  "downloaded_at": "2026-12-27T15:30:05Z",
+  "verified_at": "2026-12-27T15:30:05Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_obovaria_retusa_obovar/preview.png",
+  "turntable_image": "assets/nature/si3d_obovaria_retusa_obovar/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 6516,
+      "vertices": 732,
+      "triangles": 1460,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "db4b0653569001d03c5714669af85dd999d0f230ed778f8569ff2205b0803d4a",
+      "repo_file": "assets/nature/si3d_obovaria_retusa_obovar/si3d_obovaria_retusa_obovar_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_obovaria_retusa_obovar/si3d_obovaria_retusa_obovar_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 673480,
+      "vertices": 39370,
+      "triangles": 73196,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "0c9f88b6bf276980e5258f48780ec15115b0d5a6d677a4d2bfe58daf7f6cfe90"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 888880,
+      "vertices": 39370,
+      "triangles": 73196,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "41b1e6a3c8210484fa97e3a2126fc5ade532d2dc661b4666999fba4bd6a12745"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 835140,
+      "vertices": 39370,
+      "triangles": 73196,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "fe008506b0a758fc87213f7ed88e6925a4f726d567e58b5ec9477a0f089d402c"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 246112,
+      "vertices": 7799,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "4fcfc54637c7e7194492d08fbe5c696e0b658e3dd04c04965333b60135a58cc7",
+      "repo_file": "assets/nature/si3d_obovaria_retusa_obovar/si3d_obovaria_retusa_obovar_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_obovaria_retusa_obovar/si3d_obovaria_retusa_obovar_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 600204,
+      "vertices": 19974,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "3c9e5e33502cbefbae7c5fd44a9f6ec7c26ed44bc74eab9cb49370ca41023d98",
+      "repo_file": "assets/nature/si3d_obovaria_retusa_obovar/si3d_obovaria_retusa_obovar_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_obovaria_retusa_obovar/si3d_obovaria_retusa_obovar_web.glb"
+    }
+  }
+}

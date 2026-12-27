@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_manopora_scabricula_manopo",
+  "name": "Manopora scabricula",
+  "name_ko": "Manopora scabricula (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Manopora scabricula).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Manopora scabricula).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:28d43b47-2706-4bfb-8787-faf2198086a7/USNM_318-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Manopora scabricula' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Manopora scabricula' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 83804,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.041,
+        0,
+        -0.0335
+      ],
+      "max": [
+        0.041,
+        0.076,
+        0.0335
+      ],
+      "size": [
+        0.0819,
+        0.076,
+        0.067
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,185,156 B (150,000 tris) -> WEB 962,676 B (35,000 tris, meshopt) / VR 362,036 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "b0da4bfad08fde093c7e27ad7daf885ccf519e82c7de08032a9dc9998bb18e5b",
+  "downloaded_at": "2026-12-27T15:19:37Z",
+  "verified_at": "2026-12-27T15:19:37Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_manopora_scabricula_manopo/preview.png",
+  "turntable_image": "assets/nature/si3d_manopora_scabricula_manopo/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 12280,
+      "vertices": 1500,
+      "triangles": 3000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "6fc3617d7b87ed7ced0e2d12efefc0a0115b0e400ba4875f743f455cce0e00bd",
+      "repo_file": "assets/nature/si3d_manopora_scabricula_manopo/si3d_manopora_scabricula_manopo_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_manopora_scabricula_manopo/si3d_manopora_scabricula_manopo_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1629992,
+      "vertices": 58569,
+      "triangles": 99998,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "d08d5d614e707eb6ab92cf5e6fa75e24e80a3a479a44a9db58c30f9a7dda76f6"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2252576,
+      "vertices": 83802,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "f03d98217ba9ee507d1258c2098f6cf9ce99712c4711c8cb54e9547f078874f3"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 2185156,
+      "vertices": 83804,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "b0da4bfad08fde093c7e27ad7daf885ccf519e82c7de08032a9dc9998bb18e5b"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 362036,
+      "vertices": 9195,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "b3f7584fe4951fbc40eb82dd47212ac066b6b97ea3a361034bb37040c16cf912",
+      "repo_file": "assets/nature/si3d_manopora_scabricula_manopo/si3d_manopora_scabricula_manopo_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_manopora_scabricula_manopo/si3d_manopora_scabricula_manopo_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 962676,
+      "vertices": 23879,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "61fe5386a27bdfa970895f971a4a2f53088d1b6ba79cbd4a00ee9880c59f7c23",
+      "repo_file": "assets/nature/si3d_manopora_scabricula_manopo/si3d_manopora_scabricula_manopo_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_manopora_scabricula_manopo/si3d_manopora_scabricula_manopo_web.glb"
+    }
+  }
+}

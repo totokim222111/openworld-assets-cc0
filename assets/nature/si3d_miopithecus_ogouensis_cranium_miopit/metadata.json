@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_miopithecus_ogouensis_cranium_miopit",
+  "name": "Miopithecus ogouensis: Cranium",
+  "name_ko": "Miopithecus ogouensis: Cranium (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Miopithecus ogouensis: Cranium).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Miopithecus ogouensis: Cranium).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:b8d1817e-3c3b-4cd0-8ed1-b0b4722a59fd/USNM598519_cranium_-600-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Miopithecus ogouensis: Cranium' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Miopithecus ogouensis: Cranium' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 105356,
+    "triangles": 149999,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -24.6932,
+        0,
+        -38.1506
+      ],
+      "max": [
+        24.6932,
+        43.3039,
+        38.1506
+      ],
+      "size": [
+        49.3864,
+        43.3039,
+        76.3011
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,637,908 B (149,999 tris) -> WEB 993,164 B (34,994 tris, meshopt) / VR 520,692 B (16,034 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "77fedbb8fa9935067c4739df7c4df68d2af61fdcf035f3b74e16fce47e0777ca",
+  "downloaded_at": "2026-12-27T15:43:17Z",
+  "verified_at": "2026-12-27T15:43:17Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_miopithecus_ogouensis_cranium_miopit/preview.png",
+  "turntable_image": "assets/nature/si3d_miopithecus_ogouensis_cranium_miopit/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 16728,
+      "vertices": 1113,
+      "triangles": 2836,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "003167922e3c1d90a55d88cae56331128cead114d71d5ae934ca3228722c17f6",
+      "repo_file": "assets/nature/si3d_miopithecus_ogouensis_cranium_miopit/si3d_miopithecus_ogouensis_cranium_miopit_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_miopithecus_ogouensis_cranium_miopit/si3d_miopithecus_ogouensis_cranium_miopit_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1098324,
+      "vertices": 79072,
+      "triangles": 99998,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "0d909bd75c24f6f67bc389b7a66b6ec4e7ce947b8a95dde755e23b1edcc4b820"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1622832,
+      "vertices": 105356,
+      "triangles": 149999,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "f3dae6db16405ad26c93783c0cb0df66a7add79c67c0debba5cd1c5128737ab8"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1637908,
+      "vertices": 105356,
+      "triangles": 149999,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "77fedbb8fa9935067c4739df7c4df68d2af61fdcf035f3b74e16fce47e0777ca"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 520692,
+      "vertices": 20718,
+      "triangles": 16034,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "fefc53407b5a4e32ada26ca247d18d987fc56030fcc43c8640f92711a58eb6d9",
+      "repo_file": "assets/nature/si3d_miopithecus_ogouensis_cranium_miopit/si3d_miopithecus_ogouensis_cranium_miopit_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_miopithecus_ogouensis_cranium_miopit/si3d_miopithecus_ogouensis_cranium_miopit_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 993164,
+      "vertices": 36344,
+      "triangles": 34994,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "b0350159f6a1aa4d40fd4d60cb5e8095eb461513694f5ac3c8c6b1f9f4752900",
+      "repo_file": "assets/nature/si3d_miopithecus_ogouensis_cranium_miopit/si3d_miopithecus_ogouensis_cranium_miopit_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_miopithecus_ogouensis_cranium_miopit/si3d_miopithecus_ogouensis_cranium_miopit_web.glb"
+    }
+  }
+}

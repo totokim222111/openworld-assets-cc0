@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_pyrgoma_floridana_pyrgom",
+  "name": "Pyrgoma floridana",
+  "name_ko": "Pyrgoma floridana (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Pyrgoma floridana).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Pyrgoma floridana).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:2c0c6144-efd7-4013-a101-3437db1d19e7/Pyrgoma_floridana-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Pyrgoma floridana' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Pyrgoma floridana' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 106253,
+    "triangles": 149996,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.058,
+        0,
+        -0.0526
+      ],
+      "max": [
+        0.058,
+        0.0822,
+        0.0526
+      ],
+      "size": [
+        0.116,
+        0.0822,
+        0.1051
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 4,124,804 B (149,996 tris) -> WEB 1,859,164 B (34,976 tris, meshopt) / VR 712,384 B (13,230 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "7f04d611888fe24b5149f487043a572e175d7cd268aba458998afbf841b4d9f1",
+  "downloaded_at": "2026-12-27T15:18:24Z",
+  "verified_at": "2026-12-27T15:18:24Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_pyrgoma_floridana_pyrgom/preview.png",
+  "turntable_image": "assets/nature/si3d_pyrgoma_floridana_pyrgom/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 13176,
+      "vertices": 1495,
+      "triangles": 2994,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "95c8e7635ab098399a8495d42517e5707536c15eafe6c8957f73b0ca08c551a8",
+      "repo_file": "assets/nature/si3d_pyrgoma_floridana_pyrgom/si3d_pyrgoma_floridana_pyrgom_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_pyrgoma_floridana_pyrgom/si3d_pyrgoma_floridana_pyrgom_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 3572716,
+      "vertices": 78969,
+      "triangles": 99992,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "4de9915c13206981f681ca183077fac4382f57b8353f3e19fa50ad31410170cc"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 4038128,
+      "vertices": 106250,
+      "triangles": 149995,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "42ead68212e1a0b35ea17e0e7f3c236ccdcd13617d1b5fb4b73cd0d05faf7a0c"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 4124804,
+      "vertices": 106253,
+      "triangles": 149996,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "7f04d611888fe24b5149f487043a572e175d7cd268aba458998afbf841b4d9f1"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 712384,
+      "vertices": 17796,
+      "triangles": 13230,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "95912ef45ea68f7b11592a2b05d2bbf6e1fc907ce7e80a03408c884701bd6061",
+      "repo_file": "assets/nature/si3d_pyrgoma_floridana_pyrgom/si3d_pyrgoma_floridana_pyrgom_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_pyrgoma_floridana_pyrgom/si3d_pyrgoma_floridana_pyrgom_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1859164,
+      "vertices": 35492,
+      "triangles": 34976,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "15d590ad77fd0a64b5985b811d6a29a9f9512b3b81ff1f678a56e4bc3cea9b8a",
+      "repo_file": "assets/nature/si3d_pyrgoma_floridana_pyrgom/si3d_pyrgoma_floridana_pyrgom_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_pyrgoma_floridana_pyrgom/si3d_pyrgoma_floridana_pyrgom_web.glb"
+    }
+  }
+}

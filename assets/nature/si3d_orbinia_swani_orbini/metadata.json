@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_orbinia_swani_orbini",
+  "name": "Orbinia swani",
+  "name_ko": "Orbinia swani (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Orbinia swani).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Orbinia swani).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:6714f234-3bc1-4ca4-b37f-dcfb9d29112b/Orbinia_swani-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Orbinia swani' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Orbinia swani' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 135542,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.9324,
+        0,
+        -2.2126
+      ],
+      "max": [
+        1.9324,
+        18.5895,
+        2.2126
+      ],
+      "size": [
+        3.8647,
+        18.5895,
+        4.4253
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 3,504,600 B (150,000 tris) -> WEB 1,765,408 B (35,000 tris, meshopt) / VR 1,160,760 B (32,582 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "18080482a440be02692879a8fc58f4ae4b8c5df96488c2a0781ba5da05499bcb",
+  "downloaded_at": "2026-12-27T15:17:33Z",
+  "verified_at": "2026-12-27T15:17:33Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_orbinia_swani_orbini/preview.png",
+  "turntable_image": "assets/nature/si3d_orbinia_swani_orbini/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 15760,
+      "vertices": 1431,
+      "triangles": 2986,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "cda7d5e4410d82e28923fa95bbbc7768e56690b071773a338da292b58552314c",
+      "repo_file": "assets/nature/si3d_orbinia_swani_orbini/si3d_orbinia_swani_orbini_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_orbinia_swani_orbini/si3d_orbinia_swani_orbini_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2941840,
+      "vertices": 97277,
+      "triangles": 99970,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "d49b0807100f3a9d27382d463c4f3cb1ff7cb815ee0b9298729d65be8cedaf85"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 3296844,
+      "vertices": 135542,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "e2f644f9d37ca3ab3713a57bbfd6258be7f9f9dbfdab42744ef326b5ac6f5ab4"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 3504600,
+      "vertices": 135542,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "18080482a440be02692879a8fc58f4ae4b8c5df96488c2a0781ba5da05499bcb"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1160760,
+      "vertices": 46528,
+      "triangles": 32582,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "c78a26d1bd6b636885c2b2815b6aacb142489cefe89c7be0db3df3ae3c0da22d",
+      "repo_file": "assets/nature/si3d_orbinia_swani_orbini/si3d_orbinia_swani_orbini_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_orbinia_swani_orbini/si3d_orbinia_swani_orbini_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1765408,
+      "vertices": 48697,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "b1b7bf71fa16867f4c2b7648892b8042a3016a38896b910b8410592fd325e958",
+      "repo_file": "assets/nature/si3d_orbinia_swani_orbini/si3d_orbinia_swani_orbini_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_orbinia_swani_orbini/si3d_orbinia_swani_orbini_web.glb"
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_meandrina_meandrites_meandr",
+  "name": "Meandrina meandrites",
+  "name_ko": "Meandrina meandrites (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Meandrina meandrites).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Meandrina meandrites).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:74dc5709-1808-4de3-bce5-bb9be8573d42/USNM_1174917-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Meandrina meandrites' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Meandrina meandrites' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 99421,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.2016,
+        0,
+        -0.1282
+      ],
+      "max": [
+        0.2016,
+        0.3417,
+        0.1282
+      ],
+      "size": [
+        0.4032,
+        0.3417,
+        0.2565
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 4,211,048 B (150,000 tris) -> WEB 1,732,636 B (34,994 tris, meshopt) / VR 614,176 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "089646ca9793db0bd9d160798b6106af46b7f0e99417382fc549a93b486fd55b",
+  "downloaded_at": "2026-12-27T15:51:13Z",
+  "verified_at": "2026-12-27T15:51:13Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_meandrina_meandrites_meandr/preview.png",
+  "turntable_image": "assets/nature/si3d_meandrina_meandrites_meandr/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 12332,
+      "vertices": 1490,
+      "triangles": 2996,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "2cc1c15345a68b5ff4e79fd6b20db47f15d2d2244e0a6ac27488bd7944f43557",
+      "repo_file": "assets/nature/si3d_meandrina_meandrites_meandr/si3d_meandrina_meandrites_meandr_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_meandrina_meandrites_meandr/si3d_meandrina_meandrites_meandr_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 3792180,
+      "vertices": 72280,
+      "triangles": 99996,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "905ac9d7f5e5ff5830e3e29c7acf437a0994819ca49a3797caf677330a2ddf28"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 4191280,
+      "vertices": 99420,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "833bd7084e2d7dd9fd200e84f1ee949547c01b07a2bce84a52ec9cdd456b42a1"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 4211048,
+      "vertices": 99421,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "089646ca9793db0bd9d160798b6106af46b7f0e99417382fc549a93b486fd55b"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 614176,
+      "vertices": 13412,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "7af1c2a503ea0299db4ad614e9d231d52d20f9a3bf5f638d1b3f6884dae0c347",
+      "repo_file": "assets/nature/si3d_meandrina_meandrites_meandr/si3d_meandrina_meandrites_meandr_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_meandrina_meandrites_meandr/si3d_meandrina_meandrites_meandr_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1732636,
+      "vertices": 30923,
+      "triangles": 34994,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "a96f6a0eeb7559a9e31587550d07fa98140e7d334d21c5bf0a55e4478b8d0c47",
+      "repo_file": "assets/nature/si3d_meandrina_meandrites_meandr/si3d_meandrina_meandrites_meandr_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_meandrina_meandrites_meandr/si3d_meandrina_meandrites_meandr_web.glb"
+    }
+  }
+}

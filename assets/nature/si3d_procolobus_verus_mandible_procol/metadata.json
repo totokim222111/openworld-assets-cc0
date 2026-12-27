@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_procolobus_verus_mandible_procol",
+  "name": "Procolobus verus: Mandible",
+  "name_ko": "Procolobus verus: Mandible (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Procolobus verus: Mandible).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Procolobus verus: Mandible).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:c28a673e-0102-4b1d-9e6d-dbc5badb166a/USNM477327_mandible_-300-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Procolobus verus: Mandible' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Procolobus verus: Mandible' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 80961,
+    "triangles": 130539,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -26.5804,
+        0,
+        -28.604
+      ],
+      "max": [
+        26.5804,
+        32.9776,
+        28.604
+      ],
+      "size": [
+        53.1608,
+        32.9776,
+        57.2079
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 675,220 B (130,539 tris) -> WEB 692,152 B (35,000 tris, meshopt) / VR 294,032 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "78c8da079cfe45cba876b69500d8f5134e43c9199558c170f4bac2e0e51fc4f8",
+  "downloaded_at": "2026-12-27T15:39:29Z",
+  "verified_at": "2026-12-27T15:39:29Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_procolobus_verus_mandible_procol/preview.png",
+  "turntable_image": "assets/nature/si3d_procolobus_verus_mandible_procol/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 12552,
+      "vertices": 1191,
+      "triangles": 2566,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "cd76640d962bf1e5fb529f9346cec4d02d8127b82d169fe1b7e55f94848bd194",
+      "repo_file": "assets/nature/si3d_procolobus_verus_mandible_procol/si3d_procolobus_verus_mandible_procol_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_procolobus_verus_mandible_procol/si3d_procolobus_verus_mandible_procol_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 571156,
+      "vertices": 65143,
+      "triangles": 99999,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "6a978929cd1dee686cac7607371f4edc53e9490065788667556739605a95b275"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 717532,
+      "vertices": 80961,
+      "triangles": 130539,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "e36ab68aacdfa047aa30e184c8729cb6040b17e22b4b17c161281c13c45ecfa6"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 675220,
+      "vertices": 80961,
+      "triangles": 130539,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "78c8da079cfe45cba876b69500d8f5134e43c9199558c170f4bac2e0e51fc4f8"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 294032,
+      "vertices": 11315,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "982f7223439b272a0d08db17709d6d30c8ce5e20685b763f640c0dc88a87b829",
+      "repo_file": "assets/nature/si3d_procolobus_verus_mandible_procol/si3d_procolobus_verus_mandible_procol_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_procolobus_verus_mandible_procol/si3d_procolobus_verus_mandible_procol_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 692152,
+      "vertices": 28262,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "7a8890b03e667c0a48550923ac9a6d5b8c6c485aa57cfde26c0f9180dec242e2",
+      "repo_file": "assets/nature/si3d_procolobus_verus_mandible_procol/si3d_procolobus_verus_mandible_procol_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_procolobus_verus_mandible_procol/si3d_procolobus_verus_mandible_procol_web.glb"
+    }
+  }
+}

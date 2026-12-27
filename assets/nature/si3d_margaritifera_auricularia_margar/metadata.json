@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_margaritifera_auricularia_margar",
+  "name": "Margaritifera auricularia",
+  "name_ko": "Margaritifera auricularia (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Margaritifera auricularia).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Margaritifera auricularia).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:9930ceb4-62e4-4a50-89f2-d4fcc76a68ac/Margaritifera_auricularia-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Margaritifera auricularia' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Margaritifera auricularia' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 78088,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.026,
+        0,
+        -0.0332
+      ],
+      "max": [
+        0.026,
+        0.0136,
+        0.0332
+      ],
+      "size": [
+        0.0521,
+        0.0136,
+        0.0663
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,090,724 B (150,000 tris) -> WEB 602,648 B (35,000 tris, meshopt) / VR 238,772 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "c7f0e59df88841e6f670f0c28219167bfab259826c91f47a5c1113a5387adb47",
+  "downloaded_at": "2026-12-27T15:40:44Z",
+  "verified_at": "2026-12-27T15:40:44Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_margaritifera_auricularia_margar/preview.png",
+  "turntable_image": "assets/nature/si3d_margaritifera_auricularia_margar/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 11604,
+      "vertices": 1502,
+      "triangles": 3000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "9041a840b9a4e52f461b98d1a251ed33592a6907821a376cb6d96134e5448bf7",
+      "repo_file": "assets/nature/si3d_margaritifera_auricularia_margar/si3d_margaritifera_auricularia_margar_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_margaritifera_auricularia_margar/si3d_margaritifera_auricularia_margar_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 768428,
+      "vertices": 53020,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "7f9fa9d454336fb72170f1887f6a7a9816f1f1e6f4654a4d55b41a8f33138186"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1201236,
+      "vertices": 78088,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "66955e0b389b29ea68501d0fbc51a805be8c37756680f972d344e3115a8c0d37"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1090724,
+      "vertices": 78088,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "c7f0e59df88841e6f670f0c28219167bfab259826c91f47a5c1113a5387adb47"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 238772,
+      "vertices": 7607,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "0f73ac980e87ceecdd02bac30ac672d1409b365c57b5721b76be835338cdf8d8",
+      "repo_file": "assets/nature/si3d_margaritifera_auricularia_margar/si3d_margaritifera_auricularia_margar_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_margaritifera_auricularia_margar/si3d_margaritifera_auricularia_margar_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 602648,
+      "vertices": 20057,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "265b423accb18d134fd9b5db8ff367978c8359435b934f692d67afbca0648711",
+      "repo_file": "assets/nature/si3d_margaritifera_auricularia_margar/si3d_margaritifera_auricularia_margar_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_margaritifera_auricularia_margar/si3d_margaritifera_auricularia_margar_web.glb"
+    }
+  }
+}

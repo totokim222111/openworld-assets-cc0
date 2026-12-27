@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_stylopoma_spongites_stylop",
+  "name": "Stylopoma spongites",
+  "name_ko": "Stylopoma spongites (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Stylopoma spongites).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Stylopoma spongites).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:cdb824f8-89b3-41c5-876c-ae08a96c3b09/Stylopoma_spongites-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Stylopoma spongites' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Stylopoma spongites' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 86252,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0297,
+        0,
+        -0.0261
+      ],
+      "max": [
+        0.0297,
+        0.0698,
+        0.0261
+      ],
+      "size": [
+        0.0595,
+        0.0698,
+        0.0523
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,307,648 B (150,000 tris) -> WEB 1,066,992 B (34,998 tris, meshopt) / VR 417,244 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "cf088af39f55f9eb77992ce7e0d4d5e5b60b7c91b637e776879478a9a57979ab",
+  "downloaded_at": "2026-12-27T15:21:55Z",
+  "verified_at": "2026-12-27T15:21:55Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_stylopoma_spongites_stylop/preview.png",
+  "turntable_image": "assets/nature/si3d_stylopoma_spongites_stylop/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 12508,
+      "vertices": 1490,
+      "triangles": 2996,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "0243916f91078e57c84997875b7479a4471fa15e724721ad75083a5947cd8a25",
+      "repo_file": "assets/nature/si3d_stylopoma_spongites_stylop/si3d_stylopoma_spongites_stylop_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_stylopoma_spongites_stylop/si3d_stylopoma_spongites_stylop_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1753888,
+      "vertices": 60876,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "6eca072b6847a915cd61966df8845f727da5b94f1b78de88558938a74f0b32ee"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2376616,
+      "vertices": 86251,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "aa4d6ba64842a091fce42fb6df0581f8a06e7d1a20b9f89ea4eb905b118eb278"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 2307648,
+      "vertices": 86252,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "cf088af39f55f9eb77992ce7e0d4d5e5b60b7c91b637e776879478a9a57979ab"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 417244,
+      "vertices": 9936,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "24160bc4c20052b52a3c4f8ad1e085bcfe6bfb519d974be529c7589c43cea01a",
+      "repo_file": "assets/nature/si3d_stylopoma_spongites_stylop/si3d_stylopoma_spongites_stylop_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_stylopoma_spongites_stylop/si3d_stylopoma_spongites_stylop_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1066992,
+      "vertices": 25198,
+      "triangles": 34998,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "cb433432652dc9948f313d9bd5aa4d3f87295d16b7678f279247098adf15b8a5",
+      "repo_file": "assets/nature/si3d_stylopoma_spongites_stylop/si3d_stylopoma_spongites_stylop_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_stylopoma_spongites_stylop/si3d_stylopoma_spongites_stylop_web.glb"
+    }
+  }
+}

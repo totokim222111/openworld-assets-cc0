@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_mauritia_maculifera_maurit",
+  "name": "Mauritia maculifera",
+  "name_ko": "Mauritia maculifera (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Mauritia maculifera).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Mauritia maculifera).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:b6f4c1f1-c367-49c9-9bc3-2d48059517d0/Mauritia_maculifera-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Mauritia maculifera' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Mauritia maculifera' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 71594,
+    "triangles": 136986,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0185,
+        0,
+        -0.0142
+      ],
+      "max": [
+        0.0185,
+        0.0551,
+        0.0142
+      ],
+      "size": [
+        0.037,
+        0.0551,
+        0.0284
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 787,028 B (136,986 tris) -> WEB 560,916 B (35,000 tris, meshopt) / VR 235,424 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "4309470f3a3190200a1791ab9f9085517b4f710996482eb8bd4d5ce0ea591c11",
+  "downloaded_at": "2026-12-27T15:49:46Z",
+  "verified_at": "2026-12-27T15:49:46Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_mauritia_maculifera_maurit/preview.png",
+  "turntable_image": "assets/nature/si3d_mauritia_maculifera_maurit/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10648,
+      "vertices": 1371,
+      "triangles": 2738,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c934803b3b81661f8a4bdec47b24a71b41f526b268479383e438127c8a6c3a20",
+      "repo_file": "assets/nature/si3d_mauritia_maculifera_maurit/si3d_mauritia_maculifera_maurit_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_mauritia_maculifera_maurit/si3d_mauritia_maculifera_maurit_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 604172,
+      "vertices": 53062,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "a34083d378d74c78cf80b32eccef059092e3fd837f97584bff62d0ad94fa1af9"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 896480,
+      "vertices": 71594,
+      "triangles": 136986,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "f1e3bfa705dd74d4c3a512c5bf44b8f8b7208e3fd7563eab56d4f184c3b92023"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 787028,
+      "vertices": 71594,
+      "triangles": 136986,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "4309470f3a3190200a1791ab9f9085517b4f710996482eb8bd4d5ce0ea591c11"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 235424,
+      "vertices": 7911,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "e7a36b390c443f9657d92d496d36d52dd8063a1d241ebe6b668479001f24df40",
+      "repo_file": "assets/nature/si3d_mauritia_maculifera_maurit/si3d_mauritia_maculifera_maurit_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_mauritia_maculifera_maurit/si3d_mauritia_maculifera_maurit_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 560916,
+      "vertices": 20296,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "64035a1193ddecb9bcf07d71ba956b5225de1e8c83c82eb7aa805f125e1f5b7a",
+      "repo_file": "assets/nature/si3d_mauritia_maculifera_maurit/si3d_mauritia_maculifera_maurit_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_mauritia_maculifera_maurit/si3d_mauritia_maculifera_maurit_web.glb"
+    }
+  }
+}
