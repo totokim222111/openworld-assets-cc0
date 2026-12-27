@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_eulagisca_macnabi_eulagi",
+  "name": "Eulagisca macnabi",
+  "name_ko": "Eulagisca macnabi (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Eulagisca macnabi).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Eulagisca macnabi).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:a42a4d57-83dd-4b08-b216-7286f65a7967/Eulagisca_macnabi-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Eulagisca macnabi' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Eulagisca macnabi' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 208433,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -15.9719,
+        0,
+        -6.4083
+      ],
+      "max": [
+        15.9719,
+        66.5735,
+        6.4083
+      ],
+      "size": [
+        31.9437,
+        66.5735,
+        12.8165
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 85.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 4,514,888 B (150,000 tris) -> WEB 4,279,252 B (122,274 tris, meshopt) / VR 3,602,408 B (122,274 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "e04930e025febc116af245dec5ffbe1e530db1e400cf5261f1216e805423bef0",
+  "downloaded_at": "2026-12-27T15:24:41Z",
+  "verified_at": "2026-12-27T15:24:41Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_eulagisca_macnabi_eulagi/preview.png",
+  "turntable_image": "assets/nature/si3d_eulagisca_macnabi_eulagi/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 22492,
+      "vertices": 843,
+      "triangles": 2814,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "21a1e2ca30c7e86b421ad86442464295c2e0ae3e33ab1bc4711df16a7827b935",
+      "repo_file": "assets/nature/si3d_eulagisca_macnabi_eulagi/si3d_eulagisca_macnabi_eulagi_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_eulagisca_macnabi_eulagi/si3d_eulagisca_macnabi_eulagi_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 3784176,
+      "vertices": 174453,
+      "triangles": 122280,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "5f061bcbdc279cf002381e1445c015cd9da2457b37c5c7bb01867797c4f52c0c"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 3837568,
+      "vertices": 208427,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "7988ed1f8b79c4e4997a4a6ceefb38d8a1f9851c5c121afa148e60c782f59464"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 4514888,
+      "vertices": 208433,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "e04930e025febc116af245dec5ffbe1e530db1e400cf5261f1216e805423bef0"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 3602408,
+      "vertices": 174442,
+      "triangles": 122274,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "ba93c048eb44f854607e3c7b687984d0dbc004267be46d01bd11ff845984eaea",
+      "repo_file": "assets/nature/si3d_eulagisca_macnabi_eulagi/si3d_eulagisca_macnabi_eulagi_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_eulagisca_macnabi_eulagi/si3d_eulagisca_macnabi_eulagi_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 4279252,
+      "vertices": 174442,
+      "triangles": 122274,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "ee6483403fe6be2d50eda9ce9137092a5890c91704d1d738dd5ad33a1520653b",
+      "repo_file": "assets/nature/si3d_eulagisca_macnabi_eulagi/si3d_eulagisca_macnabi_eulagi_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_eulagisca_macnabi_eulagi/si3d_eulagisca_macnabi_eulagi_web.glb"
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_lophocebus_aterrimus_mandible_lophoc",
+  "name": "Lophocebus aterrimus: Mandible",
+  "name_ko": "Lophocebus aterrimus: Mandible (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Lophocebus aterrimus: Mandible).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Lophocebus aterrimus: Mandible).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:282fa925-6d21-428e-a735-40d73efd11be/USNM503882_mandible_-100-150k-2048-medium-100k-2048_std_draco.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Lophocebus aterrimus: Mandible' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Lophocebus aterrimus: Mandible' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 72466,
+    "triangles": 100000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0339,
+        0,
+        -0.0393
+      ],
+      "max": [
+        0.0339,
+        0.0475,
+        0.0393
+      ],
+      "size": [
+        0.0678,
+        0.0475,
+        0.0786
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,516,140 B (100,000 tris) -> WEB 963,308 B (34,998 tris, meshopt) / VR 429,756 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "69cf819672212cef6e393540f7f3f7f762d4ab34a8b4e9559f83084f993dc001",
+  "downloaded_at": "2026-12-27T15:42:25Z",
+  "verified_at": "2026-12-27T15:42:25Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_lophocebus_aterrimus_mandible_lophoc/preview.png",
+  "turntable_image": "assets/nature/si3d_lophocebus_aterrimus_mandible_lophoc/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 12048,
+      "vertices": 799,
+      "triangles": 1920,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "e559ad476c0769b4457cc95d34192b747af5e0fab1fd6913223a085e8f423647",
+      "repo_file": "assets/nature/si3d_lophocebus_aterrimus_mandible_lophoc/si3d_lophocebus_aterrimus_mandible_lophoc_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_lophocebus_aterrimus_mandible_lophoc/si3d_lophocebus_aterrimus_mandible_lophoc_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1134700,
+      "vertices": 72465,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "00cb50ab0288fbf8f8902cb29d251cded9070fca621748ba983482ee98ca0f24"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1500496,
+      "vertices": 72465,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "e1a2e95c81060b9c03c312a8b0c064b5aa476f86adf17d92914b9d63ea4aa32a"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1516140,
+      "vertices": 72466,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "69cf819672212cef6e393540f7f3f7f762d4ab34a8b4e9559f83084f993dc001"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 429756,
+      "vertices": 15722,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "f7e762b3b3ff6cfb34479baed9d029b31774eefde0f2d7e316905c7e8501cc79",
+      "repo_file": "assets/nature/si3d_lophocebus_aterrimus_mandible_lophoc/si3d_lophocebus_aterrimus_mandible_lophoc_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_lophocebus_aterrimus_mandible_lophoc/si3d_lophocebus_aterrimus_mandible_lophoc_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 963308,
+      "vertices": 34555,
+      "triangles": 34998,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "589fd7ceb9abd0d7460ae118353fee3d318f12fe0a9477aa9d433d496bee0699",
+      "repo_file": "assets/nature/si3d_lophocebus_aterrimus_mandible_lophoc/si3d_lophocebus_aterrimus_mandible_lophoc_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_lophocebus_aterrimus_mandible_lophoc/si3d_lophocebus_aterrimus_mandible_lophoc_web.glb"
+    }
+  }
+}

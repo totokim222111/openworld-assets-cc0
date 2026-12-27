@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_macaca_sinica_mandible_macaca",
+  "name": "Macaca sinica: Mandible",
+  "name_ko": "Macaca sinica: Mandible (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Macaca sinica: Mandible).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Macaca sinica: Mandible).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:8105e6f9-c724-46f1-8fd5-d550f8171e49/USNM15259_mandible_-300-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Macaca sinica: Mandible' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Macaca sinica: Mandible' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 97967,
+    "triangles": 149999,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -33.7953,
+        0,
+        -40.4019
+      ],
+      "max": [
+        33.7953,
+        43.5412,
+        40.4019
+      ],
+      "size": [
+        67.5905,
+        43.5412,
+        80.8038
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,159,044 B (149,999 tris) -> WEB 803,192 B (34,999 tris, meshopt) / VR 349,528 B (11,992 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "fe4f450881a84cd619b0f8d4de9bbfeb839c7fccc610bf6b8e6b3e36b695ea44",
+  "downloaded_at": "2026-12-27T14:50:39Z",
+  "verified_at": "2026-12-27T14:50:39Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_macaca_sinica_mandible_macaca/preview.png",
+  "turntable_image": "assets/nature/si3d_macaca_sinica_mandible_macaca/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 15876,
+      "vertices": 1282,
+      "triangles": 2906,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "ab0bb3cd3efdc1fe0ebf5c053db27687587b546d31b6e2aceef4eec8cbaf08d5",
+      "repo_file": "assets/nature/si3d_macaca_sinica_mandible_macaca/si3d_macaca_sinica_mandible_macaca_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_macaca_sinica_mandible_macaca/si3d_macaca_sinica_mandible_macaca_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 770836,
+      "vertices": 72075,
+      "triangles": 99998,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "226a43023222a5ba1c7cbf15518752171465d0b2677b3d6c76c352ea93c126a6"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1204056,
+      "vertices": 97967,
+      "triangles": 149999,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "12cb4b694c62ad53a70d1a20b964ea0678462866c9484e3441887b4a5e7afafe"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1159044,
+      "vertices": 97967,
+      "triangles": 149999,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "fe4f450881a84cd619b0f8d4de9bbfeb839c7fccc610bf6b8e6b3e36b695ea44"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 349528,
+      "vertices": 13607,
+      "triangles": 11992,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "cbffab172f41514a8af7e86f0d3e0467b22233f6beb5d6c2454c4c3cfd81ca2f",
+      "repo_file": "assets/nature/si3d_macaca_sinica_mandible_macaca/si3d_macaca_sinica_mandible_macaca_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_macaca_sinica_mandible_macaca/si3d_macaca_sinica_mandible_macaca_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 803192,
+      "vertices": 31746,
+      "triangles": 34999,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "9df5245d39f27a3963040eecdecc0f96e6661913092e647fd64672a3b7ff26b9",
+      "repo_file": "assets/nature/si3d_macaca_sinica_mandible_macaca/si3d_macaca_sinica_mandible_macaca_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_macaca_sinica_mandible_macaca/si3d_macaca_sinica_mandible_macaca_web.glb"
+    }
+  }
+}

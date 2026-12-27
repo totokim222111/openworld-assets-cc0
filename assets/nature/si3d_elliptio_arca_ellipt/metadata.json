@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_elliptio_arca_ellipt",
+  "name": "Elliptio arca",
+  "name_ko": "Elliptio arca (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Elliptio arca).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Elliptio arca).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:8b0c7de0-4777-4c00-a202-a4daadb90c3e/Elliptio_arca-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Elliptio arca' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Elliptio arca' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 33738,
+    "triangles": 65052,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0121,
+        0,
+        -0.0218
+      ],
+      "max": [
+        0.0121,
+        0.008,
+        0.0218
+      ],
+      "size": [
+        0.0242,
+        0.008,
+        0.0437
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 626,140 B (65,052 tris) -> WEB 523,740 B (35,000 tris, meshopt) / VR 214,292 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "0709f844cb43ebddc57a55d8d07e2ae02924ba5b1a99540ec70cc9160911e5e3",
+  "downloaded_at": "2026-12-27T15:43:43Z",
+  "verified_at": "2026-12-27T15:43:43Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_elliptio_arca_ellipt/preview.png",
+  "turntable_image": "assets/nature/si3d_elliptio_arca_ellipt/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 5808,
+      "vertices": 652,
+      "triangles": 1300,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "a6a2bc78d2567ba1aeb2071e80cb63ef6ab4152278eec24cf21fca9be6594dd9",
+      "repo_file": "assets/nature/si3d_elliptio_arca_ellipt/si3d_elliptio_arca_ellipt_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_elliptio_arca_ellipt/si3d_elliptio_arca_ellipt_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 485780,
+      "vertices": 33738,
+      "triangles": 65052,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "7be931db51991213108ac5d7c0aa63e9358b4d31f1e901bf5c330413bf38ac5a"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 681076,
+      "vertices": 33738,
+      "triangles": 65052,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "1aeb8d89a65e7aec4bc8aed04ca4566634b63920c11745c502337c6cc1aa725f"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 626140,
+      "vertices": 33738,
+      "triangles": 65052,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "0709f844cb43ebddc57a55d8d07e2ae02924ba5b1a99540ec70cc9160911e5e3"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 214292,
+      "vertices": 7025,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "c56149c5a5f66973ff76efca5c39050de553a98167e12d375061d4bcb81e0fb5",
+      "repo_file": "assets/nature/si3d_elliptio_arca_ellipt/si3d_elliptio_arca_ellipt_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_elliptio_arca_ellipt/si3d_elliptio_arca_ellipt_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 523740,
+      "vertices": 18698,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "b0be5beececb21145c7bd840aa7b14ea8e507c40a941e916d9130e0255d5c201",
+      "repo_file": "assets/nature/si3d_elliptio_arca_ellipt/si3d_elliptio_arca_ellipt_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_elliptio_arca_ellipt/si3d_elliptio_arca_ellipt_web.glb"
+    }
+  }
+}

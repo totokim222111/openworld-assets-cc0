@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_enallopsammia_profunda_enallo",
+  "name": "Enallopsammia profunda",
+  "name_ko": "Enallopsammia profunda (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Enallopsammia profunda).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Enallopsammia profunda).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:de6751ba-51ca-4157-8b6b-490640ebb18d/Enallopsammia_profunda-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Enallopsammia profunda' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Enallopsammia profunda' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 86382,
+    "triangles": 149999,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0824,
+        0,
+        -0.0593
+      ],
+      "max": [
+        0.0824,
+        0.2559,
+        0.0593
+      ],
+      "size": [
+        0.1648,
+        0.2559,
+        0.1186
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,577,028 B (149,999 tris) -> WEB 822,548 B (35,000 tris, meshopt) / VR 332,800 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "28ebb600536c2d4f8767862a81b2410666e1ca31ede9311219d0df9742c99543",
+  "downloaded_at": "2026-12-27T15:22:10Z",
+  "verified_at": "2026-12-27T15:22:10Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_enallopsammia_profunda_enallo/preview.png",
+  "turntable_image": "assets/nature/si3d_enallopsammia_profunda_enallo/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 11616,
+      "vertices": 1501,
+      "triangles": 2998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "890953b11e93763372cfa286a2c4e5866f47d63705fd9d627e5a2a42b4015d97",
+      "repo_file": "assets/nature/si3d_enallopsammia_profunda_enallo/si3d_enallopsammia_profunda_enallo_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_enallopsammia_profunda_enallo/si3d_enallopsammia_profunda_enallo_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1127556,
+      "vertices": 60979,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "1714ede337a7ca61e9130a59b7eba09f7804062b30ccfa0e5c9a05e2d9e2c35e"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1657752,
+      "vertices": 86376,
+      "triangles": 149999,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "5bba1dd2688107b36d44dce17084fcedfeb74c869018f5a944d179aaab9fffeb"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1577028,
+      "vertices": 86382,
+      "triangles": 149999,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "28ebb600536c2d4f8767862a81b2410666e1ca31ede9311219d0df9742c99543"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 332800,
+      "vertices": 9905,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "6b3861bc857068c8792530488de7c1e899e11e4715d52d16ea22672c15b63016",
+      "repo_file": "assets/nature/si3d_enallopsammia_profunda_enallo/si3d_enallopsammia_profunda_enallo_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_enallopsammia_profunda_enallo/si3d_enallopsammia_profunda_enallo_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 822548,
+      "vertices": 25476,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "fac2d191a27d09dc2ff2aaea26c1f0de5554528e74c58ff82cb9661f9ed9380b",
+      "repo_file": "assets/nature/si3d_enallopsammia_profunda_enallo/si3d_enallopsammia_profunda_enallo_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_enallopsammia_profunda_enallo/si3d_enallopsammia_profunda_enallo_web.glb"
+    }
+  }
+}

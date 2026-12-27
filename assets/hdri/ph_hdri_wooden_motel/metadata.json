@@ -1,0 +1,163 @@
+{
+  "asset_id": "ph_hdri_wooden_motel",
+  "name": "Wooden Motel 360° HDRI Environment",
+  "name_ko": "Wooden Motel 360° HDRI 환경광 (CC0)",
+  "description": "Official Poly Haven CC0 360-degree HDRI environment map (outdoor, urban, morning-afternoon, clear). Includes lossless 1K .hdr on NAS + ACES sky-orb GLB for Three.js/WebXR.",
+  "description_ko": "Poly Haven 공식 CC0 360도 HDRI 환경광 (Wooden Motel, outdoor, urban, morning-afternoon, clear). 무손실 .hdr 및 Three.js용 360° 프리뷰 GLB 포함.",
+  "category": "hdri",
+  "subcategory": "outdoor",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Sergej Majboroda",
+  "source_url": "https://polyhaven.com/a/wooden_motel",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/wooden_motel_1k.hdr",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://polyhaven.com/license",
+  "copyright_notice": "'Wooden Motel 360° HDRI Environment' by Sergej Majboroda via Poly Haven (https://polyhaven.com/a/wooden_motel) — CC0 1.0 Universal (https://polyhaven.com/license). No attribution required; credited for provenance.",
+  "attribution": "'Wooden Motel 360° HDRI Environment' by Sergej Majboroda via Poly Haven (https://polyhaven.com/a/wooden_motel) — CC0 1.0 Universal (https://polyhaven.com/license). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "HDR/GLB",
+    "vertices": 4354,
+    "triangles": 8704,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8491,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8491,
+        1.6983,
+        0.85
+      ],
+      "size": [
+        1.6983,
+        1.6983,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,643,223 B (8,704 tris) -> WEB 354,108 B (8,704 tris, meshopt) / VR 348,476 B (8,704 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "c3146fdcacdbb72ab43d2baee3bd25f755bb6dfa23900fccb17a1ac0ab53db75",
+  "downloaded_at": "2026-12-27T15:12:58Z",
+  "verified_at": "2026-12-27T15:12:58Z",
+  "tags": [
+    "polyhaven",
+    "lighting",
+    "스카이박스",
+    "urban",
+    "cabin",
+    "high contrast",
+    "building",
+    "backplates",
+    "환경광",
+    "skybox",
+    "outdoor",
+    "hdri",
+    "path",
+    "environment",
+    "clear",
+    "tree",
+    "morning-afternoon",
+    "cc0",
+    "sun",
+    "natural light"
+  ],
+  "preview_image": "assets/hdri/ph_hdri_wooden_motel/preview.png",
+  "turntable_image": "assets/hdri/ph_hdri_wooden_motel/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10624,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4b1a99711206c1b1f13980ac1383c0a72c9f95881f23adf8d87fc7028fd0c962",
+      "repo_file": "assets/hdri/ph_hdri_wooden_motel/ph_hdri_wooden_motel_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/hdri/ph_hdri_wooden_motel/ph_hdri_wooden_motel_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 921184,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "98f5219e807bab0d3b8b6716ebe991bfbab1a8f3b19b25e6cda6ab64f25f6172"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1480860,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "cb9843807171bac9dfe8b7a3ddc16995196296aadb60c21e57133207786e0c3a"
+    },
+    "SOURCE": {
+      "format": "HDR",
+      "file_size": 1643223,
+      "vertices": 4354,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "c3146fdcacdbb72ab43d2baee3bd25f755bb6dfa23900fccb17a1ac0ab53db75"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 348476,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "c997e551bd4c030767d80989c7df59b9e472eb5c7f960fc0c5eb7fef96421f52",
+      "repo_file": "assets/hdri/ph_hdri_wooden_motel/ph_hdri_wooden_motel_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/hdri/ph_hdri_wooden_motel/ph_hdri_wooden_motel_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 354108,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "e32cfa5b8766771c6a3f3906bb6bdbf24805e4dc3422963b064fc060f3300870",
+      "repo_file": "assets/hdri/ph_hdri_wooden_motel/ph_hdri_wooden_motel_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/hdri/ph_hdri_wooden_motel/ph_hdri_wooden_motel_web.glb"
+    }
+  }
+}

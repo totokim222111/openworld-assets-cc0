@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_astrothorax_waitei_astrot",
+  "name": "Astrothorax waitei",
+  "name_ko": "Astrothorax waitei (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Astrothorax waitei).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Astrothorax waitei).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:42fba0a6-68c4-45a1-ad08-92b243104ea9/Astrothorax_waitei-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Astrothorax waitei' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Astrothorax waitei' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 88741,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0415,
+        0,
+        -0.0254
+      ],
+      "max": [
+        0.0415,
+        0.0647,
+        0.0254
+      ],
+      "size": [
+        0.083,
+        0.0647,
+        0.0508
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,274,008 B (150,000 tris) -> WEB 1,051,976 B (35,000 tris, meshopt) / VR 409,164 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "ac736792bf61903f663d0aaa5a6ef2cb6c7915fd3a1acc342dfe6a4cbdfda61f",
+  "downloaded_at": "2026-12-27T15:20:11Z",
+  "verified_at": "2026-12-27T15:20:11Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_astrothorax_waitei_astrot/preview.png",
+  "turntable_image": "assets/nature/si3d_astrothorax_waitei_astrot/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 12376,
+      "vertices": 1432,
+      "triangles": 2990,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4adde11759848d0c14f86410bb8c18835320a92a45d350cea7f660faf4f3661f",
+      "repo_file": "assets/nature/si3d_astrothorax_waitei_astrot/si3d_astrothorax_waitei_astrot_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_astrothorax_waitei_astrot/si3d_astrothorax_waitei_astrot_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1708392,
+      "vertices": 63101,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "1d9d97230c80552be8bec5f925e95e80b3296445a9f82566e4f694981593bd96"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2317960,
+      "vertices": 88741,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "83693d61f2f04282e5bccaa65210b2b7ff01a3c576f8a785e503b6af207c8b14"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 2274008,
+      "vertices": 88741,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "ac736792bf61903f663d0aaa5a6ef2cb6c7915fd3a1acc342dfe6a4cbdfda61f"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 409164,
+      "vertices": 10393,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "ed9b5407b539290312680f67a79757bd86a12c8d0bf1b7016ee5ddc0d829e8ef",
+      "repo_file": "assets/nature/si3d_astrothorax_waitei_astrot/si3d_astrothorax_waitei_astrot_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_astrothorax_waitei_astrot/si3d_astrothorax_waitei_astrot_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1051976,
+      "vertices": 26355,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "11310737a7cc8273907e98dddb1953dc6ee01dae244147dc34342ab5c5a577a9",
+      "repo_file": "assets/nature/si3d_astrothorax_waitei_astrot/si3d_astrothorax_waitei_astrot_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_astrothorax_waitei_astrot/si3d_astrothorax_waitei_astrot_web.glb"
+    }
+  }
+}

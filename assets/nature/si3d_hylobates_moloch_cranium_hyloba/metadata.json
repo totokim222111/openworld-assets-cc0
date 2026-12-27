@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_hylobates_moloch_cranium_hyloba",
+  "name": "Hylobates moloch: Cranium",
+  "name_ko": "Hylobates moloch: Cranium (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Hylobates moloch: Cranium).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Hylobates moloch: Cranium).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:dc700b35-3489-4df0-acc6-e168e3669978/USNM156471_cranium_-500_dec-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Hylobates moloch: Cranium' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Hylobates moloch: Cranium' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 123338,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -34.3612,
+        0,
+        -52.6801
+      ],
+      "max": [
+        34.3612,
+        56.0017,
+        52.6801
+      ],
+      "size": [
+        68.7223,
+        56.0017,
+        105.3601
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,110,660 B (150,000 tris) -> WEB 1,251,324 B (34,986 tris, meshopt) / VR 996,540 B (32,422 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "2478b3fe04ed3efec390796ee3b37fc4c1a6630c46c77605cc88c9df4506fa2f",
+  "downloaded_at": "2026-12-27T14:47:10Z",
+  "verified_at": "2026-12-27T14:47:10Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_hylobates_moloch_cranium_hyloba/preview.png",
+  "turntable_image": "assets/nature/si3d_hylobates_moloch_cranium_hyloba/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 19764,
+      "vertices": 1061,
+      "triangles": 2800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "47d7157aa29886945d0708a1ab6bf7397339acb618450b7426d41e25ed363304",
+      "repo_file": "assets/nature/si3d_hylobates_moloch_cranium_hyloba/si3d_hylobates_moloch_cranium_hyloba_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_hylobates_moloch_cranium_hyloba/si3d_hylobates_moloch_cranium_hyloba_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1406684,
+      "vertices": 95486,
+      "triangles": 99992,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "9f7f299891283c7cde3dc749fb791b88230e382427547649ecb5956555641ff9"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1968032,
+      "vertices": 123338,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "743015f2020632783a1d9d41b080a8f4db7975d66c93a1b3f1e58967c1dc6c93"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 2110660,
+      "vertices": 123338,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "2478b3fe04ed3efec390796ee3b37fc4c1a6630c46c77605cc88c9df4506fa2f"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 996540,
+      "vertices": 43219,
+      "triangles": 32422,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "cecaaf2dca792a95c37d9179ae29bc9b79a5c31e53702c727e79bcb6803841e3",
+      "repo_file": "assets/nature/si3d_hylobates_moloch_cranium_hyloba/si3d_hylobates_moloch_cranium_hyloba_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_hylobates_moloch_cranium_hyloba/si3d_hylobates_moloch_cranium_hyloba_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1251324,
+      "vertices": 45544,
+      "triangles": 34986,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "c6e2289dc9527c7e395ce1305061e01f813740ddae43768e0ea0093ef7a6ba22",
+      "repo_file": "assets/nature/si3d_hylobates_moloch_cranium_hyloba/si3d_hylobates_moloch_cranium_hyloba_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_hylobates_moloch_cranium_hyloba/si3d_hylobates_moloch_cranium_hyloba_web.glb"
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_lepidonotus_robustus_lepido",
+  "name": "Lepidonotus robustus",
+  "name_ko": "Lepidonotus robustus (스미소니언 박물관 문화유산)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Lepidonotus robustus).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Lepidonotus robustus).",
+  "category": "heritage",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:30cf6ef3-6a1b-469e-9a3e-2b799b426b6e/Lepidonotus_robustus-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Lepidonotus robustus' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Lepidonotus robustus' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 136151,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -6.9722,
+        0,
+        -6.7698
+      ],
+      "max": [
+        6.9722,
+        33.1471,
+        6.7698
+      ],
+      "size": [
+        13.9443,
+        33.1471,
+        13.5397
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 85.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 3,464,168 B (150,000 tris) -> WEB 4,342,788 B (89,954 tris, meshopt) / VR 2,027,092 B (44,602 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "6bdeb4d4f2824d01b1c28679a311ac98b6ea7036743866c670ca17a92ddea6c1",
+  "downloaded_at": "2026-12-27T15:33:37Z",
+  "verified_at": "2026-12-27T15:33:37Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "heritage",
+    "박물관 문화유산"
+  ],
+  "preview_image": "assets/heritage/si3d_lepidonotus_robustus_lepido/preview.png",
+  "turntable_image": "assets/heritage/si3d_lepidonotus_robustus_lepido/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 15420,
+      "vertices": 1347,
+      "triangles": 2886,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "00984ac4be9152c0dce94e0ff2e3a5a3e21806a43a72efea3edcca6232031561",
+      "repo_file": "assets/heritage/si3d_lepidonotus_robustus_lepido/si3d_lepidonotus_robustus_lepido_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_lepidonotus_robustus_lepido/si3d_lepidonotus_robustus_lepido_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2981372,
+      "vertices": 136150,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "b746bbc18c69d3f2b7b94582de6503c52fcc0dd9cc4cea6ddb82260792792407"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 3229196,
+      "vertices": 136150,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "3a766ab5814d41bfae82d05ac516af58cc03c6129f347cfb0a22f00dbb61f03f"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 3464168,
+      "vertices": 136151,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "6bdeb4d4f2824d01b1c28679a311ac98b6ea7036743866c670ca17a92ddea6c1"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 2027092,
+      "vertices": 63569,
+      "triangles": 44602,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "a4feab480614de96ff290256b9066db41ba2b33452f0ac19190d3130ee2e5114",
+      "repo_file": "assets/heritage/si3d_lepidonotus_robustus_lepido/si3d_lepidonotus_robustus_lepido_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_lepidonotus_robustus_lepido/si3d_lepidonotus_robustus_lepido_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 4342788,
+      "vertices": 98109,
+      "triangles": 89954,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "meshopt",
+      "checksum": "476298c93646854cd31f5de05fc534c1ffb9b815424f6395b6c9b005aaf57856",
+      "repo_file": "assets/heritage/si3d_lepidonotus_robustus_lepido/si3d_lepidonotus_robustus_lepido_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/si3d_lepidonotus_robustus_lepido/si3d_lepidonotus_robustus_lepido_web.glb"
+    }
+  }
+}

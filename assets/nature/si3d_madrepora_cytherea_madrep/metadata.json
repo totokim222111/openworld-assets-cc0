@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_madrepora_cytherea_madrep",
+  "name": "Madrepora cytherea",
+  "name_ko": "Madrepora cytherea (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Madrepora cytherea).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Madrepora cytherea).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:ad22ed7a-d030-4162-8880-e9cd65232514/usnm_229-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Madrepora cytherea' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Madrepora cytherea' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 120929,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -309.1108,
+        0,
+        -171.8867
+      ],
+      "max": [
+        309.1108,
+        424.0344,
+        171.8867
+      ],
+      "size": [
+        618.2216,
+        424.0344,
+        343.7734
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 4,244,612 B (150,000 tris) -> WEB 1,878,428 B (34,996 tris, meshopt) / VR 932,940 B (22,804 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "20563502ece6c714c6a8853fa7add4d8dc4e3897d77f27aff1c93fda3c78a114",
+  "downloaded_at": "2026-12-27T15:29:26Z",
+  "verified_at": "2026-12-27T15:29:26Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_madrepora_cytherea_madrep/preview.png",
+  "turntable_image": "assets/nature/si3d_madrepora_cytherea_madrep/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 19012,
+      "vertices": 997,
+      "triangles": 2872,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "fe0366ab50aa5ea9dc9971a3b59c88b04ad65ad9f18a450ea9b272fa6b26d8e6",
+      "repo_file": "assets/nature/si3d_madrepora_cytherea_madrep/si3d_madrepora_cytherea_madrep_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_madrepora_cytherea_madrep/si3d_madrepora_cytherea_madrep_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 3752308,
+      "vertices": 92422,
+      "triangles": 99990,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "528496c6b2f6c3d6caedc108798da08e0fe3ccc34366c1920caa899af4d649f5"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 4094572,
+      "vertices": 120926,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "e2ba749d1531695ccc6e537b26eefc88e9fd424d4a24aaff95ef3c40e788bd34"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 4244612,
+      "vertices": 120929,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "20563502ece6c714c6a8853fa7add4d8dc4e3897d77f27aff1c93fda3c78a114"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 932940,
+      "vertices": 31253,
+      "triangles": 22804,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "769c041ef81ea4e1a42beed95630b8cd6e83cb5909d2f67caf9e48356f7072dd",
+      "repo_file": "assets/nature/si3d_madrepora_cytherea_madrep/si3d_madrepora_cytherea_madrep_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_madrepora_cytherea_madrep/si3d_madrepora_cytherea_madrep_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1878428,
+      "vertices": 42626,
+      "triangles": 34996,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "46a6b30bcfad2495f42a5d9cefb544c725ca1d2fc7cfe64094d9e2b71f636488",
+      "repo_file": "assets/nature/si3d_madrepora_cytherea_madrep/si3d_madrepora_cytherea_madrep_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_madrepora_cytherea_madrep/si3d_madrepora_cytherea_madrep_web.glb"
+    }
+  }
+}

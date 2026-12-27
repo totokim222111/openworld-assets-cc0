@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_lepilemur_mustelinus_cranium_lepile",
+  "name": "Lepilemur mustelinus: Cranium",
+  "name_ko": "Lepilemur mustelinus: Cranium (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Lepilemur mustelinus: Cranium).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Lepilemur mustelinus: Cranium).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:26c3bbb3-2508-4b3b-a73e-2828cc7bf16f/USNMA49668_cranium_-300-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Lepilemur mustelinus: Cranium' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Lepilemur mustelinus: Cranium' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 96131,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -19.9145,
+        0,
+        -29.9513
+      ],
+      "max": [
+        19.9145,
+        28.3808,
+        29.9513
+      ],
+      "size": [
+        39.829,
+        28.3808,
+        59.9025
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,307,748 B (150,000 tris) -> WEB 853,392 B (34,996 tris, meshopt) / VR 361,300 B (11,985 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "5083c47f57e00838f948a2550357819601b713db4dc37f2aa057f9f0c5914684",
+  "downloaded_at": "2026-12-27T15:42:33Z",
+  "verified_at": "2026-12-27T15:42:33Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_lepilemur_mustelinus_cranium_lepile/preview.png",
+  "turntable_image": "assets/nature/si3d_lepilemur_mustelinus_cranium_lepile/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 14676,
+      "vertices": 1219,
+      "triangles": 2905,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "0e17465a9004c0fc34e045c9983a4f619aa621431a0eb9f4308ad3a04b3736db",
+      "repo_file": "assets/nature/si3d_lepilemur_mustelinus_cranium_lepile/si3d_lepilemur_mustelinus_cranium_lepile_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_lepilemur_mustelinus_cranium_lepile/si3d_lepilemur_mustelinus_cranium_lepile_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 926360,
+      "vertices": 70379,
+      "triangles": 99999,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "57207b62427286aee436a934b0bb2e5a9c5b7f95b9dc859f998a2de4ff1ad8ea"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1362548,
+      "vertices": 96131,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "0cc2acac8142e87c21011949fc88e013bca136edc8b7642d661a0225ba304414"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1307748,
+      "vertices": 96131,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "5083c47f57e00838f948a2550357819601b713db4dc37f2aa057f9f0c5914684"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 361300,
+      "vertices": 13124,
+      "triangles": 11985,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "4def7a624b5a4e47f347143583d1c9296be82f24393cac09b291246c309ba282",
+      "repo_file": "assets/nature/si3d_lepilemur_mustelinus_cranium_lepile/si3d_lepilemur_mustelinus_cranium_lepile_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_lepilemur_mustelinus_cranium_lepile/si3d_lepilemur_mustelinus_cranium_lepile_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 853392,
+      "vertices": 30972,
+      "triangles": 34996,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "609b8a141a6fe932e341d8f90ea2ad12e1fa6e266ff7dd86cb5f66b7013c7897",
+      "repo_file": "assets/nature/si3d_lepilemur_mustelinus_cranium_lepile/si3d_lepilemur_mustelinus_cranium_lepile_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_lepilemur_mustelinus_cranium_lepile/si3d_lepilemur_mustelinus_cranium_lepile_web.glb"
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_crypthelia_viridis_crypth",
+  "name": "Crypthelia viridis",
+  "name_ko": "Crypthelia viridis (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Crypthelia viridis).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Crypthelia viridis).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:0ec0d8c6-3474-4f2c-b5f5-323534d7b16d/USNM_1246330-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Crypthelia viridis' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Crypthelia viridis' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 87156,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0368,
+        0,
+        -0.0102
+      ],
+      "max": [
+        0.0368,
+        0.0484,
+        0.0102
+      ],
+      "size": [
+        0.0736,
+        0.0484,
+        0.0205
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 97.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,046,960 B (150,000 tris) -> WEB 1,018,144 B (34,984 tris, meshopt) / VR 404,508 B (11,996 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "e7b4377ebb290823b394b2ca52e0ef795a55deaffaceb28c54ebe7788f93d7b6",
+  "downloaded_at": "2026-12-27T15:28:56Z",
+  "verified_at": "2026-12-27T15:28:56Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_crypthelia_viridis_crypth/preview.png",
+  "turntable_image": "assets/nature/si3d_crypthelia_viridis_crypth/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 11732,
+      "vertices": 1499,
+      "triangles": 2998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "a92ad92291bd4b27ad872fd1e280733ad088b8c65023fad48f1eb2762974b68e",
+      "repo_file": "assets/nature/si3d_crypthelia_viridis_crypth/si3d_crypthelia_viridis_crypth_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_crypthelia_viridis_crypth/si3d_crypthelia_viridis_crypth_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 909792,
+      "vertices": 61662,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "93879f073121316527d8ad15b1e1c9b98f0b90682c16233bc54d0ef6d28a4c32"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1118652,
+      "vertices": 87151,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "45a0c277babf25d5403e282356126767b1366a3e3d55a42cc6457c74b92cf3aa"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1046960,
+      "vertices": 87156,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "e7b4377ebb290823b394b2ca52e0ef795a55deaffaceb28c54ebe7788f93d7b6"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 404508,
+      "vertices": 10100,
+      "triangles": 11996,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "b2b05ff4350fad7ac68d4910e797d2e8457098db9ee72abaffcd0b5126a13987",
+      "repo_file": "assets/nature/si3d_crypthelia_viridis_crypth/si3d_crypthelia_viridis_crypth_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_crypthelia_viridis_crypth/si3d_crypthelia_viridis_crypth_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1018144,
+      "vertices": 25527,
+      "triangles": 34984,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "71b7f9c804a4584d1060146334ed43db610d86454712098a8f3247f2944c4e7e",
+      "repo_file": "assets/nature/si3d_crypthelia_viridis_crypth/si3d_crypthelia_viridis_crypth_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_crypthelia_viridis_crypth/si3d_crypthelia_viridis_crypth_web.glb"
+    }
+  }
+}

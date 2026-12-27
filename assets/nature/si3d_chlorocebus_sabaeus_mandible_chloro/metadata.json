@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_chlorocebus_sabaeus_mandible_chloro",
+  "name": "Chlorocebus sabaeus: Mandible",
+  "name_ko": "Chlorocebus sabaeus: Mandible (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Chlorocebus sabaeus: Mandible).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Chlorocebus sabaeus: Mandible).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:dc83c075-60ac-47bd-b98a-611aa70053e9/USNM381449_mandible_-200-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Chlorocebus sabaeus: Mandible' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Chlorocebus sabaeus: Mandible' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 96135,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -25.765,
+        0,
+        -31.903
+      ],
+      "max": [
+        25.765,
+        30.8027,
+        31.903
+      ],
+      "size": [
+        51.53,
+        30.8027,
+        63.8059
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 984,592 B (150,000 tris) -> WEB 766,344 B (34,999 tris, meshopt) / VR 327,924 B (11,997 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "f25d0417b522b3cdf3834eaf60f462f0ba8933fc1dd41eee16ed83bb615f7957",
+  "downloaded_at": "2026-12-27T15:40:43Z",
+  "verified_at": "2026-12-27T15:40:43Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_chlorocebus_sabaeus_mandible_chloro/preview.png",
+  "turntable_image": "assets/nature/si3d_chlorocebus_sabaeus_mandible_chloro/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 15308,
+      "vertices": 1304,
+      "triangles": 2923,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d8388712a2fed5b5c743fe69912639502c1d2aeba015d0028ac0eff6ad3eab91",
+      "repo_file": "assets/nature/si3d_chlorocebus_sabaeus_mandible_chloro/si3d_chlorocebus_sabaeus_mandible_chloro_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_chlorocebus_sabaeus_mandible_chloro/si3d_chlorocebus_sabaeus_mandible_chloro_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 690552,
+      "vertices": 70263,
+      "triangles": 99998,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "4c2e3040ca92f06c389ae906cc9a953ce8e39789c619a08e6f427647b3002993"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1043128,
+      "vertices": 96135,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "5ca7f20aa12184b657745e9281ef566442142f19d677d22acd653ae9a1a3ee66"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 984592,
+      "vertices": 96135,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "f25d0417b522b3cdf3834eaf60f462f0ba8933fc1dd41eee16ed83bb615f7957"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 327924,
+      "vertices": 12729,
+      "triangles": 11997,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "cb872e4c0d66f6fd42f26ef878ea13c318672eb54d7b40f237df86f0d2322298",
+      "repo_file": "assets/nature/si3d_chlorocebus_sabaeus_mandible_chloro/si3d_chlorocebus_sabaeus_mandible_chloro_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_chlorocebus_sabaeus_mandible_chloro/si3d_chlorocebus_sabaeus_mandible_chloro_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 766344,
+      "vertices": 30590,
+      "triangles": 34999,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "7fb22d59ba973f752ef5ad7243ba6b86f906dfbbbd71b7e1a99d8b265236d058",
+      "repo_file": "assets/nature/si3d_chlorocebus_sabaeus_mandible_chloro/si3d_chlorocebus_sabaeus_mandible_chloro_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_chlorocebus_sabaeus_mandible_chloro/si3d_chlorocebus_sabaeus_mandible_chloro_web.glb"
+    }
+  }
+}

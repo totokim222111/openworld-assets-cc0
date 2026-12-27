@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_inversidens_japanensis_invers",
+  "name": "Inversidens japanensis",
+  "name_ko": "Inversidens japanensis (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Inversidens japanensis).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Inversidens japanensis).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:52d156cb-42cd-4eb6-8be4-b609311b7d4e/Inversidens_japanensis-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Inversidens japanensis' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Inversidens japanensis' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 73756,
+    "triangles": 139670,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0172,
+        0,
+        -0.0061
+      ],
+      "max": [
+        0.0172,
+        0.0508,
+        0.0061
+      ],
+      "size": [
+        0.0344,
+        0.0508,
+        0.0121
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 995,988 B (139,670 tris) -> WEB 615,236 B (35,000 tris, meshopt) / VR 248,584 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "2a2d81fbc4fb367cd47b522cce21bcdf0d58144bef2dd7fa695791542682dcb9",
+  "downloaded_at": "2026-12-27T15:38:16Z",
+  "verified_at": "2026-12-27T15:38:16Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_inversidens_japanensis_invers/preview.png",
+  "turntable_image": "assets/nature/si3d_inversidens_japanensis_invers/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10880,
+      "vertices": 1398,
+      "triangles": 2792,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "30d5aaf28394905aa0591434b856c90eb332efc96c04cd89f2344066e39f21ad",
+      "repo_file": "assets/nature/si3d_inversidens_japanensis_invers/si3d_inversidens_japanensis_invers_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_inversidens_japanensis_invers/si3d_inversidens_japanensis_invers_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 761596,
+      "vertices": 53633,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "fd13f3497c0df69ee4961f74ce76b29a9ddf3412ccfef2f4b987127928aa2b44"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1099588,
+      "vertices": 73751,
+      "triangles": 139670,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "e2939310af9baebe965a28067845d587d286a397fce7a15a5b2652ff7f3a0502"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 995988,
+      "vertices": 73756,
+      "triangles": 139670,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "2a2d81fbc4fb367cd47b522cce21bcdf0d58144bef2dd7fa695791542682dcb9"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 248584,
+      "vertices": 7615,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "2e2c745d7a8ffab0c678226188516fce52e10f232334acb497354d4067d9bc0f",
+      "repo_file": "assets/nature/si3d_inversidens_japanensis_invers/si3d_inversidens_japanensis_invers_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_inversidens_japanensis_invers/si3d_inversidens_japanensis_invers_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 615236,
+      "vertices": 20286,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "e30177ce944de259ffd1f7019bcba27de8847ae60ff372d15eec49755eee8d62",
+      "repo_file": "assets/nature/si3d_inversidens_japanensis_invers/si3d_inversidens_japanensis_invers_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_inversidens_japanensis_invers/si3d_inversidens_japanensis_invers_web.glb"
+    }
+  }
+}

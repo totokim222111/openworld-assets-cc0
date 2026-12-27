@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_alasmidonta_varicosa_alasmi",
+  "name": "Alasmidonta varicosa",
+  "name_ko": "Alasmidonta varicosa (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Alasmidonta varicosa).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Alasmidonta varicosa).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:2c2a2586-8eb8-4d13-8c9b-f5c82e777e3f/Alasmidonta_varicosa-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Alasmidonta varicosa' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Alasmidonta varicosa' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 80283,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0249,
+        0,
+        -0.0296
+      ],
+      "max": [
+        0.0249,
+        0.0167,
+        0.0296
+      ],
+      "size": [
+        0.0497,
+        0.0167,
+        0.0591
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,141,124 B (150,000 tris) -> WEB 671,092 B (35,000 tris, meshopt) / VR 280,236 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "c67a8dc793ee1a8a6ce3e02b14c9001c139b239670ef37569f07df486f0199e1",
+  "downloaded_at": "2026-12-27T15:36:36Z",
+  "verified_at": "2026-12-27T15:36:36Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_alasmidonta_varicosa_alasmi/preview.png",
+  "turntable_image": "assets/nature/si3d_alasmidonta_varicosa_alasmi/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 11580,
+      "vertices": 1502,
+      "triangles": 3000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "fdef1dbfae0396c0053aba2620d735cef8af6aeb68753a22d40d0e7ab7d618e0",
+      "repo_file": "assets/nature/si3d_alasmidonta_varicosa_alasmi/si3d_alasmidonta_varicosa_alasmi_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_alasmidonta_varicosa_alasmi/si3d_alasmidonta_varicosa_alasmi_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 855956,
+      "vertices": 55133,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "8fbc0f8184e4eef8685fba54623965b33552bfb5f6a393b7b71b40185343ba7f"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1251332,
+      "vertices": 80281,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "6e8d5e11dd43f92fd0ac4871ae662ecc12498859d2eaea5bf4b2b774175f7fba"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1141124,
+      "vertices": 80283,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "c67a8dc793ee1a8a6ce3e02b14c9001c139b239670ef37569f07df486f0199e1"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 280236,
+      "vertices": 8782,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "c38401ebcd40c90b417851fb4060ef0d47d08c10b3d53f7c9128dc2e85fa3eb7",
+      "repo_file": "assets/nature/si3d_alasmidonta_varicosa_alasmi/si3d_alasmidonta_varicosa_alasmi_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_alasmidonta_varicosa_alasmi/si3d_alasmidonta_varicosa_alasmi_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 671092,
+      "vertices": 21872,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "e48f824f4eeb1cd183aee86b0e404bf22236120cf6b6cfc90edd380f84e45faa",
+      "repo_file": "assets/nature/si3d_alasmidonta_varicosa_alasmi/si3d_alasmidonta_varicosa_alasmi_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_alasmidonta_varicosa_alasmi/si3d_alasmidonta_varicosa_alasmi_web.glb"
+    }
+  }
+}

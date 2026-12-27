@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_ancistrosyllis_jonesi_ancist",
+  "name": "Ancistrosyllis jonesi",
+  "name_ko": "Ancistrosyllis jonesi (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Ancistrosyllis jonesi).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Ancistrosyllis jonesi).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:809c8a17-7268-4804-b990-76e88b75aac8/Ancistrosyllis_jonesi-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Ancistrosyllis jonesi' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Ancistrosyllis jonesi' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 99319,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.6352,
+        0,
+        -0.7223
+      ],
+      "max": [
+        0.6352,
+        7.209,
+        0.7223
+      ],
+      "size": [
+        1.2704,
+        7.209,
+        1.4446
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,539,980 B (150,000 tris) -> WEB 1,227,768 B (34,996 tris, meshopt) / VR 465,788 B (11,996 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "aced6292a7b93ed71c8813000acf95743f894c8890dd76ae74515e101e6aa395",
+  "downloaded_at": "2026-12-27T15:23:27Z",
+  "verified_at": "2026-12-27T15:23:27Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_ancistrosyllis_jonesi_ancist/preview.png",
+  "turntable_image": "assets/nature/si3d_ancistrosyllis_jonesi_ancist/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 12148,
+      "vertices": 1443,
+      "triangles": 2978,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "0bf12422196252106d5ed2e3b239369c8f9579b2e669acf04a879e7184499426",
+      "repo_file": "assets/nature/si3d_ancistrosyllis_jonesi_ancist/si3d_ancistrosyllis_jonesi_ancist_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_ancistrosyllis_jonesi_ancist/si3d_ancistrosyllis_jonesi_ancist_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2105608,
+      "vertices": 72364,
+      "triangles": 99996,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "7e8f76ed1e96b2696aec3c4ffb204a370d48af7177fdabf93366a30c9f13d279"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2536104,
+      "vertices": 99319,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "5927b1a1de37ac3351a4a19c0d50276793a4ede9c8e7e4dd4cb16c3204ee4b90"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 2539980,
+      "vertices": 99319,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "aced6292a7b93ed71c8813000acf95743f894c8890dd76ae74515e101e6aa395"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 465788,
+      "vertices": 13924,
+      "triangles": 11996,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "4da55843c60470449a08578802b728e3726c3c33cad5ebb773a15a33348e075d",
+      "repo_file": "assets/nature/si3d_ancistrosyllis_jonesi_ancist/si3d_ancistrosyllis_jonesi_ancist_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_ancistrosyllis_jonesi_ancist/si3d_ancistrosyllis_jonesi_ancist_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1227768,
+      "vertices": 31664,
+      "triangles": 34996,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "59b542e4c9b8796b0e30dbc8c52f33abaaea06a6482d58fd6579a3ef941e3f08",
+      "repo_file": "assets/nature/si3d_ancistrosyllis_jonesi_ancist/si3d_ancistrosyllis_jonesi_ancist_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_ancistrosyllis_jonesi_ancist/si3d_ancistrosyllis_jonesi_ancist_web.glb"
+    }
+  }
+}

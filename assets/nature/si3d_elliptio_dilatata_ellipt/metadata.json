@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_elliptio_dilatata_ellipt",
+  "name": "Elliptio dilatata",
+  "name_ko": "Elliptio dilatata (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Elliptio dilatata).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Elliptio dilatata).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:1237a5db-b331-4eee-83ba-ca2c341048f2/Elliptio_dilatata-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Elliptio dilatata' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Elliptio dilatata' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 16843,
+    "triangles": 31176,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0271,
+        0,
+        -0.0191
+      ],
+      "max": [
+        0.0271,
+        0.0104,
+        0.0191
+      ],
+      "size": [
+        0.0542,
+        0.0104,
+        0.0382
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 663,024 B (31,176 tris) -> WEB 505,032 B (31,176 tris, meshopt) / VR 226,096 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "1389bcf081ae17c992de5e8f64a4447ac31f0d174d9b7da63dfa0dc295f045f7",
+  "downloaded_at": "2026-12-27T14:59:19Z",
+  "verified_at": "2026-12-27T14:59:19Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_elliptio_dilatata_ellipt/preview.png",
+  "turntable_image": "assets/nature/si3d_elliptio_dilatata_ellipt/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 3484,
+      "vertices": 313,
+      "triangles": 622,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "2f7154acdb64c2fc76f08576031ef6ea98f56883910c42a16bcdf2e257cc8132",
+      "repo_file": "assets/nature/si3d_elliptio_dilatata_ellipt/si3d_elliptio_dilatata_ellipt_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_elliptio_dilatata_ellipt/si3d_elliptio_dilatata_ellipt_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 464364,
+      "vertices": 16843,
+      "triangles": 31176,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "c4d38a22b8596cecdb0bf69b73296cbb9333b968a959fd0aa783bb8af1c75061"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 687876,
+      "vertices": 16843,
+      "triangles": 31176,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "528ea10cd872a0efefe8c3c3c3cf2930d78ca522e22d2e5e4075b9b6c1b38bf4"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 663024,
+      "vertices": 16843,
+      "triangles": 31176,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "1389bcf081ae17c992de5e8f64a4447ac31f0d174d9b7da63dfa0dc295f045f7"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 226096,
+      "vertices": 7178,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "ac91da09cb422d4b025214a879370cb137c985746d07d1683fcc0ab6bd106f78",
+      "repo_file": "assets/nature/si3d_elliptio_dilatata_ellipt/si3d_elliptio_dilatata_ellipt_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_elliptio_dilatata_ellipt/si3d_elliptio_dilatata_ellipt_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 505032,
+      "vertices": 16843,
+      "triangles": 31176,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "ee90c4e3376bf191619cb1bd7326956055f9c7a900be60672897434dc4983ca1",
+      "repo_file": "assets/nature/si3d_elliptio_dilatata_ellipt/si3d_elliptio_dilatata_ellipt_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_elliptio_dilatata_ellipt/si3d_elliptio_dilatata_ellipt_web.glb"
+    }
+  }
+}

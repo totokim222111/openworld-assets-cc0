@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_aricidea_wassi_aricid",
+  "name": "Aricidea wassi",
+  "name_ko": "Aricidea wassi (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Aricidea wassi).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Aricidea wassi).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:3800f0b0-b1a6-40ab-be8c-554e6844ebab/Aricidea_wassi-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Aricidea wassi' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Aricidea wassi' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 127467,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.5768,
+        0,
+        -0.5714
+      ],
+      "max": [
+        0.5768,
+        6.7498,
+        0.5714
+      ],
+      "size": [
+        1.1536,
+        6.7498,
+        1.1429
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 3,442,048 B (150,000 tris) -> WEB 1,747,252 B (34,998 tris, meshopt) / VR 1,136,580 B (32,606 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "30a9baf051c67f81500e49a4be8ae4d402b728bb15df6418e768f9eaba9c35a5",
+  "downloaded_at": "2026-12-27T15:24:26Z",
+  "verified_at": "2026-12-27T15:24:26Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_aricidea_wassi_aricid/preview.png",
+  "turntable_image": "assets/nature/si3d_aricidea_wassi_aricid/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 12984,
+      "vertices": 1443,
+      "triangles": 2976,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d995708fb3e0b323d453d4ef12674976eee25d56420d874c7f75fb448651279c",
+      "repo_file": "assets/nature/si3d_aricidea_wassi_aricid/si3d_aricidea_wassi_aricid_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_aricidea_wassi_aricid/si3d_aricidea_wassi_aricid_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2979012,
+      "vertices": 95734,
+      "triangles": 99994,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "59389178c266fde432ac8fdd25c82a69716914757d1009c5aab0a9a9c3b12275"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 3280656,
+      "vertices": 127467,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "2a30ee42ced61e381f0149296abc97bebe3e8d2e906643d5312320a1638ce7d4"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 3442048,
+      "vertices": 127467,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "30a9baf051c67f81500e49a4be8ae4d402b728bb15df6418e768f9eaba9c35a5"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1136580,
+      "vertices": 45755,
+      "triangles": 32606,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "14783ce22d7cb7a93464644d006eecd69c3a2302e1f15da2c303489ae67fad24",
+      "repo_file": "assets/nature/si3d_aricidea_wassi_aricid/si3d_aricidea_wassi_aricid_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_aricidea_wassi_aricid/si3d_aricidea_wassi_aricid_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1747252,
+      "vertices": 47805,
+      "triangles": 34998,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "5221171a029166ec124f928fde33cbc0aefe02f107578a885517a9d3e3977cff",
+      "repo_file": "assets/nature/si3d_aricidea_wassi_aricid/si3d_aricidea_wassi_aricid_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_aricidea_wassi_aricid/si3d_aricidea_wassi_aricid_web.glb"
+    }
+  }
+}

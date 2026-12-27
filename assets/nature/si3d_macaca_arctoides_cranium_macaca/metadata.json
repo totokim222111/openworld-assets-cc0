@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_macaca_arctoides_cranium_macaca",
+  "name": "Macaca arctoides: Cranium",
+  "name_ko": "Macaca arctoides: Cranium (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Macaca arctoides: Cranium).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Macaca arctoides: Cranium).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:38567e15-ff5d-4570-883d-c12ee0732fd0/USNM111966_cranium_-600_dec-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Macaca arctoides: Cranium' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Macaca arctoides: Cranium' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 118871,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -41.7505,
+        0,
+        -64.3521
+      ],
+      "max": [
+        41.7505,
+        62.7219,
+        64.3521
+      ],
+      "size": [
+        83.5009,
+        62.7219,
+        128.7041
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,946,380 B (150,000 tris) -> WEB 1,177,340 B (34,995 tris, meshopt) / VR 851,112 B (27,325 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "9c22fffd638eb81b9b0ab6ebcf7f41739f6b01bb9994767f0ff57ab404d23774",
+  "downloaded_at": "2026-12-27T14:56:07Z",
+  "verified_at": "2026-12-27T14:56:07Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_macaca_arctoides_cranium_macaca/preview.png",
+  "turntable_image": "assets/nature/si3d_macaca_arctoides_cranium_macaca/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 18168,
+      "vertices": 1170,
+      "triangles": 2798,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "57b7ddf346b714c63b42d6b254a761fe1a377f04ded60250d373a4d581ef9a41",
+      "repo_file": "assets/nature/si3d_macaca_arctoides_cranium_macaca/si3d_macaca_arctoides_cranium_macaca_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_macaca_arctoides_cranium_macaca/si3d_macaca_arctoides_cranium_macaca_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1297624,
+      "vertices": 91746,
+      "triangles": 99991,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "48ac87d26adb5c49d4323d15c10f72b1fcec42111754c6c82d8bb2b380c04a35"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1841276,
+      "vertices": 118871,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "6d4c594cc9628f7e0214b3e274c59edf7631336737e8102c49aaa8331ef670d6"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1946380,
+      "vertices": 118871,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "9c22fffd638eb81b9b0ab6ebcf7f41739f6b01bb9994767f0ff57ab404d23774"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 851112,
+      "vertices": 36923,
+      "triangles": 27325,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "78b2f610c6b8c65acbab7c496b7fdbd3cee192351264a9476777bc8b5e2ad5c1",
+      "repo_file": "assets/nature/si3d_macaca_arctoides_cranium_macaca/si3d_macaca_arctoides_cranium_macaca_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_macaca_arctoides_cranium_macaca/si3d_macaca_arctoides_cranium_macaca_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1177340,
+      "vertices": 43567,
+      "triangles": 34995,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "8851ad5fc170f44a512154910910d3f8289eda27710a81f47822e9bb86a480d5",
+      "repo_file": "assets/nature/si3d_macaca_arctoides_cranium_macaca/si3d_macaca_arctoides_cranium_macaca_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_macaca_arctoides_cranium_macaca/si3d_macaca_arctoides_cranium_macaca_web.glb"
+    }
+  }
+}

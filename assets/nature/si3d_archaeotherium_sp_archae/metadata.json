@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_archaeotherium_sp_archae",
+  "name": "Archaeotherium sp",
+  "name_ko": "Archaeotherium sp (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Archaeotherium sp).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Archaeotherium sp).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:ba7962eb-1d48-4231-b166-223e9637b845/Archaeotherium_sp-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Archaeotherium sp' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Archaeotherium sp' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 82974,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.1431,
+        0,
+        -0.0558
+      ],
+      "max": [
+        0.1431,
+        0.175,
+        0.0558
+      ],
+      "size": [
+        0.2862,
+        0.175,
+        0.1115
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,947,176 B (150,000 tris) -> WEB 897,648 B (35,000 tris, meshopt) / VR 350,076 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "f59c768760dcba0bfcbc518a453fef73340a7a008b25cf4354d26a36cebf1fa4",
+  "downloaded_at": "2026-12-27T15:23:44Z",
+  "verified_at": "2026-12-27T15:23:44Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_archaeotherium_sp_archae/preview.png",
+  "turntable_image": "assets/nature/si3d_archaeotherium_sp_archae/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 12000,
+      "vertices": 1491,
+      "triangles": 2998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "41b45d8d303ade209f1b53c3862f4d2e6fab197e639e09f0e6623caa240c3231",
+      "repo_file": "assets/nature/si3d_archaeotherium_sp_archae/si3d_archaeotherium_sp_archae_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_archaeotherium_sp_archae/si3d_archaeotherium_sp_archae_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1414828,
+      "vertices": 57819,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "43e97a6387c6a94e7aed9c944465576d4c1523f0f4ae9968fdb8853b820cb8e6"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2023972,
+      "vertices": 82965,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "59cdcac6668b5e0f5860f22a86a5e2092252438eb65fa0bf31a2e41195d60286"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1947176,
+      "vertices": 82974,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "f59c768760dcba0bfcbc518a453fef73340a7a008b25cf4354d26a36cebf1fa4"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 350076,
+      "vertices": 9310,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "8bb411965464af75ae7cc295f75fa1a9dd3da8af1cf6e95b6c71a40cde941e3a",
+      "repo_file": "assets/nature/si3d_archaeotherium_sp_archae/si3d_archaeotherium_sp_archae_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_archaeotherium_sp_archae/si3d_archaeotherium_sp_archae_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 897648,
+      "vertices": 23781,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "2e083661bc770fa58b83d566705bb2e9cd7d2b83901acecc6fb4169d80892121",
+      "repo_file": "assets/nature/si3d_archaeotherium_sp_archae/si3d_archaeotherium_sp_archae_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_archaeotherium_sp_archae/si3d_archaeotherium_sp_archae_web.glb"
+    }
+  }
+}

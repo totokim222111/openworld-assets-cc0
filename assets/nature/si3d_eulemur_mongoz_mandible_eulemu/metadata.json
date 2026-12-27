@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_eulemur_mongoz_mandible_eulemu",
+  "name": "Eulemur mongoz: Mandible",
+  "name_ko": "Eulemur mongoz: Mandible (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Eulemur mongoz: Mandible).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Eulemur mongoz: Mandible).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:1cbffe8b-60e0-4b0c-8c28-95fade4520c4/USNMA49947_Mandible_-200-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Eulemur mongoz: Mandible' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Eulemur mongoz: Mandible' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 77334,
+    "triangles": 130639,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -21.5542,
+        0,
+        -33.3481
+      ],
+      "max": [
+        21.5542,
+        26.6655,
+        33.3481
+      ],
+      "size": [
+        43.1085,
+        26.6655,
+        66.6962
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 675,320 B (130,639 tris) -> WEB 662,812 B (34,999 tris, meshopt) / VR 283,804 B (11,999 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "0c7a4856c8f2e3cb57c14a0228653615ef3a58da11abbeba04da92785c200b74",
+  "downloaded_at": "2026-12-27T14:48:28Z",
+  "verified_at": "2026-12-27T14:48:28Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_eulemur_mongoz_mandible_eulemu/preview.png",
+  "turntable_image": "assets/nature/si3d_eulemur_mongoz_mandible_eulemu/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 11360,
+      "vertices": 1218,
+      "triangles": 2573,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "1cf3288a2fbb0f296629e18d44f2b3453128b02e509421c0b9501b80e19449bd",
+      "repo_file": "assets/nature/si3d_eulemur_mongoz_mandible_eulemu/si3d_eulemur_mongoz_mandible_eulemu_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_eulemur_mongoz_mandible_eulemu/si3d_eulemur_mongoz_mandible_eulemu_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 570304,
+      "vertices": 61691,
+      "triangles": 99999,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "5792d43585415ae4e9c99acf3c806e49fbb74c2ef3c929e1cba36bc37aec4e9e"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 740404,
+      "vertices": 77312,
+      "triangles": 130635,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "c01d20194e58b35fa7a4276fb2546b8964d2535927b244232486d4b0227a9492"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 675320,
+      "vertices": 77334,
+      "triangles": 130639,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "0c7a4856c8f2e3cb57c14a0228653615ef3a58da11abbeba04da92785c200b74"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 283804,
+      "vertices": 10767,
+      "triangles": 11999,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "2c29c91287cc1b11b2e7366b76cad8e1daf902235942911caad2c092cd0a513f",
+      "repo_file": "assets/nature/si3d_eulemur_mongoz_mandible_eulemu/si3d_eulemur_mongoz_mandible_eulemu_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_eulemur_mongoz_mandible_eulemu/si3d_eulemur_mongoz_mandible_eulemu_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 662812,
+      "vertices": 26608,
+      "triangles": 34999,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "a6dea197383cb5e45b8bad1ddfee404ee0c70572953ea163782f51bf9f42cae5",
+      "repo_file": "assets/nature/si3d_eulemur_mongoz_mandible_eulemu/si3d_eulemur_mongoz_mandible_eulemu_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_eulemur_mongoz_mandible_eulemu/si3d_eulemur_mongoz_mandible_eulemu_web.glb"
+    }
+  }
+}

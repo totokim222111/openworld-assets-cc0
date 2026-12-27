@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_acropora_mangarevensis_acropo",
+  "name": "Acropora mangarevensis",
+  "name_ko": "Acropora mangarevensis (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Acropora mangarevensis).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Acropora mangarevensis).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:193dd6e2-2bf5-4a6f-a20e-7ba17adf80a7/Acropora_mangarevensis-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Acropora mangarevensis' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Acropora mangarevensis' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 96104,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.111,
+        0,
+        -0.105
+      ],
+      "max": [
+        0.111,
+        0.2259,
+        0.105
+      ],
+      "size": [
+        0.2221,
+        0.2259,
+        0.21
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 3,308,268 B (150,000 tris) -> WEB 1,471,928 B (34,986 tris, meshopt) / VR 533,156 B (11,999 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "c49686344f50e949e02eea586ff147ff60d83b6f9edc978e27dba91fc89b1c79",
+  "downloaded_at": "2026-12-27T15:36:47Z",
+  "verified_at": "2026-12-27T15:36:47Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_acropora_mangarevensis_acropo/preview.png",
+  "turntable_image": "assets/nature/si3d_acropora_mangarevensis_acropo/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 12792,
+      "vertices": 1485,
+      "triangles": 3000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b41332e108705ede079b7b994c25803cae9ad56a30028f878dcec74776ebd4e9",
+      "repo_file": "assets/nature/si3d_acropora_mangarevensis_acropo/si3d_acropora_mangarevensis_acropo_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_acropora_mangarevensis_acropo/si3d_acropora_mangarevensis_acropo_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2700940,
+      "vertices": 69766,
+      "triangles": 99996,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "3f9da85478e626cb80d1f6fe6a7dd7dc75f9829ba546620fc67278deae20e0fb"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 3293028,
+      "vertices": 96104,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "78d707f79a32f80fe61c05caf32063328838f59486531417b188db5ecaa60aee"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 3308268,
+      "vertices": 96104,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "c49686344f50e949e02eea586ff147ff60d83b6f9edc978e27dba91fc89b1c79"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 533156,
+      "vertices": 12569,
+      "triangles": 11999,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "611d70e6f8a80a1e8f959a57e25f1ce7b0cdfea48e4ad571dc0fd72d96342273",
+      "repo_file": "assets/nature/si3d_acropora_mangarevensis_acropo/si3d_acropora_mangarevensis_acropo_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_acropora_mangarevensis_acropo/si3d_acropora_mangarevensis_acropo_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1471928,
+      "vertices": 29778,
+      "triangles": 34986,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "5f98b5a99ba548156eed98a3c27b916b2345e8d62b18b703802f31e05b456869",
+      "repo_file": "assets/nature/si3d_acropora_mangarevensis_acropo/si3d_acropora_mangarevensis_acropo_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_acropora_mangarevensis_acropo/si3d_acropora_mangarevensis_acropo_web.glb"
+    }
+  }
+}

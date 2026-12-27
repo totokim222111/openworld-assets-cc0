@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_homarus_americanus_homaru",
+  "name": "Homarus americanus",
+  "name_ko": "Homarus americanus (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Homarus americanus).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Homarus americanus).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:77353e4a-0560-43da-a98f-68065f1ccdfc/Homarus_americanus-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Homarus americanus' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Homarus americanus' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 83148,
+    "triangles": 149999,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0527,
+        0,
+        -0.0241
+      ],
+      "max": [
+        0.0527,
+        0.1046,
+        0.0241
+      ],
+      "size": [
+        0.1053,
+        0.1046,
+        0.0483
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,624,460 B (149,999 tris) -> WEB 814,832 B (35,000 tris, meshopt) / VR 328,528 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "7ebbd57d3762a435c617acf90e7af47e8f95ca9acc005eb0cde2920f141c1314",
+  "downloaded_at": "2026-12-27T15:21:00Z",
+  "verified_at": "2026-12-27T15:21:00Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_homarus_americanus_homaru/preview.png",
+  "turntable_image": "assets/nature/si3d_homarus_americanus_homaru/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 12428,
+      "vertices": 1526,
+      "triangles": 2996,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "8f33b3ee3ec140d48fbc77f5e22329785cdee0c2a9368f3463bd796f197b2c98",
+      "repo_file": "assets/nature/si3d_homarus_americanus_homaru/si3d_homarus_americanus_homaru_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_homarus_americanus_homaru/si3d_homarus_americanus_homaru_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1223568,
+      "vertices": 57972,
+      "triangles": 99999,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "f5842bb14ca76819b692b3bcf7c4493d04c83cd6a3cfd3e0abad2b084edd7e49"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1723472,
+      "vertices": 83148,
+      "triangles": 149999,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "25b6684bcf2b7320a0a89f8cb890cfc72dc821d948addcafe94b15c862a3de40"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1624460,
+      "vertices": 83148,
+      "triangles": 149999,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "7ebbd57d3762a435c617acf90e7af47e8f95ca9acc005eb0cde2920f141c1314"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 328528,
+      "vertices": 9694,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "a3028f564936b92efb71c05a9aade4b5fa72464bd411ee3b0cac07de1843e254",
+      "repo_file": "assets/nature/si3d_homarus_americanus_homaru/si3d_homarus_americanus_homaru_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_homarus_americanus_homaru/si3d_homarus_americanus_homaru_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 814832,
+      "vertices": 24291,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "80128862751847076a9edf74941b2695d8266d99a2d93979e247bd723e6487b0",
+      "repo_file": "assets/nature/si3d_homarus_americanus_homaru/si3d_homarus_americanus_homaru_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_homarus_americanus_homaru/si3d_homarus_americanus_homaru_web.glb"
+    }
+  }
+}

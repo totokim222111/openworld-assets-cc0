@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_ligumia_subrostrata_ligumi",
+  "name": "Ligumia subrostrata",
+  "name_ko": "Ligumia subrostrata (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Ligumia subrostrata).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Ligumia subrostrata).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:65bd3554-0226-4a67-b712-c3b9b073b981/Ligumia_subrostrata-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Ligumia subrostrata' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Ligumia subrostrata' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 15549,
+    "triangles": 28734,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0154,
+        0,
+        -0.0309
+      ],
+      "max": [
+        0.0154,
+        0.0119,
+        0.0309
+      ],
+      "size": [
+        0.0308,
+        0.0119,
+        0.0617
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 695,520 B (28,734 tris) -> WEB 476,940 B (28,734 tris, meshopt) / VR 228,444 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "e7072e2b799cc4995414689207eeb2e99b0699c68ade8e365fa9d4628ef41b70",
+  "downloaded_at": "2026-12-27T15:31:29Z",
+  "verified_at": "2026-12-27T15:31:29Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_ligumia_subrostrata_ligumi/preview.png",
+  "turntable_image": "assets/nature/si3d_ligumia_subrostrata_ligumi/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 3380,
+      "vertices": 302,
+      "triangles": 600,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "8368bb7d80aa73b7fce4081fa946ad1721ff3510c1a7f64fa33df94de54db51e",
+      "repo_file": "assets/nature/si3d_ligumia_subrostrata_ligumi/si3d_ligumia_subrostrata_ligumi_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_ligumia_subrostrata_ligumi/si3d_ligumia_subrostrata_ligumi_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 481740,
+      "vertices": 15546,
+      "triangles": 28734,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "fca46d11b88d5fb11aba7f1b33635ab0d759e64a72fd01dc747e1cd925e14563"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 719148,
+      "vertices": 15546,
+      "triangles": 28734,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "27714800fbf8ea13ca1e4bf5c4b9b27879edc4f5194c62998fc6f94910c53ae8"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 695520,
+      "vertices": 15549,
+      "triangles": 28734,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "e7072e2b799cc4995414689207eeb2e99b0699c68ade8e365fa9d4628ef41b70"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 228444,
+      "vertices": 7139,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "a23d189a63924ed71ec471a0980274779d764726c34849f46b4cae7d6291280c",
+      "repo_file": "assets/nature/si3d_ligumia_subrostrata_ligumi/si3d_ligumia_subrostrata_ligumi_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_ligumia_subrostrata_ligumi/si3d_ligumia_subrostrata_ligumi_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 476940,
+      "vertices": 15546,
+      "triangles": 28734,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "a96b6d699eeb43c3f57057587ab5d6478be7367509efb698aa9f940cd59f712e",
+      "repo_file": "assets/nature/si3d_ligumia_subrostrata_ligumi/si3d_ligumia_subrostrata_ligumi_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_ligumia_subrostrata_ligumi/si3d_ligumia_subrostrata_ligumi_web.glb"
+    }
+  }
+}

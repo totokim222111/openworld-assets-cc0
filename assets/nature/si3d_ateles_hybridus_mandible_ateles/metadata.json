@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_ateles_hybridus_mandible_ateles",
+  "name": "Ateles hybridus: Mandible",
+  "name_ko": "Ateles hybridus: Mandible (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Ateles hybridus: Mandible).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Ateles hybridus: Mandible).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:2dce143f-98d9-42a0-b243-3925ce0df6f0/USNM281805_mandible_-200-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Ateles hybridus: Mandible' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Ateles hybridus: Mandible' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 95807,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -28.4795,
+        0,
+        -34.5973
+      ],
+      "max": [
+        28.4795,
+        52.161,
+        34.5973
+      ],
+      "size": [
+        56.959,
+        52.161,
+        69.1946
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,023,172 B (150,000 tris) -> WEB 777,772 B (35,000 tris, meshopt) / VR 336,208 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "37d6af4c2af47a84c4f3837d79697d8908e917985e0f9d3ed82ae74738796673",
+  "downloaded_at": "2026-12-27T14:52:08Z",
+  "verified_at": "2026-12-27T14:52:08Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_ateles_hybridus_mandible_ateles/preview.png",
+  "turntable_image": "assets/nature/si3d_ateles_hybridus_mandible_ateles/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 15748,
+      "vertices": 1301,
+      "triangles": 2934,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "ac4ab654661ea2835089a78ede9505dc2b0d531603a12dd6bf2e69cf46416847",
+      "repo_file": "assets/nature/si3d_ateles_hybridus_mandible_ateles/si3d_ateles_hybridus_mandible_ateles_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_ateles_hybridus_mandible_ateles/si3d_ateles_hybridus_mandible_ateles_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 724204,
+      "vertices": 70074,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "d16eba6e9351152970076605c044a80f9c05c0a97d731fdb692952be64ff161c"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1083076,
+      "vertices": 95799,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "db59b7444253e12b3c99c0af6f10da412118d34f1d1dec0466ead538cbb0541f"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1023172,
+      "vertices": 95807,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "37d6af4c2af47a84c4f3837d79697d8908e917985e0f9d3ed82ae74738796673"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 336208,
+      "vertices": 12959,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "49dfd44560c22d765e76a5d45d8e94445fe068515392502f4e78dab5f9caca3c",
+      "repo_file": "assets/nature/si3d_ateles_hybridus_mandible_ateles/si3d_ateles_hybridus_mandible_ateles_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_ateles_hybridus_mandible_ateles/si3d_ateles_hybridus_mandible_ateles_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 777772,
+      "vertices": 30866,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "a3cd6ace3d365de342658cb75cbc959a81e3b5f455f0ef58d54e3bf9269fc44b",
+      "repo_file": "assets/nature/si3d_ateles_hybridus_mandible_ateles/si3d_ateles_hybridus_mandible_ateles_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_ateles_hybridus_mandible_ateles/si3d_ateles_hybridus_mandible_ateles_web.glb"
+    }
+  }
+}

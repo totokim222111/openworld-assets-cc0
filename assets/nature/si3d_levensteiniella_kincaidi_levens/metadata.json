@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_levensteiniella_kincaidi_levens",
+  "name": "Levensteiniella kincaidi",
+  "name_ko": "Levensteiniella kincaidi (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Levensteiniella kincaidi).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Levensteiniella kincaidi).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:16e13369-736b-4c27-8863-2726a46974dc/Levensteiniella_kincaidi-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Levensteiniella kincaidi' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Levensteiniella kincaidi' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 160542,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -2.1879,
+        0,
+        -1.5637
+      ],
+      "max": [
+        2.1879,
+        12.8315,
+        1.5637
+      ],
+      "size": [
+        4.3758,
+        12.8315,
+        3.1274
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 85.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 3,840,940 B (150,000 tris) -> WEB 2,722,084 B (66,854 tris, meshopt) / VR 2,110,772 B (66,822 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "1b34c88f9524c6917f44bbef1e32b410d369704e45f2ebac0eaafc72e947e4d2",
+  "downloaded_at": "2026-12-27T15:52:46Z",
+  "verified_at": "2026-12-27T15:52:46Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_levensteiniella_kincaidi_levens/preview.png",
+  "turntable_image": "assets/nature/si3d_levensteiniella_kincaidi_levens/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 17668,
+      "vertices": 1187,
+      "triangles": 2812,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b872220971b2240f55b9faa611f8d11daea723874be0f70d3b250abf55f72940",
+      "repo_file": "assets/nature/si3d_levensteiniella_kincaidi_levens/si3d_levensteiniella_kincaidi_levens_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_levensteiniella_kincaidi_levens/si3d_levensteiniella_kincaidi_levens_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 3216940,
+      "vertices": 124498,
+      "triangles": 99942,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "2ffa5434ddd8446d30d3f2668df4a1129d847e3c2da1ac04699c9300a4eb885d"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 3485256,
+      "vertices": 160540,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "c8ee39cea724dd8d71d8e3c49a02e08ddda4f450698d61f007a5200280eca3ef"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 3840940,
+      "vertices": 160542,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "1b34c88f9524c6917f44bbef1e32b410d369704e45f2ebac0eaafc72e947e4d2"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 2110772,
+      "vertices": 96442,
+      "triangles": 66822,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "b1b2dea49735919a06f0450d0ce80c46b7fc50080093148b4a631c2a016519c0",
+      "repo_file": "assets/nature/si3d_levensteiniella_kincaidi_levens/si3d_levensteiniella_kincaidi_levens_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_levensteiniella_kincaidi_levens/si3d_levensteiniella_kincaidi_levens_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 2722084,
+      "vertices": 96476,
+      "triangles": 66854,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "27445a99fd19e7412d50c40941e1224605a79e2b0099740cdce9a309e3a9c603",
+      "repo_file": "assets/nature/si3d_levensteiniella_kincaidi_levens/si3d_levensteiniella_kincaidi_levens_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_levensteiniella_kincaidi_levens/si3d_levensteiniella_kincaidi_levens_web.glb"
+    }
+  }
+}

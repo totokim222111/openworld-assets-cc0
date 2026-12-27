@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_macaca_sylvanus_mandible_macaca",
+  "name": "Macaca sylvanus: Mandible",
+  "name_ko": "Macaca sylvanus: Mandible (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Macaca sylvanus: Mandible).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Macaca sylvanus: Mandible).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:683a7167-a4e4-429d-8fdb-acdf5714c818/USNM476782_mandible_-200-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Macaca sylvanus: Mandible' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Macaca sylvanus: Mandible' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 107323,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -35.0668,
+        0,
+        -42.0972
+      ],
+      "max": [
+        35.0668,
+        52.9895,
+        42.0972
+      ],
+      "size": [
+        70.1337,
+        52.9895,
+        84.1943
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,483,504 B (150,000 tris) -> WEB 946,676 B (34,988 tris, meshopt) / VR 474,544 B (14,658 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "47121c20fbc63f1546d299afd8ee1c3e30ad019a11f907cf37381052aa0e293d",
+  "downloaded_at": "2026-12-27T14:49:16Z",
+  "verified_at": "2026-12-27T14:49:16Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_macaca_sylvanus_mandible_macaca/preview.png",
+  "turntable_image": "assets/nature/si3d_macaca_sylvanus_mandible_macaca/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 17400,
+      "vertices": 1180,
+      "triangles": 2866,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "5e295235b066799308e0726204c0535f5bb22a14c20323c728e88c1d81a92f6f",
+      "repo_file": "assets/nature/si3d_macaca_sylvanus_mandible_macaca/si3d_macaca_sylvanus_mandible_macaca_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_macaca_sylvanus_mandible_macaca/si3d_macaca_sylvanus_mandible_macaca_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 971192,
+      "vertices": 80796,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "a7e260243e22d218975a40d3a009a68a3c5ddd237ca71362518cef1b823d2349"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1465564,
+      "vertices": 107323,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "f0479d432af24aa8631174f316fe509dd43f80d160077569fc1b55a3aba2ac25"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1483504,
+      "vertices": 107323,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "47121c20fbc63f1546d299afd8ee1c3e30ad019a11f907cf37381052aa0e293d"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 474544,
+      "vertices": 19020,
+      "triangles": 14658,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "16ce94cdc3bcfbf77bc9f3adfa98494c6629cdd78a3036d519408d1f2dec226c",
+      "repo_file": "assets/nature/si3d_macaca_sylvanus_mandible_macaca/si3d_macaca_sylvanus_mandible_macaca_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_macaca_sylvanus_mandible_macaca/si3d_macaca_sylvanus_mandible_macaca_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 946676,
+      "vertices": 36314,
+      "triangles": 34988,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "2cc8d2e5e96870da6c2919dc3a1d9e0514c3a9626d7b506a07d0103dec438520",
+      "repo_file": "assets/nature/si3d_macaca_sylvanus_mandible_macaca/si3d_macaca_sylvanus_mandible_macaca_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_macaca_sylvanus_mandible_macaca/si3d_macaca_sylvanus_mandible_macaca_web.glb"
+    }
+  }
+}

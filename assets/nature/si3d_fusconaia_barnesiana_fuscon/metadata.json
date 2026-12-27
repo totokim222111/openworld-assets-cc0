@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_fusconaia_barnesiana_fuscon",
+  "name": "Fusconaia barnesiana",
+  "name_ko": "Fusconaia barnesiana (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Fusconaia barnesiana).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Fusconaia barnesiana).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:583cd750-00cc-49af-a851-b8c98068f26a/Fusconaia_barnesiana-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Fusconaia barnesiana' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Fusconaia barnesiana' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 29941,
+    "triangles": 56278,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0167,
+        0,
+        -0.0226
+      ],
+      "max": [
+        0.0167,
+        0.0114,
+        0.0226
+      ],
+      "size": [
+        0.0334,
+        0.0114,
+        0.0451
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 744,976 B (56,278 tris) -> WEB 568,144 B (35,000 tris, meshopt) / VR 238,256 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "d39b7f9cb6dc9f15644c0d67931a9943093f47b607de8f5cd4a075577d60f230",
+  "downloaded_at": "2026-12-27T15:38:47Z",
+  "verified_at": "2026-12-27T15:38:47Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_fusconaia_barnesiana_fuscon/preview.png",
+  "turntable_image": "assets/nature/si3d_fusconaia_barnesiana_fuscon/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 5252,
+      "vertices": 564,
+      "triangles": 1124,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "88644ae315f1a53125ddb13366c0571fb1cf1425c418a4b22f21b1613371990d",
+      "repo_file": "assets/nature/si3d_fusconaia_barnesiana_fuscon/si3d_fusconaia_barnesiana_fuscon_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_fusconaia_barnesiana_fuscon/si3d_fusconaia_barnesiana_fuscon_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 549860,
+      "vertices": 29937,
+      "triangles": 56278,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "64f3d425e0fd7c64a135f17660e097a3b7182cd73ed35d453554044b9884a2c9"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 788540,
+      "vertices": 29937,
+      "triangles": 56278,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "814c2ac5cf136cfd63212c16f1b63bbd0f4213879522255192e47d03bee99180"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 744976,
+      "vertices": 29941,
+      "triangles": 56278,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "d39b7f9cb6dc9f15644c0d67931a9943093f47b607de8f5cd4a075577d60f230"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 238256,
+      "vertices": 7520,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "5f6055c02246d6397e631f67ee0d3976781a6719cbf4e8ba55e3b13992587774",
+      "repo_file": "assets/nature/si3d_fusconaia_barnesiana_fuscon/si3d_fusconaia_barnesiana_fuscon_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_fusconaia_barnesiana_fuscon/si3d_fusconaia_barnesiana_fuscon_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 568144,
+      "vertices": 19275,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "e32c609533c64cf1335ddfccb1b2cf3f46fe075786b17a1643f95dbd047854bd",
+      "repo_file": "assets/nature/si3d_fusconaia_barnesiana_fuscon/si3d_fusconaia_barnesiana_fuscon_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_fusconaia_barnesiana_fuscon/si3d_fusconaia_barnesiana_fuscon_web.glb"
+    }
+  }
+}

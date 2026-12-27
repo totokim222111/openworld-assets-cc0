@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_hyriopsis_bialata_hyriop",
+  "name": "Hyriopsis bialata",
+  "name_ko": "Hyriopsis bialata (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Hyriopsis bialata).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Hyriopsis bialata).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:dafa4ff1-d172-4248-924c-1c5abf8e6800/Hyriopsis_bialata-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Hyriopsis bialata' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Hyriopsis bialata' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 79610,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0488,
+        0,
+        -0.0061
+      ],
+      "max": [
+        0.0488,
+        0.0667,
+        0.0061
+      ],
+      "size": [
+        0.0975,
+        0.0667,
+        0.0122
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 972,724 B (150,000 tris) -> WEB 591,856 B (35,000 tris, meshopt) / VR 244,300 B (11,998 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "6e28d56d23e9b79d8fd29cd7829acb8f1b062df542f301839387ae05607aac00",
+  "downloaded_at": "2026-12-27T15:34:02Z",
+  "verified_at": "2026-12-27T15:34:02Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_hyriopsis_bialata_hyriop/preview.png",
+  "turntable_image": "assets/nature/si3d_hyriopsis_bialata_hyriop/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 11412,
+      "vertices": 1502,
+      "triangles": 3000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "36e66fa9e5cddf50687d1685b292f4e77ecbfae06cb92ff1545eeda5f9967c0b",
+      "repo_file": "assets/nature/si3d_hyriopsis_bialata_hyriop/si3d_hyriopsis_bialata_hyriop_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_hyriopsis_bialata_hyriop/si3d_hyriopsis_bialata_hyriop_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 707036,
+      "vertices": 54421,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "723a934afd255a53301eb57ce0e597ee74a37377a6e9a97d83bbaef86c437c46"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1076192,
+      "vertices": 79610,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "5ce8641375885cec5314efb6fd44ff268e595e8d9cbdac7e241792b0513b3db9"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 972724,
+      "vertices": 79610,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "6e28d56d23e9b79d8fd29cd7829acb8f1b062df542f301839387ae05607aac00"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 244300,
+      "vertices": 8148,
+      "triangles": 11998,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "5677c5bd736a28f30ea753d09299b6f26c07790c39c53031fd39089f2a2a87c6",
+      "repo_file": "assets/nature/si3d_hyriopsis_bialata_hyriop/si3d_hyriopsis_bialata_hyriop_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_hyriopsis_bialata_hyriop/si3d_hyriopsis_bialata_hyriop_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 591856,
+      "vertices": 20987,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "21987430a4f78da9bfdc41b9f7a5d56c234a5be693f4d191e6492864a8a97cbb",
+      "repo_file": "assets/nature/si3d_hyriopsis_bialata_hyriop/si3d_hyriopsis_bialata_hyriop_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_hyriopsis_bialata_hyriop/si3d_hyriopsis_bialata_hyriop_web.glb"
+    }
+  }
+}

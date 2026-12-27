@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_castalina_nehringi_castal",
+  "name": "Castalina nehringi",
+  "name_ko": "Castalina nehringi (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Castalina nehringi).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Castalina nehringi).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:e31cc489-420c-4f8f-affe-e6c222974c0f/Castalina_nehringi-100k-ar.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Castalina nehringi' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Castalina nehringi' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 53239,
+    "triangles": 100000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0266,
+        0,
+        -0.0237
+      ],
+      "max": [
+        0.0266,
+        0.0172,
+        0.0237
+      ],
+      "size": [
+        0.0533,
+        0.0172,
+        0.0474
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,054,520 B (100,000 tris) -> WEB 635,632 B (35,000 tris, meshopt) / VR 253,592 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "fcb4f7dc8689039372cedd66f87cd5eef144a456e81382ef256cdbb3bb3ccd43",
+  "downloaded_at": "2026-12-27T15:50:12Z",
+  "verified_at": "2026-12-27T15:50:12Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_castalina_nehringi_castal/preview.png",
+  "turntable_image": "assets/nature/si3d_castalina_nehringi_castal/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 8404,
+      "vertices": 1002,
+      "triangles": 2000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "ed735ca7756e8aa2c79ade5df47b009c9e66ef300131fc6c3b65a053f909d69a",
+      "repo_file": "assets/nature/si3d_castalina_nehringi_castal/si3d_castalina_nehringi_castal_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_castalina_nehringi_castal/si3d_castalina_nehringi_castal_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 815336,
+      "vertices": 53235,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "b701e0286b9aa3082b3d8676eb0cf6c734d58129508ac48ed8653a96c4455048"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1129000,
+      "vertices": 53235,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "dd43b1d14e7eeca01666cbf4916fc9bcd37f238cbed06683b8eb91b7c0f730b3"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1054520,
+      "vertices": 53239,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "fcb4f7dc8689039372cedd66f87cd5eef144a456e81382ef256cdbb3bb3ccd43"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 253592,
+      "vertices": 8094,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "5bb9eca57f8157e85fd9558a10846fde9b532db04cf5c08cf04e08f514fc0729",
+      "repo_file": "assets/nature/si3d_castalina_nehringi_castal/si3d_castalina_nehringi_castal_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_castalina_nehringi_castal/si3d_castalina_nehringi_castal_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 635632,
+      "vertices": 20445,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "9005cdc6b71cbe610cb9318a7ace139ae02b6b90e8c8dac8d5b6fe37a4286a50",
+      "repo_file": "assets/nature/si3d_castalina_nehringi_castal/si3d_castalina_nehringi_castal_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_castalina_nehringi_castal/si3d_castalina_nehringi_castal_web.glb"
+    }
+  }
+}

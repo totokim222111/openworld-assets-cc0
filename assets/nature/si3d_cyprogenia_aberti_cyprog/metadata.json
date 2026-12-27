@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_cyprogenia_aberti_cyprog",
+  "name": "Cyprogenia aberti",
+  "name_ko": "Cyprogenia aberti (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Cyprogenia aberti).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Cyprogenia aberti).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:6f339fdc-cf4b-42d0-88cf-1f74de27ffac/Cyprogenia_aberti-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Cyprogenia aberti' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Cyprogenia aberti' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 20618,
+    "triangles": 39100,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0184,
+        0,
+        -0.0166
+      ],
+      "max": [
+        0.0184,
+        0.0148,
+        0.0166
+      ],
+      "size": [
+        0.0368,
+        0.0148,
+        0.0331
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 657,540 B (39,100 tris) -> WEB 558,152 B (35,000 tris, meshopt) / VR 232,388 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "ae1ba7c0af85e976eebb46390c8324291f4cab48d96d3eb34eb15f385ccd0c3d",
+  "downloaded_at": "2026-12-27T15:41:05Z",
+  "verified_at": "2026-12-27T15:41:05Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_cyprogenia_aberti_cyprog/preview.png",
+  "turntable_image": "assets/nature/si3d_cyprogenia_aberti_cyprog/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 4172,
+      "vertices": 393,
+      "triangles": 782,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "3e617719de16232ad41c72bf94db9a644aeefb7ad86e276d954ea9b4e2849f2a",
+      "repo_file": "assets/nature/si3d_cyprogenia_aberti_cyprog/si3d_cyprogenia_aberti_cyprog_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_cyprogenia_aberti_cyprog/si3d_cyprogenia_aberti_cyprog_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 481972,
+      "vertices": 20618,
+      "triangles": 39100,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "1930a2d3b8c5b2119ca09c9dc6169f6c00c98b630484ef36b6afaaf3978aceee"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 691452,
+      "vertices": 20618,
+      "triangles": 39100,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "63f335a727bf879f17af7b7648fdfff38b498953c6f06fef0c578a4e0654170e"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 657540,
+      "vertices": 20618,
+      "triangles": 39100,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "ae1ba7c0af85e976eebb46390c8324291f4cab48d96d3eb34eb15f385ccd0c3d"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 232388,
+      "vertices": 6944,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "9e6bee147d6c9a84744524bd84ee23b1bdbf7f963171bc93dc74bc6f6792e742",
+      "repo_file": "assets/nature/si3d_cyprogenia_aberti_cyprog/si3d_cyprogenia_aberti_cyprog_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_cyprogenia_aberti_cyprog/si3d_cyprogenia_aberti_cyprog_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 558152,
+      "vertices": 18567,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "92f508e1403805457d313786252a77c79b509655ba4915046e96aeac036fac13",
+      "repo_file": "assets/nature/si3d_cyprogenia_aberti_cyprog/si3d_cyprogenia_aberti_cyprog_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_cyprogenia_aberti_cyprog/si3d_cyprogenia_aberti_cyprog_web.glb"
+    }
+  }
+}

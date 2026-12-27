@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_anodonta_beringiana_anodon",
+  "name": "Anodonta beringiana",
+  "name_ko": "Anodonta beringiana (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Anodonta beringiana).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Anodonta beringiana).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:335b42ce-5108-45b0-add4-8ba07acd2c71/Anodonta_beringiana-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Anodonta beringiana' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Anodonta beringiana' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 74212,
+    "triangles": 142610,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0461,
+        0,
+        -0.0775
+      ],
+      "max": [
+        0.0461,
+        0.0338,
+        0.0775
+      ],
+      "size": [
+        0.0921,
+        0.0338,
+        0.1551
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 917,992 B (142,610 tris) -> WEB 582,840 B (35,000 tris, meshopt) / VR 236,404 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "5db4de25e19e519b4b45ad0093b929ef45ee4657f592580558a2fe48db2e5615",
+  "downloaded_at": "2026-12-27T14:58:51Z",
+  "verified_at": "2026-12-27T14:58:51Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_anodonta_beringiana_anodon/preview.png",
+  "turntable_image": "assets/nature/si3d_anodonta_beringiana_anodon/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10924,
+      "vertices": 1428,
+      "triangles": 2852,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "84bc2860a1de42453f13379bf4efc6c84952348ff3cece28ebc66bd6df43d0da",
+      "repo_file": "assets/nature/si3d_anodonta_beringiana_anodon/si3d_anodonta_beringiana_anodon_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_anodonta_beringiana_anodon/si3d_anodonta_beringiana_anodon_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 711860,
+      "vertices": 52838,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "bdede5de69b0a8138f5710245c4e936aac02af405330644ecb732f8637b294e9"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1028140,
+      "vertices": 74212,
+      "triangles": 142610,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "eaeac5b8815fd0ade1a5e49ec1c0404deaab75f1f795a3e390c215eb6c039674"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 917992,
+      "vertices": 74212,
+      "triangles": 142610,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "5db4de25e19e519b4b45ad0093b929ef45ee4657f592580558a2fe48db2e5615"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 236404,
+      "vertices": 7774,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "e336d88f23e8ca9ecedc4b925cbbd3b2d69f6f910450a8f02de605ac22307204",
+      "repo_file": "assets/nature/si3d_anodonta_beringiana_anodon/si3d_anodonta_beringiana_anodon_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_anodonta_beringiana_anodon/si3d_anodonta_beringiana_anodon_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 582840,
+      "vertices": 20049,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "883f3acc05e0e6daf9717c761b860c54e6e633ae68b9237c68be0d7e2f64a165",
+      "repo_file": "assets/nature/si3d_anodonta_beringiana_anodon/si3d_anodonta_beringiana_anodon_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_anodonta_beringiana_anodon/si3d_anodonta_beringiana_anodon_web.glb"
+    }
+  }
+}

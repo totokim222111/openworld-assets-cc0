@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_chicoreus_cervicornis_chicor",
+  "name": "Chicoreus cervicornis",
+  "name_ko": "Chicoreus cervicornis (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Chicoreus cervicornis).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Chicoreus cervicornis).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:78dbfa2e-f031-4d60-a447-d61415823149/Chicoreus_cervicornis-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Chicoreus cervicornis' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Chicoreus cervicornis' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 75023,
+    "triangles": 130674,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0226,
+        0,
+        -0.0157
+      ],
+      "max": [
+        0.0226,
+        0.0666,
+        0.0157
+      ],
+      "size": [
+        0.0453,
+        0.0666,
+        0.0314
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,169,132 B (130,674 tris) -> WEB 740,420 B (35,000 tris, meshopt) / VR 305,456 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "716b8c08e3298bccd0bc745ffdbe46e930efdd4d196cb1c6f22afa1a5e796a6b",
+  "downloaded_at": "2026-12-27T15:15:46Z",
+  "verified_at": "2026-12-27T15:15:46Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_chicoreus_cervicornis_chicor/preview.png",
+  "turntable_image": "assets/nature/si3d_chicoreus_cervicornis_chicor/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10324,
+      "vertices": 1305,
+      "triangles": 2612,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "2abba10d345072d73fe086ecb57097378f24a2585d26a0da1e9cdd0a01bc3981",
+      "repo_file": "assets/nature/si3d_chicoreus_cervicornis_chicor/si3d_chicoreus_cervicornis_chicor_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_chicoreus_cervicornis_chicor/si3d_chicoreus_cervicornis_chicor_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 916684,
+      "vertices": 59214,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "4a4521981408da5f3be567e64334950b328223d362da24697f8b237fed677124"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1243672,
+      "vertices": 75015,
+      "triangles": 130672,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "88d5446ab806d82c83573ea4e2fc6f73b630b00b0aae356aa49970c1a0ce8011"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1169132,
+      "vertices": 75023,
+      "triangles": 130674,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "716b8c08e3298bccd0bc745ffdbe46e930efdd4d196cb1c6f22afa1a5e796a6b"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 305456,
+      "vertices": 9398,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "cbf0ff3e11cde4d3934bf2d4e35fcef4d4931b82495cf81bb37fd3bba2807c61",
+      "repo_file": "assets/nature/si3d_chicoreus_cervicornis_chicor/si3d_chicoreus_cervicornis_chicor_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_chicoreus_cervicornis_chicor/si3d_chicoreus_cervicornis_chicor_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 740420,
+      "vertices": 24587,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "7e1aacbcd72741b944821509643fccb7c84125f623eae1c7406e2a7279aeef43",
+      "repo_file": "assets/nature/si3d_chicoreus_cervicornis_chicor/si3d_chicoreus_cervicornis_chicor_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_chicoreus_cervicornis_chicor/si3d_chicoreus_cervicornis_chicor_web.glb"
+    }
+  }
+}

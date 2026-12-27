@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_actinonaias_pleasii_actino",
+  "name": "Actinonaias pleasii",
+  "name_ko": "Actinonaias pleasii (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Actinonaias pleasii).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Actinonaias pleasii).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:25dc83d2-93a6-4fa0-a823-8e28408e64ce/Actinonaias_pleasii-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Actinonaias pleasii' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Actinonaias pleasii' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 28210,
+    "triangles": 53824,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0181,
+        0,
+        -0.0185
+      ],
+      "max": [
+        0.0181,
+        0.01,
+        0.0185
+      ],
+      "size": [
+        0.0363,
+        0.01,
+        0.037
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 703,632 B (53,824 tris) -> WEB 554,992 B (35,000 tris, meshopt) / VR 232,756 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "6ee3304bc3c86c9b72c1d2bc9cc336903427f7c3fb0a2808c23a25c1a464677c",
+  "downloaded_at": "2026-12-27T15:36:54Z",
+  "verified_at": "2026-12-27T15:36:54Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_actinonaias_pleasii_actino/preview.png",
+  "turntable_image": "assets/nature/si3d_actinonaias_pleasii_actino/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 5100,
+      "vertices": 540,
+      "triangles": 1076,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "0523e8acf15932cd05b07eb513ef368eed9ce7df34e46596cf7c71b725aefcc6",
+      "repo_file": "assets/nature/si3d_actinonaias_pleasii_actino/si3d_actinonaias_pleasii_actino_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_actinonaias_pleasii_actino/si3d_actinonaias_pleasii_actino_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 523852,
+      "vertices": 28210,
+      "triangles": 53824,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "01020e457f9914caee17ed906a5c10cfd76c023dbdebf205d08e77b5abefe8f9"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 751788,
+      "vertices": 28210,
+      "triangles": 53824,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "630f7830f0c095e50910ad8c1e765a5f884c842174e907ceb6e2a0dfea47a430"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 703632,
+      "vertices": 28210,
+      "triangles": 53824,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "6ee3304bc3c86c9b72c1d2bc9cc336903427f7c3fb0a2808c23a25c1a464677c"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 232756,
+      "vertices": 7172,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "5c5b235bdc7a498263b04726fe8fc2fd87d4c91e3ce34e95e46e83024ec866c9",
+      "repo_file": "assets/nature/si3d_actinonaias_pleasii_actino/si3d_actinonaias_pleasii_actino_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_actinonaias_pleasii_actino/si3d_actinonaias_pleasii_actino_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 554992,
+      "vertices": 18789,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "c3e259864e3babe81597245c52e2fd595701b92d59534fac6030a47b8169e55c",
+      "repo_file": "assets/nature/si3d_actinonaias_pleasii_actino/si3d_actinonaias_pleasii_actino_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_actinonaias_pleasii_actino/si3d_actinonaias_pleasii_actino_web.glb"
+    }
+  }
+}

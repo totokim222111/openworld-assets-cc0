@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_balanus_crenatus_balanu",
+  "name": "Balanus crenatus",
+  "name_ko": "Balanus crenatus (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Balanus crenatus).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Balanus crenatus).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:84ef65b1-2c1b-465d-aea5-30bd297aef6b/Balanus_crenatus-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Balanus crenatus' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Balanus crenatus' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 83368,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0235,
+        0,
+        -0.0283
+      ],
+      "max": [
+        0.0235,
+        0.0708,
+        0.0283
+      ],
+      "size": [
+        0.047,
+        0.0708,
+        0.0566
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,877,528 B (150,000 tris) -> WEB 909,244 B (35,000 tris, meshopt) / VR 351,812 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "8f4019bd75277fc768aefdd2e061acb0fc5f8bc19cf0e378bb1e1abf87b9a15b",
+  "downloaded_at": "2026-12-27T15:18:59Z",
+  "verified_at": "2026-12-27T15:18:59Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_balanus_crenatus_balanu/preview.png",
+  "turntable_image": "assets/nature/si3d_balanus_crenatus_balanu/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 12112,
+      "vertices": 1502,
+      "triangles": 3000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "35a79e1bc98b97115dc06ffb2fd3eace4d62986a365cd3b8b87de189b8bff200",
+      "repo_file": "assets/nature/si3d_balanus_crenatus_balanu/si3d_balanus_crenatus_balanu_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_balanus_crenatus_balanu/si3d_balanus_crenatus_balanu_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1468228,
+      "vertices": 58098,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "a1bff20756b8ab9512eb1a0347db714984f9755aa4fc4ae2c50f5fc7e1b06969"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1970496,
+      "vertices": 83365,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "711e4cdbce49a9c67965f7546ce05f2f19d1da109ddaaba104050b4347a0923a"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1877528,
+      "vertices": 83368,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "8f4019bd75277fc768aefdd2e061acb0fc5f8bc19cf0e378bb1e1abf87b9a15b"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 351812,
+      "vertices": 9102,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "6d9aac8f93d0dc0dd887d86e4caba2c1b81b28b78030c29b18166199a1c18db4",
+      "repo_file": "assets/nature/si3d_balanus_crenatus_balanu/si3d_balanus_crenatus_balanu_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_balanus_crenatus_balanu/si3d_balanus_crenatus_balanu_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 909244,
+      "vertices": 23549,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "c5296f4597c5a238daf84d6a2bf13fc8051bd37750248ce82eadd8dbb0ad3499",
+      "repo_file": "assets/nature/si3d_balanus_crenatus_balanu/si3d_balanus_crenatus_balanu_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_balanus_crenatus_balanu/si3d_balanus_crenatus_balanu_web.glb"
+    }
+  }
+}

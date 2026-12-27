@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_baseball_baseba",
+  "name": "Baseball",
+  "name_ko": "Baseball (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Baseball).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Baseball).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:81b195cd-322f-4da4-a515-db670e2babf8/nmah-1995_0330_01-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Baseball' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Baseball' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 79328,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -37.4236,
+        0,
+        -37.7394
+      ],
+      "max": [
+        37.4236,
+        76.0732,
+        37.7394
+      ],
+      "size": [
+        74.8473,
+        76.0732,
+        75.4788
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,873,464 B (150,000 tris) -> WEB 792,956 B (35,000 tris, meshopt) / VR 302,760 B (11,996 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "ee122b57b195e6e97eb491c1ae362efab8ed4de1da10d1246d2f1a819bc8909f",
+  "downloaded_at": "2026-12-27T15:29:58Z",
+  "verified_at": "2026-12-27T15:29:58Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_baseball_baseba/preview.png",
+  "turntable_image": "assets/nature/si3d_baseball_baseba/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 12968,
+      "vertices": 1499,
+      "triangles": 2994,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "3bd8775f742bc04b0225c815ccccfb601509b58598f816bf75ac086587ca4a29",
+      "repo_file": "assets/nature/si3d_baseball_baseba/si3d_baseball_baseba_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_baseball_baseba/si3d_baseball_baseba_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1350448,
+      "vertices": 54230,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "fcbc7628a98f38072557e0d9d311f4dbfbccff0af8fb40978d8d3fb83c7e8128"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1976156,
+      "vertices": 79328,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "cb50225207cba24b2f9c4f1103d98c9297488f90b18f30715d76f1409b2078fe"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1873464,
+      "vertices": 79328,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "ee122b57b195e6e97eb491c1ae362efab8ed4de1da10d1246d2f1a819bc8909f"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 302760,
+      "vertices": 8034,
+      "triangles": 11996,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "ad2cfa8b1e1f91d61386a47b7300260c03d1f867982a6c61efe658c16ddb482b",
+      "repo_file": "assets/nature/si3d_baseball_baseba/si3d_baseball_baseba_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_baseball_baseba/si3d_baseball_baseba_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 792956,
+      "vertices": 20970,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "7c8119c400e856dfafd1b90779cfecb391f13dda578a657fadee0922506747e3",
+      "repo_file": "assets/nature/si3d_baseball_baseba/si3d_baseball_baseba_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_baseball_baseba/si3d_baseball_baseba_web.glb"
+    }
+  }
+}

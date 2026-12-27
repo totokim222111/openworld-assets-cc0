@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_acropora_prolifera_acropo",
+  "name": "Acropora prolifera",
+  "name_ko": "Acropora prolifera (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Acropora prolifera).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Acropora prolifera).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:0124ceca-2430-4b1c-b5e0-3f9ba32815fe/USNM_1149322-150k-1024-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Acropora prolifera' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Acropora prolifera' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 89778,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.1065,
+        0,
+        -0.054
+      ],
+      "max": [
+        0.1065,
+        0.257,
+        0.054
+      ],
+      "size": [
+        0.2129,
+        0.257,
+        0.1079
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 97.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,228,256 B (150,000 tris) -> WEB 1,186,140 B (34,990 tris, meshopt) / VR 465,076 B (11,996 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "fbb59b1a8818fa1ec00cf8be6f93a28df2ab7c010d112aa98282a3d98b238e3f",
+  "downloaded_at": "2026-12-27T15:28:50Z",
+  "verified_at": "2026-12-27T15:28:50Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_acropora_prolifera_acropo/preview.png",
+  "turntable_image": "assets/nature/si3d_acropora_prolifera_acropo/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 11748,
+      "vertices": 1486,
+      "triangles": 2998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "990d94854d0082283b41892b082b3e41c9fadfc6fb9946b54dbafb9e76a0adb6",
+      "repo_file": "assets/nature/si3d_acropora_prolifera_acropo/si3d_acropora_prolifera_acropo_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_acropora_prolifera_acropo/si3d_acropora_prolifera_acropo_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1079052,
+      "vertices": 63807,
+      "triangles": 99998,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "a7475eace9571dfed5202ebd8379ba96bd6b1461ff71900f08487f6c92fc1039"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1282912,
+      "vertices": 89777,
+      "triangles": 149998,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "4f5b748fac112aa0f37afed07280efd9f8fb99ecddf501359e80cc4f03e9c1fa"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1228256,
+      "vertices": 89778,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "fbb59b1a8818fa1ec00cf8be6f93a28df2ab7c010d112aa98282a3d98b238e3f"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 465076,
+      "vertices": 10689,
+      "triangles": 11996,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "8df6100852cf25c4562a6bc511982d8e2ec900518a0f0bce07ff11a92a80d3e2",
+      "repo_file": "assets/nature/si3d_acropora_prolifera_acropo/si3d_acropora_prolifera_acropo_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_acropora_prolifera_acropo/si3d_acropora_prolifera_acropo_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1186140,
+      "vertices": 26608,
+      "triangles": 34990,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "dfd46eab4b4fdd4a3650ae72026a6a924379bb61941684e1cbbf325a60a7a24c",
+      "repo_file": "assets/nature/si3d_acropora_prolifera_acropo/si3d_acropora_prolifera_acropo_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_acropora_prolifera_acropo/si3d_acropora_prolifera_acropo_web.glb"
+    }
+  }
+}

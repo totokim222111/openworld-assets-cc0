@@ -1,0 +1,159 @@
+{
+  "asset_id": "ph_hdri_vulture_hide",
+  "name": "Vulture Hide 360° HDRI Environment",
+  "name_ko": "Vulture Hide 360° HDRI 환경광 (CC0)",
+  "description": "Official Poly Haven CC0 360-degree HDRI environment map (indoor, urban, medium contrast, natural light). Includes lossless 1K .hdr on NAS + ACES sky-orb GLB for Three.js/WebXR.",
+  "description_ko": "Poly Haven 공식 CC0 360도 HDRI 환경광 (Vulture Hide, indoor, urban, medium contrast, natural light). 무손실 .hdr 및 Three.js용 360° 프리뷰 GLB 포함.",
+  "category": "hdri",
+  "subcategory": "indoor",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Greg Zaal",
+  "source_url": "https://polyhaven.com/a/vulture_hide",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/vulture_hide_1k.hdr",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://polyhaven.com/license",
+  "copyright_notice": "'Vulture Hide 360° HDRI Environment' by Greg Zaal via Poly Haven (https://polyhaven.com/a/vulture_hide) — CC0 1.0 Universal (https://polyhaven.com/license). No attribution required; credited for provenance.",
+  "attribution": "'Vulture Hide 360° HDRI Environment' by Greg Zaal via Poly Haven (https://polyhaven.com/a/vulture_hide) — CC0 1.0 Universal (https://polyhaven.com/license). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "HDR/GLB",
+    "vertices": 4354,
+    "triangles": 8704,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8491,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8491,
+        1.6983,
+        0.85
+      ],
+      "size": [
+        1.6983,
+        1.6983,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,665,483 B (8,704 tris) -> WEB 330,292 B (8,704 tris, meshopt) / VR 326,396 B (8,704 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "c484b03ef523c6dc20e8991f49c8549fcfafed03bd8e2a65fd2e61e99bc9b6d3",
+  "downloaded_at": "2026-12-27T15:30:16Z",
+  "verified_at": "2026-12-27T15:30:16Z",
+  "tags": [
+    "polyhaven",
+    "hdri",
+    "window",
+    "cc0",
+    "medium contrast",
+    "lighting",
+    "스카이박스",
+    "environment",
+    "환경광",
+    "urban",
+    "skybox",
+    "bench",
+    "brick",
+    "natural light",
+    "indoor",
+    "hide"
+  ],
+  "preview_image": "assets/hdri/ph_hdri_vulture_hide/preview.png",
+  "turntable_image": "assets/hdri/ph_hdri_vulture_hide/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10624,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4b1a99711206c1b1f13980ac1383c0a72c9f95881f23adf8d87fc7028fd0c962",
+      "repo_file": "assets/hdri/ph_hdri_vulture_hide/ph_hdri_vulture_hide_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/hdri/ph_hdri_vulture_hide/ph_hdri_vulture_hide_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 897368,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "824e2fe1220214511a29ac3c0a22436ec16c1a68df508902aa4fa1eb4581a3ce"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1384228,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "4b3831bc812b552de2dae71c86f03e4e6cce21068f2c102858c79932e93f52d6"
+    },
+    "SOURCE": {
+      "format": "HDR",
+      "file_size": 1665483,
+      "vertices": 4354,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "c484b03ef523c6dc20e8991f49c8549fcfafed03bd8e2a65fd2e61e99bc9b6d3"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 326396,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "6c7ae276a857d0b078319de375d2d919c54bbd4fc0a427fe8dc8e41151422026",
+      "repo_file": "assets/hdri/ph_hdri_vulture_hide/ph_hdri_vulture_hide_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/hdri/ph_hdri_vulture_hide/ph_hdri_vulture_hide_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 330292,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "d9a78c968731b6f545d1d8a811ec37673cf6dfafc1e97acad9abb17333691bfb",
+      "repo_file": "assets/hdri/ph_hdri_vulture_hide/ph_hdri_vulture_hide_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/hdri/ph_hdri_vulture_hide/ph_hdri_vulture_hide_web.glb"
+    }
+  }
+}

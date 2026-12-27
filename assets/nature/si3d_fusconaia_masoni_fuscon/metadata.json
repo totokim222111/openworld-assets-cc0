@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_fusconaia_masoni_fuscon",
+  "name": "Fusconaia masoni",
+  "name_ko": "Fusconaia masoni (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Fusconaia masoni).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Fusconaia masoni).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:d11863a6-c3e3-49b9-9d29-99284d0a7a34/Fusconaia_masoni-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Fusconaia masoni' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Fusconaia masoni' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 48133,
+    "triangles": 92494,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0192,
+        0,
+        -0.0214
+      ],
+      "max": [
+        0.0192,
+        0.0108,
+        0.0214
+      ],
+      "size": [
+        0.0383,
+        0.0108,
+        0.0428
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 772,172 B (92,494 tris) -> WEB 568,724 B (35,000 tris, meshopt) / VR 227,592 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "ba49e2c67b0a4d532de350260ab6d2b612742307029bcef83e0857d7638bf83f",
+  "downloaded_at": "2026-12-27T15:36:36Z",
+  "verified_at": "2026-12-27T15:36:36Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_fusconaia_masoni_fuscon/preview.png",
+  "turntable_image": "assets/nature/si3d_fusconaia_masoni_fuscon/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 7820,
+      "vertices": 925,
+      "triangles": 1846,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "e5b482fba8698c723f1fe0179182a8ca4f16a55664e6d722b723a4494f089894",
+      "repo_file": "assets/nature/si3d_fusconaia_masoni_fuscon/si3d_fusconaia_masoni_fuscon_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_fusconaia_masoni_fuscon/si3d_fusconaia_masoni_fuscon_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 645524,
+      "vertices": 48133,
+      "triangles": 92494,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "b1e8006e923c50b0f5d9e23ec123ae0a16d2ed9256a100b8f76db93d5c5418c1"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 844748,
+      "vertices": 48133,
+      "triangles": 92494,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "702cef9a824f39c8f0c0eeae90bd450cff3fde3371148086ecffdf7bb62d1454"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 772172,
+      "vertices": 48133,
+      "triangles": 92494,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "ba49e2c67b0a4d532de350260ab6d2b612742307029bcef83e0857d7638bf83f"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 227592,
+      "vertices": 7222,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "b055b5e269b7481dc9d03521c62966392be473ffaa6204f9bfe3ee1bc23a7a86",
+      "repo_file": "assets/nature/si3d_fusconaia_masoni_fuscon/si3d_fusconaia_masoni_fuscon_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_fusconaia_masoni_fuscon/si3d_fusconaia_masoni_fuscon_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 568724,
+      "vertices": 19237,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "847c9fc5ce75315ee5821252b42bf6fcb7996de3bb9a0d7df975e02c3cf08144",
+      "repo_file": "assets/nature/si3d_fusconaia_masoni_fuscon/si3d_fusconaia_masoni_fuscon_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_fusconaia_masoni_fuscon/si3d_fusconaia_masoni_fuscon_web.glb"
+    }
+  }
+}

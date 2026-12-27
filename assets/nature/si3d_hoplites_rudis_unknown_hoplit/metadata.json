@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_hoplites_rudis_unknown_hoplit",
+  "name": "Hoplites rudis Unknown",
+  "name_ko": "Hoplites rudis Unknown (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Hoplites rudis Unknown).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Hoplites rudis Unknown).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:d65c90e2-4125-4dae-bd47-33f0a0342251/Hoplites_rudis_Unknown-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Hoplites rudis Unknown' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Hoplites rudis Unknown' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 79504,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0643,
+        0,
+        -0.0432
+      ],
+      "max": [
+        0.0643,
+        0.1097,
+        0.0432
+      ],
+      "size": [
+        0.1285,
+        0.1097,
+        0.0863
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,653,144 B (150,000 tris) -> WEB 765,104 B (35,000 tris, meshopt) / VR 299,968 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "45ba26835a3c4ea799854fec4b89259d6caef535d407b147272e0452a0f9eaf1",
+  "downloaded_at": "2026-12-27T15:52:32Z",
+  "verified_at": "2026-12-27T15:52:32Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_hoplites_rudis_unknown_hoplit/preview.png",
+  "turntable_image": "assets/nature/si3d_hoplites_rudis_unknown_hoplit/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 12012,
+      "vertices": 1502,
+      "triangles": 3000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "683f5fee12af99fb1249e45cee0abc57e245c81eee9b1d16b1d80c6eb18b9300",
+      "repo_file": "assets/nature/si3d_hoplites_rudis_unknown_hoplit/si3d_hoplites_rudis_unknown_hoplit_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_hoplites_rudis_unknown_hoplit/si3d_hoplites_rudis_unknown_hoplit_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1167380,
+      "vertices": 54407,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "0c34bebc297bbecc690b83285b302ed4880531dc7e1733ccac560ac414d04dc8"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1746084,
+      "vertices": 79504,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "76c01211189a8c099736a2f3d9644b6f6c8369d029ae811bac79f62c6f685867"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1653144,
+      "vertices": 79504,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "45ba26835a3c4ea799854fec4b89259d6caef535d407b147272e0452a0f9eaf1"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 299968,
+      "vertices": 7926,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "e1e0287544b3c842b6a2e451f38849dc0953414f59cf4ffc4200005cda7411c1",
+      "repo_file": "assets/nature/si3d_hoplites_rudis_unknown_hoplit/si3d_hoplites_rudis_unknown_hoplit_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_hoplites_rudis_unknown_hoplit/si3d_hoplites_rudis_unknown_hoplit_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 765104,
+      "vertices": 21095,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "443693a83c3712372d990b3b1ad4e512b48364c0f286f615fefe3b59e6c8aea1",
+      "repo_file": "assets/nature/si3d_hoplites_rudis_unknown_hoplit/si3d_hoplites_rudis_unknown_hoplit_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_hoplites_rudis_unknown_hoplit/si3d_hoplites_rudis_unknown_hoplit_web.glb"
+    }
+  }
+}

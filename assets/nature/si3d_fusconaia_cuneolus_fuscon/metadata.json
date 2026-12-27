@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_fusconaia_cuneolus_fuscon",
+  "name": "Fusconaia cuneolus",
+  "name_ko": "Fusconaia cuneolus (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Fusconaia cuneolus).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Fusconaia cuneolus).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:5dd52267-ac62-4a84-a317-95479e7941b2/Fusconaia_cuneolus-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Fusconaia cuneolus' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Fusconaia cuneolus' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 79014,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0167,
+        0,
+        -0.0199
+      ],
+      "max": [
+        0.0167,
+        0.0141,
+        0.0199
+      ],
+      "size": [
+        0.0334,
+        0.0141,
+        0.0398
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,052,220 B (150,000 tris) -> WEB 642,560 B (35,000 tris, meshopt) / VR 263,260 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "0d3ed32b825317804be6274a3d3c1cffd80c24aca18c1341df380f164d6ba524",
+  "downloaded_at": "2026-12-27T15:31:12Z",
+  "verified_at": "2026-12-27T15:31:12Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_fusconaia_cuneolus_fuscon/preview.png",
+  "turntable_image": "assets/nature/si3d_fusconaia_cuneolus_fuscon/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 11712,
+      "vertices": 1502,
+      "triangles": 3000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "8b2e6789dd9024a365cf2cfee19cfbf997f9d599f378690ff9a5de7fb87336b3",
+      "repo_file": "assets/nature/si3d_fusconaia_cuneolus_fuscon/si3d_fusconaia_cuneolus_fuscon_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_fusconaia_cuneolus_fuscon/si3d_fusconaia_cuneolus_fuscon_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 785160,
+      "vertices": 53925,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "913e78d142d1f6af9dd193e25209e8a28dc6d24c40617ac4fa7f4e0c1c51a336"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1163672,
+      "vertices": 79014,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "87ba76b96d2e606697f497cb078f9dd66acec6d96463c83d798001f3965a9410"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1052220,
+      "vertices": 79014,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "0d3ed32b825317804be6274a3d3c1cffd80c24aca18c1341df380f164d6ba524"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 263260,
+      "vertices": 8029,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "8c5b7f12c71c5565f69f71c352a0320fa943c26dc456e8e6eb421dff280a1342",
+      "repo_file": "assets/nature/si3d_fusconaia_cuneolus_fuscon/si3d_fusconaia_cuneolus_fuscon_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_fusconaia_cuneolus_fuscon/si3d_fusconaia_cuneolus_fuscon_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 642560,
+      "vertices": 20839,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "5911e1e9470a05f10de4ed9c291544a1294bc562546430adc9cfbdd272d8335e",
+      "repo_file": "assets/nature/si3d_fusconaia_cuneolus_fuscon/si3d_fusconaia_cuneolus_fuscon_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_fusconaia_cuneolus_fuscon/si3d_fusconaia_cuneolus_fuscon_web.glb"
+    }
+  }
+}

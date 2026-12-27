@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_leptoseris_cucullata_leptos",
+  "name": "Leptoseris cucullata",
+  "name_ko": "Leptoseris cucullata (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Leptoseris cucullata).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Leptoseris cucullata).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:a2de43d1-df04-4716-bef0-a1397fa1a71f/USNM_83788-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Leptoseris cucullata' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Leptoseris cucullata' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 85307,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0742,
+        0,
+        -0.0311
+      ],
+      "max": [
+        0.0742,
+        0.1502,
+        0.0311
+      ],
+      "size": [
+        0.1483,
+        0.1502,
+        0.0623
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,944,476 B (150,000 tris) -> WEB 1,239,804 B (34,990 tris, meshopt) / VR 442,084 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "7207cb5dc4af9005a9fba988c00444228d2ba545c13ebe472d18b61c33abb9ad",
+  "downloaded_at": "2026-12-27T15:25:54Z",
+  "verified_at": "2026-12-27T15:25:54Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_leptoseris_cucullata_leptos/preview.png",
+  "turntable_image": "assets/nature/si3d_leptoseris_cucullata_leptos/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 12488,
+      "vertices": 1491,
+      "triangles": 2996,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "a1719d707694722e6dda3e9468c70e46bf496ecaf7f730b90c08b7b4186d67dd",
+      "repo_file": "assets/nature/si3d_leptoseris_cucullata_leptos/si3d_leptoseris_cucullata_leptos_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_leptoseris_cucullata_leptos/si3d_leptoseris_cucullata_leptos_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2438144,
+      "vertices": 59927,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "2306b98060405120c7341bce7055d4c989aa42c78971d8b9518e37c1bf279a96"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 3021004,
+      "vertices": 85307,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "a4dd5f922dd57738f0e9a4c0f3dad577e6549870901d88d20471a448fd84a252"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 2944476,
+      "vertices": 85307,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "7207cb5dc4af9005a9fba988c00444228d2ba545c13ebe472d18b61c33abb9ad"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 442084,
+      "vertices": 9706,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "dfd44b119371b94c1e79644abdee1f5f697e699ddb6a49a1b255b1cec604a19d",
+      "repo_file": "assets/nature/si3d_leptoseris_cucullata_leptos/si3d_leptoseris_cucullata_leptos_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_leptoseris_cucullata_leptos/si3d_leptoseris_cucullata_leptos_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1239804,
+      "vertices": 24541,
+      "triangles": 34990,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "9cd620517b71e5343d606d6c55d361c4fd2c99f2dbca2caa437592a36c1c4e03",
+      "repo_file": "assets/nature/si3d_leptoseris_cucullata_leptos/si3d_leptoseris_cucullata_leptos_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_leptoseris_cucullata_leptos/si3d_leptoseris_cucullata_leptos_web.glb"
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_macaca_fascicularis_fascicularis_c_macaca",
+  "name": "Macaca fascicularis fascicularis: Cranium",
+  "name_ko": "Macaca fascicularis fascicularis: Cranium (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Macaca fascicularis fascicularis: Cranium).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Macaca fascicularis fascicularis: Cranium).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:95db2589-6de4-4e3d-a0dc-6e1e0c08f3e6/USNM317191_cranium_-600_dec-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Macaca fascicularis fascicularis: Cranium' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Macaca fascicularis fascicularis: Cranium' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 129781,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -38.4619,
+        0,
+        -60.3045
+      ],
+      "max": [
+        38.4619,
+        62.5094,
+        60.3045
+      ],
+      "size": [
+        76.9239,
+        62.5094,
+        120.6091
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 85.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,264,292 B (150,000 tris) -> WEB 1,399,496 B (39,058 tris, meshopt) / VR 1,170,496 B (39,058 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "83461671a4308cb8305d8df8382cf42d0d8666db91cb0a136348ed7b226261c8",
+  "downloaded_at": "2026-12-27T14:54:38Z",
+  "verified_at": "2026-12-27T14:54:38Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_macaca_fascicularis_fascicularis_c_macaca/preview.png",
+  "turntable_image": "assets/nature/si3d_macaca_fascicularis_fascicularis_c_macaca/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 20736,
+      "vertices": 1050,
+      "triangles": 2780,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "43e1559f8ca2e22902946a380c82e697a1e2eae23c3c198cd213f7165f6e339c",
+      "repo_file": "assets/nature/si3d_macaca_fascicularis_fascicularis_c_macaca/si3d_macaca_fascicularis_fascicularis_c_macaca_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_macaca_fascicularis_fascicularis_c_macaca/si3d_macaca_fascicularis_fascicularis_c_macaca_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1501452,
+      "vertices": 101185,
+      "triangles": 99970,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "87b5565bc2728d8adf694155249e7d93092ae67d5b05778196bf90c12781091e"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2078520,
+      "vertices": 129781,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "ce3a52f103d1327e672c88eefc588e335183861c2ab58721b1dce871a5659a01"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 2264292,
+      "vertices": 129781,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "83461671a4308cb8305d8df8382cf42d0d8666db91cb0a136348ed7b226261c8"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1170496,
+      "vertices": 52249,
+      "triangles": 39058,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "b13cb80bec4b268473b4b47142d7aa404bafc4efa0262b4351581f659e4d38f9",
+      "repo_file": "assets/nature/si3d_macaca_fascicularis_fascicularis_c_macaca/si3d_macaca_fascicularis_fascicularis_c_macaca_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_macaca_fascicularis_fascicularis_c_macaca/si3d_macaca_fascicularis_fascicularis_c_macaca_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1399496,
+      "vertices": 52253,
+      "triangles": 39058,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "e6b22345f63f34689261a1b5f1f9dae61fee3aae00cd56f066b5085d321c8960",
+      "repo_file": "assets/nature/si3d_macaca_fascicularis_fascicularis_c_macaca/si3d_macaca_fascicularis_fascicularis_c_macaca_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_macaca_fascicularis_fascicularis_c_macaca/si3d_macaca_fascicularis_fascicularis_c_macaca_web.glb"
+    }
+  }
+}

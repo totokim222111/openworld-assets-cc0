@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_ipsa_childreni_ipsa_c",
+  "name": "Ipsa childreni",
+  "name_ko": "Ipsa childreni (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Ipsa childreni).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Ipsa childreni).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:17e7bcb0-f113-4810-8065-485d99eb027a/Ipsa_childreni-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Ipsa childreni' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Ipsa childreni' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 52394,
+    "triangles": 97566,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0114,
+        0,
+        -0.0083
+      ],
+      "max": [
+        0.0114,
+        0.0123,
+        0.0083
+      ],
+      "size": [
+        0.0228,
+        0.0123,
+        0.0166
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 824,144 B (97,566 tris) -> WEB 610,752 B (35,000 tris, meshopt) / VR 251,168 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "3d33d45f824038af01538a1a4f747a73d93184e143929b36611e8355d0502029",
+  "downloaded_at": "2026-12-27T15:50:10Z",
+  "verified_at": "2026-12-27T15:50:10Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_ipsa_childreni_ipsa_c/preview.png",
+  "turntable_image": "assets/nature/si3d_ipsa_childreni_ipsa_c/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 8212,
+      "vertices": 979,
+      "triangles": 1950,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "172d20eb2059764f887433c79262126dfc0e47ecc3f933203b2fd2d320bf7d58",
+      "repo_file": "assets/nature/si3d_ipsa_childreni_ipsa_c/si3d_ipsa_childreni_ipsa_c_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_ipsa_childreni_ipsa_c/si3d_ipsa_childreni_ipsa_c_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 685936,
+      "vertices": 52394,
+      "triangles": 97566,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "c4d8f2b3e62fb7f8be4d07f443e6b614b8800bcd71092ba99c2c82d2e29a38b5"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 894796,
+      "vertices": 52394,
+      "triangles": 97566,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "034a58356d8c864d3c10ed1c59a0d94603bfa6fe8ed039c72ef54d370077900f"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 824144,
+      "vertices": 52394,
+      "triangles": 97566,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "3d33d45f824038af01538a1a4f747a73d93184e143929b36611e8355d0502029"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 251168,
+      "vertices": 7856,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "e9e11e64a2f765fb3c3e60990b01625a93e0a97f911172d9c5486b7301314bcd",
+      "repo_file": "assets/nature/si3d_ipsa_childreni_ipsa_c/si3d_ipsa_childreni_ipsa_c_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_ipsa_childreni_ipsa_c/si3d_ipsa_childreni_ipsa_c_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 610752,
+      "vertices": 20556,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "4c6cfddd77284e411836d27ac9ba7e47ee0403b38849e038197a4c566e615336",
+      "repo_file": "assets/nature/si3d_ipsa_childreni_ipsa_c/si3d_ipsa_childreni_ipsa_c_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_ipsa_childreni_ipsa_c/si3d_ipsa_childreni_ipsa_c_web.glb"
+    }
+  }
+}

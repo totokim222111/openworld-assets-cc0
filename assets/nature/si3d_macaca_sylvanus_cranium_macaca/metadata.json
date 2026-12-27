@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_macaca_sylvanus_cranium_macaca",
+  "name": "Macaca sylvanus: Cranium",
+  "name_ko": "Macaca sylvanus: Cranium (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Macaca sylvanus: Cranium).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Macaca sylvanus: Cranium).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:aa973929-3439-42bb-93f1-d31a52d0b7ee/USNM255979_cranium_-600_dec-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Macaca sylvanus: Cranium' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Macaca sylvanus: Cranium' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 163453,
+    "triangles": 149999,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -55.2015,
+        0,
+        -81.9173
+      ],
+      "max": [
+        55.2015,
+        82.8623,
+        81.9173
+      ],
+      "size": [
+        110.4031,
+        82.8623,
+        163.8346
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 85.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 3,413,360 B (149,999 tris) -> WEB 2,845,060 B (84,396 tris, meshopt) / VR 2,420,180 B (84,373 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "e6ba0f79517ed3c4abfa6c10ce6b5a7263bb3565f5801979a3d79a689d9572c5",
+  "downloaded_at": "2026-12-27T15:41:14Z",
+  "verified_at": "2026-12-27T15:41:14Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_macaca_sylvanus_cranium_macaca/preview.png",
+  "turntable_image": "assets/nature/si3d_macaca_sylvanus_cranium_macaca/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 23792,
+      "vertices": 860,
+      "triangles": 2916,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4bf2635eb147dfbe61cd94ea7c99440d7a3820a63156410f8cf7e06d401b0278",
+      "repo_file": "assets/nature/si3d_macaca_sylvanus_cranium_macaca/si3d_macaca_sylvanus_cranium_macaca_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_macaca_sylvanus_cranium_macaca/si3d_macaca_sylvanus_cranium_macaca_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2450464,
+      "vertices": 127062,
+      "triangles": 99910,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "6898070dbe99a2663689bb6b42ceacaa18bf26dbf449b08c51d316fde88d6d64"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2955420,
+      "vertices": 163453,
+      "triangles": 149999,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "369eb13589b52fbfc78ea4fe622674b22d5782b4a21059e4ed74806be2d1f87f"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 3413360,
+      "vertices": 163453,
+      "triangles": 149999,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "e6ba0f79517ed3c4abfa6c10ce6b5a7263bb3565f5801979a3d79a689d9572c5"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 2420180,
+      "vertices": 112826,
+      "triangles": 84373,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "01b11359234c72808d13ea790644dcc6ff823d5c1bdefeeeb4e30124cac74d0f",
+      "repo_file": "assets/nature/si3d_macaca_sylvanus_cranium_macaca/si3d_macaca_sylvanus_cranium_macaca_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_macaca_sylvanus_cranium_macaca/si3d_macaca_sylvanus_cranium_macaca_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 2845060,
+      "vertices": 112851,
+      "triangles": 84396,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "1604be4d241b8688e0628046f9b93fe40b5d158a3a3d0da73595c861587cbd8a",
+      "repo_file": "assets/nature/si3d_macaca_sylvanus_cranium_macaca/si3d_macaca_sylvanus_cranium_macaca_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_macaca_sylvanus_cranium_macaca/si3d_macaca_sylvanus_cranium_macaca_web.glb"
+    }
+  }
+}

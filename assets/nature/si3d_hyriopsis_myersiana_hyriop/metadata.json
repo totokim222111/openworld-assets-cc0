@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_hyriopsis_myersiana_hyriop",
+  "name": "Hyriopsis myersiana",
+  "name_ko": "Hyriopsis myersiana (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Hyriopsis myersiana).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Hyriopsis myersiana).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:30ea576d-6c22-47a8-8244-ed11dbebd844/Hyriopsis_myersiana-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Hyriopsis myersiana' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Hyriopsis myersiana' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 79166,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0607,
+        0,
+        -0.0101
+      ],
+      "max": [
+        0.0607,
+        0.0699,
+        0.0101
+      ],
+      "size": [
+        0.1214,
+        0.0699,
+        0.0202
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,430,876 B (150,000 tris) -> WEB 716,376 B (35,000 tris, meshopt) / VR 283,760 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "8c2dcd4586839ecb77649cdb8bb6a0749909585072c8af6b02764e5d26ec25da",
+  "downloaded_at": "2026-12-27T15:37:10Z",
+  "verified_at": "2026-12-27T15:37:10Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_hyriopsis_myersiana_hyriop/preview.png",
+  "turntable_image": "assets/nature/si3d_hyriopsis_myersiana_hyriop/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 11604,
+      "vertices": 1502,
+      "triangles": 3000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b4fdcfd2194109da7fd1cbf64ffd90f2a4016b6505f2ab0815d459fa39aaf0c8",
+      "repo_file": "assets/nature/si3d_hyriopsis_myersiana_hyriop/si3d_hyriopsis_myersiana_hyriop_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_hyriopsis_myersiana_hyriop/si3d_hyriopsis_myersiana_hyriop_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1029492,
+      "vertices": 54081,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "f129b0509bf94b2a686317dcb310f430a0c41b2bb3f8f789425badab9e7e526d"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1542652,
+      "vertices": 79166,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "41174ba688e33d9caa9b57dc310c0fe024bfa97c5964707484d1d5168dd039cf"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1430876,
+      "vertices": 79166,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "8c2dcd4586839ecb77649cdb8bb6a0749909585072c8af6b02764e5d26ec25da"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 283760,
+      "vertices": 7914,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "8e9738f36761dab343fb6b41ef741320ed18df3445a7c8d31730ad51156634ef",
+      "repo_file": "assets/nature/si3d_hyriopsis_myersiana_hyriop/si3d_hyriopsis_myersiana_hyriop_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_hyriopsis_myersiana_hyriop/si3d_hyriopsis_myersiana_hyriop_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 716376,
+      "vertices": 20883,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "8cf664a759ca3929cc498c1c0bd5d06b477402b666e1c2f31c78a7d43b4ac400",
+      "repo_file": "assets/nature/si3d_hyriopsis_myersiana_hyriop/si3d_hyriopsis_myersiana_hyriop_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_hyriopsis_myersiana_hyriop/si3d_hyriopsis_myersiana_hyriop_web.glb"
+    }
+  }
+}

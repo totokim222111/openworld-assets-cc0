@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_goniopora_pulvinula_goniop",
+  "name": "Goniopora pulvinula",
+  "name_ko": "Goniopora pulvinula (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Goniopora pulvinula).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Goniopora pulvinula).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:7246bd80-33a6-437e-b921-420be8de478b/Goniopora_pulvinula-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Goniopora pulvinula' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Goniopora pulvinula' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 85575,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0572,
+        0,
+        -0.0364
+      ],
+      "max": [
+        0.0572,
+        0.0706,
+        0.0364
+      ],
+      "size": [
+        0.1144,
+        0.0706,
+        0.0728
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,249,888 B (150,000 tris) -> WEB 1,021,968 B (34,998 tris, meshopt) / VR 393,000 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "8d3b0c078cf62e1c399f4c9e287d532e3ed98d2806844efe88f6035e8b2ddc36",
+  "downloaded_at": "2026-12-27T15:20:42Z",
+  "verified_at": "2026-12-27T15:20:42Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_goniopora_pulvinula_goniop/preview.png",
+  "turntable_image": "assets/nature/si3d_goniopora_pulvinula_goniop/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 12016,
+      "vertices": 1501,
+      "triangles": 3000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "be410ff6433319d51ffe77ec8442c4e5b5054215af9b1692ec7efd8c4ea14327",
+      "repo_file": "assets/nature/si3d_goniopora_pulvinula_goniop/si3d_goniopora_pulvinula_goniop_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_goniopora_pulvinula_goniop/si3d_goniopora_pulvinula_goniop_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1773592,
+      "vertices": 60281,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "fddbb8f867029e12a120a7892f171d37715b9a003686e62f91ce2293330305a4"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2307708,
+      "vertices": 85572,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "a57d22d68b7692be10328794c19ddd045133151ccb19968668bf455f69d5b2be"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 2249888,
+      "vertices": 85575,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "8d3b0c078cf62e1c399f4c9e287d532e3ed98d2806844efe88f6035e8b2ddc36"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 393000,
+      "vertices": 9970,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "4c4bae08d12d0d21181d6937f70aacce1e364546425821d55ac9e7805ee352c3",
+      "repo_file": "assets/nature/si3d_goniopora_pulvinula_goniop/si3d_goniopora_pulvinula_goniop_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_goniopora_pulvinula_goniop/si3d_goniopora_pulvinula_goniop_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1021968,
+      "vertices": 25006,
+      "triangles": 34998,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "d880b7df19f52b4be09a18257d2f8e7564050851c073bad4fc5923c621c7ac6f",
+      "repo_file": "assets/nature/si3d_goniopora_pulvinula_goniop/si3d_goniopora_pulvinula_goniop_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_goniopora_pulvinula_goniop/si3d_goniopora_pulvinula_goniop_web.glb"
+    }
+  }
+}

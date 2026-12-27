@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_macaca_radiata_mandible_macaca",
+  "name": "Macaca radiata: Mandible",
+  "name_ko": "Macaca radiata: Mandible (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Macaca radiata: Mandible).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Macaca radiata: Mandible).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:3c52a05e-e7fa-441e-ad64-012213802891/USNM334797_mandible_-400-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Macaca radiata: Mandible' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Macaca radiata: Mandible' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 100357,
+    "triangles": 149999,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -29.5409,
+        0,
+        -37.8012
+      ],
+      "max": [
+        29.5409,
+        37.6327,
+        37.8012
+      ],
+      "size": [
+        59.0818,
+        37.6327,
+        75.6023
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,233,612 B (149,999 tris) -> WEB 836,388 B (35,000 tris, meshopt) / VR 367,468 B (11,996 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "e2f73258428ae691dc0ebcf8fa155b4e9327c3159012926c3a4145d5b8de05c0",
+  "downloaded_at": "2026-12-27T15:41:01Z",
+  "verified_at": "2026-12-27T15:41:01Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_macaca_radiata_mandible_macaca/preview.png",
+  "turntable_image": "assets/nature/si3d_macaca_radiata_mandible_macaca/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 17024,
+      "vertices": 1281,
+      "triangles": 2914,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b13331b4c8bcde26639585a44b0d0a0b01a161402a46adaafbd9708e38ff1fcf",
+      "repo_file": "assets/nature/si3d_macaca_radiata_mandible_macaca/si3d_macaca_radiata_mandible_macaca_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_macaca_radiata_mandible_macaca/si3d_macaca_radiata_mandible_macaca_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 824800,
+      "vertices": 74254,
+      "triangles": 99999,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "c9d7dd86a0ada8e3403b4759cb42788ff8ef3e6059ae4beddb0a7d714c864e06"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1264228,
+      "vertices": 100357,
+      "triangles": 149999,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "355ffe2cd0705c11806337b48e3c554a576c6bb17a1f7350d9946e7a9fcd77b1"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1233612,
+      "vertices": 100357,
+      "triangles": 149999,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "e2f73258428ae691dc0ebcf8fa155b4e9327c3159012926c3a4145d5b8de05c0"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 367468,
+      "vertices": 14255,
+      "triangles": 11996,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "84a1c658ce58fe038c8dc08fad62032f0f95a48f6ff462f3a7c1f24eafa77f96",
+      "repo_file": "assets/nature/si3d_macaca_radiata_mandible_macaca/si3d_macaca_radiata_mandible_macaca_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_macaca_radiata_mandible_macaca/si3d_macaca_radiata_mandible_macaca_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 836388,
+      "vertices": 32641,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "07198edaa2a48abad0d797d6e3a42d5b07485e9151921129fb1f56ed207720ac",
+      "repo_file": "assets/nature/si3d_macaca_radiata_mandible_macaca/si3d_macaca_radiata_mandible_macaca_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_macaca_radiata_mandible_macaca/si3d_macaca_radiata_mandible_macaca_web.glb"
+    }
+  }
+}

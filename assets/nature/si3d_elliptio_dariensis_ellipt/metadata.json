@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_elliptio_dariensis_ellipt",
+  "name": "Elliptio dariensis",
+  "name_ko": "Elliptio dariensis (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Elliptio dariensis).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Elliptio dariensis).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:c035de1e-9289-49b2-a1b3-26d357814104/Elliptio_dariensis-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Elliptio dariensis' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Elliptio dariensis' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 24403,
+    "triangles": 46734,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0287,
+        0,
+        -0.0486
+      ],
+      "max": [
+        0.0287,
+        0.0203,
+        0.0486
+      ],
+      "size": [
+        0.0574,
+        0.0203,
+        0.0971
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 611,988 B (46,734 tris) -> WEB 519,620 B (35,000 tris, meshopt) / VR 207,644 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "4e65af79833ca199a34bb3aedd2df03b11dfcc60e763d8176b99c4d8041c9811",
+  "downloaded_at": "2026-12-27T15:41:09Z",
+  "verified_at": "2026-12-27T15:41:09Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_elliptio_dariensis_ellipt/preview.png",
+  "turntable_image": "assets/nature/si3d_elliptio_dariensis_ellipt/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 4540,
+      "vertices": 469,
+      "triangles": 934,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "5d1227e8a75b56fd54f9217ff7fabac6ed6d356b23f4043888cc316327a1bf8b",
+      "repo_file": "assets/nature/si3d_elliptio_dariensis_ellipt/si3d_elliptio_dariensis_ellipt_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_elliptio_dariensis_ellipt/si3d_elliptio_dariensis_ellipt_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 467768,
+      "vertices": 24403,
+      "triangles": 46734,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "b64e4e1faabd53b6389a14d78f6cf0450a4c3b0e2b7d65e8ffaebec608eeced2"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 652752,
+      "vertices": 24403,
+      "triangles": 46734,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "4975f29a717f58b6915c96b27b50a1bb969dc86ba6b9942837df1928c92ed4cf"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 611988,
+      "vertices": 24403,
+      "triangles": 46734,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "4e65af79833ca199a34bb3aedd2df03b11dfcc60e763d8176b99c4d8041c9811"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 207644,
+      "vertices": 6958,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "45b887a7174c26e3ffb749beb563fa9a796687206afe77536a13cabd48c6534a",
+      "repo_file": "assets/nature/si3d_elliptio_dariensis_ellipt/si3d_elliptio_dariensis_ellipt_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_elliptio_dariensis_ellipt/si3d_elliptio_dariensis_ellipt_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 519620,
+      "vertices": 18523,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "6d83646bbe3c3e304d2c170d3f8aba9cb814cfcab25f36893082a1eb5f13914d",
+      "repo_file": "assets/nature/si3d_elliptio_dariensis_ellipt/si3d_elliptio_dariensis_ellipt_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_elliptio_dariensis_ellipt/si3d_elliptio_dariensis_ellipt_web.glb"
+    }
+  }
+}

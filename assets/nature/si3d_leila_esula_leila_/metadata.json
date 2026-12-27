@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_leila_esula_leila_",
+  "name": "Leila esula",
+  "name_ko": "Leila esula (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Leila esula).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Leila esula).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:84b20d2e-0847-4ce4-aa6d-5b6b29b8dbaf/Leila_esula-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Leila esula' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Leila esula' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 77719,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0753,
+        0,
+        -0.0255
+      ],
+      "max": [
+        0.0753,
+        0.1171,
+        0.0255
+      ],
+      "size": [
+        0.1506,
+        0.1171,
+        0.0511
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 941,096 B (150,000 tris) -> WEB 578,840 B (35,000 tris, meshopt) / VR 235,252 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "9267a4e75e3f0cf5a955a2869d0307fb37cb80e311588006cec1a838c11874cc",
+  "downloaded_at": "2026-12-27T15:33:44Z",
+  "verified_at": "2026-12-27T15:33:44Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_leila_esula_leila_/preview.png",
+  "turntable_image": "assets/nature/si3d_leila_esula_leila_/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 11616,
+      "vertices": 1502,
+      "triangles": 3000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "fc0e874ecee3e22df0bd3963b4256c133aeb45f8ab2b80a6c29c3f18296f7e14",
+      "repo_file": "assets/nature/si3d_leila_esula_leila_/si3d_leila_esula_leila__collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_leila_esula_leila_/si3d_leila_esula_leila__collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 706004,
+      "vertices": 52673,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "0e500677cb373e9d70c3908abe1e37280feff93da238a73326a026ae872f6780"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1061028,
+      "vertices": 77719,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "1c628f94f39bb09959282216ce4e700e284db83d95f3f7aedeedc9126c616399"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 941096,
+      "vertices": 77719,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "9267a4e75e3f0cf5a955a2869d0307fb37cb80e311588006cec1a838c11874cc"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 235252,
+      "vertices": 7648,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "f6006a33644338359e299527943b5a2e23dfb726785e7f39dda0b59949196e84",
+      "repo_file": "assets/nature/si3d_leila_esula_leila_/si3d_leila_esula_leila__vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_leila_esula_leila_/si3d_leila_esula_leila__vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 578840,
+      "vertices": 19912,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "375bb087bb18f32713364418c8cf7ea46fd2b8e3c648ba1509caf73a1a3a1a25",
+      "repo_file": "assets/nature/si3d_leila_esula_leila_/si3d_leila_esula_leila__web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_leila_esula_leila_/si3d_leila_esula_leila__web.glb"
+    }
+  }
+}

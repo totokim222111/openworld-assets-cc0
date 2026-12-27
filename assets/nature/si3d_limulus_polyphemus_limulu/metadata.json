@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_limulus_polyphemus_limulu",
+  "name": "Limulus polyphemus",
+  "name_ko": "Limulus polyphemus (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Limulus polyphemus).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Limulus polyphemus).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:22d816a4-aaf6-4b3d-9ea6-283c41daa987/Limulus_polyphemus-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Limulus polyphemus' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Limulus polyphemus' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 88184,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.1183,
+        0,
+        -0.0675
+      ],
+      "max": [
+        0.1183,
+        0.1137,
+        0.0675
+      ],
+      "size": [
+        0.2366,
+        0.1137,
+        0.135
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,065,228 B (150,000 tris) -> WEB 996,944 B (35,000 tris, meshopt) / VR 394,416 B (11,996 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "ed4a120dc25c8af71b8c5d9e354248828be5ce500a8c8186fcca35fc74fa730f",
+  "downloaded_at": "2026-12-27T15:18:51Z",
+  "verified_at": "2026-12-27T15:18:51Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_limulus_polyphemus_limulu/preview.png",
+  "turntable_image": "assets/nature/si3d_limulus_polyphemus_limulu/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 12732,
+      "vertices": 1485,
+      "triangles": 2994,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "8070488d6994594afd4aeb08fac16463c06e1a49418761e7f83cc44bc6399e55",
+      "repo_file": "assets/nature/si3d_limulus_polyphemus_limulu/si3d_limulus_polyphemus_limulu_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_limulus_polyphemus_limulu/si3d_limulus_polyphemus_limulu_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1542976,
+      "vertices": 62889,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "95f5d5c6c389eff07bd5a227dd12efcfbc03423981647e8fe57c4b35e5d8a0da"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2131024,
+      "vertices": 88181,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "1f1ac12aaea70a72d9fcee5d7d7767eb94e2037e6f9ed47d196abd6464c15d0b"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 2065228,
+      "vertices": 88184,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "ed4a120dc25c8af71b8c5d9e354248828be5ce500a8c8186fcca35fc74fa730f"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 394416,
+      "vertices": 11205,
+      "triangles": 11996,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "67eb3be4d693ac687e673df9b4908b60bf614c3e5629d6412e2a1268627a0f44",
+      "repo_file": "assets/nature/si3d_limulus_polyphemus_limulu/si3d_limulus_polyphemus_limulu_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_limulus_polyphemus_limulu/si3d_limulus_polyphemus_limulu_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 996944,
+      "vertices": 27377,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "5b12478531f04f8dd900633751d941f62ce78a071c31fb110185c420f0e45797",
+      "repo_file": "assets/nature/si3d_limulus_polyphemus_limulu/si3d_limulus_polyphemus_limulu_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_limulus_polyphemus_limulu/si3d_limulus_polyphemus_limulu_web.glb"
+    }
+  }
+}

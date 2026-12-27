@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_iphione_treadwelli_iphion",
+  "name": "Iphione treadwelli",
+  "name_ko": "Iphione treadwelli (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Iphione treadwelli).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Iphione treadwelli).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:02377b31-7c4d-4471-ac32-7f8ce0ef63cb/Iphione_treadwelli-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Iphione treadwelli' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Iphione treadwelli' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 126800,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -2.1722,
+        0,
+        -2.1414
+      ],
+      "max": [
+        2.1722,
+        8.1192,
+        2.1414
+      ],
+      "size": [
+        4.3443,
+        8.1192,
+        4.2829
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 3,387,156 B (150,000 tris) -> WEB 1,725,716 B (34,996 tris, meshopt) / VR 1,167,708 B (33,364 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "89cd70b6b575786f00aa915b98e05a04e705a9dfb7b9016b9fd4e3a82b73c29c",
+  "downloaded_at": "2026-12-27T15:25:19Z",
+  "verified_at": "2026-12-27T15:25:19Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_iphione_treadwelli_iphion/preview.png",
+  "turntable_image": "assets/nature/si3d_iphione_treadwelli_iphion/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 15852,
+      "vertices": 1283,
+      "triangles": 2866,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "408c1a72eba51707f909c2b59aeca70c0a7f9a41ab346ea99a9125f9d3419c46",
+      "repo_file": "assets/nature/si3d_iphione_treadwelli_iphion/si3d_iphione_treadwelli_iphion_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_iphione_treadwelli_iphion/si3d_iphione_treadwelli_iphion_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2816392,
+      "vertices": 96022,
+      "triangles": 99992,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "61c6ac52e448603edcf9d2eae5b31fbb779b09b11c0261e8fc88d32d9d694c89"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 3214268,
+      "vertices": 126799,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "a30fa10d8238e0e6ad62139d52906b65e00bfe9e0e6b2e69f48f70937c8304c2"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 3387156,
+      "vertices": 126800,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "89cd70b6b575786f00aa915b98e05a04e705a9dfb7b9016b9fd4e3a82b73c29c"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1167708,
+      "vertices": 46932,
+      "triangles": 33364,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "7ad253399ea3a63c6310251859f7f0fd58a4b7341ee7270d27660d46193dd68d",
+      "repo_file": "assets/nature/si3d_iphione_treadwelli_iphion/si3d_iphione_treadwelli_iphion_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_iphione_treadwelli_iphion/si3d_iphione_treadwelli_iphion_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1725716,
+      "vertices": 48367,
+      "triangles": 34996,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "96a36c9b24567ba8a7cf12701a7ce5bf044473abcafec8d225f616d507c41eb6",
+      "repo_file": "assets/nature/si3d_iphione_treadwelli_iphion/si3d_iphione_treadwelli_iphion_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_iphione_treadwelli_iphion/si3d_iphione_treadwelli_iphion_web.glb"
+    }
+  }
+}

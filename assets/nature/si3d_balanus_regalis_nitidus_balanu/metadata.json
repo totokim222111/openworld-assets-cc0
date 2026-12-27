@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_balanus_regalis_nitidus_balanu",
+  "name": "Balanus regalis nitidus",
+  "name_ko": "Balanus regalis nitidus (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Balanus regalis nitidus).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Balanus regalis nitidus).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:46be18c2-1f0d-49b5-8457-721d248acdfb/Balanus_regalis_nitidus-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Balanus regalis nitidus' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Balanus regalis nitidus' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 85672,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0306,
+        0,
+        -0.0266
+      ],
+      "max": [
+        0.0306,
+        0.0667,
+        0.0266
+      ],
+      "size": [
+        0.0612,
+        0.0667,
+        0.0532
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,181,844 B (150,000 tris) -> WEB 1,022,744 B (34,999 tris, meshopt) / VR 401,876 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "548a2fa54e47c1a885532328b1b56cff320ee78a1542f5920ca13d7ed30d47ce",
+  "downloaded_at": "2026-12-27T15:49:56Z",
+  "verified_at": "2026-12-27T15:49:56Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_balanus_regalis_nitidus_balanu/preview.png",
+  "turntable_image": "assets/nature/si3d_balanus_regalis_nitidus_balanu/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 13060,
+      "vertices": 1531,
+      "triangles": 2997,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "91c2fbce32e9100d496b24212d56c8f524ac79dcef348da3145df0aa5534c7a3",
+      "repo_file": "assets/nature/si3d_balanus_regalis_nitidus_balanu/si3d_balanus_regalis_nitidus_balanu_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_balanus_regalis_nitidus_balanu/si3d_balanus_regalis_nitidus_balanu_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1675088,
+      "vertices": 60385,
+      "triangles": 99998,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "ade9307911ec389b00987e3eedfa2c12163c73767b847584d3b37b2e349bcc98"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2240232,
+      "vertices": 85670,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "1a72a8c267a5656e440e78e3356a04863e04ac974526acdb786ff48b0c49fe20"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 2181844,
+      "vertices": 85672,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "548a2fa54e47c1a885532328b1b56cff320ee78a1542f5920ca13d7ed30d47ce"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 401876,
+      "vertices": 10143,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "7079db3844af427ef4768aba26bed590f7abe6204386a27fcb746bd41f4b185b",
+      "repo_file": "assets/nature/si3d_balanus_regalis_nitidus_balanu/si3d_balanus_regalis_nitidus_balanu_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_balanus_regalis_nitidus_balanu/si3d_balanus_regalis_nitidus_balanu_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1022744,
+      "vertices": 25352,
+      "triangles": 34999,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "f2bd249beed70306fe3e3da7bef96fdfa73d4ff85b23d27ac1780f49e19c2fac",
+      "repo_file": "assets/nature/si3d_balanus_regalis_nitidus_balanu/si3d_balanus_regalis_nitidus_balanu_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_balanus_regalis_nitidus_balanu/si3d_balanus_regalis_nitidus_balanu_web.glb"
+    }
+  }
+}

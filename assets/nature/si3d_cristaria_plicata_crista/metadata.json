@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_cristaria_plicata_crista",
+  "name": "Cristaria plicata",
+  "name_ko": "Cristaria plicata (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Cristaria plicata).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Cristaria plicata).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:13924473-268f-4596-83fd-73ca16516a0d/Cristaria_plicata-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Cristaria plicata' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Cristaria plicata' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 76948,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0559,
+        0,
+        -0.0142
+      ],
+      "max": [
+        0.0559,
+        0.1615,
+        0.0142
+      ],
+      "size": [
+        0.1118,
+        0.1615,
+        0.0283
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 925,640 B (150,000 tris) -> WEB 556,836 B (35,000 tris, meshopt) / VR 219,512 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "e30f5f174e8137985156e7f9a1ca039d09fcc97e1a8729d95fb322dde5ad01ee",
+  "downloaded_at": "2026-12-27T15:22:21Z",
+  "verified_at": "2026-12-27T15:22:21Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_cristaria_plicata_crista/preview.png",
+  "turntable_image": "assets/nature/si3d_cristaria_plicata_crista/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 11432,
+      "vertices": 1502,
+      "triangles": 3000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "00a4fed955e7367b9c2fe52df0f13b46b429aa42d1306bead1b77d0a8593195c",
+      "repo_file": "assets/nature/si3d_cristaria_plicata_crista/si3d_cristaria_plicata_crista_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_cristaria_plicata_crista/si3d_cristaria_plicata_crista_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 693752,
+      "vertices": 51910,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "291a264bc5ea7b5630e5ddb652ce9bb6859c21d1b543c4ee640855c95ea080cd"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1043520,
+      "vertices": 76948,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "42dbb116c27ac323e86c6a07e1492421a6da659a99e187075f709dbb9d2f952d"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 925640,
+      "vertices": 76948,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "e30f5f174e8137985156e7f9a1ca039d09fcc97e1a8729d95fb322dde5ad01ee"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 219512,
+      "vertices": 7037,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "8a834d6aa4753a8de247ffdbbd382b6693cd6eb434c3f77ca2c97704a8b48066",
+      "repo_file": "assets/nature/si3d_cristaria_plicata_crista/si3d_cristaria_plicata_crista_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_cristaria_plicata_crista/si3d_cristaria_plicata_crista_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 556836,
+      "vertices": 19130,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "f123e01953c8dda5b5cca1c81b417baf565b6a4c91d488bd8d3c840a087afd82",
+      "repo_file": "assets/nature/si3d_cristaria_plicata_crista/si3d_cristaria_plicata_crista_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_cristaria_plicata_crista/si3d_cristaria_plicata_crista_web.glb"
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_macellicephaloides_alvini_macell",
+  "name": "Macellicephaloides alvini",
+  "name_ko": "Macellicephaloides alvini (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Macellicephaloides alvini).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Macellicephaloides alvini).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:5c0a3c96-28f9-4a6c-9edc-19ad74b6804c/Macellicephaloides_alvini-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Macellicephaloides alvini' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Macellicephaloides alvini' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 118200,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.1315,
+        0,
+        -1.094
+      ],
+      "max": [
+        1.1315,
+        6.332,
+        1.094
+      ],
+      "size": [
+        2.2629,
+        6.332,
+        2.188
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 3,264,040 B (150,000 tris) -> WEB 1,636,840 B (34,988 tris, meshopt) / VR 871,600 B (22,662 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "e9570e2fb121477d6df54b3566e31a3dce9fea400f8176a76d22b51d245c5d27",
+  "downloaded_at": "2026-12-27T15:53:03Z",
+  "verified_at": "2026-12-27T15:53:03Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_macellicephaloides_alvini_macell/preview.png",
+  "turntable_image": "assets/nature/si3d_macellicephaloides_alvini_macell/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 14956,
+      "vertices": 1445,
+      "triangles": 2992,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "fa88cfbaf9a98f3e604f4809723145ba398227cfc128ddcacfb604863991b4bc",
+      "repo_file": "assets/nature/si3d_macellicephaloides_alvini_macell/si3d_macellicephaloides_alvini_macell_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_macellicephaloides_alvini_macell/si3d_macellicephaloides_alvini_macell_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2811588,
+      "vertices": 88780,
+      "triangles": 99982,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "75067dbb4b66d6841632c5362563bd2e581bf98104b30e03f10cb872c505940b"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 3150864,
+      "vertices": 118200,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "3ccb00f9c8ff22cd80dcb74c06a01eedbbf478aa95b99283a6d7f7d199950fcb"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 3264040,
+      "vertices": 118200,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "e9570e2fb121477d6df54b3566e31a3dce9fea400f8176a76d22b51d245c5d27"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 871600,
+      "vertices": 32196,
+      "triangles": 22662,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "9116f6f88629ed6ff79c8d545f1911a5cef3e8f25e482fed6612550e06f7393b",
+      "repo_file": "assets/nature/si3d_macellicephaloides_alvini_macell/si3d_macellicephaloides_alvini_macell_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_macellicephaloides_alvini_macell/si3d_macellicephaloides_alvini_macell_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1636840,
+      "vertices": 42690,
+      "triangles": 34988,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "e95354d8713e0c326dbe85824af929e8c7879cd0613acdba217ae3f932007468",
+      "repo_file": "assets/nature/si3d_macellicephaloides_alvini_macell/si3d_macellicephaloides_alvini_macell_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_macellicephaloides_alvini_macell/si3d_macellicephaloides_alvini_macell_web.glb"
+    }
+  }
+}

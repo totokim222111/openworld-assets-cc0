@@ -1,0 +1,163 @@
+{
+  "asset_id": "ph_hdri_wide_street_01",
+  "name": "Wide Street 01 360° HDRI Environment",
+  "name_ko": "Wide Street 01 360° HDRI 환경광 (CC0)",
+  "description": "Official Poly Haven CC0 360-degree HDRI environment map (outdoor, urban, midday, clear). Includes lossless 1K .hdr on NAS + ACES sky-orb GLB for Three.js/WebXR.",
+  "description_ko": "Poly Haven 공식 CC0 360도 HDRI 환경광 (Wide Street 01, outdoor, urban, midday, clear). 무손실 .hdr 및 Three.js용 360° 프리뷰 GLB 포함.",
+  "category": "hdri",
+  "subcategory": "outdoor",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Sergej Majboroda",
+  "source_url": "https://polyhaven.com/a/wide_street_01",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/wide_street_01_1k.hdr",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://polyhaven.com/license",
+  "copyright_notice": "'Wide Street 01 360° HDRI Environment' by Sergej Majboroda via Poly Haven (https://polyhaven.com/a/wide_street_01) — CC0 1.0 Universal (https://polyhaven.com/license). No attribution required; credited for provenance.",
+  "attribution": "'Wide Street 01 360° HDRI Environment' by Sergej Majboroda via Poly Haven (https://polyhaven.com/a/wide_street_01) — CC0 1.0 Universal (https://polyhaven.com/license). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "HDR/GLB",
+    "vertices": 4354,
+    "triangles": 8704,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8491,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8491,
+        1.6983,
+        0.85
+      ],
+      "size": [
+        1.6983,
+        1.6983,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,474,393 B (8,704 tris) -> WEB 316,948 B (8,704 tris, meshopt) / VR 315,076 B (8,704 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "7f1d096001e9d206a7ad03666049af5c5705ba800337eb2bd35c1a31e3625d36",
+  "downloaded_at": "2026-12-27T14:46:27Z",
+  "verified_at": "2026-12-27T14:46:27Z",
+  "tags": [
+    "polyhaven",
+    "city",
+    "lighting",
+    "스카이박스",
+    "urban",
+    "high contrast",
+    "asphalt",
+    "backplates",
+    "환경광",
+    "skybox",
+    "street",
+    "outdoor",
+    "hdri",
+    "road",
+    "environment",
+    "midday",
+    "clear",
+    "cc0",
+    "sun",
+    "natural light"
+  ],
+  "preview_image": "assets/hdri/ph_hdri_wide_street_01/preview.png",
+  "turntable_image": "assets/hdri/ph_hdri_wide_street_01/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10624,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4b1a99711206c1b1f13980ac1383c0a72c9f95881f23adf8d87fc7028fd0c962",
+      "repo_file": "assets/hdri/ph_hdri_wide_street_01/ph_hdri_wide_street_01_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/hdri/ph_hdri_wide_street_01/ph_hdri_wide_street_01_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 884024,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "dadadaa0f2275c6bf9db97edf1860714495a86d5943f0024b57fc695b9e8f7d8"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1239748,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "6bf1a04aba31cbde6e00ba0580ca2edbb158555b3a1f05b4cca55d33bba4c1b7"
+    },
+    "SOURCE": {
+      "format": "HDR",
+      "file_size": 1474393,
+      "vertices": 4354,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "7f1d096001e9d206a7ad03666049af5c5705ba800337eb2bd35c1a31e3625d36"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 315076,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "405f4d34b0620b3c68a5c03d1eb20348e2dffd1cf1d8a7af64f4e7b14718623e",
+      "repo_file": "assets/hdri/ph_hdri_wide_street_01/ph_hdri_wide_street_01_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/hdri/ph_hdri_wide_street_01/ph_hdri_wide_street_01_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 316948,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "ca7ec414a773dcfec7bda52e6018295de68369241e6db5c93a67346434ad873a",
+      "repo_file": "assets/hdri/ph_hdri_wide_street_01/ph_hdri_wide_street_01_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/hdri/ph_hdri_wide_street_01/ph_hdri_wide_street_01_web.glb"
+    }
+  }
+}

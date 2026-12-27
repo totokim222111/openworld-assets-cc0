@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_brania_wellfleetensis_brania",
+  "name": "Brania wellfleetensis",
+  "name_ko": "Brania wellfleetensis (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Brania wellfleetensis).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Brania wellfleetensis).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:0e92fcf2-e7f2-4896-932c-fa716ff5eccd/Brania_wellfleetensis-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Brania wellfleetensis' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Brania wellfleetensis' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 105828,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.4026,
+        0,
+        -0.487
+      ],
+      "max": [
+        0.4026,
+        2.3335,
+        0.487
+      ],
+      "size": [
+        0.8052,
+        2.3335,
+        0.974
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,795,912 B (150,000 tris) -> WEB 1,396,516 B (34,996 tris, meshopt) / VR 556,428 B (12,506 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "cf282347e7fe84d027bf6528103db666afd2fac5c836363ed2095d65e411b5ac",
+  "downloaded_at": "2026-12-27T15:16:41Z",
+  "verified_at": "2026-12-27T15:16:41Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_brania_wellfleetensis_brania/preview.png",
+  "turntable_image": "assets/nature/si3d_brania_wellfleetensis_brania/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 14788,
+      "vertices": 1470,
+      "triangles": 2988,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "095e42be9ff3f1e0461bd3487e1d199324954fb5ccd7ecc0d3e58f4c15857f1f",
+      "repo_file": "assets/nature/si3d_brania_wellfleetensis_brania/si3d_brania_wellfleetensis_brania_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_brania_wellfleetensis_brania/si3d_brania_wellfleetensis_brania_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2352212,
+      "vertices": 78717,
+      "triangles": 99986,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "1e4adae100fd1e1dd5a9bfd9f98989707b15375ad5467c852acef558836dca3a"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2752224,
+      "vertices": 105827,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "e5d6ed1a48fc0413e4a45fa3b7263818530d9e56ebd3b138f6105a498dc09bdb"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 2795912,
+      "vertices": 105828,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "cf282347e7fe84d027bf6528103db666afd2fac5c836363ed2095d65e411b5ac"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 556428,
+      "vertices": 17665,
+      "triangles": 12506,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "efcb822560c4c6a18e33004079a402864bf566f8e613932b4ba36f6da77a5513",
+      "repo_file": "assets/nature/si3d_brania_wellfleetensis_brania/si3d_brania_wellfleetensis_brania_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_brania_wellfleetensis_brania/si3d_brania_wellfleetensis_brania_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1396516,
+      "vertices": 36169,
+      "triangles": 34996,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "9bf1ee784854f2f51dc5c6efcdaa1705a71d0d0d951501ee06a6106d42bd0196",
+      "repo_file": "assets/nature/si3d_brania_wellfleetensis_brania/si3d_brania_wellfleetensis_brania_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_brania_wellfleetensis_brania/si3d_brania_wellfleetensis_brania_web.glb"
+    }
+  }
+}

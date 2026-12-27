@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_callonaia_duprei_callon",
+  "name": "Callonaia duprei",
+  "name_ko": "Callonaia duprei (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Callonaia duprei).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Callonaia duprei).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:4953b98b-ec7d-4401-8fc3-e6091b08c0dc/Callonaia_duprei-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Callonaia duprei' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Callonaia duprei' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 78846,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0257,
+        0,
+        -0.0325
+      ],
+      "max": [
+        0.0257,
+        0.0245,
+        0.0325
+      ],
+      "size": [
+        0.0513,
+        0.0245,
+        0.0651
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,104,632 B (150,000 tris) -> WEB 619,592 B (35,000 tris, meshopt) / VR 253,464 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "1c93a7cfd5d36034d2ad253ff49a20a07b9d187875a13d9bf46bf208febe19c5",
+  "downloaded_at": "2026-12-27T15:39:33Z",
+  "verified_at": "2026-12-27T15:39:33Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_callonaia_duprei_callon/preview.png",
+  "turntable_image": "assets/nature/si3d_callonaia_duprei_callon/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 11664,
+      "vertices": 1502,
+      "triangles": 3000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "93b16b37b8255599b03c2de4cc1e553bcf838e363ccc6bd9c37d482cae1b79f5",
+      "repo_file": "assets/nature/si3d_callonaia_duprei_callon/si3d_callonaia_duprei_callon_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_callonaia_duprei_callon/si3d_callonaia_duprei_callon_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 788648,
+      "vertices": 53752,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "5ab7d5df1e7ebb6ff675a3a31ae109f0e3b627135840450b66a4ec907d1c6311"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1213372,
+      "vertices": 78844,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "6846a8e4b5102921f78269fc77be2992b6f9353d5b73f87f998e8a6953712e6d"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1104632,
+      "vertices": 78846,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "1c93a7cfd5d36034d2ad253ff49a20a07b9d187875a13d9bf46bf208febe19c5"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 253464,
+      "vertices": 8162,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "a094d9034f1025710182a1b17273f6613e835381dfc65f82690df48caa7cbb3d",
+      "repo_file": "assets/nature/si3d_callonaia_duprei_callon/si3d_callonaia_duprei_callon_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_callonaia_duprei_callon/si3d_callonaia_duprei_callon_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 619592,
+      "vertices": 20766,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "697324540647da87f50d5966b8383665881df48e794a5733f80807f0ef4112f0",
+      "repo_file": "assets/nature/si3d_callonaia_duprei_callon/si3d_callonaia_duprei_callon_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_callonaia_duprei_callon/si3d_callonaia_duprei_callon_web.glb"
+    }
+  }
+}

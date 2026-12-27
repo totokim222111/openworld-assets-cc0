@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_canis_dirus_leidy_canis_",
+  "name": "Canis dirus Leidy",
+  "name_ko": "Canis dirus Leidy (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Canis dirus Leidy).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Canis dirus Leidy).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:6796319b-6445-435f-994b-2f40fd8d08e4/Canis_dirus_Leidy-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Canis dirus Leidy' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Canis dirus Leidy' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 83639,
+    "triangles": 149998,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.1215,
+        0,
+        -0.0524
+      ],
+      "max": [
+        0.1215,
+        0.1943,
+        0.0524
+      ],
+      "size": [
+        0.2429,
+        0.1943,
+        0.1049
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,880,924 B (149,998 tris) -> WEB 875,524 B (35,000 tris, meshopt) / VR 341,552 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "4e960c67e48e4c32236be18abe4badebd43fd51a2162253dae91c6aee0402d7a",
+  "downloaded_at": "2026-12-27T15:32:12Z",
+  "verified_at": "2026-12-27T15:32:12Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_canis_dirus_leidy_canis_/preview.png",
+  "turntable_image": "assets/nature/si3d_canis_dirus_leidy_canis_/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 12256,
+      "vertices": 1497,
+      "triangles": 2998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "37fd909c4974a79246c0b2693ab04c2c8ed329dba20087e174556731378c47e0",
+      "repo_file": "assets/nature/si3d_canis_dirus_leidy_canis_/si3d_canis_dirus_leidy_canis__collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_canis_dirus_leidy_canis_/si3d_canis_dirus_leidy_canis__collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1352960,
+      "vertices": 58456,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "ea0e1e00bfabc6ddebaed2f53d0c135cc418f2adca3e30757d47728e65455939"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1954972,
+      "vertices": 83637,
+      "triangles": 149998,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "0a97f4c5deeb70b697b85c127273d11ba445660bc92fad972f3491c974d6c0f8"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1880924,
+      "vertices": 83639,
+      "triangles": 149998,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "4e960c67e48e4c32236be18abe4badebd43fd51a2162253dae91c6aee0402d7a"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 341552,
+      "vertices": 9409,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "646ab15f77a161cff46bdb21c89584190bd481b57dbc6f1effeb9aec111f7225",
+      "repo_file": "assets/nature/si3d_canis_dirus_leidy_canis_/si3d_canis_dirus_leidy_canis__vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_canis_dirus_leidy_canis_/si3d_canis_dirus_leidy_canis__vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 875524,
+      "vertices": 24150,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "eccd2789dca2d944c690fb2b369897d3a1b0138332cf4e93ba1c9563cd401208",
+      "repo_file": "assets/nature/si3d_canis_dirus_leidy_canis_/si3d_canis_dirus_leidy_canis__web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_canis_dirus_leidy_canis_/si3d_canis_dirus_leidy_canis__web.glb"
+    }
+  }
+}

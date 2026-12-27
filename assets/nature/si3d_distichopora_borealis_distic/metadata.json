@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_distichopora_borealis_distic",
+  "name": "Distichopora borealis",
+  "name_ko": "Distichopora borealis (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Distichopora borealis).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Distichopora borealis).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:09bf7376-fdc1-4693-bccd-80e90754d7f5/usnm_1122878-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Distichopora borealis' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Distichopora borealis' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 86569,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0364,
+        0,
+        -0.0258
+      ],
+      "max": [
+        0.0364,
+        0.0542,
+        0.0258
+      ],
+      "size": [
+        0.0729,
+        0.0542,
+        0.0515
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,064,932 B (150,000 tris) -> WEB 974,120 B (34,998 tris, meshopt) / VR 378,492 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "7da2db36807b39b9a312736c64047a931a82c974464eba21a9f45063f27b6361",
+  "downloaded_at": "2026-12-27T15:51:00Z",
+  "verified_at": "2026-12-27T15:51:00Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_distichopora_borealis_distic/preview.png",
+  "turntable_image": "assets/nature/si3d_distichopora_borealis_distic/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 11864,
+      "vertices": 1500,
+      "triangles": 2998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "e28cb6932282db28b9c63b7c857774e1229c4348c50f00d7f78cc7511d09c623",
+      "repo_file": "assets/nature/si3d_distichopora_borealis_distic/si3d_distichopora_borealis_distic_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_distichopora_borealis_distic/si3d_distichopora_borealis_distic_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1535296,
+      "vertices": 61195,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "9b2d10b2ec026f87b0108ecc9f126fca60de5abaf954b85e67e312c5fe25062b"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2142692,
+      "vertices": 86557,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "40848ef36681fc1be6082c4d4e81ab14fcd311dbb613eade3dfe3f5358a26096"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 2064932,
+      "vertices": 86569,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "7da2db36807b39b9a312736c64047a931a82c974464eba21a9f45063f27b6361"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 378492,
+      "vertices": 10105,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "5110895e23f911218e1422294b879e1f1d0863972034233afd2293363da74c74",
+      "repo_file": "assets/nature/si3d_distichopora_borealis_distic/si3d_distichopora_borealis_distic_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_distichopora_borealis_distic/si3d_distichopora_borealis_distic_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 974120,
+      "vertices": 25698,
+      "triangles": 34998,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "1a1ed955e9f97833afcfc17aac887967f8d6221dd6fd4d9820238d4819414c46",
+      "repo_file": "assets/nature/si3d_distichopora_borealis_distic/si3d_distichopora_borealis_distic_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_distichopora_borealis_distic/si3d_distichopora_borealis_distic_web.glb"
+    }
+  }
+}

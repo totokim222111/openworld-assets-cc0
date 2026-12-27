@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_diplodon_perfragilis_diplod",
+  "name": "Diplodon perfragilis",
+  "name_ko": "Diplodon perfragilis (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Diplodon perfragilis).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Diplodon perfragilis).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:9a8242ee-e1bd-4659-bde3-fc294d7d85eb/Diplodon_perfragilis-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Diplodon perfragilis' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Diplodon perfragilis' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 77881,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0199,
+        0,
+        -0.0053
+      ],
+      "max": [
+        0.0199,
+        0.0321,
+        0.0053
+      ],
+      "size": [
+        0.0399,
+        0.0321,
+        0.0106
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 884,716 B (150,000 tris) -> WEB 561,360 B (35,000 tris, meshopt) / VR 230,044 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "206157e9bd3decfc6e027e90e2f13b4fc1a1ddec3a3a53a9a7f3d63b2be915ba",
+  "downloaded_at": "2026-12-27T15:39:08Z",
+  "verified_at": "2026-12-27T15:39:08Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_diplodon_perfragilis_diplod/preview.png",
+  "turntable_image": "assets/nature/si3d_diplodon_perfragilis_diplod/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 11484,
+      "vertices": 1502,
+      "triangles": 3000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "38b90ce9977d62599f29959c1dcccb5e996e90be84dca84963052dee773d8434",
+      "repo_file": "assets/nature/si3d_diplodon_perfragilis_diplod/si3d_diplodon_perfragilis_diplod_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_diplodon_perfragilis_diplod/si3d_diplodon_perfragilis_diplod_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 638808,
+      "vertices": 52801,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "9a0aaa43d4a95a06e62f343df8ecab16f7d0c7ba94bfb01ffae3efcce8ac3c1f"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 996624,
+      "vertices": 77881,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "5360e18326d12ec44eeb40a05dd49efc18d7b8cb5432bdd5207fca270655e391"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 884716,
+      "vertices": 77881,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "206157e9bd3decfc6e027e90e2f13b4fc1a1ddec3a3a53a9a7f3d63b2be915ba"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 230044,
+      "vertices": 7592,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "5fdeab1ce6bc9252ca5ec18c84fdfdd19d8874e3034fe6c2f9341bfdaae317c7",
+      "repo_file": "assets/nature/si3d_diplodon_perfragilis_diplod/si3d_diplodon_perfragilis_diplod_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_diplodon_perfragilis_diplod/si3d_diplodon_perfragilis_diplod_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 561360,
+      "vertices": 19887,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "a3bfc65043028f368f8a106a8509996d48e83d6bd352d8da0d5f004d6c3ac57a",
+      "repo_file": "assets/nature/si3d_diplodon_perfragilis_diplod/si3d_diplodon_perfragilis_diplod_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_diplodon_perfragilis_diplod/si3d_diplodon_perfragilis_diplod_web.glb"
+    }
+  }
+}

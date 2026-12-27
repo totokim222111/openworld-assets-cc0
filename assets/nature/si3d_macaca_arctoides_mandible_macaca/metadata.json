@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_macaca_arctoides_mandible_macaca",
+  "name": "Macaca arctoides: Mandible",
+  "name_ko": "Macaca arctoides: Mandible (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Macaca arctoides: Mandible).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Macaca arctoides: Mandible).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:54e9ab64-5bb8-44a2-bbdc-5d4b2db8166b/USNM256825_mandible_-300-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Macaca arctoides: Mandible' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Macaca arctoides: Mandible' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 113105,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -37.7273,
+        0,
+        -49.0623
+      ],
+      "max": [
+        37.7273,
+        51.8264,
+        49.0623
+      ],
+      "size": [
+        75.4547,
+        51.8264,
+        98.1246
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,558,000 B (150,000 tris) -> WEB 992,952 B (34,992 tris, meshopt) / VR 601,792 B (19,560 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "dca00ef1b85431bfd9a2bbf46024a4554c3c70871dd20e8f8b3e1ddfac67502e",
+  "downloaded_at": "2026-12-27T14:47:34Z",
+  "verified_at": "2026-12-27T14:47:34Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_macaca_arctoides_mandible_macaca/preview.png",
+  "turntable_image": "assets/nature/si3d_macaca_arctoides_mandible_macaca/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 18808,
+      "vertices": 1101,
+      "triangles": 2802,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "699fc05993d1828b27547124ace65af9bb620ae21ee26763e3f41b5686a0ef61",
+      "repo_file": "assets/nature/si3d_macaca_arctoides_mandible_macaca/si3d_macaca_arctoides_mandible_macaca_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_macaca_arctoides_mandible_macaca/si3d_macaca_arctoides_mandible_macaca_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 985880,
+      "vertices": 86304,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "5e6b213e819178a6f237c6f93b541953a6caeea8054b99405c7953307e21c513"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1505036,
+      "vertices": 113105,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "a7a34525ac15e265bc5af82182e0888baf8fb325a99089585092aff2e4ef022f"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1558000,
+      "vertices": 113105,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "dca00ef1b85431bfd9a2bbf46024a4554c3c70871dd20e8f8b3e1ddfac67502e"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 601792,
+      "vertices": 25764,
+      "triangles": 19560,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "947387a7b0c7d56fbcdabd1996740d7c30de1f39f53037e18d7555c2ade20e50",
+      "repo_file": "assets/nature/si3d_macaca_arctoides_mandible_macaca/si3d_macaca_arctoides_mandible_macaca_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_macaca_arctoides_mandible_macaca/si3d_macaca_arctoides_mandible_macaca_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 992952,
+      "vertices": 39200,
+      "triangles": 34992,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "b7f30684e237bf783cffd72529d19f7080a450ae3b261f9095c0f7bd46a0e4f6",
+      "repo_file": "assets/nature/si3d_macaca_arctoides_mandible_macaca/si3d_macaca_arctoides_mandible_macaca_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_macaca_arctoides_mandible_macaca/si3d_macaca_arctoides_mandible_macaca_web.glb"
+    }
+  }
+}

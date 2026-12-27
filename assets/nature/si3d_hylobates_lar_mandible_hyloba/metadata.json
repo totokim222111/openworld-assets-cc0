@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_hylobates_lar_mandible_hyloba",
+  "name": "Hylobates lar: Mandible",
+  "name_ko": "Hylobates lar: Mandible (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Hylobates lar: Mandible).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Hylobates lar: Mandible).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:068e2461-0c76-4cf8-a117-d5ac1b633012/USNM253508_mandible_-200-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Hylobates lar: Mandible' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Hylobates lar: Mandible' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 102469,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -28.6956,
+        0,
+        -27.9021
+      ],
+      "max": [
+        28.6956,
+        22.4268,
+        27.9021
+      ],
+      "size": [
+        57.3912,
+        22.4268,
+        55.8043
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,089,280 B (150,000 tris) -> WEB 841,464 B (34,996 tris, meshopt) / VR 373,324 B (11,994 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "02aaf357deae87e26bf7bb3f24900c41bc279ed46c388308508b7727b0399b5f",
+  "downloaded_at": "2026-12-27T14:50:00Z",
+  "verified_at": "2026-12-27T14:50:00Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_hylobates_lar_mandible_hyloba/preview.png",
+  "turntable_image": "assets/nature/si3d_hylobates_lar_mandible_hyloba/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 15816,
+      "vertices": 1234,
+      "triangles": 2904,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "8ec991950e9e2908c84f1df8775b6fea95accabfa16d8ea5d46a3cb8957b718b",
+      "repo_file": "assets/nature/si3d_hylobates_lar_mandible_hyloba/si3d_hylobates_lar_mandible_hyloba_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_hylobates_lar_mandible_hyloba/si3d_hylobates_lar_mandible_hyloba_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 761776,
+      "vertices": 76071,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "498f28be27cb8d9be01f688a4dcff1b9d33a9b368c8e1afa0217e5c875277096"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1106320,
+      "vertices": 102469,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "73fc04c268d0b29a9fd377631343f5c3d7baa40a6abe178ce3b0df560d41bb98"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1089280,
+      "vertices": 102469,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "02aaf357deae87e26bf7bb3f24900c41bc279ed46c388308508b7727b0399b5f"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 373324,
+      "vertices": 14550,
+      "triangles": 11994,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "d05758f957d8b192596d701ebde1857c7e53a968bbfb65d080f7d5ff0134ceae",
+      "repo_file": "assets/nature/si3d_hylobates_lar_mandible_hyloba/si3d_hylobates_lar_mandible_hyloba_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_hylobates_lar_mandible_hyloba/si3d_hylobates_lar_mandible_hyloba_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 841464,
+      "vertices": 33460,
+      "triangles": 34996,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "1aab1f87a9330b6ff501fd23d2655ccf36e71dc974e05281b85f08e8dc761894",
+      "repo_file": "assets/nature/si3d_hylobates_lar_mandible_hyloba/si3d_hylobates_lar_mandible_hyloba_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_hylobates_lar_mandible_hyloba/si3d_hylobates_lar_mandible_hyloba_web.glb"
+    }
+  }
+}

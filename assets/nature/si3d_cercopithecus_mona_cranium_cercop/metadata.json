@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_cercopithecus_mona_cranium_cercop",
+  "name": "Cercopithecus mona: Cranium",
+  "name_ko": "Cercopithecus mona: Cranium (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Cercopithecus mona: Cranium).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Cercopithecus mona: Cranium).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:573b6e5f-3c66-478d-a6ac-6e3be2f81dc6/USNM480920_cranium_-600_dec-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Cercopithecus mona: Cranium' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Cercopithecus mona: Cranium' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 130580,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -34.4478,
+        0,
+        -53.5597
+      ],
+      "max": [
+        34.4478,
+        56.9172,
+        53.5597
+      ],
+      "size": [
+        68.8956,
+        56.9172,
+        107.1194
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 85.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,302,356 B (150,000 tris) -> WEB 1,482,128 B (42,770 tris, meshopt) / VR 1,247,540 B (42,744 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "c1cefc674c37242232611f9f56cfcb27cf0e741c3c7e4315c45580de0e3ebb27",
+  "downloaded_at": "2026-12-27T14:53:16Z",
+  "verified_at": "2026-12-27T14:53:16Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_cercopithecus_mona_cranium_cercop/preview.png",
+  "turntable_image": "assets/nature/si3d_cercopithecus_mona_cranium_cercop/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 21456,
+      "vertices": 896,
+      "triangles": 2930,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "8e48bb1957d93319e112c248f4954ab4d5a396a34bc3df8ad5a1e13c9175de21",
+      "repo_file": "assets/nature/si3d_cercopithecus_mona_cranium_cercop/si3d_cercopithecus_mona_cranium_cercop_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_cercopithecus_mona_cranium_cercop/si3d_cercopithecus_mona_cranium_cercop_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1536392,
+      "vertices": 101966,
+      "triangles": 99944,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "609f7932ffbeea40b858c951a73550a3f171554241297d9aa4ef7733f8f1120d"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2105988,
+      "vertices": 130580,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "afaf2e25f5dfd40ee3ac9783ed1ea94a42526fb6f93dc53935203b8e92b4249e"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 2302356,
+      "vertices": 130580,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "c1cefc674c37242232611f9f56cfcb27cf0e741c3c7e4315c45580de0e3ebb27"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1247540,
+      "vertices": 56276,
+      "triangles": 42744,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "6ac8fa748a6c134a6523f7a2221159a1d85132d3dfd8088f43e165123f5f4580",
+      "repo_file": "assets/nature/si3d_cercopithecus_mona_cranium_cercop/si3d_cercopithecus_mona_cranium_cercop_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_cercopithecus_mona_cranium_cercop/si3d_cercopithecus_mona_cranium_cercop_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1482128,
+      "vertices": 56289,
+      "triangles": 42770,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "d6715facc8e9e983238cac91cb282099bf14af13ecb1346f621dd0923d6ee654",
+      "repo_file": "assets/nature/si3d_cercopithecus_mona_cranium_cercop/si3d_cercopithecus_mona_cranium_cercop_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_cercopithecus_mona_cranium_cercop/si3d_cercopithecus_mona_cranium_cercop_web.glb"
+    }
+  }
+}

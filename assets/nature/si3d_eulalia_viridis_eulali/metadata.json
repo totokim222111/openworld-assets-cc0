@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_eulalia_viridis_eulali",
+  "name": "Eulalia viridis",
+  "name_ko": "Eulalia viridis (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Eulalia viridis).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Eulalia viridis).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:4c94533b-ffb3-47f9-82c1-3aef75504ba3/Eulalia_viridis-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Eulalia viridis' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Eulalia viridis' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 131829,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -2.5907,
+        0,
+        -2.6364
+      ],
+      "max": [
+        2.5907,
+        34.7903,
+        2.6364
+      ],
+      "size": [
+        5.1815,
+        34.7903,
+        5.2728
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 3,449,124 B (150,000 tris) -> WEB 1,749,568 B (34,996 tris, meshopt) / VR 1,152,728 B (32,864 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "9f6f08b995e99870cca41dd9563cb7a08df36ece1f734a41eacc4d680c404417",
+  "downloaded_at": "2026-12-27T15:17:09Z",
+  "verified_at": "2026-12-27T15:17:09Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_eulalia_viridis_eulali/preview.png",
+  "turntable_image": "assets/nature/si3d_eulalia_viridis_eulali/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 16816,
+      "vertices": 1281,
+      "triangles": 2922,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "6e9f0640ee7ad5f31216ed2a9a49924fb930f8ef59ad5ef8bdc1dbde895c31a6",
+      "repo_file": "assets/nature/si3d_eulalia_viridis_eulali/si3d_eulalia_viridis_eulali_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_eulalia_viridis_eulali/si3d_eulalia_viridis_eulali_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2911740,
+      "vertices": 100210,
+      "triangles": 99994,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "9f40d86f2588fea4417b6abdb2754525a4179cd96cf0bdd24a375c57e92720b7"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 3255632,
+      "vertices": 131829,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "a34305815ef54c8c5749c9962d962a1acf84b13e734e2b40043289a887037f86"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 3449124,
+      "vertices": 131829,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "9f6f08b995e99870cca41dd9563cb7a08df36ece1f734a41eacc4d680c404417"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1152728,
+      "vertices": 46308,
+      "triangles": 32864,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "2259684f20fce3802c6472661f0c4973e470f1b14afc5158435d8d64d4594bc6",
+      "repo_file": "assets/nature/si3d_eulalia_viridis_eulali/si3d_eulalia_viridis_eulali_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_eulalia_viridis_eulali/si3d_eulalia_viridis_eulali_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1749568,
+      "vertices": 48361,
+      "triangles": 34996,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "17003cc7f241b755bb18f68a622fde3b63802a2ca3e56dcec32c6b9e2ba4480e",
+      "repo_file": "assets/nature/si3d_eulalia_viridis_eulali/si3d_eulalia_viridis_eulali_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_eulalia_viridis_eulali/si3d_eulalia_viridis_eulali_web.glb"
+    }
+  }
+}

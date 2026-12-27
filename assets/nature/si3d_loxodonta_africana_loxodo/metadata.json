@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_loxodonta_africana_loxodo",
+  "name": "Loxodonta africana",
+  "name_ko": "Loxodonta africana (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Loxodonta africana).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Loxodonta africana).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:b5ce2c66-797c-4436-b32f-36bb5ccf7afa/Loxodonta_africana-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Loxodonta africana' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Loxodonta africana' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 78325,
+    "triangles": 149999,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0451,
+        0,
+        -0.0097
+      ],
+      "max": [
+        0.0451,
+        0.1102,
+        0.0097
+      ],
+      "size": [
+        0.0903,
+        0.1102,
+        0.0194
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,146,416 B (149,999 tris) -> WEB 631,364 B (35,000 tris, meshopt) / VR 246,464 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "cbe0db9bcb7ba8ed2e0f083ef0e1bde641ebdc0f42d4edc53f1569e1a032c753",
+  "downloaded_at": "2026-12-27T15:14:43Z",
+  "verified_at": "2026-12-27T15:14:43Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_loxodonta_africana_loxodo/preview.png",
+  "turntable_image": "assets/nature/si3d_loxodonta_africana_loxodo/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 11472,
+      "vertices": 1501,
+      "triangles": 2998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "3e002014495375f552cb8b7e993a0cee341f67ea7adf1fe520d8bd5354ca6bf6",
+      "repo_file": "assets/nature/si3d_loxodonta_africana_loxodo/si3d_loxodonta_africana_loxodo_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_loxodonta_africana_loxodo/si3d_loxodonta_africana_loxodo_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 840820,
+      "vertices": 53222,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "8028e928dd1ddc195f67fb002987d97f711ef9c7e7196fd983a1c66ccde0461d"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1260180,
+      "vertices": 78324,
+      "triangles": 149999,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "3be9085c21b7afc73965eba82278400b588c4260c04c007442b551171ac833a9"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1146416,
+      "vertices": 78325,
+      "triangles": 149999,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "cbe0db9bcb7ba8ed2e0f083ef0e1bde641ebdc0f42d4edc53f1569e1a032c753"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 246464,
+      "vertices": 7688,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "5882bd24a8765b551b61940951a9fa5a37daa5e4f76b8ff7ca45c095206c344b",
+      "repo_file": "assets/nature/si3d_loxodonta_africana_loxodo/si3d_loxodonta_africana_loxodo_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_loxodonta_africana_loxodo/si3d_loxodonta_africana_loxodo_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 631364,
+      "vertices": 20256,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "2667bead834134e22f6b14e797f473dc347da6baf3e569c9fd801dae69e41c83",
+      "repo_file": "assets/nature/si3d_loxodonta_africana_loxodo/si3d_loxodonta_africana_loxodo_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_loxodonta_africana_loxodo/si3d_loxodonta_africana_loxodo_web.glb"
+    }
+  }
+}

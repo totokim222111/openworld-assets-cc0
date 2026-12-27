@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_acropora_tutuilensis_acropo",
+  "name": "Acropora tutuilensis",
+  "name_ko": "Acropora tutuilensis (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Acropora tutuilensis).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Acropora tutuilensis).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:9bde7feb-4ee9-4d19-8ce8-b2574fc7b4fe/Acropora_tutuilensis-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Acropora tutuilensis' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Acropora tutuilensis' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 94560,
+    "triangles": 149999,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0519,
+        0,
+        -0.0472
+      ],
+      "max": [
+        0.0519,
+        0.0913,
+        0.0472
+      ],
+      "size": [
+        0.1038,
+        0.0913,
+        0.0945
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,527,708 B (149,999 tris) -> WEB 1,204,600 B (34,997 tris, meshopt) / VR 478,120 B (11,997 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "9e523a285f83b88e61df0b3050fa24f238abbbc3a5caecd4a4ba4247fc2970df",
+  "downloaded_at": "2026-12-27T15:25:17Z",
+  "verified_at": "2026-12-27T15:25:17Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_acropora_tutuilensis_acropo/preview.png",
+  "turntable_image": "assets/nature/si3d_acropora_tutuilensis_acropo/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 13684,
+      "vertices": 1478,
+      "triangles": 2998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4bd9a49466a407e903feb33b25dab699cae4863752afc4deaf8eddfe9f7ef64f",
+      "repo_file": "assets/nature/si3d_acropora_tutuilensis_acropo/si3d_acropora_tutuilensis_acropo_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_acropora_tutuilensis_acropo/si3d_acropora_tutuilensis_acropo_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1916396,
+      "vertices": 68427,
+      "triangles": 99999,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "511ac384a2fd468c5a8891d294114a2c9b7160271a75bdbfca5ca9f3560e466d"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2526136,
+      "vertices": 94560,
+      "triangles": 149999,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "0a7e9d8f222827543ad496513715dfb22fe3de34e01e35ff3e2ba49d212b91bd"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 2527708,
+      "vertices": 94560,
+      "triangles": 149999,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "9e523a285f83b88e61df0b3050fa24f238abbbc3a5caecd4a4ba4247fc2970df"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 478120,
+      "vertices": 12054,
+      "triangles": 11997,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "14ff0d642052221ada2587ea81e5b8d7daa8f9d24c9f52d410e534116dcded1c",
+      "repo_file": "assets/nature/si3d_acropora_tutuilensis_acropo/si3d_acropora_tutuilensis_acropo_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_acropora_tutuilensis_acropo/si3d_acropora_tutuilensis_acropo_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1204600,
+      "vertices": 29009,
+      "triangles": 34997,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "8e47b75758bfd019f66d4e19e273f32ae6d6f67b6afaee012204dfa69b59b905",
+      "repo_file": "assets/nature/si3d_acropora_tutuilensis_acropo/si3d_acropora_tutuilensis_acropo_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_acropora_tutuilensis_acropo/si3d_acropora_tutuilensis_acropo_web.glb"
+    }
+  }
+}

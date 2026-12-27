@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_echinopora_reflexa_echino",
+  "name": "Echinopora reflexa",
+  "name_ko": "Echinopora reflexa (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Echinopora reflexa).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Echinopora reflexa).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:9922a8a1-e0bd-4c72-8511-aaf633ef6c2f/resources/usnm_164-100k-2048_std_draco.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Echinopora reflexa' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Echinopora reflexa' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 56291,
+    "triangles": 100000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0998,
+        0,
+        -0.054
+      ],
+      "max": [
+        0.0998,
+        0.219,
+        0.054
+      ],
+      "size": [
+        0.1996,
+        0.219,
+        0.108
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,487,204 B (100,000 tris) -> WEB 1,014,792 B (35,000 tris, meshopt) / VR 373,268 B (11,998 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "60b3b5cffe61d152e7ec61b4a7360bc3bc44bc6165572d89fa0600035b7a8062",
+  "downloaded_at": "2026-12-27T14:45:44Z",
+  "verified_at": "2026-12-27T14:45:44Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_echinopora_reflexa_echino/preview.png",
+  "turntable_image": "assets/nature/si3d_echinopora_reflexa_echino/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 8640,
+      "vertices": 995,
+      "triangles": 1994,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d32bb3c94e20e55de5fee9a216b2c4e9ada32d5908310d90f0222106808fdbfc",
+      "repo_file": "assets/nature/si3d_echinopora_reflexa_echino/si3d_echinopora_reflexa_echino_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_echinopora_reflexa_echino/si3d_echinopora_reflexa_echino_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2145140,
+      "vertices": 56287,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "33847a5fc56693a06b6e86348473467dab4ab4b6b2f25a80dbc3a4fc95c721eb"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2541788,
+      "vertices": 56287,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "df6be5bf316b1fa2ce783f398579f740e0d789a621e208b499b8bbcae6331872"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 2487204,
+      "vertices": 56291,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "60b3b5cffe61d152e7ec61b4a7360bc3bc44bc6165572d89fa0600035b7a8062"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 373268,
+      "vertices": 8935,
+      "triangles": 11998,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "e07241f5bb7c0f42dd01409af9407a5ff7b5234a1eabdfc2b77d43892ff2d97e",
+      "repo_file": "assets/nature/si3d_echinopora_reflexa_echino/si3d_echinopora_reflexa_echino_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_echinopora_reflexa_echino/si3d_echinopora_reflexa_echino_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1014792,
+      "vertices": 22688,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "25fa31dcf85423cfaa78313e7369f6a345f893bdec2af0ef1fceb07cb759ec8d",
+      "repo_file": "assets/nature/si3d_echinopora_reflexa_echino/si3d_echinopora_reflexa_echino_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_echinopora_reflexa_echino/si3d_echinopora_reflexa_echino_web.glb"
+    }
+  }
+}

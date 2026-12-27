@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_cumberlandia_monodonta_cumber",
+  "name": "Cumberlandia monodonta",
+  "name_ko": "Cumberlandia monodonta (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Cumberlandia monodonta).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Cumberlandia monodonta).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:18071b26-b934-47d7-be91-ca1467eca797/Cumberlandia_monodonta-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Cumberlandia monodonta' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Cumberlandia monodonta' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 68404,
+    "triangles": 130130,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0336,
+        0,
+        -0.0848
+      ],
+      "max": [
+        0.0336,
+        0.0202,
+        0.0848
+      ],
+      "size": [
+        0.0673,
+        0.0202,
+        0.1696
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 961,008 B (130,130 tris) -> WEB 603,240 B (35,000 tris, meshopt) / VR 242,692 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "635479629897b5d2b148ab550dcabd3c1bef1d5739d54429b3c9f74629b3f8c4",
+  "downloaded_at": "2026-12-27T15:41:32Z",
+  "verified_at": "2026-12-27T15:41:32Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_cumberlandia_monodonta_cumber/preview.png",
+  "turntable_image": "assets/nature/si3d_cumberlandia_monodonta_cumber/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10028,
+      "vertices": 1302,
+      "triangles": 2600,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "184646925da1fd5643ad009fd54dde978451f2da083edc9355bad6f4e5016aa9",
+      "repo_file": "assets/nature/si3d_cumberlandia_monodonta_cumber/si3d_cumberlandia_monodonta_cumber_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_cumberlandia_monodonta_cumber/si3d_cumberlandia_monodonta_cumber_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 750308,
+      "vertices": 53269,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "84c386bfdb196fd8cc2b374dd19712da7c3dea26452dad9e98dfedc9ddb78779"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1057640,
+      "vertices": 68395,
+      "triangles": 130130,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "6947b71c19867a2544893e307af89dac841a2afd38600b7c2e115128c8aa72a4"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 961008,
+      "vertices": 68404,
+      "triangles": 130130,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "635479629897b5d2b148ab550dcabd3c1bef1d5739d54429b3c9f74629b3f8c4"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 242692,
+      "vertices": 7859,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "c25ef05f04826a7ac475cadebb3503c92c7dcf08fa169567b5dfeca7626e1df1",
+      "repo_file": "assets/nature/si3d_cumberlandia_monodonta_cumber/si3d_cumberlandia_monodonta_cumber_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_cumberlandia_monodonta_cumber/si3d_cumberlandia_monodonta_cumber_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 603240,
+      "vertices": 20395,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "5105370110b47ffbeeeef86dc67d35d89b754a3c157ec9d629c6cc2a4ca29bb4",
+      "repo_file": "assets/nature/si3d_cumberlandia_monodonta_cumber/si3d_cumberlandia_monodonta_cumber_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_cumberlandia_monodonta_cumber/si3d_cumberlandia_monodonta_cumber_web.glb"
+    }
+  }
+}

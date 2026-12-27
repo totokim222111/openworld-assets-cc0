@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_goniaster_tessellatus_gonias",
+  "name": "Goniaster tessellatus",
+  "name_ko": "Goniaster tessellatus (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Goniaster tessellatus).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Goniaster tessellatus).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:3ee61b79-2c99-425e-9d81-1b5f8da4c71f/Goniaster_tessellatus-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Goniaster tessellatus' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Goniaster tessellatus' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 87773,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0788,
+        0,
+        -0.0168
+      ],
+      "max": [
+        0.0788,
+        0.1511,
+        0.0168
+      ],
+      "size": [
+        0.1577,
+        0.1511,
+        0.0336
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,042,332 B (150,000 tris) -> WEB 980,192 B (34,996 tris, meshopt) / VR 386,316 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "3951cb2d8a50d512d17bc065220fed46b95c99628792c67d9e42ae782642ac91",
+  "downloaded_at": "2026-12-27T15:23:08Z",
+  "verified_at": "2026-12-27T15:23:08Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_goniaster_tessellatus_gonias/preview.png",
+  "turntable_image": "assets/nature/si3d_goniaster_tessellatus_gonias/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 13172,
+      "vertices": 1488,
+      "triangles": 2978,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "6f0a926b6b62e7282ad5e56a0331da69ca78f535bff07adedf3a74af7712ba7c",
+      "repo_file": "assets/nature/si3d_goniaster_tessellatus_gonias/si3d_goniaster_tessellatus_gonias_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_goniaster_tessellatus_gonias/si3d_goniaster_tessellatus_gonias_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1528484,
+      "vertices": 62373,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "10fb54e6b5867f37a4ae00acd728f87b50e02f2fd888406ccdb0013d0853e503"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2090856,
+      "vertices": 87773,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "ab117dc433b96e23b4edd2a4a7eaa9bfacb962f2b54971fe436ca9c8c30a8a25"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 2042332,
+      "vertices": 87773,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "3951cb2d8a50d512d17bc065220fed46b95c99628792c67d9e42ae782642ac91"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 386316,
+      "vertices": 10691,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "ab7ca312c11bb8cc6e6d4d6213786a2eeaf660de835b68a17cd4b7e6d55eb79e",
+      "repo_file": "assets/nature/si3d_goniaster_tessellatus_gonias/si3d_goniaster_tessellatus_gonias_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_goniaster_tessellatus_gonias/si3d_goniaster_tessellatus_gonias_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 980192,
+      "vertices": 26468,
+      "triangles": 34996,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "626a6a5a0ef4d5f805d5760e7cba54da361f16a2687e86730939df016688d743",
+      "repo_file": "assets/nature/si3d_goniaster_tessellatus_gonias/si3d_goniaster_tessellatus_gonias_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_goniaster_tessellatus_gonias/si3d_goniaster_tessellatus_gonias_web.glb"
+    }
+  }
+}

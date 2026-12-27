@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_aspidostoma_gigantea_aspido",
+  "name": "Aspidostoma gigantea",
+  "name_ko": "Aspidostoma gigantea (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Aspidostoma gigantea).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Aspidostoma gigantea).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:d5d45f1e-f302-453f-874f-330f7f497b2a/Aspidostoma_gigantea-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Aspidostoma gigantea' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Aspidostoma gigantea' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 93291,
+    "triangles": 149999,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0481,
+        0,
+        -0.0459
+      ],
+      "max": [
+        0.0481,
+        0.1113,
+        0.0459
+      ],
+      "size": [
+        0.0962,
+        0.1113,
+        0.0918
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 3,019,820 B (149,999 tris) -> WEB 1,353,092 B (35,000 tris, meshopt) / VR 501,236 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "fa43f8a4d6780f48b3e37edc338d04ff611ed86fb0c76649ed66b7ea05d722d5",
+  "downloaded_at": "2026-12-27T15:21:46Z",
+  "verified_at": "2026-12-27T15:21:46Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_aspidostoma_gigantea_aspido/preview.png",
+  "turntable_image": "assets/nature/si3d_aspidostoma_gigantea_aspido/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 14160,
+      "vertices": 1494,
+      "triangles": 2981,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "9edfe5ad7d908dc6505cde00a45c37f4f1d9a856d4ca1eef8583645bcbaaf78c",
+      "repo_file": "assets/nature/si3d_aspidostoma_gigantea_aspido/si3d_aspidostoma_gigantea_aspido_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_aspidostoma_gigantea_aspido/si3d_aspidostoma_gigantea_aspido_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2466984,
+      "vertices": 67531,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "1f68530c62356321139eb3691761bc08f71c162a6c04f322461bb6eefd7a6a74"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 3043592,
+      "vertices": 93290,
+      "triangles": 149999,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "d13cd72fcf848d71755d7401df6f3dd9a4db2e151435f142f3b673f881ec38cf"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 3019820,
+      "vertices": 93291,
+      "triangles": 149999,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "fa43f8a4d6780f48b3e37edc338d04ff611ed86fb0c76649ed66b7ea05d722d5"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 501236,
+      "vertices": 12175,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "bb838291c3d5308095c42919a1cd87cc40edf1f1684a09c48153350eff3d4626",
+      "repo_file": "assets/nature/si3d_aspidostoma_gigantea_aspido/si3d_aspidostoma_gigantea_aspido_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_aspidostoma_gigantea_aspido/si3d_aspidostoma_gigantea_aspido_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1353092,
+      "vertices": 29320,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "3141afa7d7c5067fbd5b0f1d97d12e516f39a5b1f3a19daeb86e3f48b0418872",
+      "repo_file": "assets/nature/si3d_aspidostoma_gigantea_aspido/si3d_aspidostoma_gigantea_aspido_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_aspidostoma_gigantea_aspido/si3d_aspidostoma_gigantea_aspido_web.glb"
+    }
+  }
+}

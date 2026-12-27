@@ -1,0 +1,163 @@
+{
+  "asset_id": "ph_hdri_wooden_studio_08",
+  "name": "Wooden Studio 08 360° HDRI Environment",
+  "name_ko": "Wooden Studio 08 360° HDRI 환경광 (CC0)",
+  "description": "Official Poly Haven CC0 360-degree HDRI environment map (studio, indoor, artificial light, urban). Includes lossless 1K .hdr on NAS + ACES sky-orb GLB for Three.js/WebXR.",
+  "description_ko": "Poly Haven 공식 CC0 360도 HDRI 환경광 (Wooden Studio 08, studio, indoor, artificial light, urban). 무손실 .hdr 및 Three.js용 360° 프리뷰 GLB 포함.",
+  "category": "hdri",
+  "subcategory": "studio",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Alexander Scholten",
+  "source_url": "https://polyhaven.com/a/wooden_studio_08",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/wooden_studio_08_1k.hdr",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://polyhaven.com/license",
+  "copyright_notice": "'Wooden Studio 08 360° HDRI Environment' by Alexander Scholten via Poly Haven (https://polyhaven.com/a/wooden_studio_08) — CC0 1.0 Universal (https://polyhaven.com/license). No attribution required; credited for provenance.",
+  "attribution": "'Wooden Studio 08 360° HDRI Environment' by Alexander Scholten via Poly Haven (https://polyhaven.com/a/wooden_studio_08) — CC0 1.0 Universal (https://polyhaven.com/license). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "HDR/GLB",
+    "vertices": 4354,
+    "triangles": 8704,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8491,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8491,
+        1.6983,
+        0.85
+      ],
+      "size": [
+        1.6983,
+        1.6983,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,527,987 B (8,704 tris) -> WEB 286,156 B (8,704 tris, meshopt) / VR 291,700 B (8,704 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "554f5fcee91e581b04d9e961f685aa858aa7e7862e3a2a762b219b9e33c66f93",
+  "downloaded_at": "2026-12-27T15:30:50Z",
+  "verified_at": "2026-12-27T15:30:50Z",
+  "tags": [
+    "polyhaven",
+    "lighting",
+    "스카이박스",
+    "urban",
+    "artificial light",
+    "high contrast",
+    "photo",
+    "wooden ceiling",
+    "black floor",
+    "medium contrast",
+    "환경광",
+    "skybox",
+    "indoor",
+    "lamp",
+    "hdri",
+    "rectangle",
+    "environment",
+    "studio",
+    "wood",
+    "cc0"
+  ],
+  "preview_image": "assets/hdri/ph_hdri_wooden_studio_08/preview.png",
+  "turntable_image": "assets/hdri/ph_hdri_wooden_studio_08/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10624,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4b1a99711206c1b1f13980ac1383c0a72c9f95881f23adf8d87fc7028fd0c962",
+      "repo_file": "assets/hdri/ph_hdri_wooden_studio_08/ph_hdri_wooden_studio_08_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/hdri/ph_hdri_wooden_studio_08/ph_hdri_wooden_studio_08_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 853232,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "39377f1429f88dc7e07ae3fb1a85f8da2f8bbe64f1209b6b841ee34cbf9b5a28"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1026484,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "1bb5d6c31a64d747967748c94da45c1c635b87b06d1cfa333b85757209355f97"
+    },
+    "SOURCE": {
+      "format": "HDR",
+      "file_size": 1527987,
+      "vertices": 4354,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "554f5fcee91e581b04d9e961f685aa858aa7e7862e3a2a762b219b9e33c66f93"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 291700,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "1a2335878f7d40ff95f120ef47e20a3769d44043be558555096347b1e5fa90cc",
+      "repo_file": "assets/hdri/ph_hdri_wooden_studio_08/ph_hdri_wooden_studio_08_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/hdri/ph_hdri_wooden_studio_08/ph_hdri_wooden_studio_08_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 286156,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "fb57ab00a52a5baffdbe858576225a0a3a1b37460b7f427393cbc863221dbdef",
+      "repo_file": "assets/hdri/ph_hdri_wooden_studio_08/ph_hdri_wooden_studio_08_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/hdri/ph_hdri_wooden_studio_08/ph_hdri_wooden_studio_08_web.glb"
+    }
+  }
+}

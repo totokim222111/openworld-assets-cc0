@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_chambardia_trapezia_chamba",
+  "name": "Chambardia trapezia",
+  "name_ko": "Chambardia trapezia (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Chambardia trapezia).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Chambardia trapezia).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:03f29153-ac34-4964-b346-7424c73340b4/Chambardia_trapezia-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Chambardia trapezia' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Chambardia trapezia' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 56511,
+    "triangles": 108702,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0272,
+        0,
+        -0.0061
+      ],
+      "max": [
+        0.0272,
+        0.0319,
+        0.0061
+      ],
+      "size": [
+        0.0545,
+        0.0319,
+        0.0122
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 735,196 B (108,702 tris) -> WEB 540,520 B (35,000 tris, meshopt) / VR 219,068 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "e761fa088c45c9dd9e42a10cde8383c99287f9d16899eeb303688549244babb3",
+  "downloaded_at": "2026-12-27T15:39:21Z",
+  "verified_at": "2026-12-27T15:39:21Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_chambardia_trapezia_chamba/preview.png",
+  "turntable_image": "assets/nature/si3d_chambardia_trapezia_chamba/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 8772,
+      "vertices": 1089,
+      "triangles": 2174,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "a3c6d1b85f9c5e2a19d57939e8a36c3a5377e43b3281e9c941fa491d1d5c19a3",
+      "repo_file": "assets/nature/si3d_chambardia_trapezia_chamba/si3d_chambardia_trapezia_chamba_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_chambardia_trapezia_chamba/si3d_chambardia_trapezia_chamba_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 596704,
+      "vertices": 52160,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "6b6491a9ee3db9fa3dc1b9694dd4897232f40993d50ee7ce13d31730377c58d9"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 818252,
+      "vertices": 56511,
+      "triangles": 108702,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "af0dd94234f93dcf18e64d77747722c6e570f8f6c38be188e8deae3f12230ce1"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 735196,
+      "vertices": 56511,
+      "triangles": 108702,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "e761fa088c45c9dd9e42a10cde8383c99287f9d16899eeb303688549244babb3"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 219068,
+      "vertices": 7292,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "63580588cf67d7b1f9c9cfa22ae1d5428b9c0af89387c0d122c8b1c4ea016580",
+      "repo_file": "assets/nature/si3d_chambardia_trapezia_chamba/si3d_chambardia_trapezia_chamba_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_chambardia_trapezia_chamba/si3d_chambardia_trapezia_chamba_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 540520,
+      "vertices": 19337,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "05925658fc5c7a353d99ab1bb96e71144cd64d402e0feb5feaf4b2d1b905feb0",
+      "repo_file": "assets/nature/si3d_chambardia_trapezia_chamba/si3d_chambardia_trapezia_chamba_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_chambardia_trapezia_chamba/si3d_chambardia_trapezia_chamba_web.glb"
+    }
+  }
+}

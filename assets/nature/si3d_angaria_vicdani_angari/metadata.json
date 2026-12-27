@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_angaria_vicdani_angari",
+  "name": "Angaria vicdani",
+  "name_ko": "Angaria vicdani (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Angaria vicdani).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Angaria vicdani).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:3cd0511e-c8cd-4e72-9568-a2e61edc40ce/Angaria_vicdani-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Angaria vicdani' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Angaria vicdani' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 90816,
+    "triangles": 149999,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0322,
+        0,
+        -0.0206
+      ],
+      "max": [
+        0.0322,
+        0.0639,
+        0.0206
+      ],
+      "size": [
+        0.0643,
+        0.0639,
+        0.0411
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,780,320 B (149,999 tris) -> WEB 932,300 B (34,999 tris, meshopt) / VR 382,048 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "b676699b3694642a43e6f5aa524c9ffad25d374810c1db5d206d8c13e48e5b1e",
+  "downloaded_at": "2026-12-27T15:28:08Z",
+  "verified_at": "2026-12-27T15:28:08Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_angaria_vicdani_angari/preview.png",
+  "turntable_image": "assets/nature/si3d_angaria_vicdani_angari/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 14048,
+      "vertices": 1498,
+      "triangles": 2994,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "34c6549c3f3607979998045476e66ea060680397da17a001f36c5efac61a38ec",
+      "repo_file": "assets/nature/si3d_angaria_vicdani_angari/si3d_angaria_vicdani_angari_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_angaria_vicdani_angari/si3d_angaria_vicdani_angari_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1305224,
+      "vertices": 65128,
+      "triangles": 99998,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "7eb54b582dac5342340c53b0890056977f4f0a4d72844aa212596eda9fabbb4e"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1830604,
+      "vertices": 90814,
+      "triangles": 149999,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "078edc4920ebd072ae68d224d273284d6f4c51d7e3b1e947dab1af892835362b"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1780320,
+      "vertices": 90816,
+      "triangles": 149999,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "b676699b3694642a43e6f5aa524c9ffad25d374810c1db5d206d8c13e48e5b1e"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 382048,
+      "vertices": 11357,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "5435c0d7c7f5b8ca167c4e2f9adf252475c00aece68abb7d2c3e85f5e4f0cb94",
+      "repo_file": "assets/nature/si3d_angaria_vicdani_angari/si3d_angaria_vicdani_angari_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_angaria_vicdani_angari/si3d_angaria_vicdani_angari_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 932300,
+      "vertices": 27977,
+      "triangles": 34999,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "d77b76769744c27d5207fa816f8dbe2d0e456635d2e0465e71acca4c5950940d",
+      "repo_file": "assets/nature/si3d_angaria_vicdani_angari/si3d_angaria_vicdani_angari_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_angaria_vicdani_angari/si3d_angaria_vicdani_angari_web.glb"
+    }
+  }
+}

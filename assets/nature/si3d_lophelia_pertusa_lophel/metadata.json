@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_lophelia_pertusa_lophel",
+  "name": "Lophelia pertusa",
+  "name_ko": "Lophelia pertusa (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Lophelia pertusa).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Lophelia pertusa).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:212a8c08-42e9-4895-803b-2bfc54e82c22/Lophelia_pertusa-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Lophelia pertusa' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Lophelia pertusa' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 90869,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0702,
+        0,
+        -0.0301
+      ],
+      "max": [
+        0.0702,
+        0.1475,
+        0.0301
+      ],
+      "size": [
+        0.1404,
+        0.1475,
+        0.0602
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,011,016 B (150,000 tris) -> WEB 999,040 B (34,998 tris, meshopt) / VR 402,348 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "fcdec8eb9d58bda0a96db78721746febce3b1615bc3533aa9af804e59810cff3",
+  "downloaded_at": "2026-12-27T15:27:36Z",
+  "verified_at": "2026-12-27T15:27:36Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_lophelia_pertusa_lophel/preview.png",
+  "turntable_image": "assets/nature/si3d_lophelia_pertusa_lophel/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 11900,
+      "vertices": 1499,
+      "triangles": 2998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "9a113bd0173376d048103c3dcc3a4da187c043b02a5f798c4ace03f5f24685ab",
+      "repo_file": "assets/nature/si3d_lophelia_pertusa_lophel/si3d_lophelia_pertusa_lophel_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_lophelia_pertusa_lophel/si3d_lophelia_pertusa_lophel_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1510352,
+      "vertices": 65200,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "8ba4a5560c34a41bacb3edec02e71ace64df1462f2260d1f667483ed378e052e"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2064204,
+      "vertices": 90859,
+      "triangles": 149996,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "0391a872bc6d6fcf34f385cba9d825d655b85d8c2fa986ba42548bb4a752d312"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 2011016,
+      "vertices": 90869,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "fcdec8eb9d58bda0a96db78721746febce3b1615bc3533aa9af804e59810cff3"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 402348,
+      "vertices": 11199,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "a3c24313066ca42f14eef876c55d2e6d54df5a5d3d95789ffed8f87031373367",
+      "repo_file": "assets/nature/si3d_lophelia_pertusa_lophel/si3d_lophelia_pertusa_lophel_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_lophelia_pertusa_lophel/si3d_lophelia_pertusa_lophel_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 999040,
+      "vertices": 27820,
+      "triangles": 34998,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "5a2d8a7ac5f96faad8c0c61f3b8fff7fd9284ad8eed718fafc3fa4ef8a1c460f",
+      "repo_file": "assets/nature/si3d_lophelia_pertusa_lophel/si3d_lophelia_pertusa_lophel_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_lophelia_pertusa_lophel/si3d_lophelia_pertusa_lophel_web.glb"
+    }
+  }
+}

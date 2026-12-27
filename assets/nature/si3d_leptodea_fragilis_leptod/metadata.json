@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_leptodea_fragilis_leptod",
+  "name": "Leptodea fragilis",
+  "name_ko": "Leptodea fragilis (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Leptodea fragilis).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Leptodea fragilis).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:0d724369-0093-4415-a9f7-1cc638718a0d/Leptodea_fragilis-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Leptodea fragilis' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Leptodea fragilis' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 17881,
+    "triangles": 33754,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0069,
+        0,
+        -0.0184
+      ],
+      "max": [
+        0.0069,
+        0.059,
+        0.0184
+      ],
+      "size": [
+        0.0138,
+        0.059,
+        0.0369
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 501,920 B (33,754 tris) -> WEB 477,240 B (33,754 tris, meshopt) / VR 206,284 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "86da2e2c36ae23f2afaeb592e060b4ec3d8edf0522bcde5208aff6ac5f46bfd2",
+  "downloaded_at": "2026-12-27T15:27:05Z",
+  "verified_at": "2026-12-27T15:27:05Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_leptodea_fragilis_leptod/preview.png",
+  "turntable_image": "assets/nature/si3d_leptodea_fragilis_leptod/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 3624,
+      "vertices": 339,
+      "triangles": 674,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d418c6e8c21f1269b9c466f0e45915178488899e68bab2c9330046929d0e5ad4",
+      "repo_file": "assets/nature/si3d_leptodea_fragilis_leptod/si3d_leptodea_fragilis_leptod_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_leptodea_fragilis_leptod/si3d_leptodea_fragilis_leptod_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 357116,
+      "vertices": 17881,
+      "triangles": 33754,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "a9d445c2e94bb79b537b54d0bca6191d9ed0b4e18377f19c14fb7bfa0e6f7bf8"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 530764,
+      "vertices": 17881,
+      "triangles": 33754,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "fe3eb21f4b6cd795af0adbcf6d73526cb0237f21acc6626f42395349d4665425"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 501920,
+      "vertices": 17881,
+      "triangles": 33754,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "86da2e2c36ae23f2afaeb592e060b4ec3d8edf0522bcde5208aff6ac5f46bfd2"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 206284,
+      "vertices": 6974,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "8360abc0220050e546c03137345ba0d7cd384e095ea7f45ebdd4c7c02500c7f8",
+      "repo_file": "assets/nature/si3d_leptodea_fragilis_leptod/si3d_leptodea_fragilis_leptod_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_leptodea_fragilis_leptod/si3d_leptodea_fragilis_leptod_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 477240,
+      "vertices": 17881,
+      "triangles": 33754,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "3da409285367e206fc9efb238295e055e0c4235095d5be43fc606551f87d97aa",
+      "repo_file": "assets/nature/si3d_leptodea_fragilis_leptod/si3d_leptodea_fragilis_leptod_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_leptodea_fragilis_leptod/si3d_leptodea_fragilis_leptod_web.glb"
+    }
+  }
+}

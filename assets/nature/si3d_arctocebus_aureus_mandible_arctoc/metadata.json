@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_arctocebus_aureus_mandible_arctoc",
+  "name": "Arctocebus aureus: Mandible",
+  "name_ko": "Arctocebus aureus: Mandible (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Arctocebus aureus: Mandible).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Arctocebus aureus: Mandible).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:2b3f70f2-db09-46d9-9b24-c87c1594953d/USNM395710_mandible_0-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Arctocebus aureus: Mandible' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Arctocebus aureus: Mandible' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 17443,
+    "triangles": 30271,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -11.497,
+        0,
+        -13.7496
+      ],
+      "max": [
+        11.497,
+        12.834,
+        13.7496
+      ],
+      "size": [
+        22.9941,
+        12.834,
+        27.4992
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 416,780 B (30,271 tris) -> WEB 486,128 B (30,271 tris, meshopt) / VR 233,104 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "8489c8cad324a431ca29393abc39ddfc5ef09a09d4d09e67376cee624f1016de",
+  "downloaded_at": "2026-12-27T14:55:39Z",
+  "verified_at": "2026-12-27T14:55:39Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_arctocebus_aureus_mandible_arctoc/preview.png",
+  "turntable_image": "assets/nature/si3d_arctocebus_aureus_mandible_arctoc/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 3616,
+      "vertices": 317,
+      "triangles": 600,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "90c8088e719a2d0b4006d207380474510edbf6f660115551117ceaa3187284e7",
+      "repo_file": "assets/nature/si3d_arctocebus_aureus_mandible_arctoc/si3d_arctocebus_aureus_mandible_arctoc_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_arctocebus_aureus_mandible_arctoc/si3d_arctocebus_aureus_mandible_arctoc_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 317352,
+      "vertices": 17443,
+      "triangles": 30271,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "9f27d555591752125373dfbb058a998ef64772e8c22032396f4f3c4c44d348f9"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 436300,
+      "vertices": 17443,
+      "triangles": 30271,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "adfe04ece1263d5e6cf69cbc70d94764cbacc81f5d85711338f2ccf23a4890cd"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 416780,
+      "vertices": 17443,
+      "triangles": 30271,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "8489c8cad324a431ca29393abc39ddfc5ef09a09d4d09e67376cee624f1016de"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 233104,
+      "vertices": 8055,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "de1b287d21259acd0411e0a8d411f3bef770dc91682f677ef2dc776be342583c",
+      "repo_file": "assets/nature/si3d_arctocebus_aureus_mandible_arctoc/si3d_arctocebus_aureus_mandible_arctoc_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_arctocebus_aureus_mandible_arctoc/si3d_arctocebus_aureus_mandible_arctoc_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 486128,
+      "vertices": 17443,
+      "triangles": 30271,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "ad01fb893b583a55a7aff0cebcf86a79335877033153984ef922e3087edb8994",
+      "repo_file": "assets/nature/si3d_arctocebus_aureus_mandible_arctoc/si3d_arctocebus_aureus_mandible_arctoc_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_arctocebus_aureus_mandible_arctoc/si3d_arctocebus_aureus_mandible_arctoc_web.glb"
+    }
+  }
+}

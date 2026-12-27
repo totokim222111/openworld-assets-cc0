@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_anodonta_exilis_anodon",
+  "name": "Anodonta exilis",
+  "name_ko": "Anodonta exilis (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Anodonta exilis).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Anodonta exilis).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:db6719e1-d358-4d7f-a734-8cf28253a62d/Anodonta_exilis-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Anodonta exilis' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Anodonta exilis' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 62954,
+    "triangles": 116972,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0347,
+        0,
+        -0.0299
+      ],
+      "max": [
+        0.0347,
+        0.0329,
+        0.0299
+      ],
+      "size": [
+        0.0694,
+        0.0329,
+        0.0599
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 973,060 B (116,972 tris) -> WEB 630,292 B (34,998 tris, meshopt) / VR 265,488 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "12e0c1611a44b59063456ca92abdc881f5c49486f9bb6d1792a65fbcf3321e8c",
+  "downloaded_at": "2026-12-27T15:30:37Z",
+  "verified_at": "2026-12-27T15:30:37Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_anodonta_exilis_anodon/preview.png",
+  "turntable_image": "assets/nature/si3d_anodonta_exilis_anodon/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 9632,
+      "vertices": 1170,
+      "triangles": 2336,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "573e2c376d2591d85d7acb06f569814ca0e29f3a0189d14320f3a076ff3da092",
+      "repo_file": "assets/nature/si3d_anodonta_exilis_anodon/si3d_anodonta_exilis_anodon_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_anodonta_exilis_anodon/si3d_anodonta_exilis_anodon_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 766872,
+      "vertices": 54443,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "ec2645b611e38a86eb04e1ab42fa6cedf69b3aa582750ba59a0e6110d9b36824"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1043376,
+      "vertices": 62954,
+      "triangles": 116972,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "01ed6ebe96aa84173588cc588598b35ec554af4ba563dc980b2594d34f53f84f"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 973060,
+      "vertices": 62954,
+      "triangles": 116972,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "12e0c1611a44b59063456ca92abdc881f5c49486f9bb6d1792a65fbcf3321e8c"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 265488,
+      "vertices": 8622,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "75ac3a73b81c709e71058234123ded89320b86508e1bfa31c4e62c3648ec4ae4",
+      "repo_file": "assets/nature/si3d_anodonta_exilis_anodon/si3d_anodonta_exilis_anodon_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_anodonta_exilis_anodon/si3d_anodonta_exilis_anodon_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 630292,
+      "vertices": 21339,
+      "triangles": 34998,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "2fdac57ec8ca90cc0d0567aee2e743cbd664efbaff3827ab8803a09178df30b4",
+      "repo_file": "assets/nature/si3d_anodonta_exilis_anodon/si3d_anodonta_exilis_anodon_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_anodonta_exilis_anodon/si3d_anodonta_exilis_anodon_web.glb"
+    }
+  }
+}

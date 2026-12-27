@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_epioblasma_sampsonii_epiobl",
+  "name": "Epioblasma sampsonii",
+  "name_ko": "Epioblasma sampsonii (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Epioblasma sampsonii).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Epioblasma sampsonii).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:a666952a-a3e8-4b1c-ad14-a5608cded939/Epioblasma_sampsoni-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Epioblasma sampsonii' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Epioblasma sampsonii' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 25417,
+    "triangles": 47740,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0155,
+        0,
+        -0.0144
+      ],
+      "max": [
+        0.0155,
+        0.0312,
+        0.0144
+      ],
+      "size": [
+        0.031,
+        0.0312,
+        0.0288
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 653,860 B (47,740 tris) -> WEB 561,748 B (35,000 tris, meshopt) / VR 225,584 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "c0f316fb48a7c968f37ad2ef7550a881bddc7f4930740a64102515c20ae5fa84",
+  "downloaded_at": "2026-12-27T15:36:11Z",
+  "verified_at": "2026-12-27T15:36:11Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_epioblasma_sampsonii_epiobl/preview.png",
+  "turntable_image": "assets/nature/si3d_epioblasma_sampsonii_epiobl/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 4896,
+      "vertices": 479,
+      "triangles": 954,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "1caef052d4b0821825ca9702c191c57a624ddeaad72ebefc275943a7c447de9c",
+      "repo_file": "assets/nature/si3d_epioblasma_sampsonii_epiobl/si3d_epioblasma_sampsonii_epiobl_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_epioblasma_sampsonii_epiobl/si3d_epioblasma_sampsonii_epiobl_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 512444,
+      "vertices": 25417,
+      "triangles": 47740,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "73487c785ca61079828fc0807f05830e685c9478806fefcedd8ad55df89cb58b"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 682156,
+      "vertices": 25417,
+      "triangles": 47740,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "06b2f0d599ef467d36eaee58c2217f3ee1eda8013f91b27955e59fbab921d5d6"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 653860,
+      "vertices": 25417,
+      "triangles": 47740,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "c0f316fb48a7c968f37ad2ef7550a881bddc7f4930740a64102515c20ae5fa84"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 225584,
+      "vertices": 7127,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "545d3e517e18387a4a218c781f738db29278f182752238e69f7457b120d4351c",
+      "repo_file": "assets/nature/si3d_epioblasma_sampsonii_epiobl/si3d_epioblasma_sampsonii_epiobl_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_epioblasma_sampsonii_epiobl/si3d_epioblasma_sampsonii_epiobl_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 561748,
+      "vertices": 18968,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "a63bf879f04fba8b3f43accb5a2f24683b67f9c843bd9aa57990ac86a2dccf48",
+      "repo_file": "assets/nature/si3d_epioblasma_sampsonii_epiobl/si3d_epioblasma_sampsonii_epiobl_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_epioblasma_sampsonii_epiobl/si3d_epioblasma_sampsonii_epiobl_web.glb"
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_acropora_palmata_acropo",
+  "name": "Acropora palmata",
+  "name_ko": "Acropora palmata (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Acropora palmata).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Acropora palmata).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:6fd30c79-3345-4d06-b27c-99d5b320ce5f/usnm_3968-150k-1024-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Acropora palmata' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Acropora palmata' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 85623,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.1577,
+        0,
+        -0.1445
+      ],
+      "max": [
+        0.1577,
+        0.2633,
+        0.1445
+      ],
+      "size": [
+        0.3155,
+        0.2633,
+        0.289
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 97.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,187,468 B (150,000 tris) -> WEB 1,134,992 B (34,996 tris, meshopt) / VR 420,248 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "b026166759e19e21062bd18add617a11ede840c11ad605ee9fbe5a0ab8a102bc",
+  "downloaded_at": "2026-12-27T15:26:00Z",
+  "verified_at": "2026-12-27T15:26:00Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_acropora_palmata_acropo/preview.png",
+  "turntable_image": "assets/nature/si3d_acropora_palmata_acropo/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 12040,
+      "vertices": 1501,
+      "triangles": 2998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "7726fc248e7bde273e1988edf915243dd108bac79900171a4a75462768ab3fdc",
+      "repo_file": "assets/nature/si3d_acropora_palmata_acropo/si3d_acropora_palmata_acropo_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_acropora_palmata_acropo/si3d_acropora_palmata_acropo_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1051336,
+      "vertices": 60136,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "44cf6cc9cffaaf9ba8ebab89b37cb093d1b97c660911c4f696c9a95f180361fc"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1255384,
+      "vertices": 85593,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "d6727a7f570e8c567f7c2cc13f6bdada728f9382b69919a9c55040bde33d1943"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1187468,
+      "vertices": 85623,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "b026166759e19e21062bd18add617a11ede840c11ad605ee9fbe5a0ab8a102bc"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 420248,
+      "vertices": 9503,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "863ed2d2ea7179cee0ed45ed661e36e2dadcf22a055d5929c5b6dd130662f0aa",
+      "repo_file": "assets/nature/si3d_acropora_palmata_acropo/si3d_acropora_palmata_acropo_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_acropora_palmata_acropo/si3d_acropora_palmata_acropo_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1134992,
+      "vertices": 24306,
+      "triangles": 34996,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "02b6dbee7ab1b690090ba5abe32e2aba0a606dc848880d667c860100e84c38a5",
+      "repo_file": "assets/nature/si3d_acropora_palmata_acropo/si3d_acropora_palmata_acropo_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_acropora_palmata_acropo/si3d_acropora_palmata_acropo_web.glb"
+    }
+  }
+}

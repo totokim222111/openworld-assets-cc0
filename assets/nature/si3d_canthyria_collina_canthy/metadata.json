@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_canthyria_collina_canthy",
+  "name": "Canthyria collina",
+  "name_ko": "Canthyria collina (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Canthyria collina).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Canthyria collina).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:092dbb89-29d6-4db4-a909-bfc27bc34632/Canthyria_collina-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Canthyria collina' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Canthyria collina' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 56839,
+    "triangles": 109770,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0218,
+        0,
+        -0.0148
+      ],
+      "max": [
+        0.0218,
+        0.0097,
+        0.0148
+      ],
+      "size": [
+        0.0436,
+        0.0097,
+        0.0297
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 780,824 B (109,770 tris) -> WEB 563,632 B (35,000 tris, meshopt) / VR 229,604 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "538375fd07aae9c7564161bc8c3729d290001bc0d47cbfb1f363d72ece7007aa",
+  "downloaded_at": "2026-12-27T15:34:36Z",
+  "verified_at": "2026-12-27T15:34:36Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_canthyria_collina_canthy/preview.png",
+  "turntable_image": "assets/nature/si3d_canthyria_collina_canthy/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 8892,
+      "vertices": 1099,
+      "triangles": 2194,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "3b89d1dd43124945dc730d683f338579f73c20e7e8701b5f91f6c4ad78d4aa10",
+      "repo_file": "assets/nature/si3d_canthyria_collina_canthy/si3d_canthyria_collina_canthy_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_canthyria_collina_canthy/si3d_canthyria_collina_canthy_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 643508,
+      "vertices": 51937,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "259e82e76339bd69650e49822bd373ad95a5282bc8270fff22930a762e3049d3"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 866324,
+      "vertices": 56839,
+      "triangles": 109770,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "35b1fb534786a5de29f6eee57049dcd213f9c5e6965fb0e4d4f44ebcec9d70ad"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 780824,
+      "vertices": 56839,
+      "triangles": 109770,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "538375fd07aae9c7564161bc8c3729d290001bc0d47cbfb1f363d72ece7007aa"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 229604,
+      "vertices": 7232,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "6a5943b839dac04d66db1553e3b7bcee99eb6507d5465a01b699a9fff0f7049f",
+      "repo_file": "assets/nature/si3d_canthyria_collina_canthy/si3d_canthyria_collina_canthy_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_canthyria_collina_canthy/si3d_canthyria_collina_canthy_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 563632,
+      "vertices": 19241,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "8019c1d81567a37bf716fa428eb003fe0bf82ec64da63b5e09ee11bec85e46a4",
+      "repo_file": "assets/nature/si3d_canthyria_collina_canthy/si3d_canthyria_collina_canthy_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_canthyria_collina_canthy/si3d_canthyria_collina_canthy_web.glb"
+    }
+  }
+}

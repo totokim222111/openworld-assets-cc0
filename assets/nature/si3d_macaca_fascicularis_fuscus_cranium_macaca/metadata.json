@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_macaca_fascicularis_fuscus_cranium_macaca",
+  "name": "Macaca fascicularis fuscus: Cranium",
+  "name_ko": "Macaca fascicularis fuscus: Cranium (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Macaca fascicularis fuscus: Cranium).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Macaca fascicularis fuscus: Cranium).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:de86cbbe-6c3d-4e8c-a7a9-a28e3703545d/USNM114162_cranium_-400_dec-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Macaca fascicularis fuscus: Cranium' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Macaca fascicularis fuscus: Cranium' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 133466,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -33.9152,
+        0,
+        -53.8613
+      ],
+      "max": [
+        33.9152,
+        56.6985,
+        53.8613
+      ],
+      "size": [
+        67.8304,
+        56.6985,
+        107.7226
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 85.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,350,692 B (150,000 tris) -> WEB 1,532,732 B (44,042 tris, meshopt) / VR 1,296,264 B (44,068 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "8cb8e74a4a2d5506e8a317d2501adc8485e014e634318c3fd05bad5052806ea7",
+  "downloaded_at": "2026-12-27T14:58:10Z",
+  "verified_at": "2026-12-27T14:58:10Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_macaca_fascicularis_fuscus_cranium_macaca/preview.png",
+  "turntable_image": "assets/nature/si3d_macaca_fascicularis_fuscus_cranium_macaca/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 21904,
+      "vertices": 982,
+      "triangles": 2900,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "af663d3ba42111712a47774191fdaf719cf570d8ae8deee7898fe4d5b292c3d7",
+      "repo_file": "assets/nature/si3d_macaca_fascicularis_fuscus_cranium_macaca/si3d_macaca_fascicularis_fuscus_cranium_macaca_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_macaca_fascicularis_fuscus_cranium_macaca/si3d_macaca_fascicularis_fuscus_cranium_macaca_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1557512,
+      "vertices": 104130,
+      "triangles": 99968,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "a8e1f8d75fc3715abf4400ab4caaf48c9a7ea268a6ff9b77c03e6a3caea34653"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2134164,
+      "vertices": 133466,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "ad390295e05660c85a6e345b1b8d82b10215ccb3ec9eba3065c29082ed990120"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 2350692,
+      "vertices": 133466,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "8cb8e74a4a2d5506e8a317d2501adc8485e014e634318c3fd05bad5052806ea7"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1296264,
+      "vertices": 58473,
+      "triangles": 44068,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "9fdcffa8c90dc20e0964e7727469fc9e7652738bd47e3cd5aee406f53e3e19e5",
+      "repo_file": "assets/nature/si3d_macaca_fascicularis_fuscus_cranium_macaca/si3d_macaca_fascicularis_fuscus_cranium_macaca_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_macaca_fascicularis_fuscus_cranium_macaca/si3d_macaca_fascicularis_fuscus_cranium_macaca_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1532732,
+      "vertices": 58458,
+      "triangles": 44042,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "784983e7236a729bfd5cba4d8ddeca62886b803f2e33f58817de71a8409b42c2",
+      "repo_file": "assets/nature/si3d_macaca_fascicularis_fuscus_cranium_macaca/si3d_macaca_fascicularis_fuscus_cranium_macaca_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_macaca_fascicularis_fuscus_cranium_macaca/si3d_macaca_fascicularis_fuscus_cranium_macaca_web.glb"
+    }
+  }
+}

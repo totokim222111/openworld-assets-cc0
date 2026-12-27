@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_detail_view_detail",
+  "name": ": Detail View",
+  "name_ko": ": Detail View (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (: Detail View).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (: Detail View).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:0b96ef57-e30b-4e78-a6cb-a2662c32e9f6/USNM_336_macro-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "': Detail View' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "': Detail View' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 109150,
+    "triangles": 149999,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -22.3516,
+        0,
+        -12.6608
+      ],
+      "max": [
+        22.3516,
+        44.95,
+        12.6608
+      ],
+      "size": [
+        44.7031,
+        44.95,
+        25.3216
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,851,908 B (149,999 tris) -> WEB 1,432,928 B (34,966 tris, meshopt) / VR 544,432 B (11,999 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "2a1557662d19eb44d2d0020fe0048cca0eb3e3f33780ad7bff918ee095b870d9",
+  "downloaded_at": "2026-12-27T15:50:24Z",
+  "verified_at": "2026-12-27T15:50:24Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_detail_view_detail/preview.png",
+  "turntable_image": "assets/nature/si3d_detail_view_detail/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 12932,
+      "vertices": 1583,
+      "triangles": 2998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "53afb71118ebfec0ecc049d7bfd5c75968af00cf2ff7445fc3a1b296c880b420",
+      "repo_file": "assets/nature/si3d_detail_view_detail/si3d_detail_view_detail_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_detail_view_detail/si3d_detail_view_detail_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2343676,
+      "vertices": 77207,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "b361f7a9a23fb7cad98540c7c8d9557a4b9938b1c9374152dcd94ddc66591472"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2793544,
+      "vertices": 109148,
+      "triangles": 149995,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "843a3edb054ff6e530a96254eae0484ca0a774d128bf19a0f21196d1ff441bc9"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 2851908,
+      "vertices": 109150,
+      "triangles": 149999,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "2a1557662d19eb44d2d0020fe0048cca0eb3e3f33780ad7bff918ee095b870d9"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 544432,
+      "vertices": 15801,
+      "triangles": 11999,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "d518db7811199fc7dbbeb972c41dae46000b702c0ef26aaa436bc7d97a7a6992",
+      "repo_file": "assets/nature/si3d_detail_view_detail/si3d_detail_view_detail_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_detail_view_detail/si3d_detail_view_detail_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1432928,
+      "vertices": 34379,
+      "triangles": 34966,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "4cee81818b33da8499d790b7aca8bb31819cfacc1e914b3cdf42f680af059453",
+      "repo_file": "assets/nature/si3d_detail_view_detail/si3d_detail_view_detail_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_detail_view_detail/si3d_detail_view_detail_web.glb"
+    }
+  }
+}

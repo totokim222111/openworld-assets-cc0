@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_ligumia_recta_ligumi",
+  "name": "Ligumia recta",
+  "name_ko": "Ligumia recta (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Ligumia recta).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Ligumia recta).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:443dbd91-2357-43de-9242-8c9be012cff1/Ligumia_recta-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Ligumia recta' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Ligumia recta' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 23693,
+    "triangles": 42616,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0406,
+        0,
+        -0.0334
+      ],
+      "max": [
+        0.0406,
+        0.0152,
+        0.0334
+      ],
+      "size": [
+        0.0813,
+        0.0152,
+        0.0668
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 743,280 B (42,616 tris) -> WEB 582,720 B (35,000 tris, meshopt) / VR 251,604 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "124c186bfc72fd84527e3f21ce807158c751e8257085a1d5c711d602939af794",
+  "downloaded_at": "2026-12-27T15:31:00Z",
+  "verified_at": "2026-12-27T15:31:00Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_ligumia_recta_ligumi/preview.png",
+  "turntable_image": "assets/nature/si3d_ligumia_recta_ligumi/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 4404,
+      "vertices": 428,
+      "triangles": 852,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "914bb93164c0f6bb3945660c07c41996f5ff4e848437b81307f7792e1d49d808",
+      "repo_file": "assets/nature/si3d_ligumia_recta_ligumi/si3d_ligumia_recta_ligumi_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_ligumia_recta_ligumi/si3d_ligumia_recta_ligumi_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 538396,
+      "vertices": 23690,
+      "triangles": 42616,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "320f4fad8f460f22c509561f3b64600ad7c63ab782939920b0b668126155d991"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 772452,
+      "vertices": 23690,
+      "triangles": 42616,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "e53988364899d9736711dcb65d7d7cc0a1eb89e6977863a090c98443b11b9142"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 743280,
+      "vertices": 23693,
+      "triangles": 42616,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "124c186bfc72fd84527e3f21ce807158c751e8257085a1d5c711d602939af794"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 251604,
+      "vertices": 8115,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "40217e1f98e6df665e4a89a3183e01ac41655e662459035078e7c8f084903ca4",
+      "repo_file": "assets/nature/si3d_ligumia_recta_ligumi/si3d_ligumia_recta_ligumi_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_ligumia_recta_ligumi/si3d_ligumia_recta_ligumi_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 582720,
+      "vertices": 19871,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "99416e4d4c7712f12f4d119d91baba66762e97716c01bd9e94e3f8ef6e07e3f7",
+      "repo_file": "assets/nature/si3d_ligumia_recta_ligumi/si3d_ligumia_recta_ligumi_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_ligumia_recta_ligumi/si3d_ligumia_recta_ligumi_web.glb"
+    }
+  }
+}

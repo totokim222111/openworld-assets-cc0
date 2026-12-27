@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_diplodontites_cookei_diplod",
+  "name": "Diplodontites cookei",
+  "name_ko": "Diplodontites cookei (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Diplodontites cookei).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Diplodontites cookei).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:53084d18-c1a4-41d7-aad0-36b7fee682d7/Diplodontites_cookei-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Diplodontites cookei' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Diplodontites cookei' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 78352,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.028,
+        0,
+        -0.0166
+      ],
+      "max": [
+        0.028,
+        0.0109,
+        0.0166
+      ],
+      "size": [
+        0.056,
+        0.0109,
+        0.0332
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,302,400 B (150,000 tris) -> WEB 659,464 B (35,000 tris, meshopt) / VR 255,488 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "e3fd7f97c9006ae1dbaa28a2c04db354101762ff9f380725d0f79532da7e4895",
+  "downloaded_at": "2026-12-27T14:59:00Z",
+  "verified_at": "2026-12-27T14:59:00Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_diplodontites_cookei_diplod/preview.png",
+  "turntable_image": "assets/nature/si3d_diplodontites_cookei_diplod/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 11484,
+      "vertices": 1502,
+      "triangles": 3000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c9712c0a64d9c84e4d08322ffb4868e27dc7bb13ec7aadade87c2ef99d12b186",
+      "repo_file": "assets/nature/si3d_diplodontites_cookei_diplod/si3d_diplodontites_cookei_diplod_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_diplodontites_cookei_diplod/si3d_diplodontites_cookei_diplod_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 918172,
+      "vertices": 53275,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "d25b1d9e960da2b478cabf6220fcc88ca4b93d645604622c216b2fc1f315dbb5"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1414316,
+      "vertices": 78352,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "2b489308599d6b8807564c1b5b7a9543607a385aae4b151fa8c751d88ca8a0cd"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1302400,
+      "vertices": 78352,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "e3fd7f97c9006ae1dbaa28a2c04db354101762ff9f380725d0f79532da7e4895"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 255488,
+      "vertices": 7617,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "d0fdfa6dc116d5595b1242d709eb115352411cc98c1d3f10a79f5b13b0547330",
+      "repo_file": "assets/nature/si3d_diplodontites_cookei_diplod/si3d_diplodontites_cookei_diplod_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_diplodontites_cookei_diplod/si3d_diplodontites_cookei_diplod_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 659464,
+      "vertices": 20212,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "f32a150226da3df0b5d693d91c70eb5b9d878bc1d7d401ef0246f59d584180ee",
+      "repo_file": "assets/nature/si3d_diplodontites_cookei_diplod/si3d_diplodontites_cookei_diplod_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_diplodontites_cookei_diplod/si3d_diplodontites_cookei_diplod_web.glb"
+    }
+  }
+}

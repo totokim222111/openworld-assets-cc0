@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_astraea_heliotropium_astrae",
+  "name": "Astraea heliotropium",
+  "name_ko": "Astraea heliotropium (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Astraea heliotropium).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Astraea heliotropium).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:6e5ce6b4-ca94-4ae6-b367-62534fa079db/Astraea_heliotropium-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Astraea heliotropium' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Astraea heliotropium' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 85514,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0569,
+        0,
+        -0.0232
+      ],
+      "max": [
+        0.0569,
+        0.1015,
+        0.0232
+      ],
+      "size": [
+        0.1138,
+        0.1015,
+        0.0464
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,322,136 B (150,000 tris) -> WEB 1,055,188 B (35,000 tris, meshopt) / VR 409,764 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "7f6479b97fc1bbf4d72ce71f027415700c9ba471b3a5a9c528aeb1321710cb92",
+  "downloaded_at": "2026-12-27T15:16:12Z",
+  "verified_at": "2026-12-27T15:16:12Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_astraea_heliotropium_astrae/preview.png",
+  "turntable_image": "assets/nature/si3d_astraea_heliotropium_astrae/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 12440,
+      "vertices": 1502,
+      "triangles": 3000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d6b29efa5961e978555ccbdafb195b5e18bd555ed9daeb206441937a3901c213",
+      "repo_file": "assets/nature/si3d_astraea_heliotropium_astrae/si3d_astraea_heliotropium_astrae_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_astraea_heliotropium_astrae/si3d_astraea_heliotropium_astrae_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1766756,
+      "vertices": 60102,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "38925da67c5f1d83814e8caa82c288f1eb8efdc1ad296be74bded192fc925e3f"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2380604,
+      "vertices": 85514,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "ecb6f29dd5938df32bd0f8e355ffdd8a23f940c2b337f1346a9c0f4a6e8753a1"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 2322136,
+      "vertices": 85514,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "7f6479b97fc1bbf4d72ce71f027415700c9ba471b3a5a9c528aeb1321710cb92"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 409764,
+      "vertices": 9646,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "39127dc24b0302bf9f70fea85ac503a4361751f0670c2c868614970770a084e2",
+      "repo_file": "assets/nature/si3d_astraea_heliotropium_astrae/si3d_astraea_heliotropium_astrae_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_astraea_heliotropium_astrae/si3d_astraea_heliotropium_astrae_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1055188,
+      "vertices": 24668,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "e813154e42907e2c18c8bb7917210d4806abfdf2d9a99f613575e9c8233016bc",
+      "repo_file": "assets/nature/si3d_astraea_heliotropium_astrae/si3d_astraea_heliotropium_astrae_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_astraea_heliotropium_astrae/si3d_astraea_heliotropium_astrae_web.glb"
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_angraecum_magdalenae_angrae",
+  "name": "Angraecum magdalenae",
+  "name_ko": "Angraecum magdalenae (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Angraecum magdalenae).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Angraecum magdalenae).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:a2450de8-106f-47c6-b018-93e56e93cb3e/Angraecum_magdalenae-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Angraecum magdalenae' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Angraecum magdalenae' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 98208,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.3316,
+        0,
+        -0.3577
+      ],
+      "max": [
+        0.3316,
+        0.5819,
+        0.3577
+      ],
+      "size": [
+        0.6632,
+        0.5819,
+        0.7154
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,609,084 B (150,000 tris) -> WEB 1,264,380 B (35,000 tris, meshopt) / VR 512,376 B (11,998 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "30398e2fa201bd07266f6ae76e105a343fe538a29421d5ef96864bf5d41b6fcb",
+  "downloaded_at": "2026-12-27T15:35:32Z",
+  "verified_at": "2026-12-27T15:35:32Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_angraecum_magdalenae_angrae/preview.png",
+  "turntable_image": "assets/nature/si3d_angraecum_magdalenae_angrae/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 16532,
+      "vertices": 1374,
+      "triangles": 2934,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "1f017a474423b8446a0f9b4ae28e7a00a4f3e6eada726d3db28b34d8ef3f4b6a",
+      "repo_file": "assets/nature/si3d_angraecum_magdalenae_angrae/si3d_angraecum_magdalenae_angrae_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_angraecum_magdalenae_angrae/si3d_angraecum_magdalenae_angrae_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2020924,
+      "vertices": 71995,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "887d5a62474af51333a8d1174eac0807949b7b1eb5bcf1285f6244a95e4438e7"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2604704,
+      "vertices": 98202,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "54942ef67e7cb8bd0f659bc6eccd55ac9f533a137348ceedb7061a3635ce3901"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 2609084,
+      "vertices": 98208,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "30398e2fa201bd07266f6ae76e105a343fe538a29421d5ef96864bf5d41b6fcb"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 512376,
+      "vertices": 14218,
+      "triangles": 11998,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "45017e6c757dc980cc3fa9464d87414065439776e7ac27b32fbe4ee1c8b963a5",
+      "repo_file": "assets/nature/si3d_angraecum_magdalenae_angrae/si3d_angraecum_magdalenae_angrae_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_angraecum_magdalenae_angrae/si3d_angraecum_magdalenae_angrae_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1264380,
+      "vertices": 32745,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "9095203df50e28eb143745ed519135ae668265e12a59ddc972b067ec6f6ff43e",
+      "repo_file": "assets/nature/si3d_angraecum_magdalenae_angrae/si3d_angraecum_magdalenae_angrae_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_angraecum_magdalenae_angrae/si3d_angraecum_magdalenae_angrae_web.glb"
+    }
+  }
+}

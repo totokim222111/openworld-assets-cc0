@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_macellicephala_affinis_macell",
+  "name": "Macellicephala affinis",
+  "name_ko": "Macellicephala affinis (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Macellicephala affinis).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Macellicephala affinis).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:352a469a-9d49-40b3-8a99-7312a0adb6a2/Macellicephala_affinis-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Macellicephala affinis' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Macellicephala affinis' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 113787,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.4796,
+        0,
+        -0.6895
+      ],
+      "max": [
+        0.4796,
+        4.3979,
+        0.6895
+      ],
+      "size": [
+        0.9591,
+        4.3979,
+        1.379
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 3,073,920 B (150,000 tris) -> WEB 1,553,676 B (34,998 tris, meshopt) / VR 738,832 B (18,346 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "5b63b554d23a962a3c9eae674b0c410fae44e1c9ff9acd05bfeadff3cadf3011",
+  "downloaded_at": "2026-12-27T15:17:22Z",
+  "verified_at": "2026-12-27T15:17:22Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_macellicephala_affinis_macell/preview.png",
+  "turntable_image": "assets/nature/si3d_macellicephala_affinis_macell/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 15448,
+      "vertices": 1390,
+      "triangles": 3000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4c1612d20ed3fbdb02ae2a031c09db312de66e3414a514f212c600dc876578f8",
+      "repo_file": "assets/nature/si3d_macellicephala_affinis_macell/si3d_macellicephala_affinis_macell_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_macellicephala_affinis_macell/si3d_macellicephala_affinis_macell_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2622864,
+      "vertices": 85159,
+      "triangles": 99990,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "4d438dafbd69cd330e76422014c306c230a9dce344fb3bfcddcf7255a86c3241"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2990720,
+      "vertices": 113787,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "1c218b17c1f63528830bb8d86214f610181b82209d645705678a8e051dc8b31b"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 3073920,
+      "vertices": 113787,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "5b63b554d23a962a3c9eae674b0c410fae44e1c9ff9acd05bfeadff3cadf3011"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 738832,
+      "vertices": 25660,
+      "triangles": 18346,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "4521f0a4d45553812003b9f231098ca4069fad0542f0c4eedc7b0e3dfb9667c1",
+      "repo_file": "assets/nature/si3d_macellicephala_affinis_macell/si3d_macellicephala_affinis_macell_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_macellicephala_affinis_macell/si3d_macellicephala_affinis_macell_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1553676,
+      "vertices": 39817,
+      "triangles": 34998,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "c9be5e52c357079bb2067615f654e3be677f9d64900191a6c38f8ccf1d04618c",
+      "repo_file": "assets/nature/si3d_macellicephala_affinis_macell/si3d_macellicephala_affinis_macell_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_macellicephala_affinis_macell/si3d_macellicephala_affinis_macell_web.glb"
+    }
+  }
+}

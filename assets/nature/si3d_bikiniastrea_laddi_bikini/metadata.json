@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_bikiniastrea_laddi_bikini",
+  "name": "Bikiniastrea laddi",
+  "name_ko": "Bikiniastrea laddi (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Bikiniastrea laddi).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Bikiniastrea laddi).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:1ec44edd-bff1-4b62-b456-3ef12f03d5c0/Bikiniastrea_laddi-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Bikiniastrea laddi' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Bikiniastrea laddi' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 87628,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0553,
+        0,
+        -0.0421
+      ],
+      "max": [
+        0.0553,
+        0.0703,
+        0.0421
+      ],
+      "size": [
+        0.1106,
+        0.0703,
+        0.0842
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,356,244 B (150,000 tris) -> WEB 1,078,964 B (34,994 tris, meshopt) / VR 425,984 B (11,990 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "eeea2112900ec970838c0caf596fbccbaacbdac187201a85a4c0a163d4c50c49",
+  "downloaded_at": "2026-12-27T15:20:34Z",
+  "verified_at": "2026-12-27T15:20:34Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_bikiniastrea_laddi_bikini/preview.png",
+  "turntable_image": "assets/nature/si3d_bikiniastrea_laddi_bikini/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 12436,
+      "vertices": 1487,
+      "triangles": 2992,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "1ccef619e1cf00f9c6ff3064ca93bcc0496e5f3f496206edc38a729c4ae819aa",
+      "repo_file": "assets/nature/si3d_bikiniastrea_laddi_bikini/si3d_bikiniastrea_laddi_bikini_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_bikiniastrea_laddi_bikini/si3d_bikiniastrea_laddi_bikini_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1782156,
+      "vertices": 62150,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "e18c6277776f5da1d89c6e9e360f8a89db767ed0ce8c849c346f3daaf98678b2"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2399876,
+      "vertices": 87623,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "9aac4204ed4a33a2d0ea0ac6694246695393de2221f7355962981998e96e57d1"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 2356244,
+      "vertices": 87628,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "eeea2112900ec970838c0caf596fbccbaacbdac187201a85a4c0a163d4c50c49"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 425984,
+      "vertices": 10231,
+      "triangles": 11990,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "bdc961f7a040379940bc89c3bd8aa5444ef8b1d65b8ae5bc2243bd4fd4087f11",
+      "repo_file": "assets/nature/si3d_bikiniastrea_laddi_bikini/si3d_bikiniastrea_laddi_bikini_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_bikiniastrea_laddi_bikini/si3d_bikiniastrea_laddi_bikini_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1078964,
+      "vertices": 25800,
+      "triangles": 34994,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "3ffc5aa5a519a898afad00c7fa121c7b436eb0ec6dcc16ebc9083211f5e8101c",
+      "repo_file": "assets/nature/si3d_bikiniastrea_laddi_bikini/si3d_bikiniastrea_laddi_bikini_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_bikiniastrea_laddi_bikini/si3d_bikiniastrea_laddi_bikini_web.glb"
+    }
+  }
+}

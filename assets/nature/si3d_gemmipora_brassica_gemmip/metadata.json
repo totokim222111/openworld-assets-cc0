@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_gemmipora_brassica_gemmip",
+  "name": "Gemmipora brassica",
+  "name_ko": "Gemmipora brassica (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Gemmipora brassica).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Gemmipora brassica).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:dc07b41e-2a0e-4e76-a02b-ed36751fb0d0/USNM_210-150k-1024-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Gemmipora brassica' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Gemmipora brassica' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 95653,
+    "triangles": 149982,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -278.1057,
+        0,
+        -268.26
+      ],
+      "max": [
+        278.1057,
+        423.5327,
+        268.26
+      ],
+      "size": [
+        556.2113,
+        423.5327,
+        536.52
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 97.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,320,136 B (149,982 tris) -> WEB 1,245,052 B (34,994 tris, meshopt) / VR 515,728 B (11,996 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "3f605f8c7ff119a61f96df5530e83a30d79713f27ad401e5f72d961ca3dd8e79",
+  "downloaded_at": "2026-12-27T15:28:42Z",
+  "verified_at": "2026-12-27T15:28:42Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_gemmipora_brassica_gemmip/preview.png",
+  "turntable_image": "assets/nature/si3d_gemmipora_brassica_gemmip/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 13224,
+      "vertices": 1421,
+      "triangles": 2984,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "abb1f0bbfd36046bbf2292389ddc47225fe5924b3e9483eaf7e37bde29527add",
+      "repo_file": "assets/nature/si3d_gemmipora_brassica_gemmip/si3d_gemmipora_brassica_gemmip_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_gemmipora_brassica_gemmip/si3d_gemmipora_brassica_gemmip_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1099124,
+      "vertices": 69281,
+      "triangles": 99998,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "3939850175f694b2ab6d5d480dea80732605e92be17c96f683cf527200e31516"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1312336,
+      "vertices": 95649,
+      "triangles": 149980,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "aa048cfb05ae1596a4dac97c774928baf1d79941b80b01bdf84efb8204e75093"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1320136,
+      "vertices": 95653,
+      "triangles": 149982,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "3f605f8c7ff119a61f96df5530e83a30d79713f27ad401e5f72d961ca3dd8e79"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 515728,
+      "vertices": 13285,
+      "triangles": 11996,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "e38757813f20e3b0627742a08395e0e1fef1c62a6cd258949517ff9faa387737",
+      "repo_file": "assets/nature/si3d_gemmipora_brassica_gemmip/si3d_gemmipora_brassica_gemmip_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_gemmipora_brassica_gemmip/si3d_gemmipora_brassica_gemmip_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1245052,
+      "vertices": 29953,
+      "triangles": 34994,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "58670160c10fddf18811eec163d37157ee30551e5646abdc54007cbe2ef73ff7",
+      "repo_file": "assets/nature/si3d_gemmipora_brassica_gemmip/si3d_gemmipora_brassica_gemmip_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_gemmipora_brassica_gemmip/si3d_gemmipora_brassica_gemmip_web.glb"
+    }
+  }
+}

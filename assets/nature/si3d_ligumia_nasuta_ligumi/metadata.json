@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_ligumia_nasuta_ligumi",
+  "name": "Ligumia nasuta",
+  "name_ko": "Ligumia nasuta (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Ligumia nasuta).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Ligumia nasuta).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:6753f57b-caa4-4a96-a4ec-7fd28ad6f8b2/Ligumia_nasuta-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Ligumia nasuta' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Ligumia nasuta' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 45765,
+    "triangles": 83560,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0177,
+        0,
+        -0.0107
+      ],
+      "max": [
+        0.0177,
+        0.0661,
+        0.0107
+      ],
+      "size": [
+        0.0353,
+        0.0661,
+        0.0215
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 855,636 B (83,560 tris) -> WEB 606,224 B (35,000 tris, meshopt) / VR 258,536 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "cf2684c81009bb8fbd9c3606407d175948600da2812702dc3cc692300cfb7041",
+  "downloaded_at": "2026-12-27T15:30:32Z",
+  "verified_at": "2026-12-27T15:30:32Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_ligumia_nasuta_ligumi/preview.png",
+  "turntable_image": "assets/nature/si3d_ligumia_nasuta_ligumi/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 7056,
+      "vertices": 837,
+      "triangles": 1670,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "34d5aaeae374925f933426cd27c5d9ef394c1bc30e07d5fef5253a20c8dd51a0",
+      "repo_file": "assets/nature/si3d_ligumia_nasuta_ligumi/si3d_ligumia_nasuta_ligumi_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_ligumia_nasuta_ligumi/si3d_ligumia_nasuta_ligumi_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 678048,
+      "vertices": 45756,
+      "triangles": 83558,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "9e0c4fc2b2c81e379023536d721268ef8dc6373481bf3c4ba6d95cdc5dc00315"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 912984,
+      "vertices": 45756,
+      "triangles": 83558,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "328890bfc3fc7de2c0af974424be0c209777a6622ff7c90ed595e6e41aa01ca5"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 855636,
+      "vertices": 45765,
+      "triangles": 83560,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "cf2684c81009bb8fbd9c3606407d175948600da2812702dc3cc692300cfb7041"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 258536,
+      "vertices": 8900,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "2aced3b5fc9bb35f83ba3f90bca0233d4e42091164ecdc80d69630c2598d8025",
+      "repo_file": "assets/nature/si3d_ligumia_nasuta_ligumi/si3d_ligumia_nasuta_ligumi_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_ligumia_nasuta_ligumi/si3d_ligumia_nasuta_ligumi_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 606224,
+      "vertices": 21261,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "bea5f5716247e8db8172cefaa0ae4298348bfc11af7042cdb3e7d375d809c7ea",
+      "repo_file": "assets/nature/si3d_ligumia_nasuta_ligumi/si3d_ligumia_nasuta_ligumi_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_ligumia_nasuta_ligumi/si3d_ligumia_nasuta_ligumi_web.glb"
+    }
+  }
+}

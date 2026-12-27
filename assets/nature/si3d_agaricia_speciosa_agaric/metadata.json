@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_agaricia_speciosa_agaric",
+  "name": "Agaricia speciosa",
+  "name_ko": "Agaricia speciosa (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Agaricia speciosa).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Agaricia speciosa).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:4c67dc50-1902-4e7a-a686-04347a017601/resources/Agaricia_speciosa-100k-2048_std_draco.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Agaricia speciosa' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Agaricia speciosa' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 80973,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.059,
+        0,
+        -0.058
+      ],
+      "max": [
+        0.059,
+        0.0331,
+        0.058
+      ],
+      "size": [
+        0.118,
+        0.0331,
+        0.116
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,887,016 B (150,000 tris) -> WEB 827,860 B (35,000 tris, meshopt) / VR 316,540 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "689e87b4854c7b024c1bfb291ee5273ec131be295be9def0ff56ea56c3475f1e",
+  "downloaded_at": "2026-12-27T15:33:25Z",
+  "verified_at": "2026-12-27T15:33:25Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_agaricia_speciosa_agaric/preview.png",
+  "turntable_image": "assets/nature/si3d_agaricia_speciosa_agaric/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 11980,
+      "vertices": 1502,
+      "triangles": 3000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "93f152da45da333b3814a023a8fd1ffea3aabe7417473c091660369f9bfdc372",
+      "repo_file": "assets/nature/si3d_agaricia_speciosa_agaric/si3d_agaricia_speciosa_agaric_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_agaricia_speciosa_agaric/si3d_agaricia_speciosa_agaric_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1472940,
+      "vertices": 55818,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "1eda0dda88815e194cae95091c1df7fb85c432d3ff0e2fee1119568529f38f09"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1988052,
+      "vertices": 80973,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "28886dacf38effbcae676f5848de0ed84ec1741201bd232340bc5d8efd645d50"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1887016,
+      "vertices": 80973,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "689e87b4854c7b024c1bfb291ee5273ec131be295be9def0ff56ea56c3475f1e"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 316540,
+      "vertices": 8318,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "474513f527e4dd2ea3c7ba052769e0f6279efdf6fcede7e0b060d29e61c9fb42",
+      "repo_file": "assets/nature/si3d_agaricia_speciosa_agaric/si3d_agaricia_speciosa_agaric_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_agaricia_speciosa_agaric/si3d_agaricia_speciosa_agaric_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 827860,
+      "vertices": 21933,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "781fe7d271887599da63a0d87ebe5c11049f4d868bdbcf3dc6d40d466ad109a9",
+      "repo_file": "assets/nature/si3d_agaricia_speciosa_agaric/si3d_agaricia_speciosa_agaric_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_agaricia_speciosa_agaric/si3d_agaricia_speciosa_agaric_web.glb"
+    }
+  }
+}

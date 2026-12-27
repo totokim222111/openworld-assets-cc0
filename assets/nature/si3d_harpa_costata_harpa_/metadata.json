@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_harpa_costata_harpa_",
+  "name": "Harpa costata",
+  "name_ko": "Harpa costata (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Harpa costata).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Harpa costata).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:88fd0473-7073-437e-9f50-7e178c09e54c/Harpa_costata-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Harpa costata' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Harpa costata' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 86532,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0285,
+        0,
+        -0.0335
+      ],
+      "max": [
+        0.0285,
+        0.0804,
+        0.0335
+      ],
+      "size": [
+        0.0569,
+        0.0804,
+        0.0669
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,052,224 B (150,000 tris) -> WEB 982,608 B (35,000 tris, meshopt) / VR 385,800 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "481687100d40e8bc99335e6d3969506967b5308bd3f4e818bdccdc11bc3a6f74",
+  "downloaded_at": "2026-12-27T15:16:21Z",
+  "verified_at": "2026-12-27T15:16:21Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_harpa_costata_harpa_/preview.png",
+  "turntable_image": "assets/nature/si3d_harpa_costata_harpa_/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 12440,
+      "vertices": 1500,
+      "triangles": 2996,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "ce08046a90c8b7205d36a3c0bf0a1c4b582aceb0ca4052a248352343de6162dc",
+      "repo_file": "assets/nature/si3d_harpa_costata_harpa_/si3d_harpa_costata_harpa__collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_harpa_costata_harpa_/si3d_harpa_costata_harpa__collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1521244,
+      "vertices": 61137,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "962309e47b57d5ce6a0bd30a9647d2199c508a3a1ccbd8db9ac74bea3b53e6ec"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2109056,
+      "vertices": 86524,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "0eebbb4cbad0bb75ad54a3ee6d6bc8daca7f8ed278f03e6e68ce3f270184dadb"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 2052224,
+      "vertices": 86532,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "481687100d40e8bc99335e6d3969506967b5308bd3f4e818bdccdc11bc3a6f74"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 385800,
+      "vertices": 10140,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "e8e5da2049b589272dc3f59aa93e9d4aa441be30e9893e8991522d53d597fea9",
+      "repo_file": "assets/nature/si3d_harpa_costata_harpa_/si3d_harpa_costata_harpa__vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_harpa_costata_harpa_/si3d_harpa_costata_harpa__vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 982608,
+      "vertices": 25702,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "2948b06d51cca6b2f8a2a137ea5a43cc6de71cc916a5cf2f2adebf08133693cc",
+      "repo_file": "assets/nature/si3d_harpa_costata_harpa_/si3d_harpa_costata_harpa__web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_harpa_costata_harpa_/si3d_harpa_costata_harpa__web.glb"
+    }
+  }
+}

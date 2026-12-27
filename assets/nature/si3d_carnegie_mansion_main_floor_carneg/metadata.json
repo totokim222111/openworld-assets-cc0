@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_carnegie_mansion_main_floor_carneg",
+  "name": "Carnegie Mansion: Main Floor",
+  "name_ko": "Carnegie Mansion: Main Floor (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Carnegie Mansion: Main Floor).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Carnegie Mansion: Main Floor).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:bf46d303-9620-466b-8ea7-5f86f1541a1f/resources/cooper-hewitt_floor_01.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Carnegie Mansion: Main Floor' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Carnegie Mansion: Main Floor' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 163409,
+    "triangles": 84153,
+    "materials": 120,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1049.4629,
+        0,
+        -2759.7296
+      ],
+      "max": [
+        1049.4629,
+        972.5019,
+        2759.7296
+      ],
+      "size": [
+        2098.9257,
+        972.5019,
+        5519.4592
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 75.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 10,705,648 B (84,153 tris) -> WEB 3,252,312 B (82,343 tris, meshopt) / VR 3,065,756 B (82,321 tris, 109 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "c80a7d36353852d50d503d82df3b882b75007e3a2e40fbfe6474c8fe90c6fba9",
+  "downloaded_at": "2026-12-27T14:57:18Z",
+  "verified_at": "2026-12-27T14:57:18Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_carnegie_mansion_main_floor_carneg/preview.png",
+  "turntable_image": "assets/nature/si3d_carnegie_mansion_main_floor_carneg/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 4811644,
+      "vertices": 159658,
+      "triangles": 81553,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "1f5f7eba919ae9a21dd937296f19a789ccfc2a20d2abe080ea73fbef9e551764",
+      "repo_file": "assets/nature/si3d_carnegie_mansion_main_floor_carneg/si3d_carnegie_mansion_main_floor_carneg_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_carnegie_mansion_main_floor_carneg/si3d_carnegie_mansion_main_floor_carneg_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 7089436,
+      "vertices": 163389,
+      "triangles": 84143,
+      "draw_calls": 361,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "3dc4352c24fa6eccc45e70a65717ff50d86f8f7ee106fc0954d4f19bb6b0428a"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 7362432,
+      "vertices": 163389,
+      "triangles": 84143,
+      "draw_calls": 361,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "69af6381a3391b61214a3d680239d52a963d8a481e7cc2c4049ef8bc8834744e"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 10705648,
+      "vertices": 163409,
+      "triangles": 84153,
+      "draw_calls": 362,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "c80a7d36353852d50d503d82df3b882b75007e3a2e40fbfe6474c8fe90c6fba9"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 3065756,
+      "vertices": 160681,
+      "triangles": 82321,
+      "draw_calls": 109,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "be07dd48fff0c99a8acdb224f3dd731ee160c8eedc8b4ecb400d81dbf7a051c4",
+      "repo_file": "assets/nature/si3d_carnegie_mansion_main_floor_carneg/si3d_carnegie_mansion_main_floor_carneg_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_carnegie_mansion_main_floor_carneg/si3d_carnegie_mansion_main_floor_carneg_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 3252312,
+      "vertices": 160692,
+      "triangles": 82343,
+      "draw_calls": 361,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "cf080125f4e40750dd108958006cfb5985e0494262f3d1a92cd34fc972b6b703",
+      "repo_file": "assets/nature/si3d_carnegie_mansion_main_floor_carneg/si3d_carnegie_mansion_main_floor_carneg_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_carnegie_mansion_main_floor_carneg/si3d_carnegie_mansion_main_floor_carneg_web.glb"
+    }
+  }
+}
