@@ -1,0 +1,162 @@
+{
+  "asset_id": "ph_hdri_mpumalanga_veld",
+  "name": "Mpumalanga Veld 360° HDRI Environment",
+  "name_ko": "Mpumalanga Veld 360° HDRI 환경광 (CC0)",
+  "description": "Official Poly Haven CC0 360-degree HDRI environment map (outdoor, skies, nature, sunrise-sunset). Includes lossless 1K .hdr on NAS + ACES sky-orb GLB for Three.js/WebXR.",
+  "description_ko": "Poly Haven 공식 CC0 360도 HDRI 환경광 (Mpumalanga Veld, outdoor, skies, nature, sunrise-sunset). 무손실 .hdr 및 Three.js용 360° 프리뷰 GLB 포함.",
+  "category": "hdri",
+  "subcategory": "outdoor",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Greg Zaal",
+  "source_url": "https://polyhaven.com/a/mpumalanga_veld",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/mpumalanga_veld_1k.hdr",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://polyhaven.com/license",
+  "copyright_notice": "'Mpumalanga Veld 360° HDRI Environment' by Greg Zaal via Poly Haven (https://polyhaven.com/a/mpumalanga_veld) — CC0 1.0 Universal (https://polyhaven.com/license). No attribution required; credited for provenance.",
+  "attribution": "'Mpumalanga Veld 360° HDRI Environment' by Greg Zaal via Poly Haven (https://polyhaven.com/a/mpumalanga_veld) — CC0 1.0 Universal (https://polyhaven.com/license). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "HDR/GLB",
+    "vertices": 4354,
+    "triangles": 8704,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8491,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8491,
+        1.6983,
+        0.85
+      ],
+      "size": [
+        1.6983,
+        1.6983,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,601,762 B (8,704 tris) -> WEB 364,748 B (8,704 tris, meshopt) / VR 359,444 B (8,704 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "2d8e2dc075001fa38caa3a077076417350ba7137968898b8099ed41a1cb1b779",
+  "downloaded_at": "2026-12-27T15:08:44Z",
+  "verified_at": "2026-12-27T15:08:44Z",
+  "tags": [
+    "polyhaven",
+    "lighting",
+    "스카이박스",
+    "high contrast",
+    "view",
+    "환경광",
+    "sunrise-sunset",
+    "skybox",
+    "outdoor",
+    "hdri",
+    "grass",
+    "environment",
+    "clear",
+    "skies",
+    "wind",
+    "cc0",
+    "sun",
+    "nature",
+    "natural light"
+  ],
+  "preview_image": "assets/hdri/ph_hdri_mpumalanga_veld/preview.png",
+  "turntable_image": "assets/hdri/ph_hdri_mpumalanga_veld/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10624,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4b1a99711206c1b1f13980ac1383c0a72c9f95881f23adf8d87fc7028fd0c962",
+      "repo_file": "assets/hdri/ph_hdri_mpumalanga_veld/ph_hdri_mpumalanga_veld_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/hdri/ph_hdri_mpumalanga_veld/ph_hdri_mpumalanga_veld_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 931824,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "5a71b8dd5358326fde1c709631d196dff1b3fc6a978f52e9052a10ffda351770"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1479828,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "76549ad4da1879811e8048d9726526c4bb7e97f650b26982ff018e57c6a34626"
+    },
+    "SOURCE": {
+      "format": "HDR",
+      "file_size": 1601762,
+      "vertices": 4354,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "2d8e2dc075001fa38caa3a077076417350ba7137968898b8099ed41a1cb1b779"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 359444,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "779b04feefc06a2d828dc0915b30a61225cc0248f65af4d5bc78ba491cfd3385",
+      "repo_file": "assets/hdri/ph_hdri_mpumalanga_veld/ph_hdri_mpumalanga_veld_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/hdri/ph_hdri_mpumalanga_veld/ph_hdri_mpumalanga_veld_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 364748,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "19f16c269eae4009095e4bc9dec5a0a074dc41e356779123608c8e1b61d27259",
+      "repo_file": "assets/hdri/ph_hdri_mpumalanga_veld/ph_hdri_mpumalanga_veld_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/hdri/ph_hdri_mpumalanga_veld/ph_hdri_mpumalanga_veld_web.glb"
+    }
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "asset_id": "ph_hdri_stuttgart_hillside",
+  "name": "Stuttgart Hillside 360° HDRI Environment",
+  "name_ko": "Stuttgart Hillside 360° HDRI 환경광 (CC0)",
+  "description": "Official Poly Haven CC0 360-degree HDRI environment map (outdoor, nature, natural light, low contrast). Includes lossless 1K .hdr on NAS + ACES sky-orb GLB for Three.js/WebXR.",
+  "description_ko": "Poly Haven 공식 CC0 360도 HDRI 환경광 (Stuttgart Hillside, outdoor, nature, natural light, low contrast). 무손실 .hdr 및 Three.js용 360° 프리뷰 GLB 포함.",
+  "category": "hdri",
+  "subcategory": "outdoor",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Andreas Mischok",
+  "source_url": "https://polyhaven.com/a/stuttgart_hillside",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/stuttgart_hillside_1k.hdr",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://polyhaven.com/license",
+  "copyright_notice": "'Stuttgart Hillside 360° HDRI Environment' by Andreas Mischok via Poly Haven (https://polyhaven.com/a/stuttgart_hillside) — CC0 1.0 Universal (https://polyhaven.com/license). No attribution required; credited for provenance.",
+  "attribution": "'Stuttgart Hillside 360° HDRI Environment' by Andreas Mischok via Poly Haven (https://polyhaven.com/a/stuttgart_hillside) — CC0 1.0 Universal (https://polyhaven.com/license). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "HDR/GLB",
+    "vertices": 4354,
+    "triangles": 8704,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8491,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8491,
+        1.6983,
+        0.85
+      ],
+      "size": [
+        1.6983,
+        1.6983,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,695,955 B (8,704 tris) -> WEB 331,364 B (8,704 tris, meshopt) / VR 326,324 B (8,704 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "1bec8d76ecc3f013d10c8bd8e2936ee2ff2e00b3f75e56ed4ed3a5ba384ecdc1",
+  "downloaded_at": "2026-12-27T15:02:33Z",
+  "verified_at": "2026-12-27T15:02:33Z",
+  "tags": [
+    "polyhaven",
+    "hill",
+    "lighting",
+    "스카이박스",
+    "view",
+    "autumn",
+    "환경광",
+    "skybox",
+    "low contrast",
+    "outdoor",
+    "hdri",
+    "grass",
+    "environment",
+    "midday",
+    "tree",
+    "cc0",
+    "nature",
+    "natural light",
+    "overcast"
+  ],
+  "preview_image": "assets/hdri/ph_hdri_stuttgart_hillside/preview.png",
+  "turntable_image": "assets/hdri/ph_hdri_stuttgart_hillside/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10624,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4b1a99711206c1b1f13980ac1383c0a72c9f95881f23adf8d87fc7028fd0c962",
+      "repo_file": "assets/hdri/ph_hdri_stuttgart_hillside/ph_hdri_stuttgart_hillside_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/hdri/ph_hdri_stuttgart_hillside/ph_hdri_stuttgart_hillside_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 898440,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "e515c86364cb0c8f13b2046761521632130c1e4bef79e362f3416f7e769623a5"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1360500,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "96fd914ba89682ca90d089f57b583ae2c8db7b5cc22c102f71d1cf005a27ea05"
+    },
+    "SOURCE": {
+      "format": "HDR",
+      "file_size": 1695955,
+      "vertices": 4354,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "1bec8d76ecc3f013d10c8bd8e2936ee2ff2e00b3f75e56ed4ed3a5ba384ecdc1"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 326324,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "e2f3fabf30d0b632cd1650709143ee7219f16ebbebf9f8861d0dc08b7db2f6fe",
+      "repo_file": "assets/hdri/ph_hdri_stuttgart_hillside/ph_hdri_stuttgart_hillside_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/hdri/ph_hdri_stuttgart_hillside/ph_hdri_stuttgart_hillside_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 331364,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "33b6a53486b3bb4fb189a5b95a589b3b542264a475a81ea344e7b4c9c1815d57",
+      "repo_file": "assets/hdri/ph_hdri_stuttgart_hillside/ph_hdri_stuttgart_hillside_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/hdri/ph_hdri_stuttgart_hillside/ph_hdri_stuttgart_hillside_web.glb"
+    }
+  }
+}

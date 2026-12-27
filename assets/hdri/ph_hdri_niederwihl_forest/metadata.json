@@ -1,0 +1,163 @@
+{
+  "asset_id": "ph_hdri_niederwihl_forest",
+  "name": "Niederwihl Forest 360° HDRI Environment",
+  "name_ko": "Niederwihl Forest 360° HDRI 환경광 (CC0)",
+  "description": "Official Poly Haven CC0 360-degree HDRI environment map (low contrast, outdoor, natural light, nature). Includes lossless 1K .hdr on NAS + ACES sky-orb GLB for Three.js/WebXR.",
+  "description_ko": "Poly Haven 공식 CC0 360도 HDRI 환경광 (Niederwihl Forest, low contrast, outdoor, natural light, nature). 무손실 .hdr 및 Three.js용 360° 프리뷰 GLB 포함.",
+  "category": "hdri",
+  "subcategory": "low contrast",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Adrian Kubasa",
+  "source_url": "https://polyhaven.com/a/niederwihl_forest",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/niederwihl_forest_1k.hdr",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://polyhaven.com/license",
+  "copyright_notice": "'Niederwihl Forest 360° HDRI Environment' by Adrian Kubasa via Poly Haven (https://polyhaven.com/a/niederwihl_forest) — CC0 1.0 Universal (https://polyhaven.com/license). No attribution required; credited for provenance.",
+  "attribution": "'Niederwihl Forest 360° HDRI Environment' by Adrian Kubasa via Poly Haven (https://polyhaven.com/a/niederwihl_forest) — CC0 1.0 Universal (https://polyhaven.com/license). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "HDR/GLB",
+    "vertices": 4354,
+    "triangles": 8704,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8491,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8491,
+        1.6983,
+        0.85
+      ],
+      "size": [
+        1.6983,
+        1.6983,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,843,712 B (8,704 tris) -> WEB 444,288 B (8,704 tris, meshopt) / VR 428,568 B (8,704 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "c3c9b345b5ef4fa011727a3febe4308fc8456967e3eec68e338a1aa0ca4c8e3c",
+  "downloaded_at": "2026-12-27T15:25:51Z",
+  "verified_at": "2026-12-27T15:25:51Z",
+  "tags": [
+    "polyhaven",
+    "clearing",
+    "lighting",
+    "스카이박스",
+    "woods",
+    "log",
+    "moss",
+    "환경광",
+    "skybox",
+    "low contrast",
+    "outdoor",
+    "hdri",
+    "environment",
+    "midday",
+    "tree",
+    "cc0",
+    "forest",
+    "nature",
+    "natural light",
+    "overcast"
+  ],
+  "preview_image": "assets/hdri/ph_hdri_niederwihl_forest/preview.png",
+  "turntable_image": "assets/hdri/ph_hdri_niederwihl_forest/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10624,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4b1a99711206c1b1f13980ac1383c0a72c9f95881f23adf8d87fc7028fd0c962",
+      "repo_file": "assets/hdri/ph_hdri_niederwihl_forest/ph_hdri_niederwihl_forest_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/hdri/ph_hdri_niederwihl_forest/ph_hdri_niederwihl_forest_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1011360,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "a6cabeb9b04f0917a9a7ef08d094997419290d052d0d3ded52c1f7f3018ee243"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1877340,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "068697ea078c0b98ec1d85bc8eda707f6b09adea8010bc64fd8660973badbf94"
+    },
+    "SOURCE": {
+      "format": "HDR",
+      "file_size": 1843712,
+      "vertices": 4354,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "c3c9b345b5ef4fa011727a3febe4308fc8456967e3eec68e338a1aa0ca4c8e3c"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 428568,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "91806ee29c03e50aee2bb1e6751a4d2dc451f36708c7abba58de7c3a12844e8b",
+      "repo_file": "assets/hdri/ph_hdri_niederwihl_forest/ph_hdri_niederwihl_forest_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/hdri/ph_hdri_niederwihl_forest/ph_hdri_niederwihl_forest_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 444288,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "c3bdc50164f4650424cf0b0174f5610e011c6743bdfdbbf89efc3a69a0dfdddf",
+      "repo_file": "assets/hdri/ph_hdri_niederwihl_forest/ph_hdri_niederwihl_forest_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/hdri/ph_hdri_niederwihl_forest/ph_hdri_niederwihl_forest_web.glb"
+    }
+  }
+}

@@ -1,0 +1,161 @@
+{
+  "asset_id": "ph_hdri_roofless_ruins",
+  "name": "Roofless Ruins 360° HDRI Environment",
+  "name_ko": "Roofless Ruins 360° HDRI 환경광 (CC0)",
+  "description": "Official Poly Haven CC0 360-degree HDRI environment map (outdoor, urban, morning-afternoon, clear). Includes lossless 1K .hdr on NAS + ACES sky-orb GLB for Three.js/WebXR.",
+  "description_ko": "Poly Haven 공식 CC0 360도 HDRI 환경광 (Roofless Ruins, outdoor, urban, morning-afternoon, clear). 무손실 .hdr 및 Three.js용 360° 프리뷰 GLB 포함.",
+  "category": "hdri",
+  "subcategory": "outdoor",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Greg Zaal, Rico Cilliers",
+  "source_url": "https://polyhaven.com/a/roofless_ruins",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/roofless_ruins_1k.hdr",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://polyhaven.com/license",
+  "copyright_notice": "'Roofless Ruins 360° HDRI Environment' by Greg Zaal, Rico Cilliers via Poly Haven (https://polyhaven.com/a/roofless_ruins) — CC0 1.0 Universal (https://polyhaven.com/license). No attribution required; credited for provenance.",
+  "attribution": "'Roofless Ruins 360° HDRI Environment' by Greg Zaal, Rico Cilliers via Poly Haven (https://polyhaven.com/a/roofless_ruins) — CC0 1.0 Universal (https://polyhaven.com/license). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "HDR/GLB",
+    "vertices": 4354,
+    "triangles": 8704,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8491,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8491,
+        1.6983,
+        0.85
+      ],
+      "size": [
+        1.6983,
+        1.6983,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,551,685 B (8,704 tris) -> WEB 344,020 B (8,704 tris, meshopt) / VR 338,004 B (8,704 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "4fe5869eb5052b88e867f994bca1d1ead127e7d31cf1fc09e64b8eb651bce1a0",
+  "downloaded_at": "2026-12-27T15:33:33Z",
+  "verified_at": "2026-12-27T15:33:33Z",
+  "tags": [
+    "polyhaven",
+    "outdoor",
+    "rubble",
+    "ruin",
+    "hdri",
+    "morning-afternoon",
+    "cc0",
+    "lighting",
+    "backplates",
+    "environment",
+    "환경광",
+    "스카이박스",
+    "urban",
+    "skybox",
+    "clear",
+    "natural light",
+    "low contrast",
+    "abandoned"
+  ],
+  "preview_image": "assets/hdri/ph_hdri_roofless_ruins/preview.png",
+  "turntable_image": "assets/hdri/ph_hdri_roofless_ruins/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10624,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4b1a99711206c1b1f13980ac1383c0a72c9f95881f23adf8d87fc7028fd0c962",
+      "repo_file": "assets/hdri/ph_hdri_roofless_ruins/ph_hdri_roofless_ruins_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/hdri/ph_hdri_roofless_ruins/ph_hdri_roofless_ruins_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 911096,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "f4b87227497a2f01931e07f210e785f5e6e86610f77c395c46881c6d247e2c7b"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1452932,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "5b8c57dd9e3df0c67fd5756d60ed1f288876a51c74845a3cada24357fba978cf"
+    },
+    "SOURCE": {
+      "format": "HDR",
+      "file_size": 1551685,
+      "vertices": 4354,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "4fe5869eb5052b88e867f994bca1d1ead127e7d31cf1fc09e64b8eb651bce1a0"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 338004,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "bb47e2f2fc7918bb1ef02509f9503e9e4425b25705259965a1cc404b0cb97182",
+      "repo_file": "assets/hdri/ph_hdri_roofless_ruins/ph_hdri_roofless_ruins_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/hdri/ph_hdri_roofless_ruins/ph_hdri_roofless_ruins_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 344020,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "5115d1f140bbc5561d5084f6af7f764f5544f35bbb86ee321690ecd2bc1f1d0b",
+      "repo_file": "assets/hdri/ph_hdri_roofless_ruins/ph_hdri_roofless_ruins_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/hdri/ph_hdri_roofless_ruins/ph_hdri_roofless_ruins_web.glb"
+    }
+  }
+}

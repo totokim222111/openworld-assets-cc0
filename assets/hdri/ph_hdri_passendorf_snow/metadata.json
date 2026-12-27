@@ -1,0 +1,163 @@
+{
+  "asset_id": "ph_hdri_passendorf_snow",
+  "name": "Passendorf Snow 360° HDRI Environment",
+  "name_ko": "Passendorf Snow 360° HDRI 환경광 (CC0)",
+  "description": "Official Poly Haven CC0 360-degree HDRI environment map (outdoor, natural light, nature, high contrast). Includes lossless 1K .hdr on NAS + ACES sky-orb GLB for Three.js/WebXR.",
+  "description_ko": "Poly Haven 공식 CC0 360도 HDRI 환경광 (Passendorf Snow, outdoor, natural light, nature, high contrast). 무손실 .hdr 및 Three.js용 360° 프리뷰 GLB 포함.",
+  "category": "hdri",
+  "subcategory": "outdoor",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Grzegorz Wronkowski",
+  "source_url": "https://polyhaven.com/a/passendorf_snow",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/passendorf_snow_1k.hdr",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://polyhaven.com/license",
+  "copyright_notice": "'Passendorf Snow 360° HDRI Environment' by Grzegorz Wronkowski via Poly Haven (https://polyhaven.com/a/passendorf_snow) — CC0 1.0 Universal (https://polyhaven.com/license). No attribution required; credited for provenance.",
+  "attribution": "'Passendorf Snow 360° HDRI Environment' by Grzegorz Wronkowski via Poly Haven (https://polyhaven.com/a/passendorf_snow) — CC0 1.0 Universal (https://polyhaven.com/license). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "HDR/GLB",
+    "vertices": 4354,
+    "triangles": 8704,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8491,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8491,
+        1.6983,
+        0.85
+      ],
+      "size": [
+        1.6983,
+        1.6983,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,358,686 B (8,704 tris) -> WEB 337,204 B (8,704 tris, meshopt) / VR 332,316 B (8,704 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "4850ada6523d89600d16404607019c04786745965075b08a0adab696d89d9465",
+  "downloaded_at": "2026-12-27T15:09:39Z",
+  "verified_at": "2026-12-27T15:09:39Z",
+  "tags": [
+    "polyhaven",
+    "lighting",
+    "스카이박스",
+    "high contrast",
+    "winter",
+    "환경광",
+    "skybox",
+    "snow",
+    "outdoor",
+    "hdri",
+    "field",
+    "environment",
+    "clear",
+    "skies",
+    "morning-afternoon",
+    "cc0",
+    "sun",
+    "forest",
+    "nature",
+    "natural light"
+  ],
+  "preview_image": "assets/hdri/ph_hdri_passendorf_snow/preview.png",
+  "turntable_image": "assets/hdri/ph_hdri_passendorf_snow/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10624,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4b1a99711206c1b1f13980ac1383c0a72c9f95881f23adf8d87fc7028fd0c962",
+      "repo_file": "assets/hdri/ph_hdri_passendorf_snow/ph_hdri_passendorf_snow_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/hdri/ph_hdri_passendorf_snow/ph_hdri_passendorf_snow_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 904280,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "e628096c299fe382bb1caa49128541c0bbdbffddfbca48eb140b56db1b15111d"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1375060,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "ad6d7e2dcfbd5dfe44ff846dcce8587eaf4372c980bd217b280a89e06ec75c6d"
+    },
+    "SOURCE": {
+      "format": "HDR",
+      "file_size": 1358686,
+      "vertices": 4354,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "4850ada6523d89600d16404607019c04786745965075b08a0adab696d89d9465"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 332316,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "dd73e930c8327019e0f0043d8d3521f710e6ab63389b88a164384413075ecc61",
+      "repo_file": "assets/hdri/ph_hdri_passendorf_snow/ph_hdri_passendorf_snow_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/hdri/ph_hdri_passendorf_snow/ph_hdri_passendorf_snow_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 337204,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "072ab77aa4a07f1265fbc4d728fa6f2e4b9f6334a0c18abcda592f9e20e23273",
+      "repo_file": "assets/hdri/ph_hdri_passendorf_snow/ph_hdri_passendorf_snow_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/hdri/ph_hdri_passendorf_snow/ph_hdri_passendorf_snow_web.glb"
+    }
+  }
+}

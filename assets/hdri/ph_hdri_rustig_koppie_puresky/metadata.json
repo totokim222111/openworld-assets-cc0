@@ -1,0 +1,159 @@
+{
+  "asset_id": "ph_hdri_rustig_koppie_puresky",
+  "name": "Rustig Koppie (Pure Sky) 360° HDRI Environment",
+  "name_ko": "Rustig Koppie (Pure Sky) 360° HDRI 환경광 (CC0)",
+  "description": "Official Poly Haven CC0 360-degree HDRI environment map (outdoor, skies, nature, partly cloudy). Includes lossless 1K .hdr on NAS + ACES sky-orb GLB for Three.js/WebXR.",
+  "description_ko": "Poly Haven 공식 CC0 360도 HDRI 환경광 (Rustig Koppie (Pure Sky), outdoor, skies, nature, partly cloudy). 무손실 .hdr 및 Three.js용 360° 프리뷰 GLB 포함.",
+  "category": "hdri",
+  "subcategory": "outdoor",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Greg Zaal, Jarod Guest",
+  "source_url": "https://polyhaven.com/a/rustig_koppie_puresky",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/rustig_koppie_puresky_1k.hdr",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://polyhaven.com/license",
+  "copyright_notice": "'Rustig Koppie (Pure Sky) 360° HDRI Environment' by Greg Zaal, Jarod Guest via Poly Haven (https://polyhaven.com/a/rustig_koppie_puresky) — CC0 1.0 Universal (https://polyhaven.com/license). No attribution required; credited for provenance.",
+  "attribution": "'Rustig Koppie (Pure Sky) 360° HDRI Environment' by Greg Zaal, Jarod Guest via Poly Haven (https://polyhaven.com/a/rustig_koppie_puresky) — CC0 1.0 Universal (https://polyhaven.com/license). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "HDR/GLB",
+    "vertices": 4354,
+    "triangles": 8704,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8491,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8491,
+        1.6983,
+        0.85
+      ],
+      "size": [
+        1.6983,
+        1.6983,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,085,114 B (8,704 tris) -> WEB 277,700 B (8,704 tris, meshopt) / VR 285,012 B (8,704 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "a8e8c57bbf601885a55e797b166de9239268a370373fe99f22087ff9828dbe28",
+  "downloaded_at": "2026-12-27T14:55:53Z",
+  "verified_at": "2026-12-27T14:55:53Z",
+  "tags": [
+    "polyhaven",
+    "outdoor",
+    "hdri",
+    "morning-afternoon",
+    "cc0",
+    "lighting",
+    "스카이박스",
+    "environment",
+    "nature",
+    "pure skies",
+    "환경광",
+    "skybox",
+    "partly cloudy",
+    "high contrast",
+    "skies",
+    "natural light"
+  ],
+  "preview_image": "assets/hdri/ph_hdri_rustig_koppie_puresky/preview.png",
+  "turntable_image": "assets/hdri/ph_hdri_rustig_koppie_puresky/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10624,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4b1a99711206c1b1f13980ac1383c0a72c9f95881f23adf8d87fc7028fd0c962",
+      "repo_file": "assets/hdri/ph_hdri_rustig_koppie_puresky/ph_hdri_rustig_koppie_puresky_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/hdri/ph_hdri_rustig_koppie_puresky/ph_hdri_rustig_koppie_puresky_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 844776,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "4b14980af5f8c913dd2c624d19452f602c3894f95c45a4c9e0a0c1d8f751fd8f"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1011364,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "8a891831ebda49995daa9b3b61022919dfce1e4d8e68f08056ef18310a296a9d"
+    },
+    "SOURCE": {
+      "format": "HDR",
+      "file_size": 1085114,
+      "vertices": 4354,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "a8e8c57bbf601885a55e797b166de9239268a370373fe99f22087ff9828dbe28"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 285012,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "691d08834316a7e9327f12d03740aed9235ce1f9ac11e24a528391357b221335",
+      "repo_file": "assets/hdri/ph_hdri_rustig_koppie_puresky/ph_hdri_rustig_koppie_puresky_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/hdri/ph_hdri_rustig_koppie_puresky/ph_hdri_rustig_koppie_puresky_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 277700,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "1c13c6f34552625e7a2d09e767ac425135da3fab19137c658e0b421fabdaff9c",
+      "repo_file": "assets/hdri/ph_hdri_rustig_koppie_puresky/ph_hdri_rustig_koppie_puresky_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/hdri/ph_hdri_rustig_koppie_puresky/ph_hdri_rustig_koppie_puresky_web.glb"
+    }
+  }
+}

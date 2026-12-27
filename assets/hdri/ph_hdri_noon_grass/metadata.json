@@ -1,0 +1,161 @@
+{
+  "asset_id": "ph_hdri_noon_grass",
+  "name": "Noon Grass 360° HDRI Environment",
+  "name_ko": "Noon Grass 360° HDRI 환경광 (CC0)",
+  "description": "Official Poly Haven CC0 360-degree HDRI environment map (outdoor, skies, nature, midday). Includes lossless 1K .hdr on NAS + ACES sky-orb GLB for Three.js/WebXR.",
+  "description_ko": "Poly Haven 공식 CC0 360도 HDRI 환경광 (Noon Grass, outdoor, skies, nature, midday). 무손실 .hdr 및 Three.js용 360° 프리뷰 GLB 포함.",
+  "category": "hdri",
+  "subcategory": "outdoor",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Greg Zaal",
+  "source_url": "https://polyhaven.com/a/noon_grass",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/noon_grass_1k.hdr",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://polyhaven.com/license",
+  "copyright_notice": "'Noon Grass 360° HDRI Environment' by Greg Zaal via Poly Haven (https://polyhaven.com/a/noon_grass) — CC0 1.0 Universal (https://polyhaven.com/license). No attribution required; credited for provenance.",
+  "attribution": "'Noon Grass 360° HDRI Environment' by Greg Zaal via Poly Haven (https://polyhaven.com/a/noon_grass) — CC0 1.0 Universal (https://polyhaven.com/license). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "HDR/GLB",
+    "vertices": 4354,
+    "triangles": 8704,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8491,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8491,
+        1.6983,
+        0.85
+      ],
+      "size": [
+        1.6983,
+        1.6983,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,557,132 B (8,704 tris) -> WEB 388,120 B (8,704 tris, meshopt) / VR 380,288 B (8,704 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "63413e8b3d8b4c394396d05ab9c7c590a8d70e2cf45187054d198d42f0209939",
+  "downloaded_at": "2026-12-27T14:47:54Z",
+  "verified_at": "2026-12-27T14:47:54Z",
+  "tags": [
+    "polyhaven",
+    "outdoor",
+    "hdri",
+    "grass",
+    "cc0",
+    "sun",
+    "lighting",
+    "스카이박스",
+    "environment",
+    "nature",
+    "환경광",
+    "skybox",
+    "midday",
+    "clear",
+    "high contrast",
+    "tree",
+    "skies",
+    "natural light"
+  ],
+  "preview_image": "assets/hdri/ph_hdri_noon_grass/preview.png",
+  "turntable_image": "assets/hdri/ph_hdri_noon_grass/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10624,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4b1a99711206c1b1f13980ac1383c0a72c9f95881f23adf8d87fc7028fd0c962",
+      "repo_file": "assets/hdri/ph_hdri_noon_grass/ph_hdri_noon_grass_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/hdri/ph_hdri_noon_grass/ph_hdri_noon_grass_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 955192,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "b4b8dbfcb147c08b3cd4f4df2577573a7f26624a497831fb11e1d448216f28f4"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1600620,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "a07d1ec0c6f8c95980116a837b6e657046460bfc1e281fa1105e347c39f51307"
+    },
+    "SOURCE": {
+      "format": "HDR",
+      "file_size": 1557132,
+      "vertices": 4354,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "63413e8b3d8b4c394396d05ab9c7c590a8d70e2cf45187054d198d42f0209939"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 380288,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "a5c2bb54745c2b1dc85292522d98bcafd1272e61be1bd20a8859cc204a662b1d",
+      "repo_file": "assets/hdri/ph_hdri_noon_grass/ph_hdri_noon_grass_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/hdri/ph_hdri_noon_grass/ph_hdri_noon_grass_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 388120,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "398f0284c0a0b63f639b2b40294dd7d97273d4a236666bee37e0b8656749bcf3",
+      "repo_file": "assets/hdri/ph_hdri_noon_grass/ph_hdri_noon_grass_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/hdri/ph_hdri_noon_grass/ph_hdri_noon_grass_web.glb"
+    }
+  }
+}

@@ -1,0 +1,159 @@
+{
+  "asset_id": "ph_hdri_lauter_waterfall",
+  "name": "Lauter Waterfall 360° HDRI Environment",
+  "name_ko": "Lauter Waterfall 360° HDRI 환경광 (CC0)",
+  "description": "Official Poly Haven CC0 360-degree HDRI environment map (outdoor, nature, low contrast, natural light). Includes lossless 1K .hdr on NAS + ACES sky-orb GLB for Three.js/WebXR.",
+  "description_ko": "Poly Haven 공식 CC0 360도 HDRI 환경광 (Lauter Waterfall, outdoor, nature, low contrast, natural light). 무손실 .hdr 및 Three.js용 360° 프리뷰 GLB 포함.",
+  "category": "hdri",
+  "subcategory": "outdoor",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Andreas Mischok",
+  "source_url": "https://polyhaven.com/a/lauter_waterfall",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/lauter_waterfall_1k.hdr",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://polyhaven.com/license",
+  "copyright_notice": "'Lauter Waterfall 360° HDRI Environment' by Andreas Mischok via Poly Haven (https://polyhaven.com/a/lauter_waterfall) — CC0 1.0 Universal (https://polyhaven.com/license). No attribution required; credited for provenance.",
+  "attribution": "'Lauter Waterfall 360° HDRI Environment' by Andreas Mischok via Poly Haven (https://polyhaven.com/a/lauter_waterfall) — CC0 1.0 Universal (https://polyhaven.com/license). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "HDR/GLB",
+    "vertices": 4354,
+    "triangles": 8704,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8491,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8491,
+        1.6983,
+        0.85
+      ],
+      "size": [
+        1.6983,
+        1.6983,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,814,113 B (8,704 tris) -> WEB 422,312 B (8,704 tris, meshopt) / VR 407,608 B (8,704 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "bb54baf89d92862f37d72297de906dff5722c02313b836192d1ae0716b5b9b66",
+  "downloaded_at": "2026-12-27T14:57:32Z",
+  "verified_at": "2026-12-27T14:57:32Z",
+  "tags": [
+    "polyhaven",
+    "outdoor",
+    "hdri",
+    "river",
+    "root",
+    "cc0",
+    "forest",
+    "lighting",
+    "environment",
+    "nature",
+    "환경광",
+    "스카이박스",
+    "skybox",
+    "natural light",
+    "low contrast",
+    "dirt"
+  ],
+  "preview_image": "assets/hdri/ph_hdri_lauter_waterfall/preview.png",
+  "turntable_image": "assets/hdri/ph_hdri_lauter_waterfall/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10624,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4b1a99711206c1b1f13980ac1383c0a72c9f95881f23adf8d87fc7028fd0c962",
+      "repo_file": "assets/hdri/ph_hdri_lauter_waterfall/ph_hdri_lauter_waterfall_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/hdri/ph_hdri_lauter_waterfall/ph_hdri_lauter_waterfall_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 989384,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "3cefd15f156a01aec52b7e43721683c7cadebeb74a59fb4f7427b5b51fd6189f"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1824308,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "8b49fdb8fda2617b6160bb74049e00307e2a88bb995b9bfd177f84db0d7828e3"
+    },
+    "SOURCE": {
+      "format": "HDR",
+      "file_size": 1814113,
+      "vertices": 4354,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "bb54baf89d92862f37d72297de906dff5722c02313b836192d1ae0716b5b9b66"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 407608,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "09da0eb9ab33fa0039639857c8a56c53ad5f3806c00c84601ebce2b8b63bc80f",
+      "repo_file": "assets/hdri/ph_hdri_lauter_waterfall/ph_hdri_lauter_waterfall_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/hdri/ph_hdri_lauter_waterfall/ph_hdri_lauter_waterfall_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 422312,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "e7c28b6bc275b0c7a74531c07232646abbc9242c76040d52855c53018bd0d033",
+      "repo_file": "assets/hdri/ph_hdri_lauter_waterfall/ph_hdri_lauter_waterfall_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/hdri/ph_hdri_lauter_waterfall/ph_hdri_lauter_waterfall_web.glb"
+    }
+  }
+}

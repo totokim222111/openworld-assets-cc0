@@ -1,0 +1,163 @@
+{
+  "asset_id": "ph_hdri_studio_wizja_02",
+  "name": "Studio Wizja 02 360° HDRI Environment",
+  "name_ko": "Studio Wizja 02 360° HDRI 환경광 (CC0)",
+  "description": "Official Poly Haven CC0 360-degree HDRI environment map (studio, artificial light, urban, indoor). Includes lossless 1K .hdr on NAS + ACES sky-orb GLB for Three.js/WebXR.",
+  "description_ko": "Poly Haven 공식 CC0 360도 HDRI 환경광 (Studio Wizja 02, studio, artificial light, urban, indoor). 무손실 .hdr 및 Three.js용 360° 프리뷰 GLB 포함.",
+  "category": "hdri",
+  "subcategory": "studio",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Grzegorz Wronkowski",
+  "source_url": "https://polyhaven.com/a/studio_wizja_02",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/studio_wizja_02_1k.hdr",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://polyhaven.com/license",
+  "copyright_notice": "'Studio Wizja 02 360° HDRI Environment' by Grzegorz Wronkowski via Poly Haven (https://polyhaven.com/a/studio_wizja_02) — CC0 1.0 Universal (https://polyhaven.com/license). No attribution required; credited for provenance.",
+  "attribution": "'Studio Wizja 02 360° HDRI Environment' by Grzegorz Wronkowski via Poly Haven (https://polyhaven.com/a/studio_wizja_02) — CC0 1.0 Universal (https://polyhaven.com/license). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "HDR/GLB",
+    "vertices": 4354,
+    "triangles": 8704,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8491,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8491,
+        1.6983,
+        0.85
+      ],
+      "size": [
+        1.6983,
+        1.6983,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,422,591 B (8,704 tris) -> WEB 290,556 B (8,704 tris, meshopt) / VR 295,436 B (8,704 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "0a3bf6b96d0129e179bc55f6701d95489e8e777fd9e8e293c1b4bd694a916581",
+  "downloaded_at": "2026-12-27T15:38:31Z",
+  "verified_at": "2026-12-27T15:38:31Z",
+  "tags": [
+    "polyhaven",
+    "lighting",
+    "스카이박스",
+    "urban",
+    "artificial light",
+    "photo",
+    "umbrella",
+    "medium contrast",
+    "환경광",
+    "skybox",
+    "white",
+    "indoor",
+    "infinity",
+    "lamp",
+    "hdri",
+    "rectangle",
+    "softbox",
+    "environment",
+    "studio",
+    "cc0"
+  ],
+  "preview_image": "assets/hdri/ph_hdri_studio_wizja_02/preview.png",
+  "turntable_image": "assets/hdri/ph_hdri_studio_wizja_02/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10624,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4b1a99711206c1b1f13980ac1383c0a72c9f95881f23adf8d87fc7028fd0c962",
+      "repo_file": "assets/hdri/ph_hdri_studio_wizja_02/ph_hdri_studio_wizja_02_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/hdri/ph_hdri_studio_wizja_02/ph_hdri_studio_wizja_02_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 857632,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "fc416e9212ac1a9dc927c8856e07ca83b747e5ab27dc484bd92306ae32c923e2"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1074868,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "57c08a9096a56b2e3a9e129a92e678ec66cda90839c6fd5ba79e5a49fcafc44c"
+    },
+    "SOURCE": {
+      "format": "HDR",
+      "file_size": 1422591,
+      "vertices": 4354,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "0a3bf6b96d0129e179bc55f6701d95489e8e777fd9e8e293c1b4bd694a916581"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 295436,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "907d66f2e0abd75037d46d4ff3629fb0e5da7b566fa59f2d9c1308dd50412272",
+      "repo_file": "assets/hdri/ph_hdri_studio_wizja_02/ph_hdri_studio_wizja_02_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/hdri/ph_hdri_studio_wizja_02/ph_hdri_studio_wizja_02_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 290556,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "b38d3f929fd312c840e01f943bb836ff35c276d95df93a9f6a59af4115b27e49",
+      "repo_file": "assets/hdri/ph_hdri_studio_wizja_02/ph_hdri_studio_wizja_02_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/hdri/ph_hdri_studio_wizja_02/ph_hdri_studio_wizja_02_web.glb"
+    }
+  }
+}

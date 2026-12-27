@@ -1,0 +1,159 @@
+{
+  "asset_id": "ph_hdri_qwantani_dawn_puresky",
+  "name": "Qwantani Dawn (Pure Sky) 360° HDRI Environment",
+  "name_ko": "Qwantani Dawn (Pure Sky) 360° HDRI 환경광 (CC0)",
+  "description": "Official Poly Haven CC0 360-degree HDRI environment map (outdoor, natural light, nature, skies). Includes lossless 1K .hdr on NAS + ACES sky-orb GLB for Three.js/WebXR.",
+  "description_ko": "Poly Haven 공식 CC0 360도 HDRI 환경광 (Qwantani Dawn (Pure Sky), outdoor, natural light, nature, skies). 무손실 .hdr 및 Three.js용 360° 프리뷰 GLB 포함.",
+  "category": "hdri",
+  "subcategory": "outdoor",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Greg Zaal, Jarod Guest",
+  "source_url": "https://polyhaven.com/a/qwantani_dawn_puresky",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/qwantani_dawn_puresky_1k.hdr",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://polyhaven.com/license",
+  "copyright_notice": "'Qwantani Dawn (Pure Sky) 360° HDRI Environment' by Greg Zaal, Jarod Guest via Poly Haven (https://polyhaven.com/a/qwantani_dawn_puresky) — CC0 1.0 Universal (https://polyhaven.com/license). No attribution required; credited for provenance.",
+  "attribution": "'Qwantani Dawn (Pure Sky) 360° HDRI Environment' by Greg Zaal, Jarod Guest via Poly Haven (https://polyhaven.com/a/qwantani_dawn_puresky) — CC0 1.0 Universal (https://polyhaven.com/license). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "HDR/GLB",
+    "vertices": 4354,
+    "triangles": 8704,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8491,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8491,
+        1.6983,
+        0.85
+      ],
+      "size": [
+        1.6983,
+        1.6983,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,053,221 B (8,704 tris) -> WEB 276,172 B (8,704 tris, meshopt) / VR 283,580 B (8,704 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "dc69aa59c8358cecc4997dbe272d974f7a17bae92361b20a45a927c7ab319b0f",
+  "downloaded_at": "2026-12-27T15:29:55Z",
+  "verified_at": "2026-12-27T15:29:55Z",
+  "tags": [
+    "polyhaven",
+    "outdoor",
+    "hdri",
+    "cc0",
+    "lighting",
+    "스카이박스",
+    "environment",
+    "nature",
+    "sunrise-sunset",
+    "pure skies",
+    "skybox",
+    "환경광",
+    "clear",
+    "natural light",
+    "low contrast",
+    "skies"
+  ],
+  "preview_image": "assets/hdri/ph_hdri_qwantani_dawn_puresky/preview.png",
+  "turntable_image": "assets/hdri/ph_hdri_qwantani_dawn_puresky/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10624,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4b1a99711206c1b1f13980ac1383c0a72c9f95881f23adf8d87fc7028fd0c962",
+      "repo_file": "assets/hdri/ph_hdri_qwantani_dawn_puresky/ph_hdri_qwantani_dawn_puresky_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/hdri/ph_hdri_qwantani_dawn_puresky/ph_hdri_qwantani_dawn_puresky_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 843248,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "6462be1999e486dd33d4bb63120d4709cb3bdb3468aa8b26631aac2507cc28a0"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 932412,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "bc38e7f1bf77c568eb9b1583935bb59c61b0e84f5fa0493e55f43b5a274fe486"
+    },
+    "SOURCE": {
+      "format": "HDR",
+      "file_size": 1053221,
+      "vertices": 4354,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "dc69aa59c8358cecc4997dbe272d974f7a17bae92361b20a45a927c7ab319b0f"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 283580,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "4861b47bd6e54a70e8b48691374569b857e577c052b8a7ccd2b0d418dc365c17",
+      "repo_file": "assets/hdri/ph_hdri_qwantani_dawn_puresky/ph_hdri_qwantani_dawn_puresky_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/hdri/ph_hdri_qwantani_dawn_puresky/ph_hdri_qwantani_dawn_puresky_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 276172,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "7b43d679f6fcef04ade1b7fbfdae22b8df869e9a096645a8ba4a9c443f3d90bf",
+      "repo_file": "assets/hdri/ph_hdri_qwantani_dawn_puresky/ph_hdri_qwantani_dawn_puresky_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/hdri/ph_hdri_qwantani_dawn_puresky/ph_hdri_qwantani_dawn_puresky_web.glb"
+    }
+  }
+}

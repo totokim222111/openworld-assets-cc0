@@ -1,0 +1,162 @@
+{
+  "asset_id": "ph_hdri_river_walk_1",
+  "name": "River Walk 1 360° HDRI Environment",
+  "name_ko": "River Walk 1 360° HDRI 환경광 (CC0)",
+  "description": "Official Poly Haven CC0 360-degree HDRI environment map (outdoor, nature, sunrise-sunset, medium contrast). Includes lossless 1K .hdr on NAS + ACES sky-orb GLB for Three.js/WebXR.",
+  "description_ko": "Poly Haven 공식 CC0 360도 HDRI 환경광 (River Walk 1, outdoor, nature, sunrise-sunset, medium contrast). 무손실 .hdr 및 Three.js용 360° 프리뷰 GLB 포함.",
+  "category": "hdri",
+  "subcategory": "outdoor",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Greg Zaal",
+  "source_url": "https://polyhaven.com/a/river_walk_1",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/river_walk_1_1k.hdr",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://polyhaven.com/license",
+  "copyright_notice": "'River Walk 1 360° HDRI Environment' by Greg Zaal via Poly Haven (https://polyhaven.com/a/river_walk_1) — CC0 1.0 Universal (https://polyhaven.com/license). No attribution required; credited for provenance.",
+  "attribution": "'River Walk 1 360° HDRI Environment' by Greg Zaal via Poly Haven (https://polyhaven.com/a/river_walk_1) — CC0 1.0 Universal (https://polyhaven.com/license). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "HDR/GLB",
+    "vertices": 4354,
+    "triangles": 8704,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8491,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8491,
+        1.6983,
+        0.85
+      ],
+      "size": [
+        1.6983,
+        1.6983,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,972,415 B (8,704 tris) -> WEB 508,968 B (8,704 tris, meshopt) / VR 490,440 B (8,704 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "51b4dceeb0d0ea328b40fe2dc023a466654268f4b87a3742615dda704d94c984",
+  "downloaded_at": "2026-12-27T15:01:32Z",
+  "verified_at": "2026-12-27T15:01:32Z",
+  "tags": [
+    "polyhaven",
+    "lighting",
+    "스카이박스",
+    "leaves",
+    "medium contrast",
+    "환경광",
+    "sunrise-sunset",
+    "skybox",
+    "canopy",
+    "outdoor",
+    "hdri",
+    "path",
+    "bush",
+    "environment",
+    "tree",
+    "cc0",
+    "forest",
+    "nature",
+    "natural light"
+  ],
+  "preview_image": "assets/hdri/ph_hdri_river_walk_1/preview.png",
+  "turntable_image": "assets/hdri/ph_hdri_river_walk_1/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10624,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4b1a99711206c1b1f13980ac1383c0a72c9f95881f23adf8d87fc7028fd0c962",
+      "repo_file": "assets/hdri/ph_hdri_river_walk_1/ph_hdri_river_walk_1_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/hdri/ph_hdri_river_walk_1/ph_hdri_river_walk_1_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1076040,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "3eccc764ee733a82e44c143291484186dca8437a03e2a79e766bc3fc4da765b4"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2114636,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "954a6c6f431f8b38f4372d7b8d09a43f79de0c77e1aa7e8ef0bd3a3f63499e24"
+    },
+    "SOURCE": {
+      "format": "HDR",
+      "file_size": 1972415,
+      "vertices": 4354,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "51b4dceeb0d0ea328b40fe2dc023a466654268f4b87a3742615dda704d94c984"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 490440,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "c55fb7fb6fdbd3c31b592def3c02b7713c60b456402c594f7309def3a3c7c6df",
+      "repo_file": "assets/hdri/ph_hdri_river_walk_1/ph_hdri_river_walk_1_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/hdri/ph_hdri_river_walk_1/ph_hdri_river_walk_1_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 508968,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "a543c5dfd09552e00868004727cf5c18f0d297b527a28e5535bea0033e37dafb",
+      "repo_file": "assets/hdri/ph_hdri_river_walk_1/ph_hdri_river_walk_1_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/hdri/ph_hdri_river_walk_1/ph_hdri_river_walk_1_web.glb"
+    }
+  }
+}

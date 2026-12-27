@@ -1,0 +1,163 @@
+{
+  "asset_id": "ph_hdri_rosendal_plains_1",
+  "name": "Rosendal Plains 1 360° HDRI Environment",
+  "name_ko": "Rosendal Plains 1 360° HDRI 환경광 (CC0)",
+  "description": "Official Poly Haven CC0 360-degree HDRI environment map (outdoor, natural light, nature, partly cloudy). Includes lossless 1K .hdr on NAS + ACES sky-orb GLB for Three.js/WebXR.",
+  "description_ko": "Poly Haven 공식 CC0 360도 HDRI 환경광 (Rosendal Plains 1, outdoor, natural light, nature, partly cloudy). 무손실 .hdr 및 Three.js용 360° 프리뷰 GLB 포함.",
+  "category": "hdri",
+  "subcategory": "outdoor",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Dimitrios Savva, Jarod Guest",
+  "source_url": "https://polyhaven.com/a/rosendal_plains_1",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/rosendal_plains_1_1k.hdr",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://polyhaven.com/license",
+  "copyright_notice": "'Rosendal Plains 1 360° HDRI Environment' by Dimitrios Savva, Jarod Guest via Poly Haven (https://polyhaven.com/a/rosendal_plains_1) — CC0 1.0 Universal (https://polyhaven.com/license). No attribution required; credited for provenance.",
+  "attribution": "'Rosendal Plains 1 360° HDRI Environment' by Dimitrios Savva, Jarod Guest via Poly Haven (https://polyhaven.com/a/rosendal_plains_1) — CC0 1.0 Universal (https://polyhaven.com/license). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "HDR/GLB",
+    "vertices": 4354,
+    "triangles": 8704,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8491,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8491,
+        1.6983,
+        0.85
+      ],
+      "size": [
+        1.6983,
+        1.6983,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,678,863 B (8,704 tris) -> WEB 386,648 B (8,704 tris, meshopt) / VR 374,940 B (8,704 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "b767123ba4545b0e08cbe369ea597f4c6a7be1bc4efce940b06654196c979fb6",
+  "downloaded_at": "2026-12-27T14:58:50Z",
+  "verified_at": "2026-12-27T14:58:50Z",
+  "tags": [
+    "polyhaven",
+    "lighting",
+    "스카이박스",
+    "high contrast",
+    "view",
+    "autumn",
+    "landscape",
+    "환경광",
+    "skybox",
+    "partly cloudy",
+    "outdoor",
+    "hdri",
+    "grass",
+    "environment",
+    "midday",
+    "skies",
+    "cc0",
+    "sun",
+    "nature",
+    "natural light"
+  ],
+  "preview_image": "assets/hdri/ph_hdri_rosendal_plains_1/preview.png",
+  "turntable_image": "assets/hdri/ph_hdri_rosendal_plains_1/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10624,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4b1a99711206c1b1f13980ac1383c0a72c9f95881f23adf8d87fc7028fd0c962",
+      "repo_file": "assets/hdri/ph_hdri_rosendal_plains_1/ph_hdri_rosendal_plains_1_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/hdri/ph_hdri_rosendal_plains_1/ph_hdri_rosendal_plains_1_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 953720,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "41a15e589e1b2b84810071aaa0247e888de4fea32a5d3dee8803b334f745bc8d"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1673732,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "4b66cfa487b5a36d7248129652e7221b49130fe57b0879498198ab71e969d309"
+    },
+    "SOURCE": {
+      "format": "HDR",
+      "file_size": 1678863,
+      "vertices": 4354,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "b767123ba4545b0e08cbe369ea597f4c6a7be1bc4efce940b06654196c979fb6"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 374940,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "4475c33eef620fbfb147c66791436cdef32c636541eb050e9c3ec039c0d0ff57",
+      "repo_file": "assets/hdri/ph_hdri_rosendal_plains_1/ph_hdri_rosendal_plains_1_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/hdri/ph_hdri_rosendal_plains_1/ph_hdri_rosendal_plains_1_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 386648,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "792b77a717c0e0dd5b370c01b0192bb52ea2ac94c8498f012dae426e4af42e16",
+      "repo_file": "assets/hdri/ph_hdri_rosendal_plains_1/ph_hdri_rosendal_plains_1_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/hdri/ph_hdri_rosendal_plains_1/ph_hdri_rosendal_plains_1_web.glb"
+    }
+  }
+}

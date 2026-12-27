@@ -1,0 +1,161 @@
+{
+  "asset_id": "ph_hdri_sterkspruit_falls",
+  "name": "Sterkspruit Falls 360° HDRI Environment",
+  "name_ko": "Sterkspruit Falls 360° HDRI 환경광 (CC0)",
+  "description": "Official Poly Haven CC0 360-degree HDRI environment map (outdoor, nature, sunrise-sunset, partly cloudy). Includes lossless 1K .hdr on NAS + ACES sky-orb GLB for Three.js/WebXR.",
+  "description_ko": "Poly Haven 공식 CC0 360도 HDRI 환경광 (Sterkspruit Falls, outdoor, nature, sunrise-sunset, partly cloudy). 무손실 .hdr 및 Three.js용 360° 프리뷰 GLB 포함.",
+  "category": "hdri",
+  "subcategory": "outdoor",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Greg Zaal",
+  "source_url": "https://polyhaven.com/a/sterkspruit_falls",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/sterkspruit_falls_1k.hdr",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://polyhaven.com/license",
+  "copyright_notice": "'Sterkspruit Falls 360° HDRI Environment' by Greg Zaal via Poly Haven (https://polyhaven.com/a/sterkspruit_falls) — CC0 1.0 Universal (https://polyhaven.com/license). No attribution required; credited for provenance.",
+  "attribution": "'Sterkspruit Falls 360° HDRI Environment' by Greg Zaal via Poly Haven (https://polyhaven.com/a/sterkspruit_falls) — CC0 1.0 Universal (https://polyhaven.com/license). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "HDR/GLB",
+    "vertices": 4354,
+    "triangles": 8704,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8491,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8491,
+        1.6983,
+        0.85
+      ],
+      "size": [
+        1.6983,
+        1.6983,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,667,967 B (8,704 tris) -> WEB 329,060 B (8,704 tris, meshopt) / VR 324,428 B (8,704 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "9ca884a2ddb663df29f24a263341565962ad9c476ce73fcf4fc6f1144f13ce52",
+  "downloaded_at": "2026-12-27T15:34:02Z",
+  "verified_at": "2026-12-27T15:34:02Z",
+  "tags": [
+    "polyhaven",
+    "outdoor",
+    "balcony",
+    "hill",
+    "hdri",
+    "cc0",
+    "waterfall",
+    "mountain",
+    "lighting",
+    "environment",
+    "nature",
+    "sunrise-sunset",
+    "환경광",
+    "skybox",
+    "스카이박스",
+    "natural light",
+    "low contrast",
+    "partly cloudy"
+  ],
+  "preview_image": "assets/hdri/ph_hdri_sterkspruit_falls/preview.png",
+  "turntable_image": "assets/hdri/ph_hdri_sterkspruit_falls/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10624,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4b1a99711206c1b1f13980ac1383c0a72c9f95881f23adf8d87fc7028fd0c962",
+      "repo_file": "assets/hdri/ph_hdri_sterkspruit_falls/ph_hdri_sterkspruit_falls_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/hdri/ph_hdri_sterkspruit_falls/ph_hdri_sterkspruit_falls_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 896136,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "7713300688e39945c82df9cd1e1f871be51c0ba70978de02acc6e60095a4be1a"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1423492,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "bc8e3312891c60cf155b65718df771e34cb38aa9a833b11d35cdcc0cfd2cc3f6"
+    },
+    "SOURCE": {
+      "format": "HDR",
+      "file_size": 1667967,
+      "vertices": 4354,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "9ca884a2ddb663df29f24a263341565962ad9c476ce73fcf4fc6f1144f13ce52"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 324428,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "cce4facacad5896fdecda60bfa5fc732ce1ae1c6fd9f4bc709e0f45f4784074c",
+      "repo_file": "assets/hdri/ph_hdri_sterkspruit_falls/ph_hdri_sterkspruit_falls_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/hdri/ph_hdri_sterkspruit_falls/ph_hdri_sterkspruit_falls_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 329060,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "c2b475d0be557cc43ed4e85bec14febec91f43c766d0dc44116bb26e9e631c43",
+      "repo_file": "assets/hdri/ph_hdri_sterkspruit_falls/ph_hdri_sterkspruit_falls_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/hdri/ph_hdri_sterkspruit_falls/ph_hdri_sterkspruit_falls_web.glb"
+    }
+  }
+}

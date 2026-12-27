@@ -1,0 +1,163 @@
+{
+  "asset_id": "ph_hdri_lakes",
+  "name": "Lakes 360° HDRI Environment",
+  "name_ko": "Lakes 360° HDRI 환경광 (CC0)",
+  "description": "Official Poly Haven CC0 360-degree HDRI environment map (outdoor, skies, nature, sunrise-sunset). Includes lossless 1K .hdr on NAS + ACES sky-orb GLB for Three.js/WebXR.",
+  "description_ko": "Poly Haven 공식 CC0 360도 HDRI 환경광 (Lakes, outdoor, skies, nature, sunrise-sunset). 무손실 .hdr 및 Three.js용 360° 프리뷰 GLB 포함.",
+  "category": "hdri",
+  "subcategory": "outdoor",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Sergej Majboroda",
+  "source_url": "https://polyhaven.com/a/lakes",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/lakes_1k.hdr",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://polyhaven.com/license",
+  "copyright_notice": "'Lakes 360° HDRI Environment' by Sergej Majboroda via Poly Haven (https://polyhaven.com/a/lakes) — CC0 1.0 Universal (https://polyhaven.com/license). No attribution required; credited for provenance.",
+  "attribution": "'Lakes 360° HDRI Environment' by Sergej Majboroda via Poly Haven (https://polyhaven.com/a/lakes) — CC0 1.0 Universal (https://polyhaven.com/license). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "HDR/GLB",
+    "vertices": 4354,
+    "triangles": 8704,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8491,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8491,
+        1.6983,
+        0.85
+      ],
+      "size": [
+        1.6983,
+        1.6983,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,464,859 B (8,704 tris) -> WEB 333,356 B (8,704 tris, meshopt) / VR 328,116 B (8,704 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "faf3ece79216e568a29f0d8fc176a795c66eb9c312c3cf3ee18d9ac04a71decb",
+  "downloaded_at": "2026-12-27T15:01:58Z",
+  "verified_at": "2026-12-27T15:01:58Z",
+  "tags": [
+    "polyhaven",
+    "lake",
+    "lighting",
+    "스카이박스",
+    "water",
+    "high contrast",
+    "환경광",
+    "sunrise-sunset",
+    "skybox",
+    "dam",
+    "partly cloudy",
+    "outdoor",
+    "hdri",
+    "road",
+    "environment",
+    "skies",
+    "cc0",
+    "sun",
+    "nature",
+    "natural light"
+  ],
+  "preview_image": "assets/hdri/ph_hdri_lakes/preview.png",
+  "turntable_image": "assets/hdri/ph_hdri_lakes/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10624,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4b1a99711206c1b1f13980ac1383c0a72c9f95881f23adf8d87fc7028fd0c962",
+      "repo_file": "assets/hdri/ph_hdri_lakes/ph_hdri_lakes_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/hdri/ph_hdri_lakes/ph_hdri_lakes_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 900432,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "1d284b43fe0d2d72e8661d044948f86b26e78f089c11bb8156d51072885f4afe"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1401716,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "0b81725f4eff2124659b4dffe8923df079587019a426025145d26795282912c5"
+    },
+    "SOURCE": {
+      "format": "HDR",
+      "file_size": 1464859,
+      "vertices": 4354,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "faf3ece79216e568a29f0d8fc176a795c66eb9c312c3cf3ee18d9ac04a71decb"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 328116,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "1225276b74f623e333cdef5b99c509db9d9b713f0e694ece9a7a849c6fe9400e",
+      "repo_file": "assets/hdri/ph_hdri_lakes/ph_hdri_lakes_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/hdri/ph_hdri_lakes/ph_hdri_lakes_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 333356,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "2de0286b32a0b1f27a65259ca1ffd8ac320a95c93910f6f42dfec216791ec77f",
+      "repo_file": "assets/hdri/ph_hdri_lakes/ph_hdri_lakes_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/hdri/ph_hdri_lakes/ph_hdri_lakes_web.glb"
+    }
+  }
+}

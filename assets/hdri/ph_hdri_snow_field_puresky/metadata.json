@@ -1,0 +1,159 @@
+{
+  "asset_id": "ph_hdri_snow_field_puresky",
+  "name": "Snow Field (Pure Sky) 360° HDRI Environment",
+  "name_ko": "Snow Field (Pure Sky) 360° HDRI 환경광 (CC0)",
+  "description": "Official Poly Haven CC0 360-degree HDRI environment map (natural light, outdoor, skies, overcast). Includes lossless 1K .hdr on NAS + ACES sky-orb GLB for Three.js/WebXR.",
+  "description_ko": "Poly Haven 공식 CC0 360도 HDRI 환경광 (Snow Field (Pure Sky), natural light, outdoor, skies, overcast). 무손실 .hdr 및 Three.js용 360° 프리뷰 GLB 포함.",
+  "category": "hdri",
+  "subcategory": "natural light",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Jarod Guest, Sergej Majboroda",
+  "source_url": "https://polyhaven.com/a/snow_field_puresky",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/snow_field_puresky_1k.hdr",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://polyhaven.com/license",
+  "copyright_notice": "'Snow Field (Pure Sky) 360° HDRI Environment' by Jarod Guest, Sergej Majboroda via Poly Haven (https://polyhaven.com/a/snow_field_puresky) — CC0 1.0 Universal (https://polyhaven.com/license). No attribution required; credited for provenance.",
+  "attribution": "'Snow Field (Pure Sky) 360° HDRI Environment' by Jarod Guest, Sergej Majboroda via Poly Haven (https://polyhaven.com/a/snow_field_puresky) — CC0 1.0 Universal (https://polyhaven.com/license). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "HDR/GLB",
+    "vertices": 4354,
+    "triangles": 8704,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8491,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8491,
+        1.6983,
+        0.85
+      ],
+      "size": [
+        1.6983,
+        1.6983,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,128,193 B (8,704 tris) -> WEB 277,196 B (8,704 tris, meshopt) / VR 284,380 B (8,704 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "23ed043c4bcb6b92b1e91d44bf4a4354341c89a94314023f37756d38094f5194",
+  "downloaded_at": "2026-12-27T15:16:41Z",
+  "verified_at": "2026-12-27T15:16:41Z",
+  "tags": [
+    "polyhaven",
+    "outdoor",
+    "hdri",
+    "morning-afternoon",
+    "skies",
+    "cc0",
+    "lighting",
+    "스카이박스",
+    "environment",
+    "nature",
+    "pure skies",
+    "환경광",
+    "skybox",
+    "natural light",
+    "low contrast",
+    "overcast"
+  ],
+  "preview_image": "assets/hdri/ph_hdri_snow_field_puresky/preview.png",
+  "turntable_image": "assets/hdri/ph_hdri_snow_field_puresky/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10624,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4b1a99711206c1b1f13980ac1383c0a72c9f95881f23adf8d87fc7028fd0c962",
+      "repo_file": "assets/hdri/ph_hdri_snow_field_puresky/ph_hdri_snow_field_puresky_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/hdri/ph_hdri_snow_field_puresky/ph_hdri_snow_field_puresky_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 844272,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "3ca6fcbcd78c8d3fefef4b137de63179b9e7bd3749e67375fc27165bf0f2f20a"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 960020,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "7087579ef6a24cbd22f9885381747647d3188c06a315d66bfd3f1c9c7019c7f0"
+    },
+    "SOURCE": {
+      "format": "HDR",
+      "file_size": 1128193,
+      "vertices": 4354,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "23ed043c4bcb6b92b1e91d44bf4a4354341c89a94314023f37756d38094f5194"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 284380,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "c17f2ad01d524c4608cb6477a3e5a6e2ea148f0ca254c4b15546c8c563ed28ac",
+      "repo_file": "assets/hdri/ph_hdri_snow_field_puresky/ph_hdri_snow_field_puresky_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/hdri/ph_hdri_snow_field_puresky/ph_hdri_snow_field_puresky_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 277196,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "0c8054c454edf1dba6466587bb3bc2913779d8606cc32d6468f615d3e49cb443",
+      "repo_file": "assets/hdri/ph_hdri_snow_field_puresky/ph_hdri_snow_field_puresky_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/hdri/ph_hdri_snow_field_puresky/ph_hdri_snow_field_puresky_web.glb"
+    }
+  }
+}

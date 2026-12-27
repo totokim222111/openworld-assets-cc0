@@ -1,0 +1,163 @@
+{
+  "asset_id": "ph_hdri_kloppenheim_07",
+  "name": "Kloppenheim 07 360° HDRI Environment",
+  "name_ko": "Kloppenheim 07 360° HDRI 환경광 (CC0)",
+  "description": "Official Poly Haven CC0 360-degree HDRI environment map (outdoor, skies, nature, night). Includes lossless 1K .hdr on NAS + ACES sky-orb GLB for Three.js/WebXR.",
+  "description_ko": "Poly Haven 공식 CC0 360도 HDRI 환경광 (Kloppenheim 07, outdoor, skies, nature, night). 무손실 .hdr 및 Three.js용 360° 프리뷰 GLB 포함.",
+  "category": "hdri",
+  "subcategory": "outdoor",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Greg Zaal",
+  "source_url": "https://polyhaven.com/a/kloppenheim_07",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/kloppenheim_07_1k.hdr",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://polyhaven.com/license",
+  "copyright_notice": "'Kloppenheim 07 360° HDRI Environment' by Greg Zaal via Poly Haven (https://polyhaven.com/a/kloppenheim_07) — CC0 1.0 Universal (https://polyhaven.com/license). No attribution required; credited for provenance.",
+  "attribution": "'Kloppenheim 07 360° HDRI Environment' by Greg Zaal via Poly Haven (https://polyhaven.com/a/kloppenheim_07) — CC0 1.0 Universal (https://polyhaven.com/license). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "HDR/GLB",
+    "vertices": 4354,
+    "triangles": 8704,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8491,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8491,
+        1.6983,
+        0.85
+      ],
+      "size": [
+        1.6983,
+        1.6983,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,666,505 B (8,704 tris) -> WEB 318,108 B (8,704 tris, meshopt) / VR 316,340 B (8,704 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "2e0aff0a24ff254925ea99cbc3a94477056ab6081f9607258c4daa38161a3d75",
+  "downloaded_at": "2026-12-27T14:56:14Z",
+  "verified_at": "2026-12-27T14:56:14Z",
+  "tags": [
+    "polyhaven",
+    "lighting",
+    "스카이박스",
+    "artificial light",
+    "dark",
+    "night",
+    "환경광",
+    "skybox",
+    "low contrast",
+    "moon",
+    "outdoor",
+    "hdri",
+    "field",
+    "grass",
+    "environment",
+    "skies",
+    "cc0",
+    "nature",
+    "natural light",
+    "overcast"
+  ],
+  "preview_image": "assets/hdri/ph_hdri_kloppenheim_07/preview.png",
+  "turntable_image": "assets/hdri/ph_hdri_kloppenheim_07/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10624,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4b1a99711206c1b1f13980ac1383c0a72c9f95881f23adf8d87fc7028fd0c962",
+      "repo_file": "assets/hdri/ph_hdri_kloppenheim_07/ph_hdri_kloppenheim_07_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/hdri/ph_hdri_kloppenheim_07/ph_hdri_kloppenheim_07_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 885184,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "2a7e8453b8a6d474343bb1a52025735b6d7c5169f8fa26dcb23ca02b496a2f09"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1322644,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "0f96746255c83962db7c0e7d03de71685572b40af5cf367189916340071590a1"
+    },
+    "SOURCE": {
+      "format": "HDR",
+      "file_size": 1666505,
+      "vertices": 4354,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "2e0aff0a24ff254925ea99cbc3a94477056ab6081f9607258c4daa38161a3d75"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 316340,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "18c8ac9b45e7df07b5cb86cabb23b17499e3fe9d8a1a4a4dc7987e7027c1d8b6",
+      "repo_file": "assets/hdri/ph_hdri_kloppenheim_07/ph_hdri_kloppenheim_07_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/hdri/ph_hdri_kloppenheim_07/ph_hdri_kloppenheim_07_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 318108,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "5c7271c660d7445a09a2a006cb7931fa0b6b7526b7db7d24174d1043561d520c",
+      "repo_file": "assets/hdri/ph_hdri_kloppenheim_07/ph_hdri_kloppenheim_07_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/hdri/ph_hdri_kloppenheim_07/ph_hdri_kloppenheim_07_web.glb"
+    }
+  }
+}

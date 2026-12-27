@@ -1,0 +1,162 @@
+{
+  "asset_id": "ph_hdri_muddy_autumn_forest",
+  "name": "Muddy Autumn Forest 360° HDRI Environment",
+  "name_ko": "Muddy Autumn Forest 360° HDRI 환경광 (CC0)",
+  "description": "Official Poly Haven CC0 360-degree HDRI environment map (outdoor, nature, midday, overcast). Includes lossless 1K .hdr on NAS + ACES sky-orb GLB for Three.js/WebXR.",
+  "description_ko": "Poly Haven 공식 CC0 360도 HDRI 환경광 (Muddy Autumn Forest, outdoor, nature, midday, overcast). 무손실 .hdr 및 Three.js용 360° 프리뷰 GLB 포함.",
+  "category": "hdri",
+  "subcategory": "outdoor",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Andreas Mischok",
+  "source_url": "https://polyhaven.com/a/muddy_autumn_forest",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/muddy_autumn_forest_1k.hdr",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://polyhaven.com/license",
+  "copyright_notice": "'Muddy Autumn Forest 360° HDRI Environment' by Andreas Mischok via Poly Haven (https://polyhaven.com/a/muddy_autumn_forest) — CC0 1.0 Universal (https://polyhaven.com/license). No attribution required; credited for provenance.",
+  "attribution": "'Muddy Autumn Forest 360° HDRI Environment' by Andreas Mischok via Poly Haven (https://polyhaven.com/a/muddy_autumn_forest) — CC0 1.0 Universal (https://polyhaven.com/license). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "HDR/GLB",
+    "vertices": 4354,
+    "triangles": 8704,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8491,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8491,
+        1.6983,
+        0.85
+      ],
+      "size": [
+        1.6983,
+        1.6983,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,894,897 B (8,704 tris) -> WEB 429,976 B (8,704 tris, meshopt) / VR 415,168 B (8,704 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "ed4010cb649af460e086031acee8170df8521baf2ded48a9adf43eee03164c4c",
+  "downloaded_at": "2026-12-27T15:31:52Z",
+  "verified_at": "2026-12-27T15:31:52Z",
+  "tags": [
+    "polyhaven",
+    "lighting",
+    "스카이박스",
+    "leaves",
+    "autumn",
+    "환경광",
+    "skybox",
+    "low contrast",
+    "outdoor",
+    "hdri",
+    "environment",
+    "midday",
+    "tree",
+    "cc0",
+    "forest",
+    "nature",
+    "mud",
+    "natural light",
+    "overcast"
+  ],
+  "preview_image": "assets/hdri/ph_hdri_muddy_autumn_forest/preview.png",
+  "turntable_image": "assets/hdri/ph_hdri_muddy_autumn_forest/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10624,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4b1a99711206c1b1f13980ac1383c0a72c9f95881f23adf8d87fc7028fd0c962",
+      "repo_file": "assets/hdri/ph_hdri_muddy_autumn_forest/ph_hdri_muddy_autumn_forest_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/hdri/ph_hdri_muddy_autumn_forest/ph_hdri_muddy_autumn_forest_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 997048,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "0efc2e11be43cec7adbfff5617163315990f0257ed38f6a7926221ae80836d9b"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1829324,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "96daf55d87f5eaf31d3a3ccd749c1cff3f3b558e1babd3d5dbbec1d9116a6e6a"
+    },
+    "SOURCE": {
+      "format": "HDR",
+      "file_size": 1894897,
+      "vertices": 4354,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "ed4010cb649af460e086031acee8170df8521baf2ded48a9adf43eee03164c4c"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 415168,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "7ae4c7f1d6b26d3001c57fdc6cc8f83ce8ecd8c1e2086d1d87933f1e37557876",
+      "repo_file": "assets/hdri/ph_hdri_muddy_autumn_forest/ph_hdri_muddy_autumn_forest_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/hdri/ph_hdri_muddy_autumn_forest/ph_hdri_muddy_autumn_forest_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 429976,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "9a5698be2c664372231a796c9dca01449476d23465480a63e26c0e83afbc2f25",
+      "repo_file": "assets/hdri/ph_hdri_muddy_autumn_forest/ph_hdri_muddy_autumn_forest_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/hdri/ph_hdri_muddy_autumn_forest/ph_hdri_muddy_autumn_forest_web.glb"
+    }
+  }
+}

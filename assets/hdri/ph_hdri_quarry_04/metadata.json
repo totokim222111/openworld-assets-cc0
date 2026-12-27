@@ -1,0 +1,159 @@
+{
+  "asset_id": "ph_hdri_quarry_04",
+  "name": "Quarry 04 360° HDRI Environment",
+  "name_ko": "Quarry 04 360° HDRI 환경광 (CC0)",
+  "description": "Official Poly Haven CC0 360-degree HDRI environment map (outdoor, skies, sunrise-sunset, low contrast). Includes lossless 1K .hdr on NAS + ACES sky-orb GLB for Three.js/WebXR.",
+  "description_ko": "Poly Haven 공식 CC0 360도 HDRI 환경광 (Quarry 04, outdoor, skies, sunrise-sunset, low contrast). 무손실 .hdr 및 Three.js용 360° 프리뷰 GLB 포함.",
+  "category": "hdri",
+  "subcategory": "outdoor",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Sergej Majboroda",
+  "source_url": "https://polyhaven.com/a/quarry_04",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/quarry_04_1k.hdr",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://polyhaven.com/license",
+  "copyright_notice": "'Quarry 04 360° HDRI Environment' by Sergej Majboroda via Poly Haven (https://polyhaven.com/a/quarry_04) — CC0 1.0 Universal (https://polyhaven.com/license). No attribution required; credited for provenance.",
+  "attribution": "'Quarry 04 360° HDRI Environment' by Sergej Majboroda via Poly Haven (https://polyhaven.com/a/quarry_04) — CC0 1.0 Universal (https://polyhaven.com/license). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "HDR/GLB",
+    "vertices": 4354,
+    "triangles": 8704,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8491,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8491,
+        1.6983,
+        0.85
+      ],
+      "size": [
+        1.6983,
+        1.6983,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,515,915 B (8,704 tris) -> WEB 314,484 B (8,704 tris, meshopt) / VR 313,356 B (8,704 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "f72cee2d8e98e305fd40a7da641e9f51b80a0e5352da7129a64ad1797c1d9456",
+  "downloaded_at": "2026-12-27T14:59:11Z",
+  "verified_at": "2026-12-27T14:59:11Z",
+  "tags": [
+    "polyhaven",
+    "outdoor",
+    "hdri",
+    "sand",
+    "cc0",
+    "lighting",
+    "스카이박스",
+    "environment",
+    "nature",
+    "sunrise-sunset",
+    "환경광",
+    "skybox",
+    "partly cloudy",
+    "natural light",
+    "low contrast",
+    "skies"
+  ],
+  "preview_image": "assets/hdri/ph_hdri_quarry_04/preview.png",
+  "turntable_image": "assets/hdri/ph_hdri_quarry_04/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10624,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4b1a99711206c1b1f13980ac1383c0a72c9f95881f23adf8d87fc7028fd0c962",
+      "repo_file": "assets/hdri/ph_hdri_quarry_04/ph_hdri_quarry_04_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/hdri/ph_hdri_quarry_04/ph_hdri_quarry_04_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 881560,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "9e3ff3b0b08d1c1a22c64e0844ad0adeaa132625f3e1f22a0f62c9666b3c1765"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1264724,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "944c6827b5ce8b69325428bf9b3419d9e8a29ad1301cfbace6dbfc964834456f"
+    },
+    "SOURCE": {
+      "format": "HDR",
+      "file_size": 1515915,
+      "vertices": 4354,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "f72cee2d8e98e305fd40a7da641e9f51b80a0e5352da7129a64ad1797c1d9456"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 313356,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "ac705c608173aaf008845f68aaee2c491bc849ad65bee04c8d326a03e3028170",
+      "repo_file": "assets/hdri/ph_hdri_quarry_04/ph_hdri_quarry_04_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/hdri/ph_hdri_quarry_04/ph_hdri_quarry_04_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 314484,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "6991a9e3ec8cc111ab7b57ca52e72457fdbcd849dffeb594cd20cc23511f0083",
+      "repo_file": "assets/hdri/ph_hdri_quarry_04/ph_hdri_quarry_04_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/hdri/ph_hdri_quarry_04/ph_hdri_quarry_04_web.glb"
+    }
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "asset_id": "ph_hdri_red_hill_cloudy",
+  "name": "Red Hill Cloudy 360° HDRI Environment",
+  "name_ko": "Red Hill Cloudy 360° HDRI 환경광 (CC0)",
+  "description": "Official Poly Haven CC0 360-degree HDRI environment map (outdoor, natural light, nature, overcast). Includes lossless 1K .hdr on NAS + ACES sky-orb GLB for Three.js/WebXR.",
+  "description_ko": "Poly Haven 공식 CC0 360도 HDRI 환경광 (Red Hill Cloudy, outdoor, natural light, nature, overcast). 무손실 .hdr 및 Three.js용 360° 프리뷰 GLB 포함.",
+  "category": "hdri",
+  "subcategory": "outdoor",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Greg Zaal",
+  "source_url": "https://polyhaven.com/a/red_hill_cloudy",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/red_hill_cloudy_1k.hdr",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://polyhaven.com/license",
+  "copyright_notice": "'Red Hill Cloudy 360° HDRI Environment' by Greg Zaal via Poly Haven (https://polyhaven.com/a/red_hill_cloudy) — CC0 1.0 Universal (https://polyhaven.com/license). No attribution required; credited for provenance.",
+  "attribution": "'Red Hill Cloudy 360° HDRI Environment' by Greg Zaal via Poly Haven (https://polyhaven.com/a/red_hill_cloudy) — CC0 1.0 Universal (https://polyhaven.com/license). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "HDR/GLB",
+    "vertices": 4354,
+    "triangles": 8704,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8491,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8491,
+        1.6983,
+        0.85
+      ],
+      "size": [
+        1.6983,
+        1.6983,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,623,619 B (8,704 tris) -> WEB 335,044 B (8,704 tris, meshopt) / VR 329,348 B (8,704 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "659e11ffa69ab5cc76d59ebecdfb7912ddd4fed67824026fc017c9d144ad0e3a",
+  "downloaded_at": "2026-12-27T15:35:47Z",
+  "verified_at": "2026-12-27T15:35:47Z",
+  "tags": [
+    "polyhaven",
+    "hill",
+    "lighting",
+    "스카이박스",
+    "asphalt",
+    "환경광",
+    "skybox",
+    "low contrast",
+    "outdoor",
+    "hdri",
+    "road",
+    "ocean",
+    "environment",
+    "midday",
+    "town",
+    "cc0",
+    "nature",
+    "natural light",
+    "overcast"
+  ],
+  "preview_image": "assets/hdri/ph_hdri_red_hill_cloudy/preview.png",
+  "turntable_image": "assets/hdri/ph_hdri_red_hill_cloudy/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10624,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4b1a99711206c1b1f13980ac1383c0a72c9f95881f23adf8d87fc7028fd0c962",
+      "repo_file": "assets/hdri/ph_hdri_red_hill_cloudy/ph_hdri_red_hill_cloudy_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/hdri/ph_hdri_red_hill_cloudy/ph_hdri_red_hill_cloudy_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 902120,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "b5a89b357af89ca33eadbf94a1b9c00fe2876921ce523131d88cd601e79751ca"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1386308,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "6d734e8d78a0ef9921628c5e607f0aa7e2516ec408bdc33285a1b6a27752d2ab"
+    },
+    "SOURCE": {
+      "format": "HDR",
+      "file_size": 1623619,
+      "vertices": 4354,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "659e11ffa69ab5cc76d59ebecdfb7912ddd4fed67824026fc017c9d144ad0e3a"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 329348,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "67cd90806c1505f8ec5efed5e5215c4e3ac72f756a1af7e94ed4346b2f43570b",
+      "repo_file": "assets/hdri/ph_hdri_red_hill_cloudy/ph_hdri_red_hill_cloudy_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/hdri/ph_hdri_red_hill_cloudy/ph_hdri_red_hill_cloudy_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 335044,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "84ee7fa9c77df5413d93f911088083619254feb63f4e15b9f92f33cd665cd811",
+      "repo_file": "assets/hdri/ph_hdri_red_hill_cloudy/ph_hdri_red_hill_cloudy_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/hdri/ph_hdri_red_hill_cloudy/ph_hdri_red_hill_cloudy_web.glb"
+    }
+  }
+}

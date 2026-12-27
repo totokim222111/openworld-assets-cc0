@@ -1,0 +1,162 @@
+{
+  "asset_id": "ph_hdri_lighthouse_interior",
+  "name": "Lighthouse Interior 360° HDRI Environment",
+  "name_ko": "Lighthouse Interior 360° HDRI 환경광 (CC0)",
+  "description": "Official Poly Haven CC0 360-degree HDRI environment map (indoor, urban, natural light, medium contrast). Includes lossless 1K .hdr on NAS + ACES sky-orb GLB for Three.js/WebXR.",
+  "description_ko": "Poly Haven 공식 CC0 360도 HDRI 환경광 (Lighthouse Interior, indoor, urban, natural light, medium contrast). 무손실 .hdr 및 Three.js용 360° 프리뷰 GLB 포함.",
+  "category": "hdri",
+  "subcategory": "indoor",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Jenelle van Heerden",
+  "source_url": "https://polyhaven.com/a/lighthouse_interior",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/lighthouse_interior_1k.hdr",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://polyhaven.com/license",
+  "copyright_notice": "'Lighthouse Interior 360° HDRI Environment' by Jenelle van Heerden via Poly Haven (https://polyhaven.com/a/lighthouse_interior) — CC0 1.0 Universal (https://polyhaven.com/license). No attribution required; credited for provenance.",
+  "attribution": "'Lighthouse Interior 360° HDRI Environment' by Jenelle van Heerden via Poly Haven (https://polyhaven.com/a/lighthouse_interior) — CC0 1.0 Universal (https://polyhaven.com/license). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "HDR/GLB",
+    "vertices": 4354,
+    "triangles": 8704,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8491,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8491,
+        1.6983,
+        0.85
+      ],
+      "size": [
+        1.6983,
+        1.6983,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,661,474 B (8,704 tris) -> WEB 334,340 B (8,704 tris, meshopt) / VR 329,860 B (8,704 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "7cb3de58e97df262e00ede01b17f15fa27b2c5193b202708b8cc2184a17506a2",
+  "downloaded_at": "2026-12-27T15:39:47Z",
+  "verified_at": "2026-12-27T15:39:47Z",
+  "tags": [
+    "polyhaven",
+    "rusted",
+    "lighting",
+    "스카이박스",
+    "urban",
+    "medium contrast",
+    "환경광",
+    "skybox",
+    "indoor",
+    "hdri",
+    "coastal",
+    "fresnel lens",
+    "environment",
+    "lighthouse",
+    "balcony",
+    "morning-afternoon",
+    "window",
+    "cc0",
+    "natural light"
+  ],
+  "preview_image": "assets/hdri/ph_hdri_lighthouse_interior/preview.png",
+  "turntable_image": "assets/hdri/ph_hdri_lighthouse_interior/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10624,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4b1a99711206c1b1f13980ac1383c0a72c9f95881f23adf8d87fc7028fd0c962",
+      "repo_file": "assets/hdri/ph_hdri_lighthouse_interior/ph_hdri_lighthouse_interior_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/hdri/ph_hdri_lighthouse_interior/ph_hdri_lighthouse_interior_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 901416,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "4a074262b0e85601fa50c6035889a2dbc0ee6d7b4d754a839116988fd6b701ea"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1452972,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "9be63b0e17654f2afd8f8494f83fb2a92b6c3ff57d0ecb80ba7f61aa1d5f6a8e"
+    },
+    "SOURCE": {
+      "format": "HDR",
+      "file_size": 1661474,
+      "vertices": 4354,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "7cb3de58e97df262e00ede01b17f15fa27b2c5193b202708b8cc2184a17506a2"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 329860,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "123d032e7b5f90c54cf696724f98e12dfe65028622ade59e7d2561b54c9986df",
+      "repo_file": "assets/hdri/ph_hdri_lighthouse_interior/ph_hdri_lighthouse_interior_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/hdri/ph_hdri_lighthouse_interior/ph_hdri_lighthouse_interior_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 334340,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "2cdc02fe9395f34882425d5852d94c01f6300d43467d4764e01025b596e2d573",
+      "repo_file": "assets/hdri/ph_hdri_lighthouse_interior/ph_hdri_lighthouse_interior_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/hdri/ph_hdri_lighthouse_interior/ph_hdri_lighthouse_interior_web.glb"
+    }
+  }
+}

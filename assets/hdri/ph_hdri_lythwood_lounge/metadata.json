@@ -1,0 +1,163 @@
+{
+  "asset_id": "ph_hdri_lythwood_lounge",
+  "name": "Lythwood Lounge 360° HDRI Environment",
+  "name_ko": "Lythwood Lounge 360° HDRI 환경광 (CC0)",
+  "description": "Official Poly Haven CC0 360-degree HDRI environment map (indoor, urban, midday, overcast). Includes lossless 1K .hdr on NAS + ACES sky-orb GLB for Three.js/WebXR.",
+  "description_ko": "Poly Haven 공식 CC0 360도 HDRI 환경광 (Lythwood Lounge, indoor, urban, midday, overcast). 무손실 .hdr 및 Three.js용 360° 프리뷰 GLB 포함.",
+  "category": "hdri",
+  "subcategory": "indoor",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Greg Zaal",
+  "source_url": "https://polyhaven.com/a/lythwood_lounge",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/lythwood_lounge_1k.hdr",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://polyhaven.com/license",
+  "copyright_notice": "'Lythwood Lounge 360° HDRI Environment' by Greg Zaal via Poly Haven (https://polyhaven.com/a/lythwood_lounge) — CC0 1.0 Universal (https://polyhaven.com/license). No attribution required; credited for provenance.",
+  "attribution": "'Lythwood Lounge 360° HDRI Environment' by Greg Zaal via Poly Haven (https://polyhaven.com/a/lythwood_lounge) — CC0 1.0 Universal (https://polyhaven.com/license). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "HDR/GLB",
+    "vertices": 4354,
+    "triangles": 8704,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8491,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8491,
+        1.6983,
+        0.85
+      ],
+      "size": [
+        1.6983,
+        1.6983,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,538,903 B (8,704 tris) -> WEB 319,204 B (8,704 tris, meshopt) / VR 317,892 B (8,704 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "7de73ed75fbd52179152230198b3fb18bf8c36993b5608b724e899c426e53f78",
+  "downloaded_at": "2026-12-27T15:08:23Z",
+  "verified_at": "2026-12-27T15:08:23Z",
+  "tags": [
+    "polyhaven",
+    "lighting",
+    "스카이박스",
+    "urban",
+    "artificial light",
+    "medium contrast",
+    "환경광",
+    "skybox",
+    "indoor",
+    "couch",
+    "lamp",
+    "hdri",
+    "environment",
+    "midday",
+    "warm",
+    "lounge",
+    "room",
+    "cc0",
+    "natural light",
+    "overcast"
+  ],
+  "preview_image": "assets/hdri/ph_hdri_lythwood_lounge/preview.png",
+  "turntable_image": "assets/hdri/ph_hdri_lythwood_lounge/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10624,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4b1a99711206c1b1f13980ac1383c0a72c9f95881f23adf8d87fc7028fd0c962",
+      "repo_file": "assets/hdri/ph_hdri_lythwood_lounge/ph_hdri_lythwood_lounge_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/hdri/ph_hdri_lythwood_lounge/ph_hdri_lythwood_lounge_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 886280,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "e0092ba7dd31c4b7c165737ca6fbe67b50e7ca988c5b2bfd6e37d41bb0963190"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1340516,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "4445619f25cc247dbb81004507cbe68c2e916b4b81979f66ef60fc0f0294cb33"
+    },
+    "SOURCE": {
+      "format": "HDR",
+      "file_size": 1538903,
+      "vertices": 4354,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "7de73ed75fbd52179152230198b3fb18bf8c36993b5608b724e899c426e53f78"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 317892,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "3a86a5ac1405997e6a075a3f3a8acc38654371d0b76f78fe6813f2124b2dcec6",
+      "repo_file": "assets/hdri/ph_hdri_lythwood_lounge/ph_hdri_lythwood_lounge_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/hdri/ph_hdri_lythwood_lounge/ph_hdri_lythwood_lounge_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 319204,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "47f416fd7bb8fb1d8579051eeb4808ea26fc46449c6a317e6abd9fb7590f75a9",
+      "repo_file": "assets/hdri/ph_hdri_lythwood_lounge/ph_hdri_lythwood_lounge_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/hdri/ph_hdri_lythwood_lounge/ph_hdri_lythwood_lounge_web.glb"
+    }
+  }
+}

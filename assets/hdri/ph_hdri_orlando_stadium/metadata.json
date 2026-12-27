@@ -1,0 +1,162 @@
+{
+  "asset_id": "ph_hdri_orlando_stadium",
+  "name": "Orlando Stadium 360° HDRI Environment",
+  "name_ko": "Orlando Stadium 360° HDRI 환경광 (CC0)",
+  "description": "Official Poly Haven CC0 360-degree HDRI environment map (natural light, outdoor, urban, midday). Includes lossless 1K .hdr on NAS + ACES sky-orb GLB for Three.js/WebXR.",
+  "description_ko": "Poly Haven 공식 CC0 360도 HDRI 환경광 (Orlando Stadium, natural light, outdoor, urban, midday). 무손실 .hdr 및 Three.js용 360° 프리뷰 GLB 포함.",
+  "category": "hdri",
+  "subcategory": "natural light",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Greg Zaal, Dimitrios Savva",
+  "source_url": "https://polyhaven.com/a/orlando_stadium",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/orlando_stadium_1k.hdr",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://polyhaven.com/license",
+  "copyright_notice": "'Orlando Stadium 360° HDRI Environment' by Greg Zaal, Dimitrios Savva via Poly Haven (https://polyhaven.com/a/orlando_stadium) — CC0 1.0 Universal (https://polyhaven.com/license). No attribution required; credited for provenance.",
+  "attribution": "'Orlando Stadium 360° HDRI Environment' by Greg Zaal, Dimitrios Savva via Poly Haven (https://polyhaven.com/a/orlando_stadium) — CC0 1.0 Universal (https://polyhaven.com/license). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "HDR/GLB",
+    "vertices": 4354,
+    "triangles": 8704,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8491,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8491,
+        1.6983,
+        0.85
+      ],
+      "size": [
+        1.6983,
+        1.6983,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,550,878 B (8,704 tris) -> WEB 356,252 B (8,704 tris, meshopt) / VR 349,588 B (8,704 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "cd1cd774d28ab4a8942ed1626bfe3492a388dc3cd7e772cb77ce8bcccbca7623",
+  "downloaded_at": "2026-12-27T15:19:22Z",
+  "verified_at": "2026-12-27T15:19:22Z",
+  "tags": [
+    "polyhaven",
+    "lighting",
+    "스카이박스",
+    "urban",
+    "high contrast",
+    "soccer",
+    "환경광",
+    "skybox",
+    "outdoor",
+    "hdri",
+    "field",
+    "grass",
+    "football",
+    "environment",
+    "midday",
+    "clear",
+    "stadium",
+    "cc0",
+    "natural light"
+  ],
+  "preview_image": "assets/hdri/ph_hdri_orlando_stadium/preview.png",
+  "turntable_image": "assets/hdri/ph_hdri_orlando_stadium/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10624,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4b1a99711206c1b1f13980ac1383c0a72c9f95881f23adf8d87fc7028fd0c962",
+      "repo_file": "assets/hdri/ph_hdri_orlando_stadium/ph_hdri_orlando_stadium_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/hdri/ph_hdri_orlando_stadium/ph_hdri_orlando_stadium_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 923328,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "48653a464148aa1431d2c4a8c509463705f63374bced9fcef13370f9b06bfcaf"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1457396,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "d27252fe3e263bf0702819588efdca1f3d5ddd8a4dde927453527a0dddfb7126"
+    },
+    "SOURCE": {
+      "format": "HDR",
+      "file_size": 1550878,
+      "vertices": 4354,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "cd1cd774d28ab4a8942ed1626bfe3492a388dc3cd7e772cb77ce8bcccbca7623"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 349588,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "f2ee650d199b3a479eecf21215db2ec5ed78bca2309b3af91b98ea22fd1683c5",
+      "repo_file": "assets/hdri/ph_hdri_orlando_stadium/ph_hdri_orlando_stadium_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/hdri/ph_hdri_orlando_stadium/ph_hdri_orlando_stadium_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 356252,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "0c9ff7066b349f4b9f58df45197365efd590e12897eee89fdd18cd4c6e07ca12",
+      "repo_file": "assets/hdri/ph_hdri_orlando_stadium/ph_hdri_orlando_stadium_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/hdri/ph_hdri_orlando_stadium/ph_hdri_orlando_stadium_web.glb"
+    }
+  }
+}

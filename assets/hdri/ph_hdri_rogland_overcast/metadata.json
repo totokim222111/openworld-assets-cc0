@@ -1,0 +1,163 @@
+{
+  "asset_id": "ph_hdri_rogland_overcast",
+  "name": "Rogland Overcast 360° HDRI Environment",
+  "name_ko": "Rogland Overcast 360° HDRI 환경광 (CC0)",
+  "description": "Official Poly Haven CC0 360-degree HDRI environment map (outdoor, natural light, nature, skies). Includes lossless 1K .hdr on NAS + ACES sky-orb GLB for Three.js/WebXR.",
+  "description_ko": "Poly Haven 공식 CC0 360도 HDRI 환경광 (Rogland Overcast, outdoor, natural light, nature, skies). 무손실 .hdr 및 Three.js용 360° 프리뷰 GLB 포함.",
+  "category": "hdri",
+  "subcategory": "outdoor",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Greg Zaal",
+  "source_url": "https://polyhaven.com/a/rogland_overcast",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/rogland_overcast_1k.hdr",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://polyhaven.com/license",
+  "copyright_notice": "'Rogland Overcast 360° HDRI Environment' by Greg Zaal via Poly Haven (https://polyhaven.com/a/rogland_overcast) — CC0 1.0 Universal (https://polyhaven.com/license). No attribution required; credited for provenance.",
+  "attribution": "'Rogland Overcast 360° HDRI Environment' by Greg Zaal via Poly Haven (https://polyhaven.com/a/rogland_overcast) — CC0 1.0 Universal (https://polyhaven.com/license). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "HDR/GLB",
+    "vertices": 4354,
+    "triangles": 8704,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8491,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8491,
+        1.6983,
+        0.85
+      ],
+      "size": [
+        1.6983,
+        1.6983,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,469,750 B (8,704 tris) -> WEB 329,156 B (8,704 tris, meshopt) / VR 323,940 B (8,704 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "62961cd3a38800daea4a21762a0c5be833c6d1970c935588e80ae180b391cfe1",
+  "downloaded_at": "2026-12-27T15:33:06Z",
+  "verified_at": "2026-12-27T15:33:06Z",
+  "tags": [
+    "polyhaven",
+    "lighting",
+    "스카이박스",
+    "환경광",
+    "skybox",
+    "low contrast",
+    "outdoor",
+    "hdri",
+    "collection: namaqualand",
+    "cloud",
+    "rocky",
+    "environment",
+    "skies",
+    "desert",
+    "arid",
+    "morning-afternoon",
+    "cc0",
+    "nature",
+    "natural light",
+    "overcast"
+  ],
+  "preview_image": "assets/hdri/ph_hdri_rogland_overcast/preview.png",
+  "turntable_image": "assets/hdri/ph_hdri_rogland_overcast/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10624,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4b1a99711206c1b1f13980ac1383c0a72c9f95881f23adf8d87fc7028fd0c962",
+      "repo_file": "assets/hdri/ph_hdri_rogland_overcast/ph_hdri_rogland_overcast_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/hdri/ph_hdri_rogland_overcast/ph_hdri_rogland_overcast_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 896232,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "095f956c321aa3b7b6a6aa0b1a2c3720a833c22383ec290f3188d5409a53fda1"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1343028,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "aeffc8790bd4f428b2d3557e4edf003c723fa00425304015c90f5f73d9c8ef3d"
+    },
+    "SOURCE": {
+      "format": "HDR",
+      "file_size": 1469750,
+      "vertices": 4354,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "62961cd3a38800daea4a21762a0c5be833c6d1970c935588e80ae180b391cfe1"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 323940,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "0e748bd2708d4ee68a0b4ab7622ce7385c76d1c97b44b10e2e4e0800463a58e6",
+      "repo_file": "assets/hdri/ph_hdri_rogland_overcast/ph_hdri_rogland_overcast_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/hdri/ph_hdri_rogland_overcast/ph_hdri_rogland_overcast_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 329156,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "b0431ca57f8e1204649755c96d50b450237b82b37ab08e70d487d039e7d4b4bd",
+      "repo_file": "assets/hdri/ph_hdri_rogland_overcast/ph_hdri_rogland_overcast_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/hdri/ph_hdri_rogland_overcast/ph_hdri_rogland_overcast_web.glb"
+    }
+  }
+}

@@ -1,0 +1,161 @@
+{
+  "asset_id": "ph_hdri_small_cathedral",
+  "name": "Small Cathedral 360° HDRI Environment",
+  "name_ko": "Small Cathedral 360° HDRI 환경광 (CC0)",
+  "description": "Official Poly Haven CC0 360-degree HDRI environment map (indoor, urban, low contrast, natural light). Includes lossless 1K .hdr on NAS + ACES sky-orb GLB for Three.js/WebXR.",
+  "description_ko": "Poly Haven 공식 CC0 360도 HDRI 환경광 (Small Cathedral, indoor, urban, low contrast, natural light). 무손실 .hdr 및 Three.js용 360° 프리뷰 GLB 포함.",
+  "category": "hdri",
+  "subcategory": "indoor",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Sergej Majboroda",
+  "source_url": "https://polyhaven.com/a/small_cathedral",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/small_cathedral_1k.hdr",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://polyhaven.com/license",
+  "copyright_notice": "'Small Cathedral 360° HDRI Environment' by Sergej Majboroda via Poly Haven (https://polyhaven.com/a/small_cathedral) — CC0 1.0 Universal (https://polyhaven.com/license). No attribution required; credited for provenance.",
+  "attribution": "'Small Cathedral 360° HDRI Environment' by Sergej Majboroda via Poly Haven (https://polyhaven.com/a/small_cathedral) — CC0 1.0 Universal (https://polyhaven.com/license). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "HDR/GLB",
+    "vertices": 4354,
+    "triangles": 8704,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8491,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8491,
+        1.6983,
+        0.85
+      ],
+      "size": [
+        1.6983,
+        1.6983,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,665,438 B (8,704 tris) -> WEB 326,780 B (8,704 tris, meshopt) / VR 323,812 B (8,704 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "69aba290fe2ce551df6b38267e35010181e7ba6366454432f86799c2611f6bc6",
+  "downloaded_at": "2026-12-27T15:20:37Z",
+  "verified_at": "2026-12-27T15:20:37Z",
+  "tags": [
+    "polyhaven",
+    "hdri",
+    "chapel",
+    "painting",
+    "cc0",
+    "lighting",
+    "carpet",
+    "church",
+    "backplates",
+    "religion",
+    "urban",
+    "skybox",
+    "environment",
+    "환경광",
+    "스카이박스",
+    "natural light",
+    "indoor",
+    "low contrast"
+  ],
+  "preview_image": "assets/hdri/ph_hdri_small_cathedral/preview.png",
+  "turntable_image": "assets/hdri/ph_hdri_small_cathedral/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10624,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4b1a99711206c1b1f13980ac1383c0a72c9f95881f23adf8d87fc7028fd0c962",
+      "repo_file": "assets/hdri/ph_hdri_small_cathedral/ph_hdri_small_cathedral_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/hdri/ph_hdri_small_cathedral/ph_hdri_small_cathedral_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 893856,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "dada068d11d9b3493c5ebef8590d021ba5b80526240d48a7220d684a63699a00"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1413412,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "bff37523ac8bd9677dd6bc6ad128db79d038f4eb3f1ac67392ed71dc9ffafe0a"
+    },
+    "SOURCE": {
+      "format": "HDR",
+      "file_size": 1665438,
+      "vertices": 4354,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "69aba290fe2ce551df6b38267e35010181e7ba6366454432f86799c2611f6bc6"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 323812,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "82fe9ec4d1cd8bbf89e236ec43fb4b8a80f4250a4e851a31d727288605e47f00",
+      "repo_file": "assets/hdri/ph_hdri_small_cathedral/ph_hdri_small_cathedral_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/hdri/ph_hdri_small_cathedral/ph_hdri_small_cathedral_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 326780,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "4df61645f7d0af51617a11c67ad49aaef3d665de9cb2c7fb27ad73dfb40f81f6",
+      "repo_file": "assets/hdri/ph_hdri_small_cathedral/ph_hdri_small_cathedral_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/hdri/ph_hdri_small_cathedral/ph_hdri_small_cathedral_web.glb"
+    }
+  }
+}
