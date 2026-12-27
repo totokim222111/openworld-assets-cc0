@@ -1,0 +1,163 @@
+{
+  "asset_id": "ph_hdri_graveyard_pathways",
+  "name": "Graveyard Pathways 360° HDRI Environment",
+  "name_ko": "Graveyard Pathways 360° HDRI 환경광 (CC0)",
+  "description": "Official Poly Haven CC0 360-degree HDRI environment map (outdoor, natural light, nature, partly cloudy). Includes lossless 1K .hdr on NAS + ACES sky-orb GLB for Three.js/WebXR.",
+  "description_ko": "Poly Haven 공식 CC0 360도 HDRI 환경광 (Graveyard Pathways, outdoor, natural light, nature, partly cloudy). 무손실 .hdr 및 Three.js용 360° 프리뷰 GLB 포함.",
+  "category": "hdri",
+  "subcategory": "outdoor",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Dimitrios Savva, Jarod Guest",
+  "source_url": "https://polyhaven.com/a/graveyard_pathways",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/graveyard_pathways_1k.hdr",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://polyhaven.com/license",
+  "copyright_notice": "'Graveyard Pathways 360° HDRI Environment' by Dimitrios Savva, Jarod Guest via Poly Haven (https://polyhaven.com/a/graveyard_pathways) — CC0 1.0 Universal (https://polyhaven.com/license). No attribution required; credited for provenance.",
+  "attribution": "'Graveyard Pathways 360° HDRI Environment' by Dimitrios Savva, Jarod Guest via Poly Haven (https://polyhaven.com/a/graveyard_pathways) — CC0 1.0 Universal (https://polyhaven.com/license). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "HDR/GLB",
+    "vertices": 4354,
+    "triangles": 8704,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8491,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8491,
+        1.6983,
+        0.85
+      ],
+      "size": [
+        1.6983,
+        1.6983,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,657,258 B (8,704 tris) -> WEB 371,160 B (8,704 tris, meshopt) / VR 362,204 B (8,704 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "b42a5d532b3611fe104b8c0b8f2ef4a5c3234c95a0d03777bc15531cdd9ab083",
+  "downloaded_at": "2026-12-27T15:00:05Z",
+  "verified_at": "2026-12-27T15:00:05Z",
+  "tags": [
+    "polyhaven",
+    "lighting",
+    "스카이박스",
+    "high contrast",
+    "환경광",
+    "skybox",
+    "partly cloudy",
+    "outdoor",
+    "hdri",
+    "field",
+    "grass",
+    "path",
+    "environment",
+    "midday",
+    "tree",
+    "cc0",
+    "sun",
+    "nature",
+    "grave",
+    "natural light"
+  ],
+  "preview_image": "assets/hdri/ph_hdri_graveyard_pathways/preview.png",
+  "turntable_image": "assets/hdri/ph_hdri_graveyard_pathways/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10624,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4b1a99711206c1b1f13980ac1383c0a72c9f95881f23adf8d87fc7028fd0c962",
+      "repo_file": "assets/hdri/ph_hdri_graveyard_pathways/ph_hdri_graveyard_pathways_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/hdri/ph_hdri_graveyard_pathways/ph_hdri_graveyard_pathways_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 938232,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "6ff15bd5677c253092718d5a0cf027934053a26a7e5f367e8226dde868a0332b"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1578676,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "faf309b5735dcc7fabe2ed4d40c7ca24c2181aa0c56ba40a4aa35d0e29a3d55a"
+    },
+    "SOURCE": {
+      "format": "HDR",
+      "file_size": 1657258,
+      "vertices": 4354,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "b42a5d532b3611fe104b8c0b8f2ef4a5c3234c95a0d03777bc15531cdd9ab083"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 362204,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "3671165c26b021ec1947bf13f73610dc1fa178eeeaa466cba27aaa290ef40e65",
+      "repo_file": "assets/hdri/ph_hdri_graveyard_pathways/ph_hdri_graveyard_pathways_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/hdri/ph_hdri_graveyard_pathways/ph_hdri_graveyard_pathways_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 371160,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "214b2e49bfc6c9140bb188a52a07e434c6354bbd57a22568f93b58f0021854a0",
+      "repo_file": "assets/hdri/ph_hdri_graveyard_pathways/ph_hdri_graveyard_pathways_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/hdri/ph_hdri_graveyard_pathways/ph_hdri_graveyard_pathways_web.glb"
+    }
+  }
+}

@@ -1,0 +1,159 @@
+{
+  "asset_id": "ph_hdri_indoor_pool",
+  "name": "Indoor Pool 360° HDRI Environment",
+  "name_ko": "Indoor Pool 360° HDRI 환경광 (CC0)",
+  "description": "Official Poly Haven CC0 360-degree HDRI environment map (indoor, urban, low contrast, artificial light). Includes lossless 1K .hdr on NAS + ACES sky-orb GLB for Three.js/WebXR.",
+  "description_ko": "Poly Haven 공식 CC0 360도 HDRI 환경광 (Indoor Pool, indoor, urban, low contrast, artificial light). 무손실 .hdr 및 Three.js용 360° 프리뷰 GLB 포함.",
+  "category": "hdri",
+  "subcategory": "indoor",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Oliksiy Yakovlyev",
+  "source_url": "https://polyhaven.com/a/indoor_pool",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/indoor_pool_1k.hdr",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://polyhaven.com/license",
+  "copyright_notice": "'Indoor Pool 360° HDRI Environment' by Oliksiy Yakovlyev via Poly Haven (https://polyhaven.com/a/indoor_pool) — CC0 1.0 Universal (https://polyhaven.com/license). No attribution required; credited for provenance.",
+  "attribution": "'Indoor Pool 360° HDRI Environment' by Oliksiy Yakovlyev via Poly Haven (https://polyhaven.com/a/indoor_pool) — CC0 1.0 Universal (https://polyhaven.com/license). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "HDR/GLB",
+    "vertices": 4354,
+    "triangles": 8704,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8491,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8491,
+        1.6983,
+        0.85
+      ],
+      "size": [
+        1.6983,
+        1.6983,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,440,681 B (8,704 tris) -> WEB 313,884 B (8,704 tris, meshopt) / VR 313,660 B (8,704 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "2e3cb7ff8b6eea3cdcfefbf24cf922b512e075db21ab1b8d9b4769aa027ca63c",
+  "downloaded_at": "2026-12-27T15:31:13Z",
+  "verified_at": "2026-12-27T15:31:13Z",
+  "tags": [
+    "polyhaven",
+    "lamp",
+    "hdri",
+    "chair",
+    "cc0",
+    "pool",
+    "lighting",
+    "environment",
+    "환경광",
+    "스카이박스",
+    "artificial light",
+    "urban",
+    "water",
+    "skybox",
+    "indoor",
+    "low contrast"
+  ],
+  "preview_image": "assets/hdri/ph_hdri_indoor_pool/preview.png",
+  "turntable_image": "assets/hdri/ph_hdri_indoor_pool/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10624,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4b1a99711206c1b1f13980ac1383c0a72c9f95881f23adf8d87fc7028fd0c962",
+      "repo_file": "assets/hdri/ph_hdri_indoor_pool/ph_hdri_indoor_pool_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/hdri/ph_hdri_indoor_pool/ph_hdri_indoor_pool_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 880960,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "02a2c53212a784cbf101597f73c95a4d01e35f0f52b8bd92d751e312bb0ed536"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1304596,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "f4ec12740f87946375bc5a3bb1c63b168e8f9376757645035930d181726964ba"
+    },
+    "SOURCE": {
+      "format": "HDR",
+      "file_size": 1440681,
+      "vertices": 4354,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "2e3cb7ff8b6eea3cdcfefbf24cf922b512e075db21ab1b8d9b4769aa027ca63c"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 313660,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "3b62b42b5cc58ea08fab82f35f82f6ec26044e11daeb84a0fa20a06c01a5627e",
+      "repo_file": "assets/hdri/ph_hdri_indoor_pool/ph_hdri_indoor_pool_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/hdri/ph_hdri_indoor_pool/ph_hdri_indoor_pool_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 313884,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "85ef6bd7f74d222f834badbcca2b4dea9b2a81743370251c96283aad89e8b325",
+      "repo_file": "assets/hdri/ph_hdri_indoor_pool/ph_hdri_indoor_pool_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/hdri/ph_hdri_indoor_pool/ph_hdri_indoor_pool_web.glb"
+    }
+  }
+}

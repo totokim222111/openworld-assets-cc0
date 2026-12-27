@@ -1,0 +1,159 @@
+{
+  "asset_id": "ph_hdri_gear_store",
+  "name": "Gear Store 360° HDRI Environment",
+  "name_ko": "Gear Store 360° HDRI 환경광 (CC0)",
+  "description": "Official Poly Haven CC0 360-degree HDRI environment map (indoor, artificial light, urban, medium contrast). Includes lossless 1K .hdr on NAS + ACES sky-orb GLB for Three.js/WebXR.",
+  "description_ko": "Poly Haven 공식 CC0 360도 HDRI 환경광 (Gear Store, indoor, artificial light, urban, medium contrast). 무손실 .hdr 및 Three.js용 360° 프리뷰 GLB 포함.",
+  "category": "hdri",
+  "subcategory": "indoor",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Dimitrios Savva, Jarod Guest",
+  "source_url": "https://polyhaven.com/a/gear_store",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/gear_store_1k.hdr",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://polyhaven.com/license",
+  "copyright_notice": "'Gear Store 360° HDRI Environment' by Dimitrios Savva, Jarod Guest via Poly Haven (https://polyhaven.com/a/gear_store) — CC0 1.0 Universal (https://polyhaven.com/license). No attribution required; credited for provenance.",
+  "attribution": "'Gear Store 360° HDRI Environment' by Dimitrios Savva, Jarod Guest via Poly Haven (https://polyhaven.com/a/gear_store) — CC0 1.0 Universal (https://polyhaven.com/license). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "HDR/GLB",
+    "vertices": 4354,
+    "triangles": 8704,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8491,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8491,
+        1.6983,
+        0.85
+      ],
+      "size": [
+        1.6983,
+        1.6983,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,616,743 B (8,704 tris) -> WEB 326,196 B (8,704 tris, meshopt) / VR 322,828 B (8,704 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "da57679c74a67c7d7fde61cabf750bfd5a3b094e804e4168377c1c5074d34800",
+  "downloaded_at": "2026-12-27T15:34:26Z",
+  "verified_at": "2026-12-27T15:34:26Z",
+  "tags": [
+    "polyhaven",
+    "hdri",
+    "cc0",
+    "medium contrast",
+    "shelves",
+    "lighting",
+    "environment",
+    "store",
+    "환경광",
+    "urban",
+    "artificial light",
+    "fluorescent",
+    "skybox",
+    "스카이박스",
+    "indoor",
+    "boxes"
+  ],
+  "preview_image": "assets/hdri/ph_hdri_gear_store/preview.png",
+  "turntable_image": "assets/hdri/ph_hdri_gear_store/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10624,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4b1a99711206c1b1f13980ac1383c0a72c9f95881f23adf8d87fc7028fd0c962",
+      "repo_file": "assets/hdri/ph_hdri_gear_store/ph_hdri_gear_store_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/hdri/ph_hdri_gear_store/ph_hdri_gear_store_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 893272,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "99a2712a4449bf5b5944bfc58d63d0ea40723e9c3fa9cd328f5c12051fbef852"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1386876,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "5243a26ab1262d6929ca74963b3312310e8db46b7b50e03b4ee77c239404b0d0"
+    },
+    "SOURCE": {
+      "format": "HDR",
+      "file_size": 1616743,
+      "vertices": 4354,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "da57679c74a67c7d7fde61cabf750bfd5a3b094e804e4168377c1c5074d34800"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 322828,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "6dd757e2154bed550deb525a562cd78d5063e721e21226b5217bbc1ad7bab428",
+      "repo_file": "assets/hdri/ph_hdri_gear_store/ph_hdri_gear_store_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/hdri/ph_hdri_gear_store/ph_hdri_gear_store_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 326196,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "f3621e3315e68c950950aa98e5f1096139bdf71d609d4968f7c8da3706fa41d6",
+      "repo_file": "assets/hdri/ph_hdri_gear_store/ph_hdri_gear_store_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/hdri/ph_hdri_gear_store/ph_hdri_gear_store_web.glb"
+    }
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "asset_id": "ph_hdri_blaubeuren_outskirts",
+  "name": "Blaubeuren Outskirts 360° HDRI Environment",
+  "name_ko": "Blaubeuren Outskirts 360° HDRI 환경광 (CC0)",
+  "description": "Official Poly Haven CC0 360-degree HDRI environment map (outdoor, nature, morning-afternoon, overcast). Includes lossless 1K .hdr on NAS + ACES sky-orb GLB for Three.js/WebXR.",
+  "description_ko": "Poly Haven 공식 CC0 360도 HDRI 환경광 (Blaubeuren Outskirts, outdoor, nature, morning-afternoon, overcast). 무손실 .hdr 및 Three.js용 360° 프리뷰 GLB 포함.",
+  "category": "hdri",
+  "subcategory": "outdoor",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Andreas Mischok",
+  "source_url": "https://polyhaven.com/a/blaubeuren_outskirts",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/blaubeuren_outskirts_1k.hdr",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://polyhaven.com/license",
+  "copyright_notice": "'Blaubeuren Outskirts 360° HDRI Environment' by Andreas Mischok via Poly Haven (https://polyhaven.com/a/blaubeuren_outskirts) — CC0 1.0 Universal (https://polyhaven.com/license). No attribution required; credited for provenance.",
+  "attribution": "'Blaubeuren Outskirts 360° HDRI Environment' by Andreas Mischok via Poly Haven (https://polyhaven.com/a/blaubeuren_outskirts) — CC0 1.0 Universal (https://polyhaven.com/license). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "HDR/GLB",
+    "vertices": 4354,
+    "triangles": 8704,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8491,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8491,
+        1.6983,
+        0.85
+      ],
+      "size": [
+        1.6983,
+        1.6983,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,887,528 B (8,704 tris) -> WEB 458,960 B (8,704 tris, meshopt) / VR 439,848 B (8,704 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "1e590e5ab762d9c4c0ddc6581279cc5561a7b2b1767faa128704781d5cfe69bd",
+  "downloaded_at": "2026-12-27T15:29:39Z",
+  "verified_at": "2026-12-27T15:29:39Z",
+  "tags": [
+    "polyhaven",
+    "lighting",
+    "스카이박스",
+    "park",
+    "autumn",
+    "환경광",
+    "skybox",
+    "low contrast",
+    "rock",
+    "outdoor",
+    "hdri",
+    "path",
+    "environment",
+    "tree",
+    "morning-afternoon",
+    "cc0",
+    "nature",
+    "natural light",
+    "overcast"
+  ],
+  "preview_image": "assets/hdri/ph_hdri_blaubeuren_outskirts/preview.png",
+  "turntable_image": "assets/hdri/ph_hdri_blaubeuren_outskirts/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10624,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4b1a99711206c1b1f13980ac1383c0a72c9f95881f23adf8d87fc7028fd0c962",
+      "repo_file": "assets/hdri/ph_hdri_blaubeuren_outskirts/ph_hdri_blaubeuren_outskirts_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/hdri/ph_hdri_blaubeuren_outskirts/ph_hdri_blaubeuren_outskirts_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1026032,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "d57a1a62dc676b75d7f3e1276db51abc170a4184b9c543d62fe18da8c80d9fe6"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1956004,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "766e35c6ad3026d2f0e48f9ddf2dcd92353788fa6714656d70482871215d4ef7"
+    },
+    "SOURCE": {
+      "format": "HDR",
+      "file_size": 1887528,
+      "vertices": 4354,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "1e590e5ab762d9c4c0ddc6581279cc5561a7b2b1767faa128704781d5cfe69bd"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 439848,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "c4240b7aadc9564830a7165f0c060c068fdc11fd01fdfd3272d73a22ef605d48",
+      "repo_file": "assets/hdri/ph_hdri_blaubeuren_outskirts/ph_hdri_blaubeuren_outskirts_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/hdri/ph_hdri_blaubeuren_outskirts/ph_hdri_blaubeuren_outskirts_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 458960,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "ca1c03309f99b54718098c3130cd9a56838f898f84fd52087ac1e7bcd80c1744",
+      "repo_file": "assets/hdri/ph_hdri_blaubeuren_outskirts/ph_hdri_blaubeuren_outskirts_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/hdri/ph_hdri_blaubeuren_outskirts/ph_hdri_blaubeuren_outskirts_web.glb"
+    }
+  }
+}

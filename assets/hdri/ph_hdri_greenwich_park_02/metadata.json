@@ -1,0 +1,161 @@
+{
+  "asset_id": "ph_hdri_greenwich_park_02",
+  "name": "Greenwich Park 02 360° HDRI Environment",
+  "name_ko": "Greenwich Park 02 360° HDRI 환경광 (CC0)",
+  "description": "Official Poly Haven CC0 360-degree HDRI environment map (outdoor, nature, morning-afternoon, low contrast). Includes lossless 1K .hdr on NAS + ACES sky-orb GLB for Three.js/WebXR.",
+  "description_ko": "Poly Haven 공식 CC0 360도 HDRI 환경광 (Greenwich Park 02, outdoor, nature, morning-afternoon, low contrast). 무손실 .hdr 및 Three.js용 360° 프리뷰 GLB 포함.",
+  "category": "hdri",
+  "subcategory": "outdoor",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Andreas Mischok",
+  "source_url": "https://polyhaven.com/a/greenwich_park_02",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/greenwich_park_02_1k.hdr",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://polyhaven.com/license",
+  "copyright_notice": "'Greenwich Park 02 360° HDRI Environment' by Andreas Mischok via Poly Haven (https://polyhaven.com/a/greenwich_park_02) — CC0 1.0 Universal (https://polyhaven.com/license). No attribution required; credited for provenance.",
+  "attribution": "'Greenwich Park 02 360° HDRI Environment' by Andreas Mischok via Poly Haven (https://polyhaven.com/a/greenwich_park_02) — CC0 1.0 Universal (https://polyhaven.com/license). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "HDR/GLB",
+    "vertices": 4354,
+    "triangles": 8704,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8491,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8491,
+        1.6983,
+        0.85
+      ],
+      "size": [
+        1.6983,
+        1.6983,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,854,789 B (8,704 tris) -> WEB 458,728 B (8,704 tris, meshopt) / VR 440,664 B (8,704 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "70c978a671394e6f397b4aa0160e76f237e2f3f1b6ac48d0c26eee019e97e5d9",
+  "downloaded_at": "2026-12-27T15:17:13Z",
+  "verified_at": "2026-12-27T15:17:13Z",
+  "tags": [
+    "polyhaven",
+    "outdoor",
+    "hdri",
+    "path",
+    "grass",
+    "morning-afternoon",
+    "cc0",
+    "lighting",
+    "스카이박스",
+    "environment",
+    "nature",
+    "환경광",
+    "skybox",
+    "park",
+    "canopy",
+    "natural light",
+    "low contrast",
+    "tree"
+  ],
+  "preview_image": "assets/hdri/ph_hdri_greenwich_park_02/preview.png",
+  "turntable_image": "assets/hdri/ph_hdri_greenwich_park_02/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10624,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4b1a99711206c1b1f13980ac1383c0a72c9f95881f23adf8d87fc7028fd0c962",
+      "repo_file": "assets/hdri/ph_hdri_greenwich_park_02/ph_hdri_greenwich_park_02_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/hdri/ph_hdri_greenwich_park_02/ph_hdri_greenwich_park_02_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1025800,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "6807925a6b96fd7a23bb72085fe9ecc14c06fa6372c04dfbb6e51140f5b02c0e"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1961076,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "dace6ed5f18d4717e52e2fcfa8ea52e210f9a7acd6128c0f038eb219711aebca"
+    },
+    "SOURCE": {
+      "format": "HDR",
+      "file_size": 1854789,
+      "vertices": 4354,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "70c978a671394e6f397b4aa0160e76f237e2f3f1b6ac48d0c26eee019e97e5d9"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 440664,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "30a3bab20e5cb8ca947ae2526f9bfd6a11cbd5fcf940df5de95f2a3433b86bb4",
+      "repo_file": "assets/hdri/ph_hdri_greenwich_park_02/ph_hdri_greenwich_park_02_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/hdri/ph_hdri_greenwich_park_02/ph_hdri_greenwich_park_02_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 458728,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "f64089a9e86f0343fb20fc1330d46acf4004744ad2528d426aaa96c33a9121a8",
+      "repo_file": "assets/hdri/ph_hdri_greenwich_park_02/ph_hdri_greenwich_park_02_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/hdri/ph_hdri_greenwich_park_02/ph_hdri_greenwich_park_02_web.glb"
+    }
+  }
+}

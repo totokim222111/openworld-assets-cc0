@@ -1,0 +1,159 @@
+{
+  "asset_id": "ph_hdri_autumn_field_puresky",
+  "name": "Autumn Field (Pure Sky) 360° HDRI Environment",
+  "name_ko": "Autumn Field (Pure Sky) 360° HDRI 환경광 (CC0)",
+  "description": "Official Poly Haven CC0 360-degree HDRI environment map (outdoor, natural light, nature, skies). Includes lossless 1K .hdr on NAS + ACES sky-orb GLB for Three.js/WebXR.",
+  "description_ko": "Poly Haven 공식 CC0 360도 HDRI 환경광 (Autumn Field (Pure Sky), outdoor, natural light, nature, skies). 무손실 .hdr 및 Three.js용 360° 프리뷰 GLB 포함.",
+  "category": "hdri",
+  "subcategory": "outdoor",
+  "asset_tier": "B",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "Poly Haven",
+  "author": "Jarod Guest, Sergej Majboroda",
+  "source_url": "https://polyhaven.com/a/autumn_field_puresky",
+  "original_download_url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/autumn_field_puresky_1k.hdr",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://polyhaven.com/license",
+  "copyright_notice": "'Autumn Field (Pure Sky) 360° HDRI Environment' by Jarod Guest, Sergej Majboroda via Poly Haven (https://polyhaven.com/a/autumn_field_puresky) — CC0 1.0 Universal (https://polyhaven.com/license). No attribution required; credited for provenance.",
+  "attribution": "'Autumn Field (Pure Sky) 360° HDRI Environment' by Jarod Guest, Sergej Majboroda via Poly Haven (https://polyhaven.com/a/autumn_field_puresky) — CC0 1.0 Universal (https://polyhaven.com/license). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "HDR/GLB",
+    "vertices": 4354,
+    "triangles": 8704,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8491,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8491,
+        1.6983,
+        0.85
+      ],
+      "size": [
+        1.6983,
+        1.6983,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": false,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,092,974 B (8,704 tris) -> WEB 277,092 B (8,704 tris, meshopt) / VR 284,292 B (8,704 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "e60470d3a0f219585df1d74c393b472361c5400a7ff8d071ebe6eca29b7fe2b0",
+  "downloaded_at": "2026-12-27T14:46:59Z",
+  "verified_at": "2026-12-27T14:46:59Z",
+  "tags": [
+    "polyhaven",
+    "outdoor",
+    "hdri",
+    "morning-afternoon",
+    "cc0",
+    "lighting",
+    "스카이박스",
+    "environment",
+    "nature",
+    "pure skies",
+    "환경광",
+    "skybox",
+    "clear",
+    "high contrast",
+    "skies",
+    "natural light"
+  ],
+  "preview_image": "assets/hdri/ph_hdri_autumn_field_puresky/preview.png",
+  "turntable_image": "assets/hdri/ph_hdri_autumn_field_puresky/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10624,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4b1a99711206c1b1f13980ac1383c0a72c9f95881f23adf8d87fc7028fd0c962",
+      "repo_file": "assets/hdri/ph_hdri_autumn_field_puresky/ph_hdri_autumn_field_puresky_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/hdri/ph_hdri_autumn_field_puresky/ph_hdri_autumn_field_puresky_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 844168,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "2993365a151fb2f3eb41aa42ea085238c1740424e90608bebd752f0e29ec6bf1"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 979020,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "26d80396b156bbcff7e713d7bd5a15f45bd0b335e8582296c7d54e60dd0281be"
+    },
+    "SOURCE": {
+      "format": "HDR",
+      "file_size": 1092974,
+      "vertices": 4354,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "e60470d3a0f219585df1d74c393b472361c5400a7ff8d071ebe6eca29b7fe2b0"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 284292,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "24c41a83f11227fea1cc4f01e854681350e5225c2613c4aee68a0f8ec61fb51d",
+      "repo_file": "assets/hdri/ph_hdri_autumn_field_puresky/ph_hdri_autumn_field_puresky_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/hdri/ph_hdri_autumn_field_puresky/ph_hdri_autumn_field_puresky_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 277092,
+      "vertices": 26112,
+      "triangles": 8704,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "99ceb2c5540cbcedc26dd7c5ef75a4244e0c0fca8e773a90b228763fe78dc894",
+      "repo_file": "assets/hdri/ph_hdri_autumn_field_puresky/ph_hdri_autumn_field_puresky_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/hdri/ph_hdri_autumn_field_puresky/ph_hdri_autumn_field_puresky_web.glb"
+    }
+  }
+}
