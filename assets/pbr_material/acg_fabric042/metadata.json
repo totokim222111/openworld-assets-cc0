@@ -1,0 +1,155 @@
+{
+  "asset_id": "acg_fabric042",
+  "name": "Fabric042 PBR Material",
+  "name_ko": "Fabric042 PBR 재질 (4K CC0)",
+  "description": "Seamless CC0 PBR material set from ambientCG (Material; tags: 42, clean, fabric, smooth, woven).",
+  "description_ko": "ambientCG 공개 CC0 PBR 텍스처 세트 (Material).",
+  "category": "pbr_material",
+  "subcategory": "material",
+  "asset_tier": "B",
+  "country": "DE",
+  "region": "Europe",
+  "location": "",
+  "provider": "ambientCG",
+  "author": "Lennart Demes (ambientCG)",
+  "source_url": "https://ambientcg.com/view?id=Fabric042",
+  "original_download_url": "https://ambientcg.com/get?file=Fabric042_1K-JPG.zip",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Fabric042 PBR Material' by Lennart Demes (ambientCG) via ambientCG (https://ambientcg.com/view?id=Fabric042) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Fabric042 PBR Material' by Lennart Demes (ambientCG) via ambientCG (https://ambientcg.com/view?id=Fabric042) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 10,037,326 B (8,832 tris) -> WEB 1,166,148 B (8,832 tris, meshopt) / VR 994,388 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "ef8e1aa03596214d02c5ad8bd257d5f0f5c01e875f9e1c45c5c60796c2cc9139",
+  "downloaded_at": "2026-12-27T15:00:03Z",
+  "verified_at": "2026-12-27T15:00:03Z",
+  "tags": [
+    "smooth",
+    "pbr",
+    "texture",
+    "4k",
+    "woven",
+    "텍스처",
+    "cc0",
+    "42",
+    "fabric",
+    "clean",
+    "ambientcg",
+    "재질"
+  ],
+  "preview_image": "assets/pbr_material/acg_fabric042/preview.png",
+  "turntable_image": "assets/pbr_material/acg_fabric042/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/acg_fabric042/acg_fabric042_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_fabric042/acg_fabric042_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1669508,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "0fc5612706d00d2bf56a2a097126a97bb011676198a8a04a55505c2ed9ab28ca"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5929600,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "e69666c368a373cfdfd91470fec050c3c7f82e89c80dc704ddcc67039c0520a1"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 10037326,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "ef8e1aa03596214d02c5ad8bd257d5f0f5c01e875f9e1c45c5c60796c2cc9139"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 994388,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "e64401e774121d435da3a0d1e685db6906aca0e3ec616039bad35bca2df20c83",
+      "repo_file": "assets/pbr_material/acg_fabric042/acg_fabric042_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_fabric042/acg_fabric042_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1166148,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "8d32e07613c092089d1906afe19b4ffaaf036555b242897f755e6883bbc39f64",
+      "repo_file": "assets/pbr_material/acg_fabric042/acg_fabric042_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_fabric042/acg_fabric042_web.glb"
+    }
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "asset_id": "acg_lava005",
+  "name": "Lava005 PBR Material",
+  "name_ko": "Lava005 PBR 재질 (4K CC0)",
+  "description": "Seamless CC0 PBR material set from ambientCG (Material; tags: 5, fire, lava, magma, vulcan).",
+  "description_ko": "ambientCG 공개 CC0 PBR 텍스처 세트 (Material).",
+  "category": "pbr_material",
+  "subcategory": "material",
+  "asset_tier": "B",
+  "country": "DE",
+  "region": "Europe",
+  "location": "",
+  "provider": "ambientCG",
+  "author": "Lennart Demes (ambientCG)",
+  "source_url": "https://ambientcg.com/view?id=Lava005",
+  "original_download_url": "https://ambientcg.com/get?file=Lava005_1K-JPG.zip",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Lava005 PBR Material' by Lennart Demes (ambientCG) via ambientCG (https://ambientcg.com/view?id=Lava005) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Lava005 PBR Material' by Lennart Demes (ambientCG) via ambientCG (https://ambientcg.com/view?id=Lava005) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 9,698,547 B (8,832 tris) -> WEB 925,664 B (8,832 tris, meshopt) / VR 787,868 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "1d7a1c7891a59d887999e533502745595f086dbfe6afcfc86e84ced229aad1be",
+  "downloaded_at": "2026-12-27T15:12:54Z",
+  "verified_at": "2026-12-27T15:12:54Z",
+  "tags": [
+    "vulcan",
+    "pbr",
+    "4k",
+    "lava",
+    "fire",
+    "5",
+    "magma",
+    "텍스처",
+    "cc0",
+    "texture",
+    "ambientcg",
+    "재질"
+  ],
+  "preview_image": "assets/pbr_material/acg_lava005/preview.png",
+  "turntable_image": "assets/pbr_material/acg_lava005/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/acg_lava005/acg_lava005_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_lava005/acg_lava005_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1429028,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "0320517ea1f36e3e9d4c991cb8e980a13a4c0081e6cfb9151e4e63b83d45672c"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5572760,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "b788d8bf87b67b77128f814eed5520512936be40d08c145b5f14d2c1c1902f7d"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 9698547,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "1d7a1c7891a59d887999e533502745595f086dbfe6afcfc86e84ced229aad1be"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 787868,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "780d31fe77eb3ac9e056cdb967a24cbc69440f3dc87103413f91b1fd2533a62c",
+      "repo_file": "assets/pbr_material/acg_lava005/acg_lava005_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_lava005/acg_lava005_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 925664,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "e9c57ae0c0263bb91d2202cbd24bcfc115ce78566cfb53e49906d04229df40da",
+      "repo_file": "assets/pbr_material/acg_lava005/acg_lava005_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_lava005/acg_lava005_web.glb"
+    }
+  }
+}

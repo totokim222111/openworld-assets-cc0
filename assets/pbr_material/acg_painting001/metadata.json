@@ -1,0 +1,156 @@
+{
+  "asset_id": "acg_painting001",
+  "name": "Painting001 PBR Material",
+  "name_ko": "Painting001 PBR 재질 (4K CC0)",
+  "description": "Seamless CC0 PBR material set from ambientCG (Material; tags: 1, art, artwork, design, modern, painting).",
+  "description_ko": "ambientCG 공개 CC0 PBR 텍스처 세트 (Material).",
+  "category": "pbr_material",
+  "subcategory": "material",
+  "asset_tier": "B",
+  "country": "DE",
+  "region": "Europe",
+  "location": "",
+  "provider": "ambientCG",
+  "author": "Lennart Demes (ambientCG)",
+  "source_url": "https://ambientcg.com/view?id=Painting001",
+  "original_download_url": "https://ambientcg.com/get?file=Painting001_1K-JPG.zip",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Painting001 PBR Material' by Lennart Demes (ambientCG) via ambientCG (https://ambientcg.com/view?id=Painting001) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Painting001 PBR Material' by Lennart Demes (ambientCG) via ambientCG (https://ambientcg.com/view?id=Painting001) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 5,606,886 B (8,832 tris) -> WEB 609,872 B (8,832 tris, meshopt) / VR 551,732 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "43c91a58c2e3c1fdbcf23cebe2516f7c86fbe5c321d36a1c8107839eadd5c8db",
+  "downloaded_at": "2026-12-27T15:16:12Z",
+  "verified_at": "2026-12-27T15:16:12Z",
+  "tags": [
+    "pbr",
+    "4k",
+    "art",
+    "artwork",
+    "design",
+    "modern",
+    "텍스처",
+    "cc0",
+    "texture",
+    "1",
+    "ambientcg",
+    "painting",
+    "재질"
+  ],
+  "preview_image": "assets/pbr_material/acg_painting001/preview.png",
+  "turntable_image": "assets/pbr_material/acg_painting001/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/acg_painting001/acg_painting001_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_painting001/acg_painting001_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1113236,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "f25ff7a95f0dcd5f170262c1b76d32f494e499e4c98b0d9bb988d19d1b16043d"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 3916656,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "40498305060e9d84b0ad4047e656855804b5579258bf4136b02d6497ce97e3a4"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 5606886,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "43c91a58c2e3c1fdbcf23cebe2516f7c86fbe5c321d36a1c8107839eadd5c8db"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 551732,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "26bde601a9cc71ab356ccd444a42393fe38a067b86b37151e12a19804cd54402",
+      "repo_file": "assets/pbr_material/acg_painting001/acg_painting001_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_painting001/acg_painting001_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 609872,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "54da52e833c47b95ef2521aea8e6bdc774b5b0d55e77d20e111460b39d3cc882",
+      "repo_file": "assets/pbr_material/acg_painting001/acg_painting001_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_painting001/acg_painting001_web.glb"
+    }
+  }
+}

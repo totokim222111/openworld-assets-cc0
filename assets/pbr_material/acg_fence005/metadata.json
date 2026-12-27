@@ -1,0 +1,155 @@
+{
+  "asset_id": "acg_fence005",
+  "name": "Fence005 PBR Material",
+  "name_ko": "Fence005 PBR 재질 (4K CC0)",
+  "description": "Seamless CC0 PBR material set from ambientCG (Material; tags: 5, fence, mesh, wire, wiremesh).",
+  "description_ko": "ambientCG 공개 CC0 PBR 텍스처 세트 (Material).",
+  "category": "pbr_material",
+  "subcategory": "material",
+  "asset_tier": "B",
+  "country": "DE",
+  "region": "Europe",
+  "location": "",
+  "provider": "ambientCG",
+  "author": "Lennart Demes (ambientCG)",
+  "source_url": "https://ambientcg.com/view?id=Fence005",
+  "original_download_url": "https://ambientcg.com/get?file=Fence005_1K-JPG.zip",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Fence005 PBR Material' by Lennart Demes (ambientCG) via ambientCG (https://ambientcg.com/view?id=Fence005) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Fence005 PBR Material' by Lennart Demes (ambientCG) via ambientCG (https://ambientcg.com/view?id=Fence005) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 7,245,873 B (8,832 tris) -> WEB 975,472 B (8,832 tris, meshopt) / VR 857,312 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "5a620849876e0899bf49607a0bde13bc5b65f05c5850bd80824963b43b49a6e7",
+  "downloaded_at": "2026-12-27T15:14:11Z",
+  "verified_at": "2026-12-27T15:14:11Z",
+  "tags": [
+    "pbr",
+    "mesh",
+    "4k",
+    "cc0",
+    "5",
+    "fence",
+    "텍스처",
+    "wiremesh",
+    "texture",
+    "wire",
+    "ambientcg",
+    "재질"
+  ],
+  "preview_image": "assets/pbr_material/acg_fence005/preview.png",
+  "turntable_image": "assets/pbr_material/acg_fence005/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/acg_fence005/acg_fence005_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_fence005/acg_fence005_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1478836,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "9bb1bc2dd87b2f3a79568eeb16f96a92813002b5657f076a1a42afdd47cf7733"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 4754064,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "1095e2640e46763af4806a15ec4ecf306e050717ecd04322ec3513c583ff9db8"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 7245873,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "5a620849876e0899bf49607a0bde13bc5b65f05c5850bd80824963b43b49a6e7"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 857312,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "c6fc67fbcd2431eaef0720a81a68d8997d62431d99c593cb4c7e81f91ac36576",
+      "repo_file": "assets/pbr_material/acg_fence005/acg_fence005_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_fence005/acg_fence005_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 975472,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "223cc5ba034d8d09d3c21ebe72a99ea8f39d50979ce91a2190667884f4b84e8b",
+      "repo_file": "assets/pbr_material/acg_fence005/acg_fence005_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_fence005/acg_fence005_web.glb"
+    }
+  }
+}

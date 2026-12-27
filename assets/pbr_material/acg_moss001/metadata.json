@@ -1,0 +1,154 @@
+{
+  "asset_id": "acg_moss001",
+  "name": "Moss001 PBR Material",
+  "name_ko": "Moss001 PBR 재질 (4K CC0)",
+  "description": "Seamless CC0 PBR material set from ambientCG (Material; tags: 1, ground, moss, mossy).",
+  "description_ko": "ambientCG 공개 CC0 PBR 텍스처 세트 (Material).",
+  "category": "pbr_material",
+  "subcategory": "material",
+  "asset_tier": "B",
+  "country": "DE",
+  "region": "Europe",
+  "location": "",
+  "provider": "ambientCG",
+  "author": "Lennart Demes (ambientCG)",
+  "source_url": "https://ambientcg.com/view?id=Moss001",
+  "original_download_url": "https://ambientcg.com/get?file=Moss001_1K-JPG.zip",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Moss001 PBR Material' by Lennart Demes (ambientCG) via ambientCG (https://ambientcg.com/view?id=Moss001) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Moss001 PBR Material' by Lennart Demes (ambientCG) via ambientCG (https://ambientcg.com/view?id=Moss001) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 11,020,175 B (8,832 tris) -> WEB 1,691,020 B (8,832 tris, meshopt) / VR 1,507,660 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "9caff8a76c050c551fa45bfba6794fbb9e9182194cc4440a8258badda750ce40",
+  "downloaded_at": "2026-12-27T14:49:11Z",
+  "verified_at": "2026-12-27T14:49:11Z",
+  "tags": [
+    "pbr",
+    "4k",
+    "ground",
+    "텍스처",
+    "cc0",
+    "texture",
+    "mossy",
+    "1",
+    "ambientcg",
+    "moss",
+    "재질"
+  ],
+  "preview_image": "assets/pbr_material/acg_moss001/preview.png",
+  "turntable_image": "assets/pbr_material/acg_moss001/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/acg_moss001/acg_moss001_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_moss001/acg_moss001_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2194380,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "1dde04559a561bf6df9c658561c9f22b0f8b31da32997ff6018a411eb223224b"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 7279480,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "0ea648a3b2cbaba4e920f7028cc69004d52dd3903446cd0b671f0acfde9ce938"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 11020175,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "9caff8a76c050c551fa45bfba6794fbb9e9182194cc4440a8258badda750ce40"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1507660,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "13f7221ff459e163d0d467de7b48c058cef61092011977b5437239ad240418d2",
+      "repo_file": "assets/pbr_material/acg_moss001/acg_moss001_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_moss001/acg_moss001_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1691020,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "6d468580e137a6b0e8a806bce7831977ce2dff7671c5f740d495f2dd3d8c503a",
+      "repo_file": "assets/pbr_material/acg_moss001/acg_moss001_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_moss001/acg_moss001_web.glb"
+    }
+  }
+}

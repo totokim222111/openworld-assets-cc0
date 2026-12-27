@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_lampsilis_ovata_lampsi",
+  "name": "Lampsilis ovata",
+  "name_ko": "Lampsilis ovata (스미소니언 역사 공예·소품)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Lampsilis ovata).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Lampsilis ovata).",
+  "category": "prop",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:ef71ce08-960f-452e-a9ad-1c88d29ff61c/Lampsilis_ovata-150k-1024-low.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Lampsilis ovata' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Lampsilis ovata' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 78525,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0469,
+        0,
+        -0.0526
+      ],
+      "max": [
+        0.0469,
+        0.0314,
+        0.0526
+      ],
+      "size": [
+        0.0938,
+        0.0314,
+        0.1051
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 97.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 567,064 B (150,000 tris) -> WEB 351,196 B (15,000 tris, meshopt) / VR 140,112 B (5,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "1aff4df4af23e1f56351131b1504b36d37afd7c97cb3ad99fee637a29766d59f",
+  "downloaded_at": "2026-12-27T15:36:30Z",
+  "verified_at": "2026-12-27T15:36:30Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "prop",
+    "역사 공예·소품"
+  ],
+  "preview_image": "assets/prop/si3d_lampsilis_ovata_lampsi/preview.png",
+  "turntable_image": "assets/prop/si3d_lampsilis_ovata_lampsi/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 11672,
+      "vertices": 1502,
+      "triangles": 3000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "ba21a35904d99b358c5ad1bad61cb4a66a3920e8e0eb5cf1ca8b895a22db3fa0",
+      "repo_file": "assets/prop/si3d_lampsilis_ovata_lampsi/si3d_lampsilis_ovata_lampsi_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/si3d_lampsilis_ovata_lampsi/si3d_lampsilis_ovata_lampsi_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 295180,
+      "vertices": 23065,
+      "triangles": 40000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "1a16e0df3f31f1013a33f64ef410221eebdf632fad37800fe901ecd253631665"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 676796,
+      "vertices": 78525,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "7e0f68fadf1c1d25c314f166e23878b7c3d9af8cb627c6d9581ca6c4ba17e078"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 567064,
+      "vertices": 78525,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "1aff4df4af23e1f56351131b1504b36d37afd7c97cb3ad99fee637a29766d59f"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 140112,
+      "vertices": 3494,
+      "triangles": 5000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "3b05d4bd5314c77b569ff4a2f58c366e91a271c7c8274e5e56be642617d0a6f2",
+      "repo_file": "assets/prop/si3d_lampsilis_ovata_lampsi/si3d_lampsilis_ovata_lampsi_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/si3d_lampsilis_ovata_lampsi/si3d_lampsilis_ovata_lampsi_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 351196,
+      "vertices": 9582,
+      "triangles": 15000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "366f609f93c2c127c76892d0c3d03fc278b4345af24baba432c87f777c735fe3",
+      "repo_file": "assets/prop/si3d_lampsilis_ovata_lampsi/si3d_lampsilis_ovata_lampsi_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/si3d_lampsilis_ovata_lampsi/si3d_lampsilis_ovata_lampsi_web.glb"
+    }
+  }
+}

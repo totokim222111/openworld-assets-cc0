@@ -1,0 +1,155 @@
+{
+  "asset_id": "acg_metalplates017a",
+  "name": "MetalPlates017A PBR Material",
+  "name_ko": "MetalPlates017A PBR 재질 (4K CC0)",
+  "description": "Seamless CC0 PBR material set from ambientCG (Material; tags: 17, metal, panels, plates, scifi).",
+  "description_ko": "ambientCG 공개 CC0 PBR 텍스처 세트 (Material).",
+  "category": "pbr_material",
+  "subcategory": "material",
+  "asset_tier": "B",
+  "country": "DE",
+  "region": "Europe",
+  "location": "",
+  "provider": "ambientCG",
+  "author": "Lennart Demes (ambientCG)",
+  "source_url": "https://ambientcg.com/view?id=MetalPlates017A",
+  "original_download_url": "https://ambientcg.com/get?file=MetalPlates017A_1K-JPG.zip",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'MetalPlates017A PBR Material' by Lennart Demes (ambientCG) via ambientCG (https://ambientcg.com/view?id=MetalPlates017A) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'MetalPlates017A PBR Material' by Lennart Demes (ambientCG) via ambientCG (https://ambientcg.com/view?id=MetalPlates017A) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 7,119,737 B (8,832 tris) -> WEB 588,460 B (8,832 tris, meshopt) / VR 562,908 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "ca59e3371ed9014bc432054ca398f8488b075937881be5bd70f4638cb3efbce9",
+  "downloaded_at": "2026-12-27T14:57:32Z",
+  "verified_at": "2026-12-27T14:57:32Z",
+  "tags": [
+    "pbr",
+    "4k",
+    "panels",
+    "재질",
+    "metal",
+    "scifi",
+    "텍스처",
+    "cc0",
+    "texture",
+    "ambientcg",
+    "17",
+    "plates"
+  ],
+  "preview_image": "assets/pbr_material/acg_metalplates017a/preview.png",
+  "turntable_image": "assets/pbr_material/acg_metalplates017a/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/acg_metalplates017a/acg_metalplates017a_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_metalplates017a/acg_metalplates017a_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1091824,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "d3d4105f4c5648f99e2fdb4ee399b31594468f118c2cb3db2ec155796df54641"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 3285576,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "d32446382e7fd9defb46edd752d8fe3db4ae824e00bf7cd353345772370489c3"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 7119737,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "ca59e3371ed9014bc432054ca398f8488b075937881be5bd70f4638cb3efbce9"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 562908,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "46840d9f7d008295c2c3cdad462c7a632ff42a9e2d4001589f0608895baae4f3",
+      "repo_file": "assets/pbr_material/acg_metalplates017a/acg_metalplates017a_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_metalplates017a/acg_metalplates017a_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 588460,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "237f9857db43f0bc67b0cd29d10fdef85dd2cb21cedd012aca94c430bd44063c",
+      "repo_file": "assets/pbr_material/acg_metalplates017a/acg_metalplates017a_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_metalplates017a/acg_metalplates017a_web.glb"
+    }
+  }
+}

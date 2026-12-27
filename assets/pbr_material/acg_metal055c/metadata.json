@@ -1,0 +1,155 @@
+{
+  "asset_id": "acg_metal055c",
+  "name": "Metal055C PBR Material",
+  "name_ko": "Metal055C PBR 재질 (4K CC0)",
+  "description": "Seamless CC0 PBR material set from ambientCG (Material; tags: 55, iron, metal, rusted, rusty).",
+  "description_ko": "ambientCG 공개 CC0 PBR 텍스처 세트 (Material).",
+  "category": "pbr_material",
+  "subcategory": "material",
+  "asset_tier": "B",
+  "country": "DE",
+  "region": "Europe",
+  "location": "",
+  "provider": "ambientCG",
+  "author": "Lennart Demes (ambientCG)",
+  "source_url": "https://ambientcg.com/view?id=Metal055C",
+  "original_download_url": "https://ambientcg.com/get?file=Metal055C_1K-JPG.zip",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Metal055C PBR Material' by Lennart Demes (ambientCG) via ambientCG (https://ambientcg.com/view?id=Metal055C) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Metal055C PBR Material' by Lennart Demes (ambientCG) via ambientCG (https://ambientcg.com/view?id=Metal055C) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 5,560,992 B (8,832 tris) -> WEB 667,216 B (8,832 tris, meshopt) / VR 595,260 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "86786c95e9e840300809b53275b297c1cec40422296f36c76a9b13925937f1cc",
+  "downloaded_at": "2026-12-27T14:56:38Z",
+  "verified_at": "2026-12-27T14:56:38Z",
+  "tags": [
+    "pbr",
+    "55",
+    "4k",
+    "metal",
+    "iron",
+    "ambientcg",
+    "텍스처",
+    "cc0",
+    "texture",
+    "rusted",
+    "rusty",
+    "재질"
+  ],
+  "preview_image": "assets/pbr_material/acg_metal055c/preview.png",
+  "turntable_image": "assets/pbr_material/acg_metal055c/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/acg_metal055c/acg_metal055c_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_metal055c/acg_metal055c_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1170580,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "db8ed370640eac3b05f58b4b9432787e8236a7368289c5cf9121fa7fd4126e93"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 4469672,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "d0aaaf206023d50c1c81f2f88178eb83bd8c26be82c0622bfc3309d46da75345"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 5560992,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "86786c95e9e840300809b53275b297c1cec40422296f36c76a9b13925937f1cc"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 595260,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "853fdc9be7052b270e6052a8c02372d8558af8c9c24897ad91ea736b1d1270c4",
+      "repo_file": "assets/pbr_material/acg_metal055c/acg_metal055c_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_metal055c/acg_metal055c_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 667216,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "9e426db829b66c9b63dd95ea8effd6f9dd2fc0b4ac1b2da48c999689f8de89c9",
+      "repo_file": "assets/pbr_material/acg_metal055c/acg_metal055c_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_metal055c/acg_metal055c_web.glb"
+    }
+  }
+}

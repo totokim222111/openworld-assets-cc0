@@ -1,0 +1,155 @@
+{
+  "asset_id": "acg_leaf002",
+  "name": "Leaf002 PBR Material",
+  "name_ko": "Leaf002 PBR 재질 (4K CC0)",
+  "description": "Seamless CC0 PBR material set from ambientCG (Material; tags: 2, green, leaf, single, tree).",
+  "description_ko": "ambientCG 공개 CC0 PBR 텍스처 세트 (Material).",
+  "category": "pbr_material",
+  "subcategory": "material",
+  "asset_tier": "B",
+  "country": "DE",
+  "region": "Europe",
+  "location": "",
+  "provider": "ambientCG",
+  "author": "Lennart Demes (ambientCG)",
+  "source_url": "https://ambientcg.com/view?id=Leaf002",
+  "original_download_url": "https://ambientcg.com/get?file=Leaf002_1K-JPG.zip",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Leaf002 PBR Material' by Lennart Demes (ambientCG) via ambientCG (https://ambientcg.com/view?id=Leaf002) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Leaf002 PBR Material' by Lennart Demes (ambientCG) via ambientCG (https://ambientcg.com/view?id=Leaf002) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 4,024,880 B (8,832 tris) -> WEB 443,196 B (8,832 tris, meshopt) / VR 433,528 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "fbfd7f17528c9f0ac2fde45c08d45a5d2536573a3e405f5a857330346a6445eb",
+  "downloaded_at": "2026-12-27T15:15:24Z",
+  "verified_at": "2026-12-27T15:15:24Z",
+  "tags": [
+    "2",
+    "single",
+    "pbr",
+    "texture",
+    "4k",
+    "텍스처",
+    "cc0",
+    "leaf",
+    "tree",
+    "ambientcg",
+    "green",
+    "재질"
+  ],
+  "preview_image": "assets/pbr_material/acg_leaf002/preview.png",
+  "turntable_image": "assets/pbr_material/acg_leaf002/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/acg_leaf002/acg_leaf002_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_leaf002/acg_leaf002_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 946560,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "5ea75f136d181d0368c6d9525a61971af8d8ee5238df8e4d42fb736631b2793a"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 3015760,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "82ff3c5772fc90d6b766c2f6d8fc9dc37a0ec7f4b2c1be7f66b7497a2fc6c6b0"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 4024880,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "fbfd7f17528c9f0ac2fde45c08d45a5d2536573a3e405f5a857330346a6445eb"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 433528,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "85b146e2c60c2bfd8f31c77723ba5bb1c82901c6dbf607e44e80d0813b85007b",
+      "repo_file": "assets/pbr_material/acg_leaf002/acg_leaf002_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_leaf002/acg_leaf002_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 443196,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "822311f8794e35ba412519d44d6cde88af2d4f0e04d9a7040f8aa07437108568",
+      "repo_file": "assets/pbr_material/acg_leaf002/acg_leaf002_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_leaf002/acg_leaf002_web.glb"
+    }
+  }
+}

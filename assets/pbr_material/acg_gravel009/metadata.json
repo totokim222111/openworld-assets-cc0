@@ -1,0 +1,156 @@
+{
+  "asset_id": "acg_gravel009",
+  "name": "Gravel009 PBR Material",
+  "name_ko": "Gravel009 PBR 재질 (4K CC0)",
+  "description": "Seamless CC0 PBR material set from ambientCG (Material; tags: 9, dirt, gravel, grey, ground, pebbles).",
+  "description_ko": "ambientCG 공개 CC0 PBR 텍스처 세트 (Material).",
+  "category": "pbr_material",
+  "subcategory": "material",
+  "asset_tier": "B",
+  "country": "DE",
+  "region": "Europe",
+  "location": "",
+  "provider": "ambientCG",
+  "author": "Lennart Demes (ambientCG)",
+  "source_url": "https://ambientcg.com/view?id=Gravel009",
+  "original_download_url": "https://ambientcg.com/get?file=Gravel009_1K-JPG.zip",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Gravel009 PBR Material' by Lennart Demes (ambientCG) via ambientCG (https://ambientcg.com/view?id=Gravel009) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Gravel009 PBR Material' by Lennart Demes (ambientCG) via ambientCG (https://ambientcg.com/view?id=Gravel009) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 10,377,357 B (8,832 tris) -> WEB 1,457,172 B (8,832 tris, meshopt) / VR 1,276,904 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "53a9373b200231b003d6114a736fcaf6474136924ff6366e5348e23a531b3872",
+  "downloaded_at": "2026-12-27T15:09:40Z",
+  "verified_at": "2026-12-27T15:09:40Z",
+  "tags": [
+    "pebbles",
+    "pbr",
+    "grey",
+    "4k",
+    "cc0",
+    "9",
+    "ground",
+    "텍스처",
+    "gravel",
+    "texture",
+    "ambientcg",
+    "dirt",
+    "재질"
+  ],
+  "preview_image": "assets/pbr_material/acg_gravel009/preview.png",
+  "turntable_image": "assets/pbr_material/acg_gravel009/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/acg_gravel009/acg_gravel009_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_gravel009/acg_gravel009_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1960532,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "11aa2f282a566197e2894ca3c9b96fba4d1cb3df8c34d67895dcdc7391fbb134"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 7121704,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "f0bcfe2c34a619ac495ccf31235b439a8642fbaebe2ed5c06250e4ee0b5dc9df"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 10377357,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "53a9373b200231b003d6114a736fcaf6474136924ff6366e5348e23a531b3872"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1276904,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "f3ea2e19cb02c76cd6d32e0a38cfbde1bf9bfda6d1d52c4acaca953726f2358c",
+      "repo_file": "assets/pbr_material/acg_gravel009/acg_gravel009_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_gravel009/acg_gravel009_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1457172,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "fb46ab97cfa9a0fd67ac4e17ddf3a2218f3cb16e95da03d5478a8aad829e96fb",
+      "repo_file": "assets/pbr_material/acg_gravel009/acg_gravel009_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_gravel009/acg_gravel009_web.glb"
+    }
+  }
+}

@@ -1,0 +1,153 @@
+{
+  "asset_id": "acg_shells001",
+  "name": "Shells001 PBR Material",
+  "name_ko": "Shells001 PBR 재질 (4K CC0)",
+  "description": "Seamless CC0 PBR material set from ambientCG (Material; tags: 1, beach, shells).",
+  "description_ko": "ambientCG 공개 CC0 PBR 텍스처 세트 (Material).",
+  "category": "pbr_material",
+  "subcategory": "material",
+  "asset_tier": "B",
+  "country": "DE",
+  "region": "Europe",
+  "location": "",
+  "provider": "ambientCG",
+  "author": "Lennart Demes (ambientCG)",
+  "source_url": "https://ambientcg.com/view?id=Shells001",
+  "original_download_url": "https://ambientcg.com/get?file=Shells001_1K-JPG.zip",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Shells001 PBR Material' by Lennart Demes (ambientCG) via ambientCG (https://ambientcg.com/view?id=Shells001) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Shells001 PBR Material' by Lennart Demes (ambientCG) via ambientCG (https://ambientcg.com/view?id=Shells001) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB+PBR",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 10,575,870 B (8,832 tris) -> WEB 1,447,428 B (8,832 tris, meshopt) / VR 1,265,992 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "aeda6ddc9045804c4cd52584cdee25868e1cace7bb6700ab0fc48efe1d0db222",
+  "downloaded_at": "2026-12-27T15:13:26Z",
+  "verified_at": "2026-12-27T15:13:26Z",
+  "tags": [
+    "pbr",
+    "4k",
+    "shells",
+    "beach",
+    "텍스처",
+    "cc0",
+    "texture",
+    "1",
+    "ambientcg",
+    "재질"
+  ],
+  "preview_image": "assets/pbr_material/acg_shells001/preview.png",
+  "turntable_image": "assets/pbr_material/acg_shells001/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/acg_shells001/acg_shells001_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_shells001/acg_shells001_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1950788,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "3af4c9eadbd73d0f5020b1b39cedc221462867d3651a975915adc8e4526ad42a"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 6752224,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "e03459fe86b5da6917788a3ae281d2b1a2fbfecd95665b92deb89a94da32a237"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 10575870,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "aeda6ddc9045804c4cd52584cdee25868e1cace7bb6700ab0fc48efe1d0db222"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1265992,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "d9a3d697965d6c1818f7fd88dd348efb85ebb8be80eff1ce26db2bc4e137fd5e",
+      "repo_file": "assets/pbr_material/acg_shells001/acg_shells001_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_shells001/acg_shells001_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1447428,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "ecbfcdc56e9af3789e3859372cb6fea621508c32f055d7895bb4e0fae36399ce",
+      "repo_file": "assets/pbr_material/acg_shells001/acg_shells001_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/acg_shells001/acg_shells001_web.glb"
+    }
+  }
+}

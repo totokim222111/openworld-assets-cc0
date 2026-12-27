@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_lampsilis_ventricosa_lampsi",
+  "name": "Lampsilis ventricosa",
+  "name_ko": "Lampsilis ventricosa (스미소니언 역사 공예·소품)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Lampsilis ventricosa).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Lampsilis ventricosa).",
+  "category": "prop",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:8a796d73-05d9-4405-8a2e-c0b24a14662e/Lampsilis_ventricosa-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Lampsilis ventricosa' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Lampsilis ventricosa' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 79347,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0263,
+        0,
+        -0.0386
+      ],
+      "max": [
+        0.0263,
+        0.0216,
+        0.0386
+      ],
+      "size": [
+        0.0526,
+        0.0216,
+        0.0771
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 997,452 B (150,000 tris) -> WEB 376,876 B (15,000 tris, meshopt) / VR 156,276 B (5,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "c62cb8dfdd3e945e7fd67e2fa14877d7da0b038025fcb13f2e912451b5108cdb",
+  "downloaded_at": "2026-12-27T15:37:08Z",
+  "verified_at": "2026-12-27T15:37:08Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "prop",
+    "역사 공예·소품"
+  ],
+  "preview_image": "assets/prop/si3d_lampsilis_ventricosa_lampsi/preview.png",
+  "turntable_image": "assets/prop/si3d_lampsilis_ventricosa_lampsi/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 11456,
+      "vertices": 1502,
+      "triangles": 3000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "5ba4c39a7f38b2da39fadd058248a100a51316ecd226df89761e982c5b4f68b4",
+      "repo_file": "assets/prop/si3d_lampsilis_ventricosa_lampsi/si3d_lampsilis_ventricosa_lampsi_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/si3d_lampsilis_ventricosa_lampsi/si3d_lampsilis_ventricosa_lampsi_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 545080,
+      "vertices": 23748,
+      "triangles": 40000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "3eee85ebe634dc4a49afa8039e7594bbd1801d3d4694b2f9d8ecedac5e1358d3"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1100388,
+      "vertices": 79346,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "33313ce80271963bbfa334975140ed50d44a1e1156c238deed4cfb6fa69bc0aa"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 997452,
+      "vertices": 79347,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "c62cb8dfdd3e945e7fd67e2fa14877d7da0b038025fcb13f2e912451b5108cdb"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 156276,
+      "vertices": 3787,
+      "triangles": 5000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "6c0798f2fc6cf20a7b5eaf766f8134368305d5ddb4e85fcb54b6398a1c06e4f4",
+      "repo_file": "assets/prop/si3d_lampsilis_ventricosa_lampsi/si3d_lampsilis_ventricosa_lampsi_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/si3d_lampsilis_ventricosa_lampsi/si3d_lampsilis_ventricosa_lampsi_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 376876,
+      "vertices": 10120,
+      "triangles": 15000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "acc1c2ff99acf0b4fa4e8cff735858e711f29a04736f8b0d407d781a338030ff",
+      "repo_file": "assets/prop/si3d_lampsilis_ventricosa_lampsi/si3d_lampsilis_ventricosa_lampsi_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/si3d_lampsilis_ventricosa_lampsi/si3d_lampsilis_ventricosa_lampsi_web.glb"
+    }
+  }
+}

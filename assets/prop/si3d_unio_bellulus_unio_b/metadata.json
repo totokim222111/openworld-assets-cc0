@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_unio_bellulus_unio_b",
+  "name": "Unio bellulus",
+  "name_ko": "Unio bellulus (스미소니언 역사 공예·소품)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Unio bellulus).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Unio bellulus).",
+  "category": "prop",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:b498388a-fc4b-4df3-b048-95d39a441481/Unio_bellulus-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Unio bellulus' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Unio bellulus' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 20605,
+    "triangles": 38008,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0184,
+        0,
+        -0.0115
+      ],
+      "max": [
+        0.0184,
+        0.0237,
+        0.0115
+      ],
+      "size": [
+        0.0369,
+        0.0237,
+        0.0229
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 755,024 B (38,008 tris) -> WEB 351,660 B (15,000 tris, meshopt) / VR 144,604 B (4,998 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "d0e931e1c53fcde4a40ca5d4abe73367269028e3a56bf90b90a7aba14714e661",
+  "downloaded_at": "2026-12-27T15:32:24Z",
+  "verified_at": "2026-12-27T15:32:24Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "prop",
+    "역사 공예·소품"
+  ],
+  "preview_image": "assets/prop/si3d_unio_bellulus_unio_b/preview.png",
+  "turntable_image": "assets/prop/si3d_unio_bellulus_unio_b/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 4144,
+      "vertices": 382,
+      "triangles": 760,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "2d5a68b4746e3801a3d9fddbb324394406c7cc705c37bc7243e4ba7df843e420",
+      "repo_file": "assets/prop/si3d_unio_bellulus_unio_b/si3d_unio_bellulus_unio_b_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/si3d_unio_bellulus_unio_b/si3d_unio_bellulus_unio_b_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 556208,
+      "vertices": 20605,
+      "triangles": 38008,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "30bd81d17e285f7de636f161b773dd3f53159301e9620d8d1810fc74c4dca8ac"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 780088,
+      "vertices": 20605,
+      "triangles": 38008,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "62340de382dfa6e178c59172d85559060f7d94c16a775774a8750510050bf5e9"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 755024,
+      "vertices": 20605,
+      "triangles": 38008,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "d0e931e1c53fcde4a40ca5d4abe73367269028e3a56bf90b90a7aba14714e661"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 144604,
+      "vertices": 3365,
+      "triangles": 4998,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "a42e6bd025ef04a896bfa0aef194261369dfb62ba44af037eb76f6cbf85b6ce5",
+      "repo_file": "assets/prop/si3d_unio_bellulus_unio_b/si3d_unio_bellulus_unio_b_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/si3d_unio_bellulus_unio_b/si3d_unio_bellulus_unio_b_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 351660,
+      "vertices": 8814,
+      "triangles": 15000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "e24840508776b2eb69ab4210c5d619881abf0ee8f84f43f9bca703a79a8d5563",
+      "repo_file": "assets/prop/si3d_unio_bellulus_unio_b/si3d_unio_bellulus_unio_b_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/si3d_unio_bellulus_unio_b/si3d_unio_bellulus_unio_b_web.glb"
+    }
+  }
+}
