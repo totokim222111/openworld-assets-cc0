@@ -1,0 +1,151 @@
+{
+  "asset_id": "sttex_lava_02",
+  "name": "Lava 02 PBR Material (ShareTextures)",
+  "name_ko": "Lava 02 PBR 재질 (Abstract · CC0)",
+  "description": "Seamless CC0 PBR material set from ShareTextures (Abstract).",
+  "description_ko": "ShareTextures 공개 CC0 1.0 PBR 텍스처 세트 (Abstract · Lava 02).",
+  "category": "pbr_material",
+  "subcategory": "abstract",
+  "asset_tier": "B",
+  "country": "TR",
+  "region": "Europe",
+  "location": "ShareTextures Open Studio",
+  "provider": "ShareTextures",
+  "author": "ShareTextures (M. Tolga Arslan & Ozgen Karagol Arslan)",
+  "source_url": "https://www.sharetextures.com/textures/abstract/lava_02",
+  "original_download_url": "https://files.sharetextures.com/file/Share-Textures/Lava_02-1K.zip",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Lava 02 PBR Material (ShareTextures)' by ShareTextures (M. Tolga Arslan & Ozgen Karagol Arslan) via ShareTextures (https://www.sharetextures.com/textures/abstract/lava_02) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Lava 02 PBR Material (ShareTextures)' by ShareTextures (M. Tolga Arslan & Ozgen Karagol Arslan) via ShareTextures (https://www.sharetextures.com/textures/abstract/lava_02) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "PNG/JPG",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 20,266,287 B (8,832 tris) -> WEB 577,068 B (8,832 tris, meshopt) / VR 538,972 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "7752ea57a4d13d4a5c1b595135e61a865888dabdeee1d058e0d4246f089d5e1c",
+  "downloaded_at": "2026-12-28T05:03:35Z",
+  "verified_at": "2026-12-28T05:03:35Z",
+  "tags": [
+    "sharetextures",
+    "cc0",
+    "pbr",
+    "texture",
+    "material",
+    "abstract",
+    "재질",
+    "텍스처"
+  ],
+  "preview_image": "assets/pbr_material/sttex_lava_02/preview.png",
+  "turntable_image": "assets/pbr_material/sttex_lava_02/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/sttex_lava_02/sttex_lava_02_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/sttex_lava_02/sttex_lava_02_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1080432,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "6bf6304d6d6324804f410a4bd094d34b2d4884ec5b71281ec617d71b902f4b54"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 3223760,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "dbc8195c64aafb2002ac4c4f41b790a37e4ea86c17ce8860b87cb31eefaf7283"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 20266287,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "7752ea57a4d13d4a5c1b595135e61a865888dabdeee1d058e0d4246f089d5e1c"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 538972,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "4f61bca9964dee45a3e8f6154451bae4829901912746bbc80413cf3d302a4df3",
+      "repo_file": "assets/pbr_material/sttex_lava_02/sttex_lava_02_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/sttex_lava_02/sttex_lava_02_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 577068,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "863fe54a86c8df4793d62c5384999d45dc38e670deb6c13fef1e6ea8377f692b",
+      "repo_file": "assets/pbr_material/sttex_lava_02/sttex_lava_02_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/sttex_lava_02/sttex_lava_02_web.glb"
+    }
+  }
+}

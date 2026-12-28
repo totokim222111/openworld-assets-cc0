@@ -1,0 +1,151 @@
+{
+  "asset_id": "sttex_old_bronze",
+  "name": "Old Bronze PBR Material (ShareTextures)",
+  "name_ko": "Old Bronze PBR 재질 (Metal · CC0)",
+  "description": "Seamless CC0 PBR material set from ShareTextures (Metal).",
+  "description_ko": "ShareTextures 공개 CC0 1.0 PBR 텍스처 세트 (Metal · Old Bronze).",
+  "category": "pbr_material",
+  "subcategory": "metal",
+  "asset_tier": "B",
+  "country": "TR",
+  "region": "Europe",
+  "location": "ShareTextures Open Studio",
+  "provider": "ShareTextures",
+  "author": "ShareTextures (M. Tolga Arslan & Ozgen Karagol Arslan)",
+  "source_url": "https://www.sharetextures.com/textures/metal/old_bronze",
+  "original_download_url": "https://files.sharetextures.com/file/Share-Textures/old_bronze-1K.zip",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Old Bronze PBR Material (ShareTextures)' by ShareTextures (M. Tolga Arslan & Ozgen Karagol Arslan) via ShareTextures (https://www.sharetextures.com/textures/metal/old_bronze) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Old Bronze PBR Material (ShareTextures)' by ShareTextures (M. Tolga Arslan & Ozgen Karagol Arslan) via ShareTextures (https://www.sharetextures.com/textures/metal/old_bronze) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "PNG/JPG",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,099,909 B (8,832 tris) -> WEB 379,744 B (8,832 tris, meshopt) / VR 378,716 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "108aa63b0beeb7397260b2b68ba4de680ed7860f560bbf50e9f43c2b223063d0",
+  "downloaded_at": "2026-12-28T05:49:34Z",
+  "verified_at": "2026-12-28T05:49:34Z",
+  "tags": [
+    "sharetextures",
+    "cc0",
+    "pbr",
+    "texture",
+    "material",
+    "metal",
+    "재질",
+    "텍스처"
+  ],
+  "preview_image": "assets/pbr_material/sttex_old_bronze/preview.png",
+  "turntable_image": "assets/pbr_material/sttex_old_bronze/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/sttex_old_bronze/sttex_old_bronze_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/sttex_old_bronze/sttex_old_bronze_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 883108,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "404e07adb9937ec7b6310274e9257725e6c4103b238e1b2dad52b7a143406e74"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2034692,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "de03d295f4d38a4a368111d866145e153f4c91bb821c0f1ba99ed4010e401e27"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 1099909,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "108aa63b0beeb7397260b2b68ba4de680ed7860f560bbf50e9f43c2b223063d0"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 378716,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "78f2527211c9977a5156fce515a933218a3e9f75550ca60b53376166c2773b5a",
+      "repo_file": "assets/pbr_material/sttex_old_bronze/sttex_old_bronze_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/sttex_old_bronze/sttex_old_bronze_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 379744,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "df4708f844b5e74ad68763ccf41535367dddf3cdf815de6aaaf866990d304328",
+      "repo_file": "assets/pbr_material/sttex_old_bronze/sttex_old_bronze_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/sttex_old_bronze/sttex_old_bronze_web.glb"
+    }
+  }
+}

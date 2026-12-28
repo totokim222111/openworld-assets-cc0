@@ -1,0 +1,151 @@
+{
+  "asset_id": "sttex_granite",
+  "name": "Granite PBR Material (ShareTextures)",
+  "name_ko": "Granite PBR 재질 (Concrete · CC0)",
+  "description": "Seamless CC0 PBR material set from ShareTextures (Concrete).",
+  "description_ko": "ShareTextures 공개 CC0 1.0 PBR 텍스처 세트 (Concrete · Granite).",
+  "category": "pbr_material",
+  "subcategory": "concrete",
+  "asset_tier": "B",
+  "country": "TR",
+  "region": "Europe",
+  "location": "ShareTextures Open Studio",
+  "provider": "ShareTextures",
+  "author": "ShareTextures (M. Tolga Arslan & Ozgen Karagol Arslan)",
+  "source_url": "https://www.sharetextures.com/textures/concrete/granite",
+  "original_download_url": "https://files.sharetextures.com/file/Share-Textures/granite-1K.zip",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Granite PBR Material (ShareTextures)' by ShareTextures (M. Tolga Arslan & Ozgen Karagol Arslan) via ShareTextures (https://www.sharetextures.com/textures/concrete/granite) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Granite PBR Material (ShareTextures)' by ShareTextures (M. Tolga Arslan & Ozgen Karagol Arslan) via ShareTextures (https://www.sharetextures.com/textures/concrete/granite) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "PNG/JPG",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,913,040 B (8,832 tris) -> WEB 781,516 B (8,832 tris, meshopt) / VR 726,408 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "57c73b6e2e0dd4a8b6512eb90d41739185fb908d2c7ecc337bb3a19a0e5e8bc8",
+  "downloaded_at": "2026-12-28T04:21:28Z",
+  "verified_at": "2026-12-28T04:21:28Z",
+  "tags": [
+    "sharetextures",
+    "cc0",
+    "pbr",
+    "texture",
+    "material",
+    "concrete",
+    "재질",
+    "텍스처"
+  ],
+  "preview_image": "assets/pbr_material/sttex_granite/preview.png",
+  "turntable_image": "assets/pbr_material/sttex_granite/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/sttex_granite/sttex_granite_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/sttex_granite/sttex_granite_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1284880,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "a21214261294a644dc21fc9910dc0be21508bfa2933e78d47ff64b230acbd307"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 4340664,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "851f891d729ed15deed026fc5cbc7d80d4b600a9394eab421add6cac7327b85d"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 2913040,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "57c73b6e2e0dd4a8b6512eb90d41739185fb908d2c7ecc337bb3a19a0e5e8bc8"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 726408,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "8ae4d48b5e4492874c840a8c9881e354ebbd99dc2bd2e1553df5cf19da298865",
+      "repo_file": "assets/pbr_material/sttex_granite/sttex_granite_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/sttex_granite/sttex_granite_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 781516,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "4932187c1975c6beb5a9cc8c0f57580352e61249637a63999d6311f31f3f9c8b",
+      "repo_file": "assets/pbr_material/sttex_granite/sttex_granite_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/sttex_granite/sttex_granite_web.glb"
+    }
+  }
+}

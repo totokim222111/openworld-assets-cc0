@@ -1,0 +1,151 @@
+{
+  "asset_id": "sttex_metal_grid",
+  "name": "Metal Grid PBR Material (ShareTextures)",
+  "name_ko": "Metal Grid PBR 재질 (Metal · CC0)",
+  "description": "Seamless CC0 PBR material set from ShareTextures (Metal).",
+  "description_ko": "ShareTextures 공개 CC0 1.0 PBR 텍스처 세트 (Metal · Metal Grid).",
+  "category": "pbr_material",
+  "subcategory": "metal",
+  "asset_tier": "B",
+  "country": "TR",
+  "region": "Europe",
+  "location": "ShareTextures Open Studio",
+  "provider": "ShareTextures",
+  "author": "ShareTextures (M. Tolga Arslan & Ozgen Karagol Arslan)",
+  "source_url": "https://www.sharetextures.com/textures/metal/metal-grid",
+  "original_download_url": "https://files.sharetextures.com/file/Share-Textures/metal_grid-1K.zip",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Metal Grid PBR Material (ShareTextures)' by ShareTextures (M. Tolga Arslan & Ozgen Karagol Arslan) via ShareTextures (https://www.sharetextures.com/textures/metal/metal-grid) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Metal Grid PBR Material (ShareTextures)' by ShareTextures (M. Tolga Arslan & Ozgen Karagol Arslan) via ShareTextures (https://www.sharetextures.com/textures/metal/metal-grid) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "PNG/JPG",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,117,698 B (8,832 tris) -> WEB 483,884 B (8,832 tris, meshopt) / VR 465,216 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "8caeee5f50209cae83aa0766e9b97a8ec11f74d4c2decb41287927c89bcdc86e",
+  "downloaded_at": "2026-12-28T04:22:03Z",
+  "verified_at": "2026-12-28T04:22:03Z",
+  "tags": [
+    "sharetextures",
+    "cc0",
+    "pbr",
+    "texture",
+    "material",
+    "metal",
+    "재질",
+    "텍스처"
+  ],
+  "preview_image": "assets/pbr_material/sttex_metal_grid/preview.png",
+  "turntable_image": "assets/pbr_material/sttex_metal_grid/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/sttex_metal_grid/sttex_metal_grid_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/sttex_metal_grid/sttex_metal_grid_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 987244,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "ed9b41dcac6437a062c83d2e2d7108685d38bdb2dceded229569cab9ed484676"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2474816,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "cf29166cd02f7716118b476ec64438714c03237fd41e96473ac928a88352eaf9"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 2117698,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "8caeee5f50209cae83aa0766e9b97a8ec11f74d4c2decb41287927c89bcdc86e"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 465216,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "6946722ddb1b19534f9945e031bbe09bd5e5ad1d99d53df2bb1019b8482c2d50",
+      "repo_file": "assets/pbr_material/sttex_metal_grid/sttex_metal_grid_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/sttex_metal_grid/sttex_metal_grid_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 483884,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "725a2482af4b65da86b50364511a25267c187177a30698d44e5be68f951ba9b7",
+      "repo_file": "assets/pbr_material/sttex_metal_grid/sttex_metal_grid_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/sttex_metal_grid/sttex_metal_grid_web.glb"
+    }
+  }
+}

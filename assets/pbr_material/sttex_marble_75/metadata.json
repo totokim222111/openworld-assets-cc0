@@ -1,0 +1,151 @@
+{
+  "asset_id": "sttex_marble_75",
+  "name": "Marble 75 PBR Material (ShareTextures)",
+  "name_ko": "Marble 75 PBR 재질 (Floor · CC0)",
+  "description": "Seamless CC0 PBR material set from ShareTextures (Floor).",
+  "description_ko": "ShareTextures 공개 CC0 1.0 PBR 텍스처 세트 (Floor · Marble 75).",
+  "category": "pbr_material",
+  "subcategory": "floor",
+  "asset_tier": "B",
+  "country": "TR",
+  "region": "Europe",
+  "location": "ShareTextures Open Studio",
+  "provider": "ShareTextures",
+  "author": "ShareTextures (M. Tolga Arslan & Ozgen Karagol Arslan)",
+  "source_url": "https://www.sharetextures.com/textures/floor/marble-75",
+  "original_download_url": "https://files.sharetextures.com/file/Share-Textures/marble_75-1K.zip",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Marble 75 PBR Material (ShareTextures)' by ShareTextures (M. Tolga Arslan & Ozgen Karagol Arslan) via ShareTextures (https://www.sharetextures.com/textures/floor/marble-75) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Marble 75 PBR Material (ShareTextures)' by ShareTextures (M. Tolga Arslan & Ozgen Karagol Arslan) via ShareTextures (https://www.sharetextures.com/textures/floor/marble-75) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "PNG/JPG",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,200,636 B (8,832 tris) -> WEB 416,328 B (8,832 tris, meshopt) / VR 399,396 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "53b01768f6f6b2a67498fe6db7b766fe610572ccbf57deea179aa68edcd9fe39",
+  "downloaded_at": "2026-12-28T04:56:56Z",
+  "verified_at": "2026-12-28T04:56:56Z",
+  "tags": [
+    "sharetextures",
+    "cc0",
+    "pbr",
+    "texture",
+    "material",
+    "floor",
+    "재질",
+    "텍스처"
+  ],
+  "preview_image": "assets/pbr_material/sttex_marble_75/preview.png",
+  "turntable_image": "assets/pbr_material/sttex_marble_75/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/sttex_marble_75/sttex_marble_75_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/sttex_marble_75/sttex_marble_75_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 919692,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "162a521344929efcb571fee50440e41f024044dea528ec3410543359eba2b142"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 3036776,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "f00f921a1e32ef74a7d129cf73cb448dd23e70cf4dc14a85df2e565c89a713b2"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 2200636,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "53b01768f6f6b2a67498fe6db7b766fe610572ccbf57deea179aa68edcd9fe39"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 399396,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "4ed8e47ddb156636ef1197d59840e1b67624ea64fb090523c6d8fdca2d32bb1b",
+      "repo_file": "assets/pbr_material/sttex_marble_75/sttex_marble_75_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/sttex_marble_75/sttex_marble_75_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 416328,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "ff0463c26e901e61a97b850f58ac13e56b48f109f30cfed2d7cc5d61c39969ac",
+      "repo_file": "assets/pbr_material/sttex_marble_75/sttex_marble_75_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/sttex_marble_75/sttex_marble_75_web.glb"
+    }
+  }
+}

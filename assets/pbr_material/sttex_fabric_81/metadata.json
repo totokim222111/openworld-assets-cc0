@@ -1,0 +1,151 @@
+{
+  "asset_id": "sttex_fabric_81",
+  "name": "Fabric 81 PBR Material (ShareTextures)",
+  "name_ko": "Fabric 81 PBR 재질 (Fabric · CC0)",
+  "description": "Seamless CC0 PBR material set from ShareTextures (Fabric).",
+  "description_ko": "ShareTextures 공개 CC0 1.0 PBR 텍스처 세트 (Fabric · Fabric 81).",
+  "category": "pbr_material",
+  "subcategory": "fabric",
+  "asset_tier": "B",
+  "country": "TR",
+  "region": "Europe",
+  "location": "ShareTextures Open Studio",
+  "provider": "ShareTextures",
+  "author": "ShareTextures (M. Tolga Arslan & Ozgen Karagol Arslan)",
+  "source_url": "https://www.sharetextures.com/textures/fabric/fabric_81",
+  "original_download_url": "https://files.sharetextures.com/file/Share-Textures/fabric_81-1K.zip",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Fabric 81 PBR Material (ShareTextures)' by ShareTextures (M. Tolga Arslan & Ozgen Karagol Arslan) via ShareTextures (https://www.sharetextures.com/textures/fabric/fabric_81) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Fabric 81 PBR Material (ShareTextures)' by ShareTextures (M. Tolga Arslan & Ozgen Karagol Arslan) via ShareTextures (https://www.sharetextures.com/textures/fabric/fabric_81) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "PNG/JPG",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,497,321 B (8,832 tris) -> WEB 618,832 B (8,832 tris, meshopt) / VR 594,256 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "f481b31859dd02b7ad93ff29308f83c185efd943ba4d1926fc1439645d255428",
+  "downloaded_at": "2026-12-28T05:29:03Z",
+  "verified_at": "2026-12-28T05:29:03Z",
+  "tags": [
+    "sharetextures",
+    "cc0",
+    "pbr",
+    "texture",
+    "material",
+    "fabric",
+    "재질",
+    "텍스처"
+  ],
+  "preview_image": "assets/pbr_material/sttex_fabric_81/preview.png",
+  "turntable_image": "assets/pbr_material/sttex_fabric_81/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/sttex_fabric_81/sttex_fabric_81_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/sttex_fabric_81/sttex_fabric_81_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1122196,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "69c1e2137d627139c12d43267ecca36477d8ffceae669f9e92561ddbb264ec56"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2007252,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "680d58cbbd1f83ab07fc54c909465696d076bda8dc7da6deab01204ce5b8f2b0"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 1497321,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "f481b31859dd02b7ad93ff29308f83c185efd943ba4d1926fc1439645d255428"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 594256,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "27f515a9cd6ce389bbfaa678ede822be7414e307a20b6d8e78204c7e05866d35",
+      "repo_file": "assets/pbr_material/sttex_fabric_81/sttex_fabric_81_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/sttex_fabric_81/sttex_fabric_81_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 618832,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "cbb93646799135e139e15d2e24ad37d059baa0dac7987aedef8ba68422bf88b8",
+      "repo_file": "assets/pbr_material/sttex_fabric_81/sttex_fabric_81_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/sttex_fabric_81/sttex_fabric_81_web.glb"
+    }
+  }
+}

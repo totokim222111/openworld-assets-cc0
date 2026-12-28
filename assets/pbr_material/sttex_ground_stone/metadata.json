@@ -1,0 +1,151 @@
+{
+  "asset_id": "sttex_ground_stone",
+  "name": "Ground Stone PBR Material (ShareTextures)",
+  "name_ko": "Ground Stone PBR 재질 (Ground · CC0)",
+  "description": "Seamless CC0 PBR material set from ShareTextures (Ground).",
+  "description_ko": "ShareTextures 공개 CC0 1.0 PBR 텍스처 세트 (Ground · Ground Stone).",
+  "category": "pbr_material",
+  "subcategory": "ground",
+  "asset_tier": "B",
+  "country": "TR",
+  "region": "Europe",
+  "location": "ShareTextures Open Studio",
+  "provider": "ShareTextures",
+  "author": "ShareTextures (M. Tolga Arslan & Ozgen Karagol Arslan)",
+  "source_url": "https://www.sharetextures.com/textures/ground/ground-stone",
+  "original_download_url": "https://files.sharetextures.com/file/Share-Textures/ground_stone-1K.zip",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Ground Stone PBR Material (ShareTextures)' by ShareTextures (M. Tolga Arslan & Ozgen Karagol Arslan) via ShareTextures (https://www.sharetextures.com/textures/ground/ground-stone) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Ground Stone PBR Material (ShareTextures)' by ShareTextures (M. Tolga Arslan & Ozgen Karagol Arslan) via ShareTextures (https://www.sharetextures.com/textures/ground/ground-stone) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "PNG/JPG",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 3,483,216 B (8,832 tris) -> WEB 990,588 B (8,832 tris, meshopt) / VR 902,156 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "4bed7b0050e9e03f504aef317118b111ebd907102ae5294a0a3cf7b6dd0c30b1",
+  "downloaded_at": "2026-12-28T04:22:17Z",
+  "verified_at": "2026-12-28T04:22:17Z",
+  "tags": [
+    "sharetextures",
+    "cc0",
+    "pbr",
+    "texture",
+    "material",
+    "ground",
+    "재질",
+    "텍스처"
+  ],
+  "preview_image": "assets/pbr_material/sttex_ground_stone/preview.png",
+  "turntable_image": "assets/pbr_material/sttex_ground_stone/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/sttex_ground_stone/sttex_ground_stone_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/sttex_ground_stone/sttex_ground_stone_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1493952,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "cefd6cc05dfe6798e1e6a0c57401873195659834255129ff7a3fa8dbe3bf67f8"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 4969344,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "ef94fd8c2344836e8b2783f4eb6f46b1fba3bc2a3b6b7b97a7710bfc9537333c"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 3483216,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "4bed7b0050e9e03f504aef317118b111ebd907102ae5294a0a3cf7b6dd0c30b1"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 902156,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "3369939f26cd0fcc672cde74a931f7516479fc42a5105718448cca546ac11252",
+      "repo_file": "assets/pbr_material/sttex_ground_stone/sttex_ground_stone_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/sttex_ground_stone/sttex_ground_stone_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 990588,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "c17062336dcb70a903cca27f47e611046f69aec254004b2542e6259dc650a760",
+      "repo_file": "assets/pbr_material/sttex_ground_stone/sttex_ground_stone_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/sttex_ground_stone/sttex_ground_stone_web.glb"
+    }
+  }
+}
