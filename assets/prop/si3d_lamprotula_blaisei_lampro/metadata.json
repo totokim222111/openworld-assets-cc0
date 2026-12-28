@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_lamprotula_blaisei_lampro",
+  "name": "Lamprotula blaisei",
+  "name_ko": "Lamprotula blaisei (스미소니언 역사 공예·소품)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Lamprotula blaisei).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Lamprotula blaisei).",
+  "category": "prop",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:0f7e4829-a953-4f46-8b52-c678e2da0133/Lamprotula_blaisei-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Lamprotula blaisei' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Lamprotula blaisei' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 79301,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0402,
+        0,
+        -0.0166
+      ],
+      "max": [
+        0.0402,
+        0.0737,
+        0.0166
+      ],
+      "size": [
+        0.0805,
+        0.0737,
+        0.0333
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,256,884 B (150,000 tris) -> WEB 418,072 B (15,000 tris, meshopt) / VR 167,420 B (5,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "88da6283a22078bb2558977f9951a5246dca25341ba2c7adca1ea15906feaaf3",
+  "downloaded_at": "2026-12-28T04:16:03Z",
+  "verified_at": "2026-12-28T04:16:03Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "prop",
+    "역사 공예·소품"
+  ],
+  "preview_image": "assets/prop/si3d_lamprotula_blaisei_lampro/preview.png",
+  "turntable_image": "assets/prop/si3d_lamprotula_blaisei_lampro/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 11764,
+      "vertices": 1502,
+      "triangles": 3000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b3742d0602a4c5bea059f9ee6aa7196eaf73c661f83003c072c9ba7ceb078d91",
+      "repo_file": "assets/prop/si3d_lamprotula_blaisei_lampro/si3d_lamprotula_blaisei_lampro_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/si3d_lamprotula_blaisei_lampro/si3d_lamprotula_blaisei_lampro_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 702556,
+      "vertices": 23712,
+      "triangles": 40000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "4f10650219c19b3cf667231506b6beb4807e0656ea9b08b7b57fa7747962eff5"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1367488,
+      "vertices": 79299,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "af345bc5665e91b0497d63b2cde21bf08ed30cede9dd6ca88832ab96f6da1bc8"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1256884,
+      "vertices": 79301,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "88da6283a22078bb2558977f9951a5246dca25341ba2c7adca1ea15906feaaf3"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 167420,
+      "vertices": 3653,
+      "triangles": 5000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "eef3c36cce3b076a1c7f9186cc9986be97f050f89e813ff0e12eee3300226b55",
+      "repo_file": "assets/prop/si3d_lamprotula_blaisei_lampro/si3d_lamprotula_blaisei_lampro_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/si3d_lamprotula_blaisei_lampro/si3d_lamprotula_blaisei_lampro_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 418072,
+      "vertices": 9985,
+      "triangles": 15000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "6b8cd26d1f2bbd6631522d2cda50d178a10778c191de40a93fcf5cdbf1ac1c2a",
+      "repo_file": "assets/prop/si3d_lamprotula_blaisei_lampro/si3d_lamprotula_blaisei_lampro_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/si3d_lamprotula_blaisei_lampro/si3d_lamprotula_blaisei_lampro_web.glb"
+    }
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "asset_id": "oga_open_modular_terrain",
+  "name": "Modular Terrain (OpenGameArt CC0 1.0)",
+  "name_ko": "Modular Terrain (OpenGameArt 게임 소품)",
+  "description": "Verified CC0 1.0 3D game asset by Keith at Fertile Soil Productions on OpenGameArt.org.",
+  "description_ko": "OpenGameArt.org 공개 CC0 1.0 3D 에셋 (게임 소품, 제작: Keith at Fertile Soil Productions).",
+  "category": "prop",
+  "subcategory": "opengameart_open",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "OpenGameArt.org (CC0 / CC BY Contributors)",
+  "author": "Keith at Fertile Soil Productions",
+  "source_url": "https://opengameart.org/content/modular-terrain",
+  "original_download_url": "https://opengameart.org/sites/default/files/modular_terrain_collections.zip",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Modular Terrain (OpenGameArt CC0 1.0)' by Keith at Fertile Soil Productions via OpenGameArt.org (CC0 / CC BY Contributors) (https://opengameart.org/content/modular-terrain) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Modular Terrain (OpenGameArt CC0 1.0)' by Keith at Fertile Soil Productions via OpenGameArt.org (CC0 / CC BY Contributors) (https://opengameart.org/content/modular-terrain) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "ZIP",
+    "vertices": 507,
+    "triangles": 244,
+    "materials": 2,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.675,
+        0,
+        -0.675
+      ],
+      "max": [
+        0.675,
+        1.25,
+        0.675
+      ],
+      "size": [
+        1.35,
+        1.25,
+        1.35
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 511,263 B (244 tris) -> WEB 7,524 B (244 tris, meshopt) / VR 7,308 B (244 tris, 2 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "79915a60bf2c74f23aef7175134b19ad949ddd07d56d3b3bb9aa3374dfc5ba4d",
+  "downloaded_at": "2026-12-28T04:18:47Z",
+  "verified_at": "2026-12-28T04:18:47Z",
+  "tags": [
+    "opengameart",
+    "cc0-1.0",
+    "game-ready",
+    "prop",
+    "게임 소품",
+    "modular_terrain"
+  ],
+  "preview_image": "assets/prop/oga_open_modular_terrain/preview.png",
+  "turntable_image": "assets/prop/oga_open_modular_terrain/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 14676,
+      "vertices": 507,
+      "triangles": 244,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "bcf3e4e0bff8643f2d3c654bd5fb11f3772a7b0d0f23a57012259a5bb8c189fc",
+      "repo_file": "assets/prop/oga_open_modular_terrain/oga_open_modular_terrain_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/oga_open_modular_terrain/oga_open_modular_terrain_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 16936,
+      "vertices": 507,
+      "triangles": 244,
+      "draw_calls": 2,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "347e86549878eacc0dcbc232505292e60fcba985bdb509c0b3f55eca8023d4e5"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 16936,
+      "vertices": 507,
+      "triangles": 244,
+      "draw_calls": 2,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "347e86549878eacc0dcbc232505292e60fcba985bdb509c0b3f55eca8023d4e5"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 511263,
+      "vertices": 507,
+      "triangles": 244,
+      "draw_calls": 2,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "79915a60bf2c74f23aef7175134b19ad949ddd07d56d3b3bb9aa3374dfc5ba4d"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 7308,
+      "vertices": 507,
+      "triangles": 244,
+      "draw_calls": 2,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "a5ec2650bc726b9aabedb46e0096e50eeb6d7b94f14d9ef6aef12e340236f172",
+      "repo_file": "assets/prop/oga_open_modular_terrain/oga_open_modular_terrain_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/oga_open_modular_terrain/oga_open_modular_terrain_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 7524,
+      "vertices": 507,
+      "triangles": 244,
+      "draw_calls": 2,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "e8ea9e7825da2e9b40cb7f200f48b141ecfe73de764e09423cfea0799380a894",
+      "repo_file": "assets/prop/oga_open_modular_terrain/oga_open_modular_terrain_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/oga_open_modular_terrain/oga_open_modular_terrain_web.glb"
+    }
+  }
+}

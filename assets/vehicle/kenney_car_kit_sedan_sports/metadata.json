@@ -1,0 +1,156 @@
+{
+  "asset_id": "kenney_car_kit_sedan_sports",
+  "name": "Kenney Car Kit — Sedan Sports",
+  "name_ko": "도심 차량·택시·트럭 모듈 — Sedan Sports",
+  "description": "Official Kenney.nl CC0 1.0 modular game-ready 3D GLB model from Car Kit (Sedan Sports). Zero attribution required.",
+  "description_ko": "Kenney.nl 공식 CC0 1.0 모듈형 게임 레디 3D GLB 에셋 (도심 차량·택시·트럭 모듈 · Sedan Sports).",
+  "category": "vehicle",
+  "subcategory": "car-kit",
+  "asset_tier": "A",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Netherlands (Kenney.nl Open Studio)",
+  "provider": "Kenney.nl",
+  "author": "Kenney Vleugels (Kenney.nl)",
+  "source_url": "https://kenney.nl/assets/car-kit",
+  "original_download_url": "https://kenney.nl/assets/car-kit",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Kenney Car Kit — Sedan Sports' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/car-kit) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Kenney Car Kit — Sedan Sports' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/car-kit) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 3268,
+    "triangles": 2088,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": false,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.65,
+        0,
+        -1.275
+      ],
+      "max": [
+        0.65,
+        1.1,
+        1.275
+      ],
+      "size": [
+        1.3,
+        1.1,
+        2.55
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 79.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 177,676 B (2,088 tris) -> WEB 35,120 B (1,424 tris, meshopt) / VR 41,920 B (2,088 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "2889c428ca1dd9c975c3ff760eb8757883490410555ab60b818f712f583826d6",
+  "downloaded_at": "2026-12-28T04:19:16Z",
+  "verified_at": "2026-12-28T04:19:16Z",
+  "tags": [
+    "vehicle",
+    "car",
+    "taxi",
+    "truck",
+    "van",
+    "webxr",
+    "차량",
+    "자동차",
+    "kenney",
+    "cc0",
+    "modular",
+    "game-ready",
+    "sedan_sports"
+  ],
+  "preview_image": "assets/vehicle/kenney_car_kit_sedan_sports/preview.png",
+  "turntable_image": "assets/vehicle/kenney_car_kit_sedan_sports/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 35756,
+      "vertices": 1147,
+      "triangles": 1184,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "ab090979d2cd975449cea0738ee2eec987b45c83e86f18e685f1a0d069266479",
+      "repo_file": "assets/vehicle/kenney_car_kit_sedan_sports/kenney_car_kit_sedan_sports_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/vehicle/kenney_car_kit_sedan_sports/kenney_car_kit_sedan_sports_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 81696,
+      "vertices": 2212,
+      "triangles": 1424,
+      "draw_calls": 4,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "5bb3ce22413f1d77fc39c5af25f6d421e545679b108c61437fd115009dfc90c1"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 91172,
+      "vertices": 2212,
+      "triangles": 1424,
+      "draw_calls": 4,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "9982e033b2b0a92b14af006dfbeef05ff1df124f524de6d32f5f3f7fe3823436"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 177676,
+      "vertices": 3268,
+      "triangles": 2088,
+      "draw_calls": 6,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "2889c428ca1dd9c975c3ff760eb8757883490410555ab60b818f712f583826d6"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 41920,
+      "vertices": 3268,
+      "triangles": 2088,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "956f1740a0c2d6b470f2ca9be768c200723cc8235172bb3fd00c6be5fc16b5cd",
+      "repo_file": "assets/vehicle/kenney_car_kit_sedan_sports/kenney_car_kit_sedan_sports_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/vehicle/kenney_car_kit_sedan_sports/kenney_car_kit_sedan_sports_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 35120,
+      "vertices": 2212,
+      "triangles": 1424,
+      "draw_calls": 4,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "d942432992e3726834547bd71523949bb365a4e0737835e9f50d50ff1678d791",
+      "repo_file": "assets/vehicle/kenney_car_kit_sedan_sports/kenney_car_kit_sedan_sports_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/vehicle/kenney_car_kit_sedan_sports/kenney_car_kit_sedan_sports_web.glb"
+    }
+  }
+}

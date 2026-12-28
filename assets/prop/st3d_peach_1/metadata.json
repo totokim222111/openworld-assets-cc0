@@ -1,0 +1,150 @@
+{
+  "asset_id": "st3d_peach_1",
+  "name": "Peach 1 (ShareTextures 3D Model)",
+  "name_ko": "Peach 1 (음식·식기 3D 모델 · CC0)",
+  "description": "Photogrammetry & studio CC0 3D model from ShareTextures (Food).",
+  "description_ko": "ShareTextures 공식 CC0 1.0 3D 모델 (Food · Peach 1).",
+  "category": "prop",
+  "subcategory": "food",
+  "asset_tier": "A",
+  "country": "TR",
+  "region": "Europe",
+  "location": "ShareTextures Open Studio",
+  "provider": "ShareTextures",
+  "author": "ShareTextures (M. Tolga Arslan & Ozgen Karagol Arslan)",
+  "source_url": "https://www.sharetextures.com/models/food/peach_1",
+  "original_download_url": "https://files.sharetextures.com/file/Share-Textures/3D_peach_1.fbx",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Peach 1 (ShareTextures 3D Model)' by ShareTextures (M. Tolga Arslan & Ozgen Karagol Arslan) via ShareTextures (https://www.sharetextures.com/models/food/peach_1) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Peach 1 (ShareTextures 3D Model)' by ShareTextures (M. Tolga Arslan & Ozgen Karagol Arslan) via ShareTextures (https://www.sharetextures.com/models/food/peach_1) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "FBX",
+    "vertices": 10954,
+    "triangles": 20000,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0559,
+        0,
+        -0.0557
+      ],
+      "max": [
+        0.0559,
+        0.1048,
+        0.0557
+      ],
+      "size": [
+        0.1119,
+        0.1048,
+        0.1113
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 97.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 975,580 B (20,000 tris) -> WEB 240,456 B (15,000 tris, meshopt) / VR 86,356 B (5,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "97b09aa1c40665e9b11985b5d30ede3866479e9abb5b877af69c76703cb4c449",
+  "downloaded_at": "2026-12-28T05:08:39Z",
+  "verified_at": "2026-12-28T05:08:39Z",
+  "tags": [
+    "sharetextures",
+    "cc0",
+    "pbr",
+    "3d-model",
+    "prop",
+    "food",
+    "peach_1"
+  ],
+  "preview_image": "assets/prop/st3d_peach_1/preview.png",
+  "turntable_image": "assets/prop/st3d_peach_1/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 8460,
+      "vertices": 202,
+      "triangles": 400,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "2f7e8fd926709b28fdbe6d99acb791cf535d13e84178e91a3b1c3f1e5dbcc344",
+      "repo_file": "assets/prop/st3d_peach_1/st3d_peach_1_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/st3d_peach_1/st3d_peach_1_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 774448,
+      "vertices": 10954,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "b6ecdc310e55e8ea6cc5934c639dc0d9079bb143aa3618c66485e49868db11f3"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5927616,
+      "vertices": 10954,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "0336f66f11a9a848bcd2b0fdb9e926e11ffeb0725fa7313cf26734a4eeb1a399"
+    },
+    "SOURCE": {
+      "format": "FBX",
+      "file_size": 975580,
+      "vertices": 10954,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "97b09aa1c40665e9b11985b5d30ede3866479e9abb5b877af69c76703cb4c449"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 86356,
+      "vertices": 3335,
+      "triangles": 5000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "0451de2b5d55c626eaec682ae17802a9a806b8d19da689f663541929c006e8fd",
+      "repo_file": "assets/prop/st3d_peach_1/st3d_peach_1_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/st3d_peach_1/st3d_peach_1_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 240456,
+      "vertices": 8450,
+      "triangles": 15000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "f5050a7d37d0b761d4cdf28e506481675c99869688a2a53b85952b1913185c15",
+      "repo_file": "assets/prop/st3d_peach_1/st3d_peach_1_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/st3d_peach_1/st3d_peach_1_web.glb"
+    }
+  }
+}

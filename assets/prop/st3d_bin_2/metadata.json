@@ -1,0 +1,150 @@
+{
+  "asset_id": "st3d_bin_2",
+  "name": "Bin 2 (ShareTextures 3D Model)",
+  "name_ko": "Bin 2 (Equipments & Props 3D 모델 · CC0)",
+  "description": "Photogrammetry & studio CC0 3D model from ShareTextures (Equipments & Props).",
+  "description_ko": "ShareTextures 공식 CC0 1.0 3D 모델 (Equipments & Props · Bin 2).",
+  "category": "prop",
+  "subcategory": "equipments",
+  "asset_tier": "A",
+  "country": "TR",
+  "region": "Europe",
+  "location": "ShareTextures Open Studio",
+  "provider": "ShareTextures",
+  "author": "ShareTextures (M. Tolga Arslan & Ozgen Karagol Arslan)",
+  "source_url": "https://www.sharetextures.com/models/equipments/bin-2",
+  "original_download_url": "https://files.sharetextures.com/file/Share-Textures/3D_bin_2.fbx",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Bin 2 (ShareTextures 3D Model)' by ShareTextures (M. Tolga Arslan & Ozgen Karagol Arslan) via ShareTextures (https://www.sharetextures.com/models/equipments/bin-2) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Bin 2 (ShareTextures 3D Model)' by ShareTextures (M. Tolga Arslan & Ozgen Karagol Arslan) via ShareTextures (https://www.sharetextures.com/models/equipments/bin-2) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "FBX",
+    "vertices": 4944,
+    "triangles": 5808,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.1358,
+        0,
+        -0.1358
+      ],
+      "max": [
+        0.1358,
+        0.3061,
+        0.1358
+      ],
+      "size": [
+        0.2716,
+        0.3061,
+        0.2716
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 97.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 203,404 B (5,808 tris) -> WEB 86,512 B (5,808 tris, meshopt) / VR 70,244 B (4,998 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "8e69dae3534be5901689f17be1b51d7ce574126ae9acdd1a82a71a8ea108c811",
+  "downloaded_at": "2026-12-28T04:19:05Z",
+  "verified_at": "2026-12-28T04:19:05Z",
+  "tags": [
+    "sharetextures",
+    "cc0",
+    "pbr",
+    "3d-model",
+    "prop",
+    "equipments",
+    "bin_2"
+  ],
+  "preview_image": "assets/prop/st3d_bin_2/preview.png",
+  "turntable_image": "assets/prop/st3d_bin_2/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 6044,
+      "vertices": 135,
+      "triangles": 266,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "41fcf17ea06ade6cc830fed29271cec222f3f5a2d4285a297507422e1bb2e9a2",
+      "repo_file": "assets/prop/st3d_bin_2/st3d_bin_2_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/st3d_bin_2/st3d_bin_2_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 215224,
+      "vertices": 4944,
+      "triangles": 5808,
+      "draw_calls": 2,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "cefb72eb49901e4963076808bdcbbec83c280e60ffeb3fdbfdf5030946e99bbd"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 266796,
+      "vertices": 4944,
+      "triangles": 5808,
+      "draw_calls": 2,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "5f8f0f5ea3d6f51117c1491a25329b10dd14bc6c11bf85ecf80dde9621ab7036"
+    },
+    "SOURCE": {
+      "format": "FBX",
+      "file_size": 203404,
+      "vertices": 4944,
+      "triangles": 5808,
+      "draw_calls": 2,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "8e69dae3534be5901689f17be1b51d7ce574126ae9acdd1a82a71a8ea108c811"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 70244,
+      "vertices": 4393,
+      "triangles": 4998,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "28aa97be84acf8953f1fbe9b88242fdc2880be982394351ac7a92bc89a49d008",
+      "repo_file": "assets/prop/st3d_bin_2/st3d_bin_2_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/st3d_bin_2/st3d_bin_2_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 86512,
+      "vertices": 4944,
+      "triangles": 5808,
+      "draw_calls": 2,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "3f203e7f12ee7f41674b032489ff2b254dfdb1db089ebdba4af8e3708313ca6d",
+      "repo_file": "assets/prop/st3d_bin_2/st3d_bin_2_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/st3d_bin_2/st3d_bin_2_web.glb"
+    }
+  }
+}

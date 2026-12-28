@@ -1,0 +1,38 @@
+# License & Provenance Record
+
+- **Asset ID**: `kenney_car_kit_wheel_tractor_back`
+- **Asset Name**: Kenney Car Kit — Wheel Tractor Back (도심 차량·택시·트럭 모듈 — Wheel Tractor Back)
+- **Original Author / Creator**: Kenney Vleugels (Kenney.nl)
+- **Provider / Institution**: Kenney.nl
+- **Original Source URL**: https://kenney.nl/assets/car-kit
+- **Original Download URL**: https://kenney.nl/assets/car-kit
+- **License**: CC0 1.0 Universal (`GREEN` / `cc0`)
+- **License URL**: https://creativecommons.org/publicdomain/zero/1.0/
+- **Copyright Notice**: 'Kenney Car Kit — Wheel Tractor Back' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/car-kit) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.
+- **Verified Date**: 2026-12-28T04:19:27Z
+- **Downloaded Date**: 2026-12-28T04:19:27Z
+- **Original SHA-256 Checksum**: `818d83067e1196608fe81dbc04d354b0d65af51c2612e683ab755e92c49253b4`
+
+## Usage Rights Matrix
+
+| Right / Obligation | Status |
+| :--- | :--- |
+| Free Download | `allowed` |
+| Commercial Use | `allowed` |
+| Modification & Optimization | `allowed` |
+| YouTube Monetized Video | `allowed` |
+| Commercial Game | `allowed` |
+| Web / WebXR Client Distribution | `allowed` |
+| Original Asset Redistribution | `allowed` |
+| Derived / Optimized Redistribution | `allowed` |
+| AI Training | `allowed` |
+| Attribution Required | `denied` |
+| ShareAlike Required | `denied` |
+
+## Required Attribution / Credits
+
+> 'Kenney Car Kit — Wheel Tractor Back' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/car-kit) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.
+
+## Modifications & Optimization History
+
+Normalized (meter-scale preserved); SOURCE 36,628 B (428 tris) -> WEB 13,036 B (428 tris, meshopt) / VR 12,848 B (428 tris, 1 drawcalls) + COLLISION mesh.

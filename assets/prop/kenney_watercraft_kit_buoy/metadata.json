@@ -1,0 +1,151 @@
+{
+  "asset_id": "kenney_watercraft_kit_buoy",
+  "name": "Kenney Watercraft Kit — Buoy",
+  "name_ko": "Kenney 3D 모듈 (watercraft-kit) — Buoy",
+  "description": "Official Kenney.nl CC0 1.0 modular game-ready 3D GLB model from Watercraft Kit (Buoy). Zero attribution required.",
+  "description_ko": "Kenney.nl 공식 CC0 1.0 모듈형 게임 레디 3D GLB 에셋 (Kenney 3D 모듈 (watercraft-kit) · Buoy).",
+  "category": "prop",
+  "subcategory": "watercraft-kit",
+  "asset_tier": "A",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Netherlands (Kenney.nl Open Studio)",
+  "provider": "Kenney.nl",
+  "author": "Kenney Vleugels (Kenney.nl)",
+  "source_url": "https://kenney.nl/assets/watercraft-kit",
+  "original_download_url": "https://kenney.nl/assets/watercraft-kit",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Kenney Watercraft Kit — Buoy' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/watercraft-kit) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Kenney Watercraft Kit — Buoy' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/watercraft-kit) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 208,
+    "triangles": 118,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": false,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.4641,
+        0,
+        -0.4641
+      ],
+      "max": [
+        0.4641,
+        1.8441,
+        0.4641
+      ],
+      "size": [
+        0.9282,
+        1.8441,
+        0.9282
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 79.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 12,112 B (118 tris) -> WEB 6,808 B (118 tris, meshopt) / VR 6,720 B (118 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "25cde68fddeaf8a43bb5c7d844817680f0ad9598b0df34a3b4ab79aafa55e14e",
+  "downloaded_at": "2026-12-28T04:50:15Z",
+  "verified_at": "2026-12-28T04:50:15Z",
+  "tags": [
+    "kenney",
+    "modular",
+    "3d",
+    "watercraft-kit",
+    "cc0",
+    "game-ready",
+    "webxr",
+    "buoy"
+  ],
+  "preview_image": "assets/prop/kenney_watercraft_kit_buoy/preview.png",
+  "turntable_image": "assets/prop/kenney_watercraft_kit_buoy/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 6772,
+      "vertices": 208,
+      "triangles": 118,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c70fcb9378c28384ca7085f1549740251b8e12b2b9732a6453be6646e2b287ca",
+      "repo_file": "assets/prop/kenney_watercraft_kit_buoy/kenney_watercraft_kit_buoy_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/kenney_watercraft_kit_buoy/kenney_watercraft_kit_buoy_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 10792,
+      "vertices": 208,
+      "triangles": 118,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "0b04d3ce52f276802fa0de6cc14a004c41f85d79b73b10d69f498ea659c0415a"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 17340,
+      "vertices": 208,
+      "triangles": 118,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "7cb2d95f09e77afc76b3e2979037ae4b4f963d7e123eb0f35969aea2b766c532"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 12112,
+      "vertices": 208,
+      "triangles": 118,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "25cde68fddeaf8a43bb5c7d844817680f0ad9598b0df34a3b4ab79aafa55e14e"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 6720,
+      "vertices": 208,
+      "triangles": 118,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "7eb616348e39e4aface94a7c17a5b3ecbe30a528287b975cfbec286752b3717f",
+      "repo_file": "assets/prop/kenney_watercraft_kit_buoy/kenney_watercraft_kit_buoy_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/kenney_watercraft_kit_buoy/kenney_watercraft_kit_buoy_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 6808,
+      "vertices": 208,
+      "triangles": 118,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "b3e837ad9952509fe3a2e4b9c9f28e2c8876260d4dbbd3d64b8ff99cd2b851a0",
+      "repo_file": "assets/prop/kenney_watercraft_kit_buoy/kenney_watercraft_kit_buoy_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/kenney_watercraft_kit_buoy/kenney_watercraft_kit_buoy_web.glb"
+    }
+  }
+}

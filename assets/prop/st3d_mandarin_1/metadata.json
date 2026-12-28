@@ -1,0 +1,150 @@
+{
+  "asset_id": "st3d_mandarin_1",
+  "name": "Mandarin 1 (ShareTextures 3D Model)",
+  "name_ko": "Mandarin 1 (음식·식기 3D 모델 · CC0)",
+  "description": "Photogrammetry & studio CC0 3D model from ShareTextures (Food).",
+  "description_ko": "ShareTextures 공식 CC0 1.0 3D 모델 (Food · Mandarin 1).",
+  "category": "prop",
+  "subcategory": "food",
+  "asset_tier": "A",
+  "country": "TR",
+  "region": "Europe",
+  "location": "ShareTextures Open Studio",
+  "provider": "ShareTextures",
+  "author": "ShareTextures (M. Tolga Arslan & Ozgen Karagol Arslan)",
+  "source_url": "https://www.sharetextures.com/models/food/mandarin_1",
+  "original_download_url": "https://files.sharetextures.com/file/Share-Textures/3D_mandarin_1.fbx",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Mandarin 1 (ShareTextures 3D Model)' by ShareTextures (M. Tolga Arslan & Ozgen Karagol Arslan) via ShareTextures (https://www.sharetextures.com/models/food/mandarin_1) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Mandarin 1 (ShareTextures 3D Model)' by ShareTextures (M. Tolga Arslan & Ozgen Karagol Arslan) via ShareTextures (https://www.sharetextures.com/models/food/mandarin_1) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "FBX",
+    "vertices": 962,
+    "triangles": 1500,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0305,
+        0,
+        -0.0306
+      ],
+      "max": [
+        0.0305,
+        0.0642,
+        0.0306
+      ],
+      "size": [
+        0.061,
+        0.0642,
+        0.0612
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 97.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 88,556 B (1,500 tris) -> WEB 79,212 B (1,500 tris, meshopt) / VR 39,488 B (1,500 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "6479830a011c958b59f3636c19449e64c3941abd7c80a48104b29b10984c80e3",
+  "downloaded_at": "2026-12-28T04:52:23Z",
+  "verified_at": "2026-12-28T04:52:23Z",
+  "tags": [
+    "sharetextures",
+    "cc0",
+    "pbr",
+    "3d-model",
+    "prop",
+    "food",
+    "mandarin_1"
+  ],
+  "preview_image": "assets/prop/st3d_mandarin_1/preview.png",
+  "turntable_image": "assets/prop/st3d_mandarin_1/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 8456,
+      "vertices": 202,
+      "triangles": 398,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "9d8e81d3d1c53caca4e8858203353757229dd6da4543b4f7212ea4a740d31728",
+      "repo_file": "assets/prop/st3d_mandarin_1/st3d_mandarin_1_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/st3d_mandarin_1/st3d_mandarin_1_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 140380,
+      "vertices": 962,
+      "triangles": 1500,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "fcc34800b937a383b4d2bc919d7c57f3f2c415afe60bf5652f81691a4bfe9a77"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 3851724,
+      "vertices": 962,
+      "triangles": 1500,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "2578a5a906b92036941d524db3f1155b0ed02bde6fcb9f91db42e1a23e47303e"
+    },
+    "SOURCE": {
+      "format": "FBX",
+      "file_size": 88556,
+      "vertices": 962,
+      "triangles": 1500,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "6479830a011c958b59f3636c19449e64c3941abd7c80a48104b29b10984c80e3"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 39488,
+      "vertices": 962,
+      "triangles": 1500,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "9786d80bef1e5890b2440215c8319b1111fdc9d12e99186ec4ea3d7e86e5077b",
+      "repo_file": "assets/prop/st3d_mandarin_1/st3d_mandarin_1_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/st3d_mandarin_1/st3d_mandarin_1_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 79212,
+      "vertices": 962,
+      "triangles": 1500,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "845ce9faff40ec205d554b92d8bbaa9f11b64b2cc024492c5b2f7f9291bb0697",
+      "repo_file": "assets/prop/st3d_mandarin_1/st3d_mandarin_1_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/st3d_mandarin_1/st3d_mandarin_1_web.glb"
+    }
+  }
+}

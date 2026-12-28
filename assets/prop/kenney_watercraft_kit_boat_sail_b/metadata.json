@@ -1,0 +1,151 @@
+{
+  "asset_id": "kenney_watercraft_kit_boat_sail_b",
+  "name": "Kenney Watercraft Kit — Boat Sail B",
+  "name_ko": "Kenney 3D 모듈 (watercraft-kit) — Boat Sail B",
+  "description": "Official Kenney.nl CC0 1.0 modular game-ready 3D GLB model from Watercraft Kit (Boat Sail B). Zero attribution required.",
+  "description_ko": "Kenney.nl 공식 CC0 1.0 모듈형 게임 레디 3D GLB 에셋 (Kenney 3D 모듈 (watercraft-kit) · Boat Sail B).",
+  "category": "prop",
+  "subcategory": "watercraft-kit",
+  "asset_tier": "A",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Netherlands (Kenney.nl Open Studio)",
+  "provider": "Kenney.nl",
+  "author": "Kenney Vleugels (Kenney.nl)",
+  "source_url": "https://kenney.nl/assets/watercraft-kit",
+  "original_download_url": "https://kenney.nl/assets/watercraft-kit",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Kenney Watercraft Kit — Boat Sail B' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/watercraft-kit) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Kenney Watercraft Kit — Boat Sail B' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/watercraft-kit) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 679,
+    "triangles": 426,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": false,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8925,
+        0,
+        -2.035
+      ],
+      "max": [
+        0.8925,
+        4.4809,
+        2.035
+      ],
+      "size": [
+        1.785,
+        4.4809,
+        4.07
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 79.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 38,156 B (426 tris) -> WEB 13,608 B (426 tris, meshopt) / VR 11,948 B (426 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "b163432688e3912462d961b074a0b84fa00200359cb188e1d966c8f23f986386",
+  "downloaded_at": "2026-12-28T04:49:50Z",
+  "verified_at": "2026-12-28T04:49:50Z",
+  "tags": [
+    "kenney",
+    "modular",
+    "3d",
+    "watercraft-kit",
+    "cc0",
+    "game-ready",
+    "webxr",
+    "boat_sail_b"
+  ],
+  "preview_image": "assets/prop/kenney_watercraft_kit_boat_sail_b/preview.png",
+  "turntable_image": "assets/prop/kenney_watercraft_kit_boat_sail_b/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 15752,
+      "vertices": 512,
+      "triangles": 398,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d868eebe736fab232fcae8c90a841d73cbf8e94235f149280aee1b2d27eeb0ba",
+      "repo_file": "assets/prop/kenney_watercraft_kit_boat_sail_b/kenney_watercraft_kit_boat_sail_b_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/kenney_watercraft_kit_boat_sail_b/kenney_watercraft_kit_boat_sail_b_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 28800,
+      "vertices": 679,
+      "triangles": 426,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "d6935a6bce3cf0ea1658911e6e60423d2965b32b39f4f51a78eaf6bd8922190b"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 35348,
+      "vertices": 679,
+      "triangles": 426,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "a3d334071396d9f60bf700b9ebb001367572ceb587a617b2d38731534808524f"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 38156,
+      "vertices": 679,
+      "triangles": 426,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "b163432688e3912462d961b074a0b84fa00200359cb188e1d966c8f23f986386"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 11948,
+      "vertices": 679,
+      "triangles": 426,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "47146663bd3cef0ba785ff3c82916ec84a26c1b11c86777f2dbdbe31b0886e6b",
+      "repo_file": "assets/prop/kenney_watercraft_kit_boat_sail_b/kenney_watercraft_kit_boat_sail_b_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/kenney_watercraft_kit_boat_sail_b/kenney_watercraft_kit_boat_sail_b_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 13608,
+      "vertices": 679,
+      "triangles": 426,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "c1f59a237d6b1fb7dc833450abd81bad57f3b924d55f5f474dbfce993959a91f",
+      "repo_file": "assets/prop/kenney_watercraft_kit_boat_sail_b/kenney_watercraft_kit_boat_sail_b_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/kenney_watercraft_kit_boat_sail_b/kenney_watercraft_kit_boat_sail_b_web.glb"
+    }
+  }
+}

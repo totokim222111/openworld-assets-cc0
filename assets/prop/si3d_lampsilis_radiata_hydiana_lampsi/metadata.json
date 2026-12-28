@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_lampsilis_radiata_hydiana_lampsi",
+  "name": "Lampsilis radiata hydiana",
+  "name_ko": "Lampsilis radiata hydiana (스미소니언 역사 공예·소품)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Lampsilis radiata hydiana).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Lampsilis radiata hydiana).",
+  "category": "prop",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:8b4e7533-e0aa-442f-a53b-941c0ceaee63/Lampsilis_radiata_hydiana-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Lampsilis radiata hydiana' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Lampsilis radiata hydiana' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 77440,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0232,
+        0,
+        -0.0232
+      ],
+      "max": [
+        0.0232,
+        0.0159,
+        0.0232
+      ],
+      "size": [
+        0.0463,
+        0.0159,
+        0.0464
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 808,676 B (150,000 tris) -> WEB 321,088 B (14,999 tris, meshopt) / VR 131,548 B (4,999 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "2d09de3cd0dc64ba1a15bbafbe5b62651682fd898ac78c46c1c3ab86ed07f2cd",
+  "downloaded_at": "2026-12-28T04:10:58Z",
+  "verified_at": "2026-12-28T04:10:58Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "prop",
+    "역사 공예·소품"
+  ],
+  "preview_image": "assets/prop/si3d_lampsilis_radiata_hydiana_lampsi/preview.png",
+  "turntable_image": "assets/prop/si3d_lampsilis_radiata_hydiana_lampsi/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 11652,
+      "vertices": 1502,
+      "triangles": 3000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "5ae8579d0165d0b06b1f797d0c5cee845c0beef7fdc7795813f8e23fe6b4ddb5",
+      "repo_file": "assets/prop/si3d_lampsilis_radiata_hydiana_lampsi/si3d_lampsilis_radiata_hydiana_lampsi_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/si3d_lampsilis_radiata_hydiana_lampsi/si3d_lampsilis_radiata_hydiana_lampsi_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 441832,
+      "vertices": 22227,
+      "triangles": 39999,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "5e2890f71262e2f844c99b66c26da549ede56ad7c637a4bd8835d792af92447c"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 928688,
+      "vertices": 77440,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "d6859c0aedec688a3afb6524d1229f620abe9b6de867ef164b0b2aba9d0d2136"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 808676,
+      "vertices": 77440,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "2d09de3cd0dc64ba1a15bbafbe5b62651682fd898ac78c46c1c3ab86ed07f2cd"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 131548,
+      "vertices": 3380,
+      "triangles": 4999,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "3c0ad232957f37c37d007ecd4f32c66658376448e6eba84182788493025450e4",
+      "repo_file": "assets/prop/si3d_lampsilis_radiata_hydiana_lampsi/si3d_lampsilis_radiata_hydiana_lampsi_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/si3d_lampsilis_radiata_hydiana_lampsi/si3d_lampsilis_radiata_hydiana_lampsi_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 321088,
+      "vertices": 9277,
+      "triangles": 14999,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "c64ff2250954ac2e643eb8e38fc5d44898233f21190509a2b81e0bbbe2a51a38",
+      "repo_file": "assets/prop/si3d_lampsilis_radiata_hydiana_lampsi/si3d_lampsilis_radiata_hydiana_lampsi_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/si3d_lampsilis_radiata_hydiana_lampsi/si3d_lampsilis_radiata_hydiana_lampsi_web.glb"
+    }
+  }
+}

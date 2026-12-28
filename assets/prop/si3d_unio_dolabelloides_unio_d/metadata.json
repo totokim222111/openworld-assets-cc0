@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_unio_dolabelloides_unio_d",
+  "name": "Unio dolabelloides",
+  "name_ko": "Unio dolabelloides (스미소니언 역사 공예·소품)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Unio dolabelloides).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Unio dolabelloides).",
+  "category": "prop",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:2cfd9894-e92b-4a36-875f-78709370b3a7/Unio_dolabelloides-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Unio dolabelloides' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Unio dolabelloides' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 24928,
+    "triangles": 46790,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.017,
+        0,
+        -0.0124
+      ],
+      "max": [
+        0.017,
+        0.0318,
+        0.0124
+      ],
+      "size": [
+        0.0339,
+        0.0318,
+        0.0248
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 715,656 B (46,790 tris) -> WEB 337,828 B (15,000 tris, meshopt) / VR 136,468 B (5,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "6658a46287877ca552045431006843a4728851764a8d820959e75c2bb86fbfc8",
+  "downloaded_at": "2026-12-28T04:06:10Z",
+  "verified_at": "2026-12-28T04:06:10Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "prop",
+    "역사 공예·소품"
+  ],
+  "preview_image": "assets/prop/si3d_unio_dolabelloides_unio_d/preview.png",
+  "turntable_image": "assets/prop/si3d_unio_dolabelloides_unio_d/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 4796,
+      "vertices": 467,
+      "triangles": 934,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c9e12704dd71c11805fba2ce62c5bb22983816b25a563a9ca2ac838c1fcb9acf",
+      "repo_file": "assets/prop/si3d_unio_dolabelloides_unio_d/si3d_unio_dolabelloides_unio_d_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/si3d_unio_dolabelloides_unio_d/si3d_unio_dolabelloides_unio_d_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 517100,
+      "vertices": 21487,
+      "triangles": 40000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "98848d6f00eb5e400b6898e9a1dd29fd0a12ccd71c76657377910070af7b7139"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 746896,
+      "vertices": 24927,
+      "triangles": 46790,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "baf791741e7a35a683f6667f116743471701f4025e0e399d0d9a48c91e3a373f"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 715656,
+      "vertices": 24928,
+      "triangles": 46790,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "6658a46287877ca552045431006843a4728851764a8d820959e75c2bb86fbfc8"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 136468,
+      "vertices": 3261,
+      "triangles": 5000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "1349394dc854021db5a8a2cb6c3107ef4c9107352ec0e29eff1c9e8cf3b30262",
+      "repo_file": "assets/prop/si3d_unio_dolabelloides_unio_d/si3d_unio_dolabelloides_unio_d_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/si3d_unio_dolabelloides_unio_d/si3d_unio_dolabelloides_unio_d_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 337828,
+      "vertices": 8701,
+      "triangles": 15000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "3a9fb0cf89ce8602454fb60a77a2551458c3a3eef5c26c70bdfe1800345c46ad",
+      "repo_file": "assets/prop/si3d_unio_dolabelloides_unio_d/si3d_unio_dolabelloides_unio_d_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/si3d_unio_dolabelloides_unio_d/si3d_unio_dolabelloides_unio_d_web.glb"
+    }
+  }
+}

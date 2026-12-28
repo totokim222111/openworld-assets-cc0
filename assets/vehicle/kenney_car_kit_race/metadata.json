@@ -1,0 +1,156 @@
+{
+  "asset_id": "kenney_car_kit_race",
+  "name": "Kenney Car Kit — Race",
+  "name_ko": "도심 차량·택시·트럭 모듈 — Race",
+  "description": "Official Kenney.nl CC0 1.0 modular game-ready 3D GLB model from Car Kit (Race). Zero attribution required.",
+  "description_ko": "Kenney.nl 공식 CC0 1.0 모듈형 게임 레디 3D GLB 에셋 (도심 차량·택시·트럭 모듈 · Race).",
+  "category": "vehicle",
+  "subcategory": "car-kit",
+  "asset_tier": "A",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Netherlands (Kenney.nl Open Studio)",
+  "provider": "Kenney.nl",
+  "author": "Kenney Vleugels (Kenney.nl)",
+  "source_url": "https://kenney.nl/assets/car-kit",
+  "original_download_url": "https://kenney.nl/assets/car-kit",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Kenney Car Kit — Race' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/car-kit) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Kenney Car Kit — Race' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/car-kit) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 3090,
+    "triangles": 1952,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": false,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.65,
+        0,
+        -1.2799
+      ],
+      "max": [
+        0.65,
+        0.7325,
+        1.2799
+      ],
+      "size": [
+        1.3,
+        0.7325,
+        2.5598
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 79.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 167,272 B (1,952 tris) -> WEB 29,704 B (1,288 tris, meshopt) / VR 38,768 B (1,952 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "e1408c4c6e135f5a39c5f34cbfbcac9ae21c5c491e793fdee74bccac8334d942",
+  "downloaded_at": "2026-12-28T04:19:22Z",
+  "verified_at": "2026-12-28T04:19:22Z",
+  "tags": [
+    "vehicle",
+    "car",
+    "taxi",
+    "truck",
+    "van",
+    "webxr",
+    "차량",
+    "자동차",
+    "kenney",
+    "cc0",
+    "modular",
+    "game-ready",
+    "race"
+  ],
+  "preview_image": "assets/vehicle/kenney_car_kit_race/preview.png",
+  "turntable_image": "assets/vehicle/kenney_car_kit_race/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 35428,
+      "vertices": 1127,
+      "triangles": 1211,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "559516678af4590a76fd81a8ff471d2ab8ab2be162e29c29fd38b65a26637b6a",
+      "repo_file": "assets/vehicle/kenney_car_kit_race/kenney_car_kit_race_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/vehicle/kenney_car_kit_race/kenney_car_kit_race_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 72480,
+      "vertices": 2034,
+      "triangles": 1288,
+      "draw_calls": 3,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "7e285dd6d519e26fda224c20df7f4aa3dd1893ca5119c09fffef8625e16a7798"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 81960,
+      "vertices": 2034,
+      "triangles": 1288,
+      "draw_calls": 3,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "28ee0f45df4263b4a634ec5b40bab697b906fb590a81f4aa0288f10eb1ca84f3"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 167272,
+      "vertices": 3090,
+      "triangles": 1952,
+      "draw_calls": 5,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "e1408c4c6e135f5a39c5f34cbfbcac9ae21c5c491e793fdee74bccac8334d942"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 38768,
+      "vertices": 3090,
+      "triangles": 1952,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "aec7b07c0d0d61ed7386d82fc4e65a2108815f7eed6e7c2a3bb4915c150bfaa2",
+      "repo_file": "assets/vehicle/kenney_car_kit_race/kenney_car_kit_race_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/vehicle/kenney_car_kit_race/kenney_car_kit_race_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 29704,
+      "vertices": 2034,
+      "triangles": 1288,
+      "draw_calls": 3,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "30d7e79a13fe1c1ea5fe5670f53dbee7b37ab1ffa971d30519cf16a962a35879",
+      "repo_file": "assets/vehicle/kenney_car_kit_race/kenney_car_kit_race_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/vehicle/kenney_car_kit_race/kenney_car_kit_race_web.glb"
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "asset_id": "kenney_watercraft_kit_ramp",
+  "name": "Kenney Watercraft Kit — Ramp",
+  "name_ko": "Kenney 3D 모듈 (watercraft-kit) — Ramp",
+  "description": "Official Kenney.nl CC0 1.0 modular game-ready 3D GLB model from Watercraft Kit (Ramp). Zero attribution required.",
+  "description_ko": "Kenney.nl 공식 CC0 1.0 모듈형 게임 레디 3D GLB 에셋 (Kenney 3D 모듈 (watercraft-kit) · Ramp).",
+  "category": "prop",
+  "subcategory": "watercraft-kit",
+  "asset_tier": "A",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Netherlands (Kenney.nl Open Studio)",
+  "provider": "Kenney.nl",
+  "author": "Kenney Vleugels (Kenney.nl)",
+  "source_url": "https://kenney.nl/assets/watercraft-kit",
+  "original_download_url": "https://kenney.nl/assets/watercraft-kit",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Kenney Watercraft Kit — Ramp' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/watercraft-kit) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Kenney Watercraft Kit — Ramp' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/watercraft-kit) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 256,
+    "triangles": 128,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": false,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.3645,
+        0,
+        -1.4071
+      ],
+      "max": [
+        1.3645,
+        1.1369,
+        1.4071
+      ],
+      "size": [
+        2.7289,
+        1.1369,
+        2.8141
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 79.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 14,808 B (128 tris) -> WEB 7,416 B (128 tris, meshopt) / VR 7,268 B (128 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "fefbd8cf1988bf40bbbc88cedc5027a6c77b260e056d4298a4d57e35ef09daae",
+  "downloaded_at": "2026-12-28T04:50:13Z",
+  "verified_at": "2026-12-28T04:50:13Z",
+  "tags": [
+    "kenney",
+    "modular",
+    "3d",
+    "watercraft-kit",
+    "cc0",
+    "game-ready",
+    "webxr",
+    "ramp"
+  ],
+  "preview_image": "assets/prop/kenney_watercraft_kit_ramp/preview.png",
+  "turntable_image": "assets/prop/kenney_watercraft_kit_ramp/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 7984,
+      "vertices": 256,
+      "triangles": 128,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b3e9e339e1ad55ce167558e3bc6108e8ba9fc69a7c562f46667e6bb35e7a9ecd",
+      "repo_file": "assets/prop/kenney_watercraft_kit_ramp/kenney_watercraft_kit_ramp_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/kenney_watercraft_kit_ramp/kenney_watercraft_kit_ramp_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 12744,
+      "vertices": 256,
+      "triangles": 128,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "8ca75566493114672d11573e3498a6b97dca14d974507096ec7c30fa9bc58a67"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 19288,
+      "vertices": 256,
+      "triangles": 128,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "a916c65792818b83a992fbd296e675780045d8e21bae6756dbc183ef36c677ed"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 14808,
+      "vertices": 256,
+      "triangles": 128,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "fefbd8cf1988bf40bbbc88cedc5027a6c77b260e056d4298a4d57e35ef09daae"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 7268,
+      "vertices": 256,
+      "triangles": 128,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "d9a7a129eed9aaf8a32e785aa87aff1350153c416cc2b13dbea149f8842e9b14",
+      "repo_file": "assets/prop/kenney_watercraft_kit_ramp/kenney_watercraft_kit_ramp_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/kenney_watercraft_kit_ramp/kenney_watercraft_kit_ramp_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 7416,
+      "vertices": 256,
+      "triangles": 128,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "1b0f4268fb6a81d260d3d6197e64fd71e0a2eb7a5cbc78b29054b06878bc43d1",
+      "repo_file": "assets/prop/kenney_watercraft_kit_ramp/kenney_watercraft_kit_ramp_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/kenney_watercraft_kit_ramp/kenney_watercraft_kit_ramp_web.glb"
+    }
+  }
+}

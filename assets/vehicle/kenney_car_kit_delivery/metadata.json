@@ -1,0 +1,156 @@
+{
+  "asset_id": "kenney_car_kit_delivery",
+  "name": "Kenney Car Kit — Delivery",
+  "name_ko": "도심 차량·택시·트럭 모듈 — Delivery",
+  "description": "Official Kenney.nl CC0 1.0 modular game-ready 3D GLB model from Car Kit (Delivery). Zero attribution required.",
+  "description_ko": "Kenney.nl 공식 CC0 1.0 모듈형 게임 레디 3D GLB 에셋 (도심 차량·택시·트럭 모듈 · Delivery).",
+  "category": "vehicle",
+  "subcategory": "car-kit",
+  "asset_tier": "A",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Netherlands (Kenney.nl Open Studio)",
+  "provider": "Kenney.nl",
+  "author": "Kenney Vleugels (Kenney.nl)",
+  "source_url": "https://kenney.nl/assets/car-kit",
+  "original_download_url": "https://kenney.nl/assets/car-kit",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Kenney Car Kit — Delivery' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/car-kit) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Kenney Car Kit — Delivery' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/car-kit) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 4530,
+    "triangles": 2476,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": false,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.75,
+        0,
+        -1.625
+      ],
+      "max": [
+        0.75,
+        1.65,
+        1.625
+      ],
+      "size": [
+        1.5,
+        1.65,
+        3.25
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 79.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 240,264 B (2,476 tris) -> WEB 35,004 B (1,620 tris, meshopt) / VR 45,044 B (2,476 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "426a3e3a2c242c05c889b1445ba02ef95b2c8b7cd6f597e1275ef736a826014b",
+  "downloaded_at": "2026-12-28T04:19:06Z",
+  "verified_at": "2026-12-28T04:19:06Z",
+  "tags": [
+    "vehicle",
+    "car",
+    "taxi",
+    "truck",
+    "van",
+    "webxr",
+    "차량",
+    "자동차",
+    "kenney",
+    "cc0",
+    "modular",
+    "game-ready",
+    "delivery"
+  ],
+  "preview_image": "assets/vehicle/kenney_car_kit_delivery/preview.png",
+  "turntable_image": "assets/vehicle/kenney_car_kit_delivery/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 41772,
+      "vertices": 1390,
+      "triangles": 1226,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "66cdae2202bc153bfbd3f0fa8dfce25ced0a4c1ca4d5aa3c55b186d16a9ddf17",
+      "repo_file": "assets/vehicle/kenney_car_kit_delivery/kenney_car_kit_delivery_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/vehicle/kenney_car_kit_delivery/kenney_car_kit_delivery_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 110180,
+      "vertices": 3186,
+      "triangles": 1620,
+      "draw_calls": 4,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "e884f9e6cbed0e9ada59f447178e33cf2d334e1b9c94946f2017be5181fc6966"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 119660,
+      "vertices": 3186,
+      "triangles": 1620,
+      "draw_calls": 4,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "8a4f596fd78f5014bd4ab1d247265e09ef4e93cdb5282152eb1dc4b169030a11"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 240264,
+      "vertices": 4530,
+      "triangles": 2476,
+      "draw_calls": 6,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "426a3e3a2c242c05c889b1445ba02ef95b2c8b7cd6f597e1275ef736a826014b"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 45044,
+      "vertices": 3850,
+      "triangles": 2476,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "1743df02698b122b214cb69e2e032e29f99b4d3a0528ca9abb60841c53a3b08a",
+      "repo_file": "assets/vehicle/kenney_car_kit_delivery/kenney_car_kit_delivery_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/vehicle/kenney_car_kit_delivery/kenney_car_kit_delivery_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 35004,
+      "vertices": 2506,
+      "triangles": 1620,
+      "draw_calls": 4,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "9ec222749cf98aa30e15b3ffbf931f30b4340473789c9c7a5d77588f43fc1f70",
+      "repo_file": "assets/vehicle/kenney_car_kit_delivery/kenney_car_kit_delivery_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/vehicle/kenney_car_kit_delivery/kenney_car_kit_delivery_web.glb"
+    }
+  }
+}

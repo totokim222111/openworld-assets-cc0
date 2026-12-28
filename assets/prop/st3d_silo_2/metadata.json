@@ -1,0 +1,150 @@
+{
+  "asset_id": "st3d_silo_2",
+  "name": "Silo 2 (ShareTextures 3D Model)",
+  "name_ko": "Silo 2 (Building 3D 모델 · CC0)",
+  "description": "Photogrammetry & studio CC0 3D model from ShareTextures (Building).",
+  "description_ko": "ShareTextures 공식 CC0 1.0 3D 모델 (Building · Silo 2).",
+  "category": "prop",
+  "subcategory": "building",
+  "asset_tier": "A",
+  "country": "TR",
+  "region": "Europe",
+  "location": "ShareTextures Open Studio",
+  "provider": "ShareTextures",
+  "author": "ShareTextures (M. Tolga Arslan & Ozgen Karagol Arslan)",
+  "source_url": "https://www.sharetextures.com/models/building/silo-2",
+  "original_download_url": "https://files.sharetextures.com/file/Share-Textures/3D_silo_2.fbx",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Silo 2 (ShareTextures 3D Model)' by ShareTextures (M. Tolga Arslan & Ozgen Karagol Arslan) via ShareTextures (https://www.sharetextures.com/models/building/silo-2) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Silo 2 (ShareTextures 3D Model)' by ShareTextures (M. Tolga Arslan & Ozgen Karagol Arslan) via ShareTextures (https://www.sharetextures.com/models/building/silo-2) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "FBX",
+    "vertices": 48162,
+    "triangles": 42088,
+    "materials": 2,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -2.9964,
+        0,
+        -3.3798
+      ],
+      "max": [
+        2.9964,
+        12.4349,
+        3.3798
+      ],
+      "size": [
+        5.9927,
+        12.4349,
+        6.7597
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 97.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,233,260 B (42,088 tris) -> WEB 409,532 B (23,207 tris, meshopt) / VR 365,092 B (22,030 tris, 2 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "065d93ea843ac52c6808d86306461e57325c06e0d9b30aa884e611fe83f9cdbd",
+  "downloaded_at": "2026-12-28T04:28:17Z",
+  "verified_at": "2026-12-28T04:28:17Z",
+  "tags": [
+    "sharetextures",
+    "cc0",
+    "pbr",
+    "3d-model",
+    "prop",
+    "building",
+    "silo_2"
+  ],
+  "preview_image": "assets/prop/st3d_silo_2/preview.png",
+  "turntable_image": "assets/prop/st3d_silo_2/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 541376,
+      "vertices": 18805,
+      "triangles": 14808,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "cd3ae07d3b549299a774c251429199827d654e1ca68c2013da774a63c53519bb",
+      "repo_file": "assets/prop/st3d_silo_2/st3d_silo_2_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/st3d_silo_2/st3d_silo_2_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1775536,
+      "vertices": 46480,
+      "triangles": 39982,
+      "draw_calls": 6,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "8361a72af109aff65f3bf272ddaf5d9af700330368695fe3f003e9b349e37ab8"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2263832,
+      "vertices": 48162,
+      "triangles": 42088,
+      "draw_calls": 6,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "36e8dbab0105780321c98d162d71fdeaab6dd2a56c4fd7de27189c8738f8620a"
+    },
+    "SOURCE": {
+      "format": "FBX",
+      "file_size": 1233260,
+      "vertices": 48162,
+      "triangles": 42088,
+      "draw_calls": 6,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "065d93ea843ac52c6808d86306461e57325c06e0d9b30aa884e611fe83f9cdbd"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 365092,
+      "vertices": 31594,
+      "triangles": 22030,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "1368cdd18d2da1d86889a52313f47add0f0f77255b4587f927a4f5b40e4d098c",
+      "repo_file": "assets/prop/st3d_silo_2/st3d_silo_2_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/st3d_silo_2/st3d_silo_2_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 409532,
+      "vertices": 32343,
+      "triangles": 23207,
+      "draw_calls": 6,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "7d3def8dd3699811d64b6e3f94459f66ab3022b655065944b07949478b30e2ce",
+      "repo_file": "assets/prop/st3d_silo_2/st3d_silo_2_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/st3d_silo_2/st3d_silo_2_web.glb"
+    }
+  }
+}

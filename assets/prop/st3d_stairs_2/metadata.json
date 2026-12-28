@@ -1,0 +1,150 @@
+{
+  "asset_id": "st3d_stairs_2",
+  "name": "Stairs 2 (ShareTextures 3D Model)",
+  "name_ko": "Stairs 2 (Building 3D 모델 · CC0)",
+  "description": "Photogrammetry & studio CC0 3D model from ShareTextures (Building).",
+  "description_ko": "ShareTextures 공식 CC0 1.0 3D 모델 (Building · Stairs 2).",
+  "category": "prop",
+  "subcategory": "building",
+  "asset_tier": "A",
+  "country": "TR",
+  "region": "Europe",
+  "location": "ShareTextures Open Studio",
+  "provider": "ShareTextures",
+  "author": "ShareTextures (M. Tolga Arslan & Ozgen Karagol Arslan)",
+  "source_url": "https://www.sharetextures.com/models/building/stairs-2",
+  "original_download_url": "https://files.sharetextures.com/file/Share-Textures/3D_stairs_2.fbx",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Stairs 2 (ShareTextures 3D Model)' by ShareTextures (M. Tolga Arslan & Ozgen Karagol Arslan) via ShareTextures (https://www.sharetextures.com/models/building/stairs-2) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Stairs 2 (ShareTextures 3D Model)' by ShareTextures (M. Tolga Arslan & Ozgen Karagol Arslan) via ShareTextures (https://www.sharetextures.com/models/building/stairs-2) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "FBX",
+    "vertices": 12890,
+    "triangles": 9268,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.825,
+        0,
+        -1.7725
+      ],
+      "max": [
+        0.825,
+        3.9025,
+        1.7725
+      ],
+      "size": [
+        1.65,
+        3.9025,
+        3.545
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 97.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 250,492 B (9,268 tris) -> WEB 217,564 B (9,268 tris, meshopt) / VR 138,828 B (5,888 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "2d9e06dd6362e495f4ce89a9c65ec4cdd84b3ebb0a2baf41c5974eb8bf4ffa41",
+  "downloaded_at": "2026-12-28T04:28:06Z",
+  "verified_at": "2026-12-28T04:28:06Z",
+  "tags": [
+    "sharetextures",
+    "cc0",
+    "pbr",
+    "3d-model",
+    "prop",
+    "building",
+    "stairs_2"
+  ],
+  "preview_image": "assets/prop/st3d_stairs_2/preview.png",
+  "turntable_image": "assets/prop/st3d_stairs_2/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 291200,
+      "vertices": 10610,
+      "triangles": 5882,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "8d99f065e0be58d8d09246e36b7366eba81b2d50534c322ea6cc5669df8284d2",
+      "repo_file": "assets/prop/st3d_stairs_2/st3d_stairs_2_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/st3d_stairs_2/st3d_stairs_2_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 564568,
+      "vertices": 12890,
+      "triangles": 9268,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "6426763538b0e276e697b92fa38b74bc4f5e58a4576fbf6cab25b6ef2d365d04"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1460080,
+      "vertices": 12890,
+      "triangles": 9268,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "6c2c5a33db0810201258faca127e83663208cc08b6f244ea70253049ce478f83"
+    },
+    "SOURCE": {
+      "format": "FBX",
+      "file_size": 250492,
+      "vertices": 12890,
+      "triangles": 9268,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "2d9e06dd6362e495f4ce89a9c65ec4cdd84b3ebb0a2baf41c5974eb8bf4ffa41"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 138828,
+      "vertices": 10629,
+      "triangles": 5888,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "f8179be742e691f688c6e8bbfbfb8b7a56e415e7517f224b42f2c625c3c126ea",
+      "repo_file": "assets/prop/st3d_stairs_2/st3d_stairs_2_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/st3d_stairs_2/st3d_stairs_2_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 217564,
+      "vertices": 12890,
+      "triangles": 9268,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "c2645add8c00e734e1fe16c1c3d720aa97444b74956f26b8aa53787e8886edce",
+      "repo_file": "assets/prop/st3d_stairs_2/st3d_stairs_2_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/st3d_stairs_2/st3d_stairs_2_web.glb"
+    }
+  }
+}
