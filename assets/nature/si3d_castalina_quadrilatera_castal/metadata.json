@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_castalina_quadrilatera_castal",
+  "name": "Castalina quadrilatera",
+  "name_ko": "Castalina quadrilatera (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Castalina quadrilatera).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Castalina quadrilatera).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:ef90e600-472d-43d3-9c68-65d5c68be12f/Castalina_quadrilatera-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Castalina quadrilatera' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Castalina quadrilatera' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 79341,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0266,
+        0,
+        -0.0315
+      ],
+      "max": [
+        0.0266,
+        0.0231,
+        0.0315
+      ],
+      "size": [
+        0.0532,
+        0.0231,
+        0.0631
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,312,568 B (150,000 tris) -> WEB 684,044 B (35,000 tris, meshopt) / VR 270,800 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "23849080c21cbd13434aa4175ef8f19a000f83ed768bbea14dcc218139c6c910",
+  "downloaded_at": "2026-12-28T04:12:02Z",
+  "verified_at": "2026-12-28T04:12:02Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_castalina_quadrilatera_castal/preview.png",
+  "turntable_image": "assets/nature/si3d_castalina_quadrilatera_castal/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 11704,
+      "vertices": 1502,
+      "triangles": 3000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "7268d1b36eec6ce0e1946a2a3edab955f66dde59f39e1c53b48a4f02ec841f2e",
+      "repo_file": "assets/nature/si3d_castalina_quadrilatera_castal/si3d_castalina_quadrilatera_castal_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_castalina_quadrilatera_castal/si3d_castalina_quadrilatera_castal_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 957136,
+      "vertices": 54235,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "48e7dd36589008c5e66083b5fab30a27059e7038c3f4e61bfdabbd1be22ddcaf"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1424284,
+      "vertices": 79341,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "8d4e8bcdb3eeae97ba27e33c1af46f2811edbf2bdb062b38b44c4eb602ea483b"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1312568,
+      "vertices": 79341,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "23849080c21cbd13434aa4175ef8f19a000f83ed768bbea14dcc218139c6c910"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 270800,
+      "vertices": 8080,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "009f0ce6b297c9cca05bc782f7d8e9facc891d148ee384d7a936263081a46420",
+      "repo_file": "assets/nature/si3d_castalina_quadrilatera_castal/si3d_castalina_quadrilatera_castal_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_castalina_quadrilatera_castal/si3d_castalina_quadrilatera_castal_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 684044,
+      "vertices": 21053,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "5787fe9189f183d005b71fa69b32ef05e608488d36399ab1c8a5136efc39b95e",
+      "repo_file": "assets/nature/si3d_castalina_quadrilatera_castal/si3d_castalina_quadrilatera_castal_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_castalina_quadrilatera_castal/si3d_castalina_quadrilatera_castal_web.glb"
+    }
+  }
+}

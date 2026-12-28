@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_anodonta_corpulenta_anodon",
+  "name": "Anodonta corpulenta",
+  "name_ko": "Anodonta corpulenta (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Anodonta corpulenta).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Anodonta corpulenta).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:34884c17-d63e-4b11-9bfe-42efe17e75f9/Anodonta_corpulenta-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Anodonta corpulenta' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Anodonta corpulenta' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 78669,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0838,
+        0,
+        -0.0287
+      ],
+      "max": [
+        0.0838,
+        0.1103,
+        0.0287
+      ],
+      "size": [
+        0.1676,
+        0.1103,
+        0.0575
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,294,572 B (150,000 tris) -> WEB 653,160 B (35,000 tris, meshopt) / VR 265,244 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "eb6bd647b0bfa8ab3ffdcfb02b2a382507cc2de16cf64caef58184bb7b9ba8a0",
+  "downloaded_at": "2026-12-28T04:06:28Z",
+  "verified_at": "2026-12-28T04:06:28Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_anodonta_corpulenta_anodon/preview.png",
+  "turntable_image": "assets/nature/si3d_anodonta_corpulenta_anodon/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 11684,
+      "vertices": 1502,
+      "triangles": 3000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "abad26784e75e9b095a461a83380178be323dbc0796264e65c2c0a9cdca17c1c",
+      "repo_file": "assets/nature/si3d_anodonta_corpulenta_anodon/si3d_anodonta_corpulenta_anodon_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_anodonta_corpulenta_anodon/si3d_anodonta_corpulenta_anodon_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 906596,
+      "vertices": 53600,
+      "triangles": 99998,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "f343e60525bc28fe7c03ebadd39155932ac68e7dcca56071d2168423762dd29f"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1385912,
+      "vertices": 78667,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "93c43d054e23d0b2a8bd06f5013e01b57dd3b767dd9f8cd04305b95ede1fb158"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1294572,
+      "vertices": 78669,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "eb6bd647b0bfa8ab3ffdcfb02b2a382507cc2de16cf64caef58184bb7b9ba8a0"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 265244,
+      "vertices": 8039,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "b4f0dc22013f55a460379fd9181446a68dec8aefe02af896d3e05251cea5e73e",
+      "repo_file": "assets/nature/si3d_anodonta_corpulenta_anodon/si3d_anodonta_corpulenta_anodon_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_anodonta_corpulenta_anodon/si3d_anodonta_corpulenta_anodon_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 653160,
+      "vertices": 20675,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "e0cb3a3649fcd4419edc83fd0567ce77bceaf259ee92c010271d67d4445060de",
+      "repo_file": "assets/nature/si3d_anodonta_corpulenta_anodon/si3d_anodonta_corpulenta_anodon_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_anodonta_corpulenta_anodon/si3d_anodonta_corpulenta_anodon_web.glb"
+    }
+  }
+}

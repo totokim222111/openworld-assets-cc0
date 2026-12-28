@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_neotragocerus_lindgreni_merriam_neotra",
+  "name": "Neotragocerus lindgreni Merriam",
+  "name_ko": "Neotragocerus lindgreni Merriam (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Neotragocerus lindgreni Merriam).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Neotragocerus lindgreni Merriam).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:84522860-ca9f-49f4-b028-b6a898c6bebf/Neotragocerus_lindgreni_Merriam-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Neotragocerus lindgreni Merriam' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Neotragocerus lindgreni Merriam' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 78936,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0422,
+        0,
+        -0.024
+      ],
+      "max": [
+        0.0422,
+        0.1133,
+        0.024
+      ],
+      "size": [
+        0.0845,
+        0.1133,
+        0.048
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,551,268 B (150,000 tris) -> WEB 737,864 B (35,000 tris, meshopt) / VR 288,404 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "b7ffd539289360e1e16c2177d3054069abe6961cb4129eee03cca29a5b8c7a00",
+  "downloaded_at": "2026-12-28T04:05:49Z",
+  "verified_at": "2026-12-28T04:05:49Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_neotragocerus_lindgreni_merriam_neotra/preview.png",
+  "turntable_image": "assets/nature/si3d_neotragocerus_lindgreni_merriam_neotra/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 11556,
+      "vertices": 1502,
+      "triangles": 3000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "de90bc213b2df05c3b9ffc74dd5d39536297e36f7f8fd2b403b06578950fc08e",
+      "repo_file": "assets/nature/si3d_neotragocerus_lindgreni_merriam_neotra/si3d_neotragocerus_lindgreni_merriam_neotra_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_neotragocerus_lindgreni_merriam_neotra/si3d_neotragocerus_lindgreni_merriam_neotra_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1111572,
+      "vertices": 53843,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "03dcb122581cc3e09312c75632ee909d13350a5640aab723a12691e516050203"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1664064,
+      "vertices": 78936,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "076c20346d5a6dae2ac4a07be7f153c8cc0f70640254ae200e9dee03ca52c731"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1551268,
+      "vertices": 78936,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "b7ffd539289360e1e16c2177d3054069abe6961cb4129eee03cca29a5b8c7a00"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 288404,
+      "vertices": 7648,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "aa7244f46c6249f2d625768f978adc21d11ea615d4cad97a684b41bc1c905afb",
+      "repo_file": "assets/nature/si3d_neotragocerus_lindgreni_merriam_neotra/si3d_neotragocerus_lindgreni_merriam_neotra_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_neotragocerus_lindgreni_merriam_neotra/si3d_neotragocerus_lindgreni_merriam_neotra_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 737864,
+      "vertices": 20600,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "957b2469ba9de96dbcfaf45e26a5c696e547963529de49935da859dc02116dea",
+      "repo_file": "assets/nature/si3d_neotragocerus_lindgreni_merriam_neotra/si3d_neotragocerus_lindgreni_merriam_neotra_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_neotragocerus_lindgreni_merriam_neotra/si3d_neotragocerus_lindgreni_merriam_neotra_web.glb"
+    }
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "asset_id": "kenney_hexagon_kit_building_port",
+  "name": "Kenney Hexagon Kit — Building Port",
+  "name_ko": "육각 타일 지형·전략맵 모듈 — Building Port",
+  "description": "Official Kenney.nl CC0 1.0 modular game-ready 3D GLB model from Hexagon Kit (Building Port). Zero attribution required.",
+  "description_ko": "Kenney.nl 공식 CC0 1.0 모듈형 게임 레디 3D GLB 에셋 (육각 타일 지형·전략맵 모듈 · Building Port).",
+  "category": "nature",
+  "subcategory": "hexagon-kit",
+  "asset_tier": "A",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Netherlands (Kenney.nl Open Studio)",
+  "provider": "Kenney.nl",
+  "author": "Kenney Vleugels (Kenney.nl)",
+  "source_url": "https://kenney.nl/assets/hexagon-kit",
+  "original_download_url": "https://kenney.nl/assets/hexagon-kit",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Kenney Hexagon Kit — Building Port' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/hexagon-kit) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Kenney Hexagon Kit — Building Port' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/hexagon-kit) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 712,
+    "triangles": 366,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": false,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.5,
+        0,
+        -0.5774
+      ],
+      "max": [
+        0.5,
+        0.7176,
+        0.5774
+      ],
+      "size": [
+        1,
+        0.7176,
+        1.1547
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 79.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 38,128 B (366 tris) -> WEB 12,640 B (366 tris, meshopt) / VR 12,596 B (366 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "9d80a21a882f089c2811565c2a20701370b6f33d3e17b0ce68721ebc13fc0d52",
+  "downloaded_at": "2026-12-28T04:26:24Z",
+  "verified_at": "2026-12-28T04:26:24Z",
+  "tags": [
+    "hexagon",
+    "terrain",
+    "tile",
+    "map",
+    "지형",
+    "kenney",
+    "cc0",
+    "modular",
+    "game-ready",
+    "webxr",
+    "building_port"
+  ],
+  "preview_image": "assets/nature/kenney_hexagon_kit_building_port/preview.png",
+  "turntable_image": "assets/nature/kenney_hexagon_kit_building_port/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 20300,
+      "vertices": 712,
+      "triangles": 366,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "9ce5f7a8df9af2be1a63954f87e885077ff287b6503f522fd0c829bac20da6c2",
+      "repo_file": "assets/nature/kenney_hexagon_kit_building_port/kenney_hexagon_kit_building_port_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/kenney_hexagon_kit_building_port/kenney_hexagon_kit_building_port_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 29168,
+      "vertices": 712,
+      "triangles": 366,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "366e80112dda005407a143ff3b080dc5a1acffeb37079913a9b878f11c799de4"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 37268,
+      "vertices": 712,
+      "triangles": 366,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "d0ff371493d18584eb6382910126c17c270fad7003fe3ea3284a582354473262"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 38128,
+      "vertices": 712,
+      "triangles": 366,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "9d80a21a882f089c2811565c2a20701370b6f33d3e17b0ce68721ebc13fc0d52"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 12596,
+      "vertices": 712,
+      "triangles": 366,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "e04b7d2495174ddb617441c8ac7026de227a07a37d9b39e01869274432029263",
+      "repo_file": "assets/nature/kenney_hexagon_kit_building_port/kenney_hexagon_kit_building_port_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/kenney_hexagon_kit_building_port/kenney_hexagon_kit_building_port_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 12640,
+      "vertices": 712,
+      "triangles": 366,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "c64507b3f8ff19b453caa015e69b1191077940a976e4e52d572948b58f506ed5",
+      "repo_file": "assets/nature/kenney_hexagon_kit_building_port/kenney_hexagon_kit_building_port_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/kenney_hexagon_kit_building_port/kenney_hexagon_kit_building_port_web.glb"
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_unio_emesaensis_unio_e",
+  "name": "Unio emesaensis",
+  "name_ko": "Unio emesaensis (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Unio emesaensis).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Unio emesaensis).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:5b25cba2-4580-4f03-b66f-83f80fc1cea9/Unio_emesaensis-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Unio emesaensis' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Unio emesaensis' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 48586,
+    "triangles": 92182,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0184,
+        0,
+        -0.0061
+      ],
+      "max": [
+        0.0184,
+        0.0399,
+        0.0061
+      ],
+      "size": [
+        0.0368,
+        0.0399,
+        0.0122
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 761,636 B (92,182 tris) -> WEB 563,836 B (35,000 tris, meshopt) / VR 235,176 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "006261955c5ab89eb7c86429bce483a0daff290879a91d9fdf104b3a818c2020",
+  "downloaded_at": "2026-12-28T04:09:33Z",
+  "verified_at": "2026-12-28T04:09:33Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_unio_emesaensis_unio_e/preview.png",
+  "turntable_image": "assets/nature/si3d_unio_emesaensis_unio_e/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 7696,
+      "vertices": 923,
+      "triangles": 1842,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "03c22e87277b7550c0c4056847a8eab5ff4fa9b868ce4e657e6845efb592b77c",
+      "repo_file": "assets/nature/si3d_unio_emesaensis_unio_e/si3d_unio_emesaensis_unio_e_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_unio_emesaensis_unio_e/si3d_unio_emesaensis_unio_e_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 609076,
+      "vertices": 48586,
+      "triangles": 92182,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "11783cfd510be0689a2b3c884ffe80f45194862c65f2727835a285438500f606"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 832836,
+      "vertices": 48586,
+      "triangles": 92182,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "d514d6fb1692e35ef12c474b9bd1f6021a5263337c970262b6791670fbbd8fee"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 761636,
+      "vertices": 48586,
+      "triangles": 92182,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "006261955c5ab89eb7c86429bce483a0daff290879a91d9fdf104b3a818c2020"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 235176,
+      "vertices": 7572,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "3bb1cebde911701d324aad33da72606cd00d2773f20ff61916422fb6e71916ad",
+      "repo_file": "assets/nature/si3d_unio_emesaensis_unio_e/si3d_unio_emesaensis_unio_e_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_unio_emesaensis_unio_e/si3d_unio_emesaensis_unio_e_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 563836,
+      "vertices": 19672,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "fa229faed9a2ffe2f9c929d50d8be11890c11915777eb7b026b05cce81b59fed",
+      "repo_file": "assets/nature/si3d_unio_emesaensis_unio_e/si3d_unio_emesaensis_unio_e_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_unio_emesaensis_unio_e/si3d_unio_emesaensis_unio_e_web.glb"
+    }
+  }
+}

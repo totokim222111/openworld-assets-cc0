@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_velesunio_anodontaeformis_velesu",
+  "name": "Velesunio anodontaeformis",
+  "name_ko": "Velesunio anodontaeformis (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Velesunio anodontaeformis).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Velesunio anodontaeformis).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:b20b69d7-d214-41d0-9317-d6da41a4683d/Velesunio_anodontaeformis-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Velesunio anodontaeformis' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Velesunio anodontaeformis' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 77767,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0332,
+        0,
+        -0.0126
+      ],
+      "max": [
+        0.0332,
+        0.1175,
+        0.0126
+      ],
+      "size": [
+        0.0664,
+        0.1175,
+        0.0253
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 806,908 B (150,000 tris) -> WEB 534,156 B (35,000 tris, meshopt) / VR 219,484 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "953085e5ffb6de3531bac92794a891a33fabf2bdba0793f167977334ab1e7a6a",
+  "downloaded_at": "2026-12-28T04:09:58Z",
+  "verified_at": "2026-12-28T04:09:58Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_velesunio_anodontaeformis_velesu/preview.png",
+  "turntable_image": "assets/nature/si3d_velesunio_anodontaeformis_velesu/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10892,
+      "vertices": 1502,
+      "triangles": 3000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "90bc10f1e507a5078cb45e0f0b20c0a2fec917f2671a18067a38e6a7d62771d8",
+      "repo_file": "assets/nature/si3d_velesunio_anodontaeformis_velesu/si3d_velesunio_anodontaeformis_velesu_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_velesunio_anodontaeformis_velesu/si3d_velesunio_anodontaeformis_velesu_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 607964,
+      "vertices": 52706,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "4f1e75482e469d3d136c0133d475c2203e8be683c616f88d2eec4dad76433da9"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 914000,
+      "vertices": 77767,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "7e82838185ef0d3a3ace86da5c11aba706667161bcbb239936eef9a8e6d94d96"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 806908,
+      "vertices": 77767,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "953085e5ffb6de3531bac92794a891a33fabf2bdba0793f167977334ab1e7a6a"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 219484,
+      "vertices": 7697,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "104988539b878d2d365c3b499d703bb592b23a1f0721e3c356b0b1a705142575",
+      "repo_file": "assets/nature/si3d_velesunio_anodontaeformis_velesu/si3d_velesunio_anodontaeformis_velesu_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_velesunio_anodontaeformis_velesu/si3d_velesunio_anodontaeformis_velesu_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 534156,
+      "vertices": 19787,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "f4d950545b1fa6dcd7c09f5bb60f3b6e579df2577a7a3c6383d9a6f03d5f798a",
+      "repo_file": "assets/nature/si3d_velesunio_anodontaeformis_velesu/si3d_velesunio_anodontaeformis_velesu_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_velesunio_anodontaeformis_velesu/si3d_velesunio_anodontaeformis_velesu_web.glb"
+    }
+  }
+}

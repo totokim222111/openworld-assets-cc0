@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_acropora_pinguis_acropo",
+  "name": "Acropora pinguis",
+  "name_ko": "Acropora pinguis (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Acropora pinguis).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Acropora pinguis).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:7d6d3a0a-b07c-4744-8029-c7c1ec64cb40/Acropora_pinguis-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Acropora pinguis' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Acropora pinguis' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 82428,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.1426,
+        0,
+        -0.0944
+      ],
+      "max": [
+        0.1426,
+        0.2017,
+        0.0944
+      ],
+      "size": [
+        0.2852,
+        0.2017,
+        0.1889
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,806,724 B (150,000 tris) -> WEB 1,175,936 B (34,996 tris, meshopt) / VR 394,256 B (11,982 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "f677b0378d2835b760b730438ca8942eece70a2e82eb36d52c458b7df19df37b",
+  "downloaded_at": "2026-12-28T04:07:38Z",
+  "verified_at": "2026-12-28T04:07:38Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_acropora_pinguis_acropo/preview.png",
+  "turntable_image": "assets/nature/si3d_acropora_pinguis_acropo/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 11920,
+      "vertices": 1502,
+      "triangles": 3000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "8c1ff6fec9fe8b818950f7aa5fde43d14e49627582c0aea3a1b135b83967f884",
+      "repo_file": "assets/nature/si3d_acropora_pinguis_acropo/si3d_acropora_pinguis_acropo_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_acropora_pinguis_acropo/si3d_acropora_pinguis_acropo_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2347292,
+      "vertices": 57219,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "f4be4196353d17e292fa19596db0a527ce7079b76b1edaf3c4863ad125e3d978"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2881988,
+      "vertices": 82424,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "37ebe16477bcb068763f72bdc1d0fa2d13effe89e530bee15553d7a34982fbc0"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 2806724,
+      "vertices": 82428,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "f677b0378d2835b760b730438ca8942eece70a2e82eb36d52c458b7df19df37b"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 394256,
+      "vertices": 8888,
+      "triangles": 11982,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "f84c19daa347e10ac210647e4d114da96be68217447eef011724dd9f8517efd0",
+      "repo_file": "assets/nature/si3d_acropora_pinguis_acropo/si3d_acropora_pinguis_acropo_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_acropora_pinguis_acropo/si3d_acropora_pinguis_acropo_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1175936,
+      "vertices": 22995,
+      "triangles": 34996,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "9cc8e4f1ec49af9925802f23f7ef96804d2251e2113cdf4fa049d5f799e1c855",
+      "repo_file": "assets/nature/si3d_acropora_pinguis_acropo/si3d_acropora_pinguis_acropo_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_acropora_pinguis_acropo/si3d_acropora_pinguis_acropo_web.glb"
+    }
+  }
+}

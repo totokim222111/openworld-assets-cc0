@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_simpsonella_gracilis_simpso",
+  "name": "Simpsonella gracilis",
+  "name_ko": "Simpsonella gracilis (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Simpsonella gracilis).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Simpsonella gracilis).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:94c3d1b6-6a0d-4789-91c1-cbd04f792cb2/Simpsonella_gracilis-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Simpsonella gracilis' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Simpsonella gracilis' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 76113,
+    "triangles": 145148,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.02,
+        0,
+        -0.0061
+      ],
+      "max": [
+        0.02,
+        0.067,
+        0.0061
+      ],
+      "size": [
+        0.0401,
+        0.067,
+        0.0122
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 921,228 B (145,148 tris) -> WEB 577,176 B (35,000 tris, meshopt) / VR 237,236 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "0e30520b9ae66e19313a8f0c0640fd65dabfabec22076d98cf8054bd026440de",
+  "downloaded_at": "2026-12-28T04:10:39Z",
+  "verified_at": "2026-12-28T04:10:39Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_simpsonella_gracilis_simpso/preview.png",
+  "turntable_image": "assets/nature/si3d_simpsonella_gracilis_simpso/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 11092,
+      "vertices": 1453,
+      "triangles": 2902,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "50e64bd655aa869c206651406e2588c166a19287ef14400d50c313ed0fd9c080",
+      "repo_file": "assets/nature/si3d_simpsonella_gracilis_simpso/si3d_simpsonella_gracilis_simpso_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_simpsonella_gracilis_simpso/si3d_simpsonella_gracilis_simpso_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 680528,
+      "vertices": 53287,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "7cda38b25b91786f75b8a12766be7bef2df75abdef5fa64ff1f3bf722f205acb"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1026604,
+      "vertices": 76111,
+      "triangles": 145148,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "5b654e5028257940d2b30ecd096e473053be33aa1991809bd14edb133a0ebfe6"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 921228,
+      "vertices": 76113,
+      "triangles": 145148,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "0e30520b9ae66e19313a8f0c0640fd65dabfabec22076d98cf8054bd026440de"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 237236,
+      "vertices": 7729,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "4e82ec666a1bd92515de21a0ae58efdfc49f4bf8f42e90e3ce119f009430c29b",
+      "repo_file": "assets/nature/si3d_simpsonella_gracilis_simpso/si3d_simpsonella_gracilis_simpso_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_simpsonella_gracilis_simpso/si3d_simpsonella_gracilis_simpso_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 577176,
+      "vertices": 20109,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "b9dd4f9fd1fc86a256c7d907749df781eedfb876046444a7f25e4f24b9c1de2c",
+      "repo_file": "assets/nature/si3d_simpsonella_gracilis_simpso/si3d_simpsonella_gracilis_simpso_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_simpsonella_gracilis_simpso/si3d_simpsonella_gracilis_simpso_web.glb"
+    }
+  }
+}

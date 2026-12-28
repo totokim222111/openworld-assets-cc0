@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_porites_favosa_porite",
+  "name": "Porites favosa",
+  "name_ko": "Porites favosa (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Porites favosa).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Porites favosa).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:de68502d-f383-4dad-a9c4-9dde39c14750/Porites_favosa-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Porites favosa' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Porites favosa' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 80768,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0428,
+        0,
+        -0.0406
+      ],
+      "max": [
+        0.0428,
+        0.1257,
+        0.0406
+      ],
+      "size": [
+        0.0857,
+        0.1257,
+        0.0811
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,052,076 B (150,000 tris) -> WEB 906,744 B (35,000 tris, meshopt) / VR 352,620 B (11,986 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "7cce8adfbaf4dbfe9a1dadec2c6aadefccacc23ab2175c407a28a7d581e8fe89",
+  "downloaded_at": "2026-12-28T04:05:26Z",
+  "verified_at": "2026-12-28T04:05:26Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_porites_favosa_porite/preview.png",
+  "turntable_image": "assets/nature/si3d_porites_favosa_porite/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 12232,
+      "vertices": 1500,
+      "triangles": 2996,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "c0e08adb31ac0e460db3fae760a8e37c0aa690162801fd50f8c90aa0f87cf8c4",
+      "repo_file": "assets/nature/si3d_porites_favosa_porite/si3d_porites_favosa_porite_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_porites_favosa_porite/si3d_porites_favosa_porite_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1553640,
+      "vertices": 55509,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "993b7b0556b78342535fcdc84b5e857d383f67b47c0a1b13ee9db873289e82ea"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2133024,
+      "vertices": 80768,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "64d655c842a89196326b6ec8c8e7d6da3b6e2e2dcb211df5d63ba0f824260930"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 2052076,
+      "vertices": 80768,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "7cce8adfbaf4dbfe9a1dadec2c6aadefccacc23ab2175c407a28a7d581e8fe89"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 352620,
+      "vertices": 7846,
+      "triangles": 11986,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "c7b94b1d9fc7f0f6c1c8dfb993c050b8f7494971387ea3034565f7f445a61e58",
+      "repo_file": "assets/nature/si3d_porites_favosa_porite/si3d_porites_favosa_porite_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_porites_favosa_porite/si3d_porites_favosa_porite_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 906744,
+      "vertices": 21216,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "a3708d0a9a375eb478511a9acca090cf12a45f5e72fc470c11494e7af6f13092",
+      "repo_file": "assets/nature/si3d_porites_favosa_porite/si3d_porites_favosa_porite_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_porites_favosa_porite/si3d_porites_favosa_porite_web.glb"
+    }
+  }
+}

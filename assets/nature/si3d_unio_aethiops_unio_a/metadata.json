@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_unio_aethiops_unio_a",
+  "name": "Unio aethiops",
+  "name_ko": "Unio aethiops (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Unio aethiops).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Unio aethiops).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:4f23b470-8524-4648-91d3-60e88315b561/Unio_aethiops-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Unio aethiops' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Unio aethiops' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 46861,
+    "triangles": 88880,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0173,
+        0,
+        -0.005
+      ],
+      "max": [
+        0.0173,
+        0.0505,
+        0.005
+      ],
+      "size": [
+        0.0345,
+        0.0505,
+        0.0099
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 739,920 B (88,880 tris) -> WEB 556,492 B (35,000 tris, meshopt) / VR 229,124 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "43344737ccab4e6f7e02417b9fcdcabd41a3eb9e6ca2d9b52293a6a57a8c4764",
+  "downloaded_at": "2026-12-28T04:10:52Z",
+  "verified_at": "2026-12-28T04:10:52Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_unio_aethiops_unio_a/preview.png",
+  "turntable_image": "assets/nature/si3d_unio_aethiops_unio_a/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 7416,
+      "vertices": 889,
+      "triangles": 1776,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "3ac5975e430c5017844ffb63006294ac308f0c1c403ef1a4529a6605cff582e4",
+      "repo_file": "assets/nature/si3d_unio_aethiops_unio_a/si3d_unio_aethiops_unio_a_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_unio_aethiops_unio_a/si3d_unio_aethiops_unio_a_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 595056,
+      "vertices": 46860,
+      "triangles": 88880,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "d708f961e815de4a0aac2e39fe79dd39a9f94834297ba38af0b15e10cdb2f719"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 807728,
+      "vertices": 46860,
+      "triangles": 88880,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "b3d5e7802de346bade520c72313efaa236e3e0a9915985805e810d5656560275"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 739920,
+      "vertices": 46861,
+      "triangles": 88880,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "43344737ccab4e6f7e02417b9fcdcabd41a3eb9e6ca2d9b52293a6a57a8c4764"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 229124,
+      "vertices": 7514,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "e840c16efb8f98c6f274ecc4ee29d4cd5241b754cd3e570bcafc3954b8f7b5f6",
+      "repo_file": "assets/nature/si3d_unio_aethiops_unio_a/si3d_unio_aethiops_unio_a_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_unio_aethiops_unio_a/si3d_unio_aethiops_unio_a_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 556492,
+      "vertices": 19511,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "579dee7937ae14496a22a0a2ec5463c10b69d2f977fa824663532c9b3636e709",
+      "repo_file": "assets/nature/si3d_unio_aethiops_unio_a/si3d_unio_aethiops_unio_a_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_unio_aethiops_unio_a/si3d_unio_aethiops_unio_a_web.glb"
+    }
+  }
+}

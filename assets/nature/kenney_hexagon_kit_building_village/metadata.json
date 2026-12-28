@@ -1,0 +1,154 @@
+{
+  "asset_id": "kenney_hexagon_kit_building_village",
+  "name": "Kenney Hexagon Kit — Building Village",
+  "name_ko": "육각 타일 지형·전략맵 모듈 — Building Village",
+  "description": "Official Kenney.nl CC0 1.0 modular game-ready 3D GLB model from Hexagon Kit (Building Village). Zero attribution required.",
+  "description_ko": "Kenney.nl 공식 CC0 1.0 모듈형 게임 레디 3D GLB 에셋 (육각 타일 지형·전략맵 모듈 · Building Village).",
+  "category": "nature",
+  "subcategory": "hexagon-kit",
+  "asset_tier": "A",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Netherlands (Kenney.nl Open Studio)",
+  "provider": "Kenney.nl",
+  "author": "Kenney Vleugels (Kenney.nl)",
+  "source_url": "https://kenney.nl/assets/hexagon-kit",
+  "original_download_url": "https://kenney.nl/assets/hexagon-kit",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Kenney Hexagon Kit — Building Village' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/hexagon-kit) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Kenney Hexagon Kit — Building Village' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/hexagon-kit) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 752,
+    "triangles": 406,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": false,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.5,
+        0,
+        -0.5774
+      ],
+      "max": [
+        0.5,
+        0.6,
+        0.5774
+      ],
+      "size": [
+        1,
+        0.6,
+        1.1547
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 79.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 40,412 B (406 tris) -> WEB 13,176 B (406 tris, meshopt) / VR 13,128 B (406 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "77ed84a60684ba21b917cb93f758a84b7cb114af69bf3db0a4ba9de589b0a078",
+  "downloaded_at": "2026-12-28T04:26:24Z",
+  "verified_at": "2026-12-28T04:26:24Z",
+  "tags": [
+    "hexagon",
+    "terrain",
+    "tile",
+    "map",
+    "지형",
+    "kenney",
+    "cc0",
+    "modular",
+    "game-ready",
+    "webxr",
+    "building_village"
+  ],
+  "preview_image": "assets/nature/kenney_hexagon_kit_building_village/preview.png",
+  "turntable_image": "assets/nature/kenney_hexagon_kit_building_village/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 21508,
+      "vertices": 752,
+      "triangles": 406,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "0bc88da95c91f571097f4d0fb2d2bd7dd872c39f811eb84f17c187f1c905dbb2",
+      "repo_file": "assets/nature/kenney_hexagon_kit_building_village/kenney_hexagon_kit_building_village_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/kenney_hexagon_kit_building_village/kenney_hexagon_kit_building_village_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 30696,
+      "vertices": 752,
+      "triangles": 406,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "3a49a9851503cb12faa2acadd08df87e41b28a99516a54cfa33000aa0fd6ae58"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 38800,
+      "vertices": 752,
+      "triangles": 406,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "04073dda8b8fa7a5a81405fc26aa415d59938a5b07d2fa6616fcd60fe8a81979"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 40412,
+      "vertices": 752,
+      "triangles": 406,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "77ed84a60684ba21b917cb93f758a84b7cb114af69bf3db0a4ba9de589b0a078"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 13128,
+      "vertices": 752,
+      "triangles": 406,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "c49cc7e9910ec1ad7c2f53ac075c8dec460a99846f731aa5e8d139031c085ac6",
+      "repo_file": "assets/nature/kenney_hexagon_kit_building_village/kenney_hexagon_kit_building_village_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/kenney_hexagon_kit_building_village/kenney_hexagon_kit_building_village_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 13176,
+      "vertices": 752,
+      "triangles": 406,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "3cd7816e984fedacf6d41c0b31d5f89ad610dd9a2bd7b306b20cefac7b905362",
+      "repo_file": "assets/nature/kenney_hexagon_kit_building_village/kenney_hexagon_kit_building_village_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/kenney_hexagon_kit_building_village/kenney_hexagon_kit_building_village_web.glb"
+    }
+  }
+}

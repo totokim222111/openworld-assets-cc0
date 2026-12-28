@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_acropora_palmerae_acropo",
+  "name": "Acropora palmerae",
+  "name_ko": "Acropora palmerae (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Acropora palmerae).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Acropora palmerae).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:164d7942-f18f-42bb-b762-a1b0aa7937a2/Acropora_palmerae-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Acropora palmerae' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Acropora palmerae' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 88866,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0584,
+        0,
+        -0.0361
+      ],
+      "max": [
+        0.0584,
+        0.0789,
+        0.0361
+      ],
+      "size": [
+        0.1168,
+        0.0789,
+        0.0721
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,698,548 B (150,000 tris) -> WEB 1,226,396 B (34,998 tris, meshopt) / VR 472,232 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "582a1d9fa78fa00d8cf2d9d2214ba3eebdedadc54f29953ec6feedcc5af0c87c",
+  "downloaded_at": "2026-12-28T04:07:29Z",
+  "verified_at": "2026-12-28T04:07:29Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_acropora_palmerae_acropo/preview.png",
+  "turntable_image": "assets/nature/si3d_acropora_palmerae_acropo/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 12644,
+      "vertices": 1499,
+      "triangles": 2998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b46ad76871422c8e277d5c8b6ebc5da3d5d99848470ba0a219ecd18c8151ea8a",
+      "repo_file": "assets/nature/si3d_acropora_palmerae_acropo/si3d_acropora_palmerae_acropo_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_acropora_palmerae_acropo/si3d_acropora_palmerae_acropo_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2133216,
+      "vertices": 63217,
+      "triangles": 99998,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "fb7a6746d1106c0a7ee7fbee15c5b8d19b497392fa95fa9891322ca4caf4e182"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2731156,
+      "vertices": 88865,
+      "triangles": 149999,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "d42549f6db31a5533238f17a2a277827406d5339235a8628f8671514febe3fc0"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 2698548,
+      "vertices": 88866,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "582a1d9fa78fa00d8cf2d9d2214ba3eebdedadc54f29953ec6feedcc5af0c87c"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 472232,
+      "vertices": 10493,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "aa2e70e8088b0f03dc041f0aa020cf24d672ccc40d2a8efb7dbedf2e04d4845d",
+      "repo_file": "assets/nature/si3d_acropora_palmerae_acropo/si3d_acropora_palmerae_acropo_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_acropora_palmerae_acropo/si3d_acropora_palmerae_acropo_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1226396,
+      "vertices": 26149,
+      "triangles": 34998,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "7c039f0578d198871b25ed8275a21cf421e7b5bfd46f59cad1b344d02e48bdc6",
+      "repo_file": "assets/nature/si3d_acropora_palmerae_acropo/si3d_acropora_palmerae_acropo_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_acropora_palmerae_acropo/si3d_acropora_palmerae_acropo_web.glb"
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_mussa_costata_mussa_",
+  "name": "Mussa costata",
+  "name_ko": "Mussa costata (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Mussa costata).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Mussa costata).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:7150e0d7-44d6-4d88-92c1-bb4e79e1a760/Mussa_costata-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Mussa costata' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Mussa costata' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 93804,
+    "triangles": 149999,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0595,
+        0,
+        -0.039
+      ],
+      "max": [
+        0.0595,
+        0.104,
+        0.039
+      ],
+      "size": [
+        0.1191,
+        0.104,
+        0.0781
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,597,948 B (149,999 tris) -> WEB 1,220,036 B (34,997 tris, meshopt) / VR 484,204 B (11,999 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "f120b80883c8e2a41bfac683759830c1db39b363da019472e6adffef257be7eb",
+  "downloaded_at": "2026-12-28T04:08:36Z",
+  "verified_at": "2026-12-28T04:08:36Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_mussa_costata_mussa_/preview.png",
+  "turntable_image": "assets/nature/si3d_mussa_costata_mussa_/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 13200,
+      "vertices": 1499,
+      "triangles": 2998,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "0651399e0b2d413d6246ffb455fcd7988e89844a1166fbef2b67c144991e4442",
+      "repo_file": "assets/nature/si3d_mussa_costata_mussa_/si3d_mussa_costata_mussa__collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_mussa_costata_mussa_/si3d_mussa_costata_mussa__collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2006648,
+      "vertices": 67999,
+      "triangles": 99999,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "21747b19308719e80296780c733adb66bdffcdb5ec7ed5ce671d62545fc79545"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2599776,
+      "vertices": 93802,
+      "triangles": 149999,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "c4eccbb8ffb8e2ceb66cadd6f0778021a05d8009cad33815df8414f4039a1086"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 2597948,
+      "vertices": 93804,
+      "triangles": 149999,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "f120b80883c8e2a41bfac683759830c1db39b363da019472e6adffef257be7eb"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 484204,
+      "vertices": 12220,
+      "triangles": 11999,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "cc79690c4d5aed3cb203db8e595bd1d5c708b67979fcfa9a7007b546c0b1cbb1",
+      "repo_file": "assets/nature/si3d_mussa_costata_mussa_/si3d_mussa_costata_mussa__vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_mussa_costata_mussa_/si3d_mussa_costata_mussa__vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1220036,
+      "vertices": 29317,
+      "triangles": 34997,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "cdf10a6820507f35c93fbf4b2c0fd1f766ee499ac76541c398fb1c59715e5be5",
+      "repo_file": "assets/nature/si3d_mussa_costata_mussa_/si3d_mussa_costata_mussa__web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_mussa_costata_mussa_/si3d_mussa_costata_mussa__web.glb"
+    }
+  }
+}

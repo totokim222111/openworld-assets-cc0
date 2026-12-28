@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_epioblasma_penita_epiobl",
+  "name": "Epioblasma penita",
+  "name_ko": "Epioblasma penita (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Epioblasma penita).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Epioblasma penita).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:5917cae5-dbdd-443b-8df6-2ce6ec419362/Epioblasma_penita-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Epioblasma penita' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Epioblasma penita' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 43585,
+    "triangles": 80676,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0238,
+        0,
+        -0.0139
+      ],
+      "max": [
+        0.0238,
+        0.0647,
+        0.0139
+      ],
+      "size": [
+        0.0476,
+        0.0647,
+        0.0278
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 924,368 B (80,676 tris) -> WEB 633,904 B (35,000 tris, meshopt) / VR 262,816 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "a5084560fe67db95f57ae36cb89580d3e29383c1b967c27eada28bbf3a58fe48",
+  "downloaded_at": "2026-12-28T04:06:34Z",
+  "verified_at": "2026-12-28T04:06:34Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_epioblasma_penita_epiobl/preview.png",
+  "turntable_image": "assets/nature/si3d_epioblasma_penita_epiobl/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 6976,
+      "vertices": 808,
+      "triangles": 1612,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "bb723ecb00e53d4daf5e18ebfd794bc244c1652f87ab9a3dbc45983c86031bcc",
+      "repo_file": "assets/nature/si3d_epioblasma_penita_epiobl/si3d_epioblasma_penita_epiobl_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_epioblasma_penita_epiobl/si3d_epioblasma_penita_epiobl_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 748996,
+      "vertices": 43575,
+      "triangles": 80676,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "99b8cd3503b9fee5ac636f45825351922ecc1e86e3d686613f4ea554bbfdc664"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 984356,
+      "vertices": 43575,
+      "triangles": 80676,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "a57d42f28a7736b8a3e1c6ff34a7d933101ebeba37bb909e36886b6f95934def"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 924368,
+      "vertices": 43585,
+      "triangles": 80676,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "a5084560fe67db95f57ae36cb89580d3e29383c1b967c27eada28bbf3a58fe48"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 262816,
+      "vertices": 8016,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "4a6a1c1ba4aa7fea1c152aef1d4c6fd0c5722b9cf26e468a9fb4edbc1cd0e0c0",
+      "repo_file": "assets/nature/si3d_epioblasma_penita_epiobl/si3d_epioblasma_penita_epiobl_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_epioblasma_penita_epiobl/si3d_epioblasma_penita_epiobl_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 633904,
+      "vertices": 20330,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "a65cb06d5ed81802f4398dfd137ca5cefcd19e64af70985867aa336cfd47aded",
+      "repo_file": "assets/nature/si3d_epioblasma_penita_epiobl/si3d_epioblasma_penita_epiobl_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_epioblasma_penita_epiobl/si3d_epioblasma_penita_epiobl_web.glb"
+    }
+  }
+}

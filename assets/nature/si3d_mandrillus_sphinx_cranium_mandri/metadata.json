@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_mandrillus_sphinx_cranium_mandri",
+  "name": "Mandrillus sphinx: Cranium",
+  "name_ko": "Mandrillus sphinx: Cranium (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Mandrillus sphinx: Cranium).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Mandrillus sphinx: Cranium).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:83efaccc-2462-4306-a52c-14d2115976db/USNM283109_cranium_-600_dec-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Mandrillus sphinx: Cranium' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Mandrillus sphinx: Cranium' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 192735,
+    "triangles": 149999,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -65.5145,
+        0,
+        -119.4573
+      ],
+      "max": [
+        65.5145,
+        83.9839,
+        119.4573
+      ],
+      "size": [
+        131.029,
+        83.9839,
+        238.9146
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 85.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 4,099,288 B (149,999 tris) -> WEB 4,095,120 B (127,896 tris, meshopt) / VR 3,549,536 B (127,896 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "1902035ac73b1146b16825e694d69afaaa129e72a3128626ac421d221604a0d6",
+  "downloaded_at": "2026-12-28T04:12:48Z",
+  "verified_at": "2026-12-28T04:12:48Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_mandrillus_sphinx_cranium_mandri/preview.png",
+  "turntable_image": "assets/nature/si3d_mandrillus_sphinx_cranium_mandri/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 24468,
+      "vertices": 606,
+      "triangles": 2728,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "186b49f60c2bc0cc96b7d0e112ad34af3c7bcf4ce4151fd6d975e5dad6127b47",
+      "repo_file": "assets/nature/si3d_mandrillus_sphinx_cranium_mandri/si3d_mandrillus_sphinx_cranium_mandri_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_mandrillus_sphinx_cranium_mandri/si3d_mandrillus_sphinx_cranium_mandri_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 3103092,
+      "vertices": 176453,
+      "triangles": 127886,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "11d0586c3e8b87d1ff4825c45b9c2c7e796fae85f0a05773fc07cdf5f1938e3c"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 3428760,
+      "vertices": 192759,
+      "triangles": 149979,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "c0ec0b68887431e394e7985d5d8db48e47df219e166fc0d9b90ff8f587ef7a32"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 4099288,
+      "vertices": 192735,
+      "triangles": 149999,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "1902035ac73b1146b16825e694d69afaaa129e72a3128626ac421d221604a0d6"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 3549536,
+      "vertices": 176455,
+      "triangles": 127896,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "14693e06a200a93594b1b482fef3b01b71cffc07d569760a59650939b1454d7d",
+      "repo_file": "assets/nature/si3d_mandrillus_sphinx_cranium_mandri/si3d_mandrillus_sphinx_cranium_mandri_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_mandrillus_sphinx_cranium_mandri/si3d_mandrillus_sphinx_cranium_mandri_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 4095120,
+      "vertices": 176455,
+      "triangles": 127896,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "bd54753cf16907bf28cbd39ecb00cf0817b5e2fd11fc0f9b66dea3c436f0ca83",
+      "repo_file": "assets/nature/si3d_mandrillus_sphinx_cranium_mandri/si3d_mandrillus_sphinx_cranium_mandri_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_mandrillus_sphinx_cranium_mandri/si3d_mandrillus_sphinx_cranium_mandri_web.glb"
+    }
+  }
+}

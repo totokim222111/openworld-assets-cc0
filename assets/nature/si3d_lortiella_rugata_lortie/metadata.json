@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_lortiella_rugata_lortie",
+  "name": "Lortiella rugata",
+  "name_ko": "Lortiella rugata (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Lortiella rugata).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Lortiella rugata).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:9c3f931c-1d7c-4c5d-8222-8920ac876359/Lortiella_rugata-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Lortiella rugata' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Lortiella rugata' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 78961,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0365,
+        0,
+        -0.034
+      ],
+      "max": [
+        0.0365,
+        0.0119,
+        0.034
+      ],
+      "size": [
+        0.073,
+        0.0119,
+        0.0681
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,060,404 B (150,000 tris) -> WEB 625,120 B (35,000 tris, meshopt) / VR 254,032 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "eee0783909522fa6fcaa30ac9b535ddf4f1d53634e9fad5336627aa3c5535614",
+  "downloaded_at": "2026-12-28T04:13:11Z",
+  "verified_at": "2026-12-28T04:13:11Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_lortiella_rugata_lortie/preview.png",
+  "turntable_image": "assets/nature/si3d_lortiella_rugata_lortie/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 11500,
+      "vertices": 1502,
+      "triangles": 3000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "2ad5d08a9ebe7c05b3ca42e23cc3647adbc19644fe68638a56d266245245e9fb",
+      "repo_file": "assets/nature/si3d_lortiella_rugata_lortie/si3d_lortiella_rugata_lortie_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_lortiella_rugata_lortie/si3d_lortiella_rugata_lortie_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 765288,
+      "vertices": 53869,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "9b7def3b1733ddaa866a0800313cb5956318275b9bcd1696af13e8078b4ee727"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1167536,
+      "vertices": 78958,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "1a990651ab92f5c6129fa243e673cbd7a1ba78790455baea3fea71f734426e31"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1060404,
+      "vertices": 78961,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "eee0783909522fa6fcaa30ac9b535ddf4f1d53634e9fad5336627aa3c5535614"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 254032,
+      "vertices": 7876,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "193d481674d478fb7c8e7e41dd44ce068111e302e312533f3b098ce6c262481f",
+      "repo_file": "assets/nature/si3d_lortiella_rugata_lortie/si3d_lortiella_rugata_lortie_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_lortiella_rugata_lortie/si3d_lortiella_rugata_lortie_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 625120,
+      "vertices": 20718,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "443b42a4a4968141768ca9632adf4e1b4f11c61a83cd193f47bb7fc9b6462bcb",
+      "repo_file": "assets/nature/si3d_lortiella_rugata_lortie/si3d_lortiella_rugata_lortie_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_lortiella_rugata_lortie/si3d_lortiella_rugata_lortie_web.glb"
+    }
+  }
+}

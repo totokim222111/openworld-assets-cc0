@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_hemistena_lata_hemist",
+  "name": "Hemistena lata",
+  "name_ko": "Hemistena lata (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Hemistena lata).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Hemistena lata).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:52419022-847a-47c1-aab5-261b6071f0ea/Hemistena_lata-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Hemistena lata' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Hemistena lata' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 11441,
+    "triangles": 21052,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0105,
+        0,
+        -0.0116
+      ],
+      "max": [
+        0.0105,
+        0.0537,
+        0.0116
+      ],
+      "size": [
+        0.021,
+        0.0537,
+        0.0233
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 648,064 B (21,052 tris) -> WEB 387,956 B (21,052 tris, meshopt) / VR 225,136 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "99e29288f3d9f050fe6aecf42cedb80e7c1cfa01317fe04f168b87ea0e4542aa",
+  "downloaded_at": "2026-12-28T04:11:17Z",
+  "verified_at": "2026-12-28T04:11:17Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_hemistena_lata_hemist/preview.png",
+  "turntable_image": "assets/nature/si3d_hemistena_lata_hemist/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 3356,
+      "vertices": 300,
+      "triangles": 598,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d31fa16c623d34d3804a8d36303ac9bc5b2227db2de69e1f0385b1b9b8c4e430",
+      "repo_file": "assets/nature/si3d_hemistena_lata_hemist/si3d_hemistena_lata_hemist_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_hemistena_lata_hemist/si3d_hemistena_lata_hemist_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 437544,
+      "vertices": 11441,
+      "triangles": 21052,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "ac6953d2b6884d790c010d8b004469994e37db720bc98d31ada39f3989d95e91"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 666368,
+      "vertices": 11441,
+      "triangles": 21052,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "8388abb864095939537585bf2661e21d2686bf1530c16e5269430464660745ea"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 648064,
+      "vertices": 11441,
+      "triangles": 21052,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "99e29288f3d9f050fe6aecf42cedb80e7c1cfa01317fe04f168b87ea0e4542aa"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 225136,
+      "vertices": 6904,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "40d9bc7de8c4a65bf0af664f542bba616b95e9674fcaf745008fd2e6b881c5c2",
+      "repo_file": "assets/nature/si3d_hemistena_lata_hemist/si3d_hemistena_lata_hemist_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_hemistena_lata_hemist/si3d_hemistena_lata_hemist_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 387956,
+      "vertices": 11441,
+      "triangles": 21052,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "cf5749684f9e20842f84ed129752f59103e53cd5d452d42467841411fca4c461",
+      "repo_file": "assets/nature/si3d_hemistena_lata_hemist/si3d_hemistena_lata_hemist_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_hemistena_lata_hemist/si3d_hemistena_lata_hemist_web.glb"
+    }
+  }
+}

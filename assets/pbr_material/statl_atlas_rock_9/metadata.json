@@ -1,0 +1,151 @@
+{
+  "asset_id": "statl_atlas_rock_9",
+  "name": "Rock 9 PBR Atlas/Decal (ShareTextures)",
+  "name_ko": "Rock 9 PBR 아틀라스·데칼 (CC0)",
+  "description": "CC0 PBR foliage/decal atlas from ShareTextures (nature-elements).",
+  "description_ko": "ShareTextures 공개 CC0 1.0 PBR 아틀라스·데칼 (Rock 9).",
+  "category": "pbr_material",
+  "subcategory": "atlas_decal",
+  "asset_tier": "B",
+  "country": "TR",
+  "region": "Europe",
+  "location": "",
+  "provider": "ShareTextures",
+  "author": "ShareTextures",
+  "source_url": "https://www.sharetextures.com/atlases/nature-elements/atlas-rock-9",
+  "original_download_url": "https://files.sharetextures.com/file/Share-Textures/ATLS_rock_9-XOf-1K.zip",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Rock 9 PBR Atlas/Decal (ShareTextures)' by ShareTextures via ShareTextures (https://www.sharetextures.com/atlases/nature-elements/atlas-rock-9) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Rock 9 PBR Atlas/Decal (ShareTextures)' by ShareTextures via ShareTextures (https://www.sharetextures.com/atlases/nature-elements/atlas-rock-9) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "PNG/JPG",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 9,410,091 B (8,832 tris) -> WEB 679,288 B (8,832 tris, meshopt) / VR 626,668 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "44ed34539fe464fabd77d7b5c780ae8e999aaad6c384d7a9fd6ef9d0a6568b7b",
+  "downloaded_at": "2026-12-28T05:59:38Z",
+  "verified_at": "2026-12-28T05:59:38Z",
+  "tags": [
+    "sharetextures",
+    "cc0",
+    "pbr",
+    "atlas",
+    "decal",
+    "nature-elements",
+    "데칼",
+    "텍스처"
+  ],
+  "preview_image": "assets/pbr_material/statl_atlas_rock_9/preview.png",
+  "turntable_image": "assets/pbr_material/statl_atlas_rock_9/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/statl_atlas_rock_9/statl_atlas_rock_9_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/statl_atlas_rock_9/statl_atlas_rock_9_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1182652,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "1659f0a2fc5567d1445eae0d8d2853831b105141422c643ec64c4a582a3ed639"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2854900,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "b16f59f27a76efc412817ce90d2c0a6aa23e80c859554ea50e9a786c222f55b0"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 9410091,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "44ed34539fe464fabd77d7b5c780ae8e999aaad6c384d7a9fd6ef9d0a6568b7b"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 626668,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "406ae35b0a4ef023690324f0e13818f450a36430cd7345c55e0b36667932cbcb",
+      "repo_file": "assets/pbr_material/statl_atlas_rock_9/statl_atlas_rock_9_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/statl_atlas_rock_9/statl_atlas_rock_9_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 679288,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "ce7c42f01971a6f43edfaa2fca0683f209b5d7a451f3f2f2081f2045003948e1",
+      "repo_file": "assets/pbr_material/statl_atlas_rock_9/statl_atlas_rock_9_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/statl_atlas_rock_9/statl_atlas_rock_9_web.glb"
+    }
+  }
+}

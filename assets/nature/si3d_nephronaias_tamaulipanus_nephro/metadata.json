@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_nephronaias_tamaulipanus_nephro",
+  "name": "Nephronaias tamaulipanus",
+  "name_ko": "Nephronaias tamaulipanus (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Nephronaias tamaulipanus).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Nephronaias tamaulipanus).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:304b3749-cfad-4dea-a4e7-8f54986f4edf/Nephronaias_tamaulipanus-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Nephronaias tamaulipanus' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Nephronaias tamaulipanus' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 79118,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.045,
+        0,
+        -0.0093
+      ],
+      "max": [
+        0.045,
+        0.0611,
+        0.0093
+      ],
+      "size": [
+        0.09,
+        0.0611,
+        0.0186
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,183,484 B (150,000 tris) -> WEB 655,392 B (35,000 tris, meshopt) / VR 268,712 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "ca8c81cadc1be4ffce9abfd87b18db438772d57a05b18baa6952d33e28ec78bc",
+  "downloaded_at": "2026-12-28T04:09:27Z",
+  "verified_at": "2026-12-28T04:09:27Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_nephronaias_tamaulipanus_nephro/preview.png",
+  "turntable_image": "assets/nature/si3d_nephronaias_tamaulipanus_nephro/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 11592,
+      "vertices": 1502,
+      "triangles": 3000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "df683f88d7c2299b38568f2f1bd7defd73ec10b93369979000841615fd79be44",
+      "repo_file": "assets/nature/si3d_nephronaias_tamaulipanus_nephro/si3d_nephronaias_tamaulipanus_nephro_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_nephronaias_tamaulipanus_nephro/si3d_nephronaias_tamaulipanus_nephro_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 857592,
+      "vertices": 54023,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "ef35b096fee14cc5ac3576f71d065cac4376a5620704c124470deff36992bf6a"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1292804,
+      "vertices": 79116,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "2e3dc772e33b80fed4dc2a0afb1ae8fa5176188da74fd547e54666b9b55aee35"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1183484,
+      "vertices": 79118,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "ca8c81cadc1be4ffce9abfd87b18db438772d57a05b18baa6952d33e28ec78bc"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 268712,
+      "vertices": 8147,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "336d4f6446d39807af31fe38c75694eb7114c65b288f475366d432cac02d3244",
+      "repo_file": "assets/nature/si3d_nephronaias_tamaulipanus_nephro/si3d_nephronaias_tamaulipanus_nephro_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_nephronaias_tamaulipanus_nephro/si3d_nephronaias_tamaulipanus_nephro_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 655392,
+      "vertices": 20957,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "cb07ca9f9e5492ced91a8324c909f8d8a85988246fd136c8e54b633f404e1078",
+      "repo_file": "assets/nature/si3d_nephronaias_tamaulipanus_nephro/si3d_nephronaias_tamaulipanus_nephro_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_nephronaias_tamaulipanus_nephro/si3d_nephronaias_tamaulipanus_nephro_web.glb"
+    }
+  }
+}

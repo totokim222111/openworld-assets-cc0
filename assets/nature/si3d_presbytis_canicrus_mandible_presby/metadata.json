@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_presbytis_canicrus_mandible_presby",
+  "name": "Presbytis canicrus: Mandible",
+  "name_ko": "Presbytis canicrus: Mandible (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Presbytis canicrus: Mandible).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Presbytis canicrus: Mandible).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:a27065f9-895a-48b2-a0d6-90d204b4f774/USNM198282_mandible_-100-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Presbytis canicrus: Mandible' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Presbytis canicrus: Mandible' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 97413,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -26.3068,
+        0,
+        -28.8014
+      ],
+      "max": [
+        26.3068,
+        38.0925,
+        28.8014
+      ],
+      "size": [
+        52.6136,
+        38.0925,
+        57.6028
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,207,832 B (150,000 tris) -> WEB 814,364 B (34,994 tris, meshopt) / VR 358,088 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "aac7327bb69d8bd71dea7112e42d1de5473c4bd8f44273565e66b3527400a5bd",
+  "downloaded_at": "2026-12-28T04:13:37Z",
+  "verified_at": "2026-12-28T04:13:37Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_presbytis_canicrus_mandible_presby/preview.png",
+  "turntable_image": "assets/nature/si3d_presbytis_canicrus_mandible_presby/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 15592,
+      "vertices": 1256,
+      "triangles": 2906,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "28f8f330a231742c5402709d7edd829204ed910e9c6ff9616aac14b18906a697",
+      "repo_file": "assets/nature/si3d_presbytis_canicrus_mandible_presby/si3d_presbytis_canicrus_mandible_presby_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_presbytis_canicrus_mandible_presby/si3d_presbytis_canicrus_mandible_presby_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 814712,
+      "vertices": 71542,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "3e6fb39a8f33350df6c2ff1f50761361696dee6d79c1e246aa95146c1d52e1ae"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1253568,
+      "vertices": 97411,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "f544a88265d3ad7e29d2ce559f7e22cd53897ecbdec85bad59174490cce737be"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1207832,
+      "vertices": 97413,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "aac7327bb69d8bd71dea7112e42d1de5473c4bd8f44273565e66b3527400a5bd"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 358088,
+      "vertices": 13793,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "356f9f33ac71b185a16abd4fecad1afe3f0de69f8d51f9f82277230bfcf13dbf",
+      "repo_file": "assets/nature/si3d_presbytis_canicrus_mandible_presby/si3d_presbytis_canicrus_mandible_presby_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_presbytis_canicrus_mandible_presby/si3d_presbytis_canicrus_mandible_presby_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 814364,
+      "vertices": 31554,
+      "triangles": 34994,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "e5cf01027f8fb6388dd08d6ef8cf024a444d88d386305445da4bf89184674809",
+      "repo_file": "assets/nature/si3d_presbytis_canicrus_mandible_presby/si3d_presbytis_canicrus_mandible_presby_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_presbytis_canicrus_mandible_presby/si3d_presbytis_canicrus_mandible_presby_web.glb"
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_plethobasus_cooperianus_pletho",
+  "name": "Plethobasus cooperianus",
+  "name_ko": "Plethobasus cooperianus (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Plethobasus cooperianus).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Plethobasus cooperianus).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:c3f2ced6-9355-4819-8e57-2c52a60ed4d5/Plethobasus_cooperianus-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Plethobasus cooperianus' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Plethobasus cooperianus' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 36020,
+    "triangles": 68448,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.028,
+        0,
+        -0.0279
+      ],
+      "max": [
+        0.028,
+        0.0203,
+        0.0279
+      ],
+      "size": [
+        0.056,
+        0.0203,
+        0.0557
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 757,124 B (68,448 tris) -> WEB 583,348 B (34,998 tris, meshopt) / VR 240,724 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "63b4c93e5c898acbb5d5cf6082cc960239d058a2e34a06b3291bf11142f80008",
+  "downloaded_at": "2026-12-28T04:10:31Z",
+  "verified_at": "2026-12-28T04:10:31Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_plethobasus_cooperianus_pletho/preview.png",
+  "turntable_image": "assets/nature/si3d_plethobasus_cooperianus_pletho/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 6304,
+      "vertices": 686,
+      "triangles": 1368,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "fa5df21a4589588ca76584fc888774e52a664e6a23d414b9a3a4e640664fc03c",
+      "repo_file": "assets/nature/si3d_plethobasus_cooperianus_pletho/si3d_plethobasus_cooperianus_pletho_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_plethobasus_cooperianus_pletho/si3d_plethobasus_cooperianus_pletho_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 595612,
+      "vertices": 36020,
+      "triangles": 68448,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "3aaac7176313a779c44b9564e3ea3e4e6af162cbe5c970b560bc5048b7699c2f"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 813452,
+      "vertices": 36020,
+      "triangles": 68448,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "7b9b2ec321204ba2f8e06f4e880324a3ae4b5bbc12c6a60a430b4247b785de77"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 757124,
+      "vertices": 36020,
+      "triangles": 68448,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "63b4c93e5c898acbb5d5cf6082cc960239d058a2e34a06b3291bf11142f80008"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 240724,
+      "vertices": 7390,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "a9d2e2d6ecfeca3c838ed48db6471b49bfc4f79d1c9b4a84f52875c76afd931d",
+      "repo_file": "assets/nature/si3d_plethobasus_cooperianus_pletho/si3d_plethobasus_cooperianus_pletho_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_plethobasus_cooperianus_pletho/si3d_plethobasus_cooperianus_pletho_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 583348,
+      "vertices": 19252,
+      "triangles": 34998,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "b7fe2b684c59f8980a3826fcec910b9a63aafd7efec30f9ddee72caa7c715613",
+      "repo_file": "assets/nature/si3d_plethobasus_cooperianus_pletho/si3d_plethobasus_cooperianus_pletho_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_plethobasus_cooperianus_pletho/si3d_plethobasus_cooperianus_pletho_web.glb"
+    }
+  }
+}

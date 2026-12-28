@@ -1,0 +1,150 @@
+{
+  "asset_id": "st3d_rock_12",
+  "name": "Rock 12 (ShareTextures 3D Model)",
+  "name_ko": "Rock 12 (자연·식물 3D 모델 · CC0)",
+  "description": "Photogrammetry & studio CC0 3D model from ShareTextures (Nature).",
+  "description_ko": "ShareTextures 공식 CC0 1.0 3D 모델 (Nature · Rock 12).",
+  "category": "nature",
+  "subcategory": "nature",
+  "asset_tier": "A",
+  "country": "TR",
+  "region": "Europe",
+  "location": "ShareTextures Open Studio",
+  "provider": "ShareTextures",
+  "author": "ShareTextures (M. Tolga Arslan & Ozgen Karagol Arslan)",
+  "source_url": "https://www.sharetextures.com/models/nature/rock-12",
+  "original_download_url": "https://files.sharetextures.com/file/Share-Textures/3D_rock_12-PqC.fbx",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Rock 12 (ShareTextures 3D Model)' by ShareTextures (M. Tolga Arslan & Ozgen Karagol Arslan) via ShareTextures (https://www.sharetextures.com/models/nature/rock-12) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Rock 12 (ShareTextures 3D Model)' by ShareTextures (M. Tolga Arslan & Ozgen Karagol Arslan) via ShareTextures (https://www.sharetextures.com/models/nature/rock-12) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "FBX",
+    "vertices": 50824,
+    "triangles": 100000,
+    "materials": 1,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.1,
+        0,
+        -0.1079
+      ],
+      "max": [
+        0.1,
+        0.1103,
+        0.1079
+      ],
+      "size": [
+        0.2,
+        0.1103,
+        0.2157
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 3,548,844 B (100,000 tris) -> WEB 226,624 B (35,000 tris, meshopt) / VR 81,096 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "1ef14aebc682dbfbb1d1bb1d0279988a875da237b1657f8c282f5a146e17d5d5",
+  "downloaded_at": "2026-12-28T04:39:26Z",
+  "verified_at": "2026-12-28T04:39:26Z",
+  "tags": [
+    "sharetextures",
+    "cc0",
+    "pbr",
+    "3d-model",
+    "nature",
+    "nature",
+    "rock_12"
+  ],
+  "preview_image": "assets/nature/st3d_rock_12/preview.png",
+  "turntable_image": "assets/nature/st3d_rock_12/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 37264,
+      "vertices": 1002,
+      "triangles": 2000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "756230512ff59cf317b4f59afb51fedb0fcdc6424b4fd780eebd93082ee0c489",
+      "repo_file": "assets/nature/st3d_rock_12/st3d_rock_12_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/st3d_rock_12/st3d_rock_12_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1821168,
+      "vertices": 50824,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "fc50df7dfac4f02cddcdd44a3f4929a51f270303cc345d45a99ede36530e2084"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1821168,
+      "vertices": 50824,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "fc50df7dfac4f02cddcdd44a3f4929a51f270303cc345d45a99ede36530e2084"
+    },
+    "SOURCE": {
+      "format": "FBX",
+      "file_size": 3548844,
+      "vertices": 50824,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "1ef14aebc682dbfbb1d1bb1d0279988a875da237b1657f8c282f5a146e17d5d5"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 81096,
+      "vertices": 6002,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "775f5727e7711a22a92fbf7c398cc2dca8eb158e8bd2c1ef3433e9abfc22d67b",
+      "repo_file": "assets/nature/st3d_rock_12/st3d_rock_12_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/st3d_rock_12/st3d_rock_12_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 226624,
+      "vertices": 17502,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "4a4abab2e71a15962ef7b5fefdc944a3e55a72cbb9697f0086cc68fa87224e22",
+      "repo_file": "assets/nature/st3d_rock_12/st3d_rock_12_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/st3d_rock_12/st3d_rock_12_web.glb"
+    }
+  }
+}

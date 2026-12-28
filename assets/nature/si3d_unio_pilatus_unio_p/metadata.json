@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_unio_pilatus_unio_p",
+  "name": "Unio pilatus",
+  "name_ko": "Unio pilatus (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Unio pilatus).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Unio pilatus).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:73f75d19-4dd9-419a-8864-c9391e71df77/Unio_pilatus-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Unio pilatus' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Unio pilatus' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 13161,
+    "triangles": 24182,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0129,
+        0,
+        -0.0055
+      ],
+      "max": [
+        0.0129,
+        0.0311,
+        0.0055
+      ],
+      "size": [
+        0.0258,
+        0.0311,
+        0.0109
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 675,900 B (24,182 tris) -> WEB 434,272 B (24,182 tris, meshopt) / VR 224,688 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "28dd8982ccb00cc40d8b3393bfc9ef25b80748d74db71c414c87f4c6835e4c7c",
+  "downloaded_at": "2026-12-28T04:08:28Z",
+  "verified_at": "2026-12-28T04:08:28Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_unio_pilatus_unio_p/preview.png",
+  "turntable_image": "assets/nature/si3d_unio_pilatus_unio_p/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 3556,
+      "vertices": 302,
+      "triangles": 600,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b18a5eb0a3be70a366a905834766a2ddec385e02b1815dfa8fc3309d83e1d6e1",
+      "repo_file": "assets/nature/si3d_unio_pilatus_unio_p/si3d_unio_pilatus_unio_p_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_unio_pilatus_unio_p/si3d_unio_pilatus_unio_p_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 466156,
+      "vertices": 13161,
+      "triangles": 24182,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "384d4b857e6f29c43d921d4463dfda8bc6099be9ada2aa90a4078e37181375d1"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 691772,
+      "vertices": 13161,
+      "triangles": 24182,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "00654bfdea85ea57114135d8316136345e5a308e42d7eb06c93782dd10eef23e"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 675900,
+      "vertices": 13161,
+      "triangles": 24182,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "28dd8982ccb00cc40d8b3393bfc9ef25b80748d74db71c414c87f4c6835e4c7c"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 224688,
+      "vertices": 6892,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "89603cf459a05652019d58776d578824ee72ae42561b1591c2ce115bef4a4155",
+      "repo_file": "assets/nature/si3d_unio_pilatus_unio_p/si3d_unio_pilatus_unio_p_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_unio_pilatus_unio_p/si3d_unio_pilatus_unio_p_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 434272,
+      "vertices": 13161,
+      "triangles": 24182,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "84bdf1028b34b6e08c557ecb116f5de89a58081b73bf32ef23cdb3b012c2e670",
+      "repo_file": "assets/nature/si3d_unio_pilatus_unio_p/si3d_unio_pilatus_unio_p_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_unio_pilatus_unio_p/si3d_unio_pilatus_unio_p_web.glb"
+    }
+  }
+}

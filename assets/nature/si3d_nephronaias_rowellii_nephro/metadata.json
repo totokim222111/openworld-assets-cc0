@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_nephronaias_rowellii_nephro",
+  "name": "Nephronaias rowellii",
+  "name_ko": "Nephronaias rowellii (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Nephronaias rowellii).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Nephronaias rowellii).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:a7e2625f-5488-44b5-8707-aced61eb9e82/Nephronaias_rowellii-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Nephronaias rowellii' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Nephronaias rowellii' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 63394,
+    "triangles": 119676,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0249,
+        0,
+        -0.0055
+      ],
+      "max": [
+        0.0249,
+        0.0334,
+        0.0055
+      ],
+      "size": [
+        0.0498,
+        0.0334,
+        0.011
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 815,636 B (119,676 tris) -> WEB 571,948 B (35,000 tris, meshopt) / VR 234,924 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "e62ed4d6d44b0a6235220f647de8b6dd39174f2519227fa73b63e36433be6e66",
+  "downloaded_at": "2026-12-28T04:06:57Z",
+  "verified_at": "2026-12-28T04:06:57Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_nephronaias_rowellii_nephro/preview.png",
+  "turntable_image": "assets/nature/si3d_nephronaias_rowellii_nephro/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 9632,
+      "vertices": 1198,
+      "triangles": 2392,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "118ca437f8e3e557a97a8d368547a015c93becb2230a302bf0eeddd6e46d0933",
+      "repo_file": "assets/nature/si3d_nephronaias_rowellii_nephro/si3d_nephronaias_rowellii_nephro_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_nephronaias_rowellii_nephro/si3d_nephronaias_rowellii_nephro_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 641352,
+      "vertices": 53505,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "bf7d54b63d4b0ba5f5cc1ad6484e2aacaf801018031dca5a0c424ece5633f826"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 902472,
+      "vertices": 63394,
+      "triangles": 119676,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "8c98247788250e20163703d4c8224c56811b15f238289d67a1587132e18d4754"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 815636,
+      "vertices": 63394,
+      "triangles": 119676,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "e62ed4d6d44b0a6235220f647de8b6dd39174f2519227fa73b63e36433be6e66"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 234924,
+      "vertices": 7755,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "fc7b2944d63b8548258f3158d79feeb1c03208cbdbf8ce239fc24c3a9253531e",
+      "repo_file": "assets/nature/si3d_nephronaias_rowellii_nephro/si3d_nephronaias_rowellii_nephro_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_nephronaias_rowellii_nephro/si3d_nephronaias_rowellii_nephro_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 571948,
+      "vertices": 20304,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "1b8f0e430635022d9d137d5c772a386dadde50fc6a21565c983e59de10dd9723",
+      "repo_file": "assets/nature/si3d_nephronaias_rowellii_nephro/si3d_nephronaias_rowellii_nephro_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_nephronaias_rowellii_nephro/si3d_nephronaias_rowellii_nephro_web.glb"
+    }
+  }
+}

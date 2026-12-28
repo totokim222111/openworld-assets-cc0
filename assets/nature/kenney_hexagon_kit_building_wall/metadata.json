@@ -1,0 +1,154 @@
+{
+  "asset_id": "kenney_hexagon_kit_building_wall",
+  "name": "Kenney Hexagon Kit — Building Wall",
+  "name_ko": "육각 타일 지형·전략맵 모듈 — Building Wall",
+  "description": "Official Kenney.nl CC0 1.0 modular game-ready 3D GLB model from Hexagon Kit (Building Wall). Zero attribution required.",
+  "description_ko": "Kenney.nl 공식 CC0 1.0 모듈형 게임 레디 3D GLB 에셋 (육각 타일 지형·전략맵 모듈 · Building Wall).",
+  "category": "nature",
+  "subcategory": "hexagon-kit",
+  "asset_tier": "A",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Netherlands (Kenney.nl Open Studio)",
+  "provider": "Kenney.nl",
+  "author": "Kenney Vleugels (Kenney.nl)",
+  "source_url": "https://kenney.nl/assets/hexagon-kit",
+  "original_download_url": "https://kenney.nl/assets/hexagon-kit",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Kenney Hexagon Kit — Building Wall' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/hexagon-kit) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Kenney Hexagon Kit — Building Wall' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/hexagon-kit) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 1224,
+    "triangles": 678,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": false,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.5,
+        0,
+        -0.5774
+      ],
+      "max": [
+        0.5,
+        0.58,
+        0.5774
+      ],
+      "size": [
+        1,
+        0.58,
+        1.1547
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 79.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 64,584 B (678 tris) -> WEB 19,308 B (678 tris, meshopt) / VR 19,264 B (678 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "b0826aedc305cd7645c12e51f9721b94dd9171c2a0b5998215320d6f4d410308",
+  "downloaded_at": "2026-12-28T04:26:17Z",
+  "verified_at": "2026-12-28T04:26:17Z",
+  "tags": [
+    "hexagon",
+    "terrain",
+    "tile",
+    "map",
+    "지형",
+    "kenney",
+    "cc0",
+    "modular",
+    "game-ready",
+    "webxr",
+    "building_wall"
+  ],
+  "preview_image": "assets/nature/kenney_hexagon_kit_building_wall/preview.png",
+  "turntable_image": "assets/nature/kenney_hexagon_kit_building_wall/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 24152,
+      "vertices": 814,
+      "triangles": 600,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "ad8ce43b4586c78b20c9fd086a1ca4bbaed830fa441d74c477d6159592ab5ccc",
+      "repo_file": "assets/nature/kenney_hexagon_kit_building_wall/kenney_hexagon_kit_building_wall_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/kenney_hexagon_kit_building_wall/kenney_hexagon_kit_building_wall_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 47424,
+      "vertices": 1224,
+      "triangles": 678,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "375bcc4ec4b82c2321b30299f43caabc705b11af2b4c3dcf4635aa1e8363784e"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 55528,
+      "vertices": 1224,
+      "triangles": 678,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "cf49f4a104e9a92920eccdfbee5646ef3b25da9543baede307a5a5521e65b2ad"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 64584,
+      "vertices": 1224,
+      "triangles": 678,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "b0826aedc305cd7645c12e51f9721b94dd9171c2a0b5998215320d6f4d410308"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 19264,
+      "vertices": 1224,
+      "triangles": 678,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "8de5396bdd2c6f093a829b9aef782730fcafaaef0b7bcb760643cf2844a167f7",
+      "repo_file": "assets/nature/kenney_hexagon_kit_building_wall/kenney_hexagon_kit_building_wall_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/kenney_hexagon_kit_building_wall/kenney_hexagon_kit_building_wall_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 19308,
+      "vertices": 1224,
+      "triangles": 678,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "5a432b52ac11412084ca224ce589052f2b57906885f266a9ab07601b93a72ab3",
+      "repo_file": "assets/nature/kenney_hexagon_kit_building_wall/kenney_hexagon_kit_building_wall_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/kenney_hexagon_kit_building_wall/kenney_hexagon_kit_building_wall_web.glb"
+    }
+  }
+}

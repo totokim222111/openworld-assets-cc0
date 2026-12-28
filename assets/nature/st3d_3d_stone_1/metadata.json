@@ -1,0 +1,150 @@
+{
+  "asset_id": "st3d_3d_stone_1",
+  "name": "Stone 1 (ShareTextures 3D Model)",
+  "name_ko": "Stone 1 (자연·식물 3D 모델 · CC0)",
+  "description": "Photogrammetry & studio CC0 3D model from ShareTextures (Nature).",
+  "description_ko": "ShareTextures 공식 CC0 1.0 3D 모델 (Nature · Stone 1).",
+  "category": "nature",
+  "subcategory": "nature",
+  "asset_tier": "A",
+  "country": "TR",
+  "region": "Europe",
+  "location": "ShareTextures Open Studio",
+  "provider": "ShareTextures",
+  "author": "ShareTextures (M. Tolga Arslan & Ozgen Karagol Arslan)",
+  "source_url": "https://www.sharetextures.com/models/nature/3d-stone-1",
+  "original_download_url": "https://files.sharetextures.com/file/Share-Textures/3D_stone_1.fbx",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Stone 1 (ShareTextures 3D Model)' by ShareTextures (M. Tolga Arslan & Ozgen Karagol Arslan) via ShareTextures (https://www.sharetextures.com/models/nature/3d-stone-1) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Stone 1 (ShareTextures 3D Model)' by ShareTextures (M. Tolga Arslan & Ozgen Karagol Arslan) via ShareTextures (https://www.sharetextures.com/models/nature/3d-stone-1) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "FBX",
+    "vertices": 1078,
+    "triangles": 2000,
+    "materials": 1,
+    "texture_resolution": 1,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.997,
+        0,
+        -0.4537
+      ],
+      "max": [
+        0.997,
+        1.2691,
+        0.4537
+      ],
+      "size": [
+        1.9941,
+        1.2691,
+        0.9075
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 85,872 B (2,000 tris) -> WEB 24,732 B (2,000 tris, meshopt) / VR 24,564 B (2,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "8e2c0abee32155d6e98ecfb0ca935a2304b2f1d530b76249f162ee1cd92f54e9",
+  "downloaded_at": "2026-12-28T04:58:12Z",
+  "verified_at": "2026-12-28T04:58:12Z",
+  "tags": [
+    "sharetextures",
+    "cc0",
+    "pbr",
+    "3d-model",
+    "nature",
+    "nature",
+    "stone_1"
+  ],
+  "preview_image": "assets/nature/st3d_3d_stone_1/preview.png",
+  "turntable_image": "assets/nature/st3d_3d_stone_1/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 12040,
+      "vertices": 302,
+      "triangles": 600,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "8001e2dfc7244081e0dca68dd033ed019938bdd74a037fc0466938ba235307ed",
+      "repo_file": "assets/nature/st3d_3d_stone_1/st3d_3d_stone_1_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/st3d_3d_stone_1/st3d_3d_stone_1_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 65744,
+      "vertices": 1078,
+      "triangles": 2000,
+      "draw_calls": 1,
+      "texture_max_res": 1,
+      "compression": "none",
+      "checksum": "de1a44319176d1bfba0f7feea29df3e8befeec9f55caa275717336dd7c8d057d"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 65604,
+      "vertices": 1078,
+      "triangles": 2000,
+      "draw_calls": 1,
+      "texture_max_res": 1,
+      "compression": "none",
+      "checksum": "4e3389fec9dfc574b83a0df008a323b3c22674202e7d5cf905177966a6326206"
+    },
+    "SOURCE": {
+      "format": "FBX",
+      "file_size": 85872,
+      "vertices": 1078,
+      "triangles": 2000,
+      "draw_calls": 1,
+      "texture_max_res": 1,
+      "compression": "original",
+      "checksum": "8e2c0abee32155d6e98ecfb0ca935a2304b2f1d530b76249f162ee1cd92f54e9"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 24564,
+      "vertices": 1078,
+      "triangles": 2000,
+      "draw_calls": 1,
+      "texture_max_res": 1,
+      "compression": "meshopt",
+      "checksum": "2d8665eff10637bba68c7b773d7b68f3bdef28d26d217b11f124dca67755a1ae",
+      "repo_file": "assets/nature/st3d_3d_stone_1/st3d_3d_stone_1_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/st3d_3d_stone_1/st3d_3d_stone_1_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 24732,
+      "vertices": 1078,
+      "triangles": 2000,
+      "draw_calls": 1,
+      "texture_max_res": 1,
+      "compression": "meshopt",
+      "checksum": "b7e6e2dd36f327c870b60f55dfb5506df1440c4b81f01d3ffbeb51e685aad0c8",
+      "repo_file": "assets/nature/st3d_3d_stone_1/st3d_3d_stone_1_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/st3d_3d_stone_1/st3d_3d_stone_1_web.glb"
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_rectidens_lingulatus_rectid",
+  "name": "Rectidens lingulatus",
+  "name_ko": "Rectidens lingulatus (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Rectidens lingulatus).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Rectidens lingulatus).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:78b247bd-dfb8-4071-87ef-d7d5ce3a61af/Rectidens_lingulatus-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Rectidens lingulatus' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Rectidens lingulatus' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 78389,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0307,
+        0,
+        -0.0089
+      ],
+      "max": [
+        0.0307,
+        0.106,
+        0.0089
+      ],
+      "size": [
+        0.0614,
+        0.106,
+        0.0178
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 897,184 B (150,000 tris) -> WEB 563,836 B (35,000 tris, meshopt) / VR 230,972 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "c70f2f3a6421e33b0dc5127815fcc5ade286b86970d0ab3730a48280e23e2df4",
+  "downloaded_at": "2026-12-28T04:10:13Z",
+  "verified_at": "2026-12-28T04:10:13Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_rectidens_lingulatus_rectid/preview.png",
+  "turntable_image": "assets/nature/si3d_rectidens_lingulatus_rectid/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 11308,
+      "vertices": 1502,
+      "triangles": 3000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "417bd6a32fd09044162c4e75eb22caa63311ff7319fc0c3b8e92f7b395761fa6",
+      "repo_file": "assets/nature/si3d_rectidens_lingulatus_rectid/si3d_rectidens_lingulatus_rectid_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_rectidens_lingulatus_rectid/si3d_rectidens_lingulatus_rectid_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 645164,
+      "vertices": 53279,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "cd71ce3d193cdb8007b8a38dd17bda3fdf1ebab31fe8801fea7a31a1a6f82345"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1007128,
+      "vertices": 78389,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "605718395a7a1bce8c87bd5fec42bc860e2a759d059272b3a3537d0b5d058a67"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 897184,
+      "vertices": 78389,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "c70f2f3a6421e33b0dc5127815fcc5ade286b86970d0ab3730a48280e23e2df4"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 230972,
+      "vertices": 7849,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "9e6f14be5d7dac82f9198d84010172e4e7a7d10fc9df08ad0411ac3dbd218845",
+      "repo_file": "assets/nature/si3d_rectidens_lingulatus_rectid/si3d_rectidens_lingulatus_rectid_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_rectidens_lingulatus_rectid/si3d_rectidens_lingulatus_rectid_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 563836,
+      "vertices": 20239,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "0996aedc8ef2db18911ffa9838ac1b3ecb4289d64cb65956cec3d89c67438e0c",
+      "repo_file": "assets/nature/si3d_rectidens_lingulatus_rectid/si3d_rectidens_lingulatus_rectid_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_rectidens_lingulatus_rectid/si3d_rectidens_lingulatus_rectid_web.glb"
+    }
+  }
+}

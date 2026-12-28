@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_lophocebus_aterrimus_cranium_lophoc",
+  "name": "Lophocebus aterrimus: Cranium",
+  "name_ko": "Lophocebus aterrimus: Cranium (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Lophocebus aterrimus: Cranium).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Lophocebus aterrimus: Cranium).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:7f84e7ad-643a-4e87-86d0-6ac4188afc00/USNM503882_cranium_-600_dec-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Lophocebus aterrimus: Cranium' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Lophocebus aterrimus: Cranium' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 125396,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -38.0047,
+        0,
+        -60.3091
+      ],
+      "max": [
+        38.0047,
+        59.606,
+        60.3091
+      ],
+      "size": [
+        76.0094,
+        59.606,
+        120.6181
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,113,692 B (150,000 tris) -> WEB 1,250,628 B (35,000 tris, meshopt) / VR 1,042,368 B (34,658 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "851bdf07024f141638ed65259c6885d820780d8ff3e16f599889da224f63af81",
+  "downloaded_at": "2026-12-28T04:12:32Z",
+  "verified_at": "2026-12-28T04:12:32Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_lophocebus_aterrimus_cranium_lophoc/preview.png",
+  "turntable_image": "assets/nature/si3d_lophocebus_aterrimus_cranium_lophoc/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 19888,
+      "vertices": 1022,
+      "triangles": 2728,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "47ed9a3a621360b674ee7f6df73c882954175d07e068fcc5a0883fe9074b1fc1",
+      "repo_file": "assets/nature/si3d_lophocebus_aterrimus_cranium_lophoc/si3d_lophocebus_aterrimus_cranium_lophoc_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_lophocebus_aterrimus_cranium_lophoc/si3d_lophocebus_aterrimus_cranium_lophoc_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1393772,
+      "vertices": 97430,
+      "triangles": 99980,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "394f38c82b01123f831a4820e18043e86c59c435b22a12b924abad6931c3f776"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1959344,
+      "vertices": 125396,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "04852e36f0ee5f9718dc71565e01bb8accb26b4ca6c38fc10dfb4c09e86f85a2"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 2113692,
+      "vertices": 125396,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "851bdf07024f141638ed65259c6885d820780d8ff3e16f599889da224f63af81"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1042368,
+      "vertices": 46486,
+      "triangles": 34658,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "47117b9bb7258401b3df166c8be82d24cf154f1aa5d270b4c3a161409eb3c915",
+      "repo_file": "assets/nature/si3d_lophocebus_aterrimus_cranium_lophoc/si3d_lophocebus_aterrimus_cranium_lophoc_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_lophocebus_aterrimus_cranium_lophoc/si3d_lophocebus_aterrimus_cranium_lophoc_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1250628,
+      "vertices": 46791,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "c0555401bdee69f43837fefc87bfed518aefe732d9e00399ee5ae60ac8b57bac",
+      "repo_file": "assets/nature/si3d_lophocebus_aterrimus_cranium_lophoc/si3d_lophocebus_aterrimus_cranium_lophoc_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_lophocebus_aterrimus_cranium_lophoc/si3d_lophocebus_aterrimus_cranium_lophoc_web.glb"
+    }
+  }
+}

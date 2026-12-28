@@ -1,0 +1,151 @@
+{
+  "asset_id": "si3d_leila_blainvilliana_leila_",
+  "name": "Leila blainvilliana",
+  "name_ko": "Leila blainvilliana (스미소니언 자연사·고생물 표본)",
+  "description": "Smithsonian Institution Open Access CC0 3D scan (Leila blainvilliana).",
+  "description_ko": "미국 스미소니언 박물관 Open Access CC0 3D 실측 스캔 (Leila blainvilliana).",
+  "category": "nature",
+  "subcategory": "smithsonian_scan",
+  "asset_tier": "A",
+  "country": "US",
+  "region": "North America",
+  "location": "Smithsonian Institution, Washington DC, USA",
+  "provider": "Smithsonian Institution 3D Digitization",
+  "author": "Smithsonian Institution Digitization Program Office",
+  "source_url": "https://3d.si.edu/",
+  "original_download_url": "https://3d-api.si.edu/content/document/3d_package:4eba4d55-fca8-44a8-83fa-a9d55c626f28/Leila_blainvilliana-150k-2048-medium.glb",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Leila blainvilliana' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Leila blainvilliana' by Smithsonian Institution Digitization Program Office via Smithsonian Institution 3D Digitization (https://3d.si.edu/) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 78677,
+    "triangles": 150000,
+    "materials": 1,
+    "texture_resolution": 2048,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0407,
+        0,
+        -0.0637
+      ],
+      "max": [
+        0.0407,
+        0.0304,
+        0.0637
+      ],
+      "size": [
+        0.0815,
+        0.0304,
+        0.1273
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 100.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,053,876 B (150,000 tris) -> WEB 592,700 B (35,000 tris, meshopt) / VR 243,524 B (12,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "5abf011aefa284debea713ba1049b0f0c53eb1db9139e3525678cdbed3735e1c",
+  "downloaded_at": "2026-12-28T04:11:46Z",
+  "verified_at": "2026-12-28T04:11:46Z",
+  "tags": [
+    "smithsonian",
+    "cc0",
+    "museum",
+    "photogrammetry",
+    "heritage",
+    "usa",
+    "nature",
+    "자연사·고생물 표본"
+  ],
+  "preview_image": "assets/nature/si3d_leila_blainvilliana_leila_/preview.png",
+  "turntable_image": "assets/nature/si3d_leila_blainvilliana_leila_/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 11396,
+      "vertices": 1502,
+      "triangles": 3000,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "cd67fc52295fa942de669a418c16bd74be8a541eb8088a622ef0957f9e404378",
+      "repo_file": "assets/nature/si3d_leila_blainvilliana_leila_/si3d_leila_blainvilliana_leila__collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_leila_blainvilliana_leila_/si3d_leila_blainvilliana_leila__collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 735592,
+      "vertices": 53604,
+      "triangles": 100000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "b55b772e296b44b4637e348afd4038d5d6980d65df4743885c361c090f45b62f"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1161324,
+      "vertices": 78677,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "none",
+      "checksum": "6f9c44a2323cde7bb970e3b4e8c173eab4711a459f418f6b423e236c724939e6"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 1053876,
+      "vertices": 78677,
+      "triangles": 150000,
+      "draw_calls": 1,
+      "texture_max_res": 2048,
+      "compression": "original",
+      "checksum": "5abf011aefa284debea713ba1049b0f0c53eb1db9139e3525678cdbed3735e1c"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 243524,
+      "vertices": 8193,
+      "triangles": 12000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "8aba6c45b85958489b2145d28b47c5401549ed6ea5a60109e80601a6b830083d",
+      "repo_file": "assets/nature/si3d_leila_blainvilliana_leila_/si3d_leila_blainvilliana_leila__vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_leila_blainvilliana_leila_/si3d_leila_blainvilliana_leila__vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 592700,
+      "vertices": 20703,
+      "triangles": 35000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "023a50909079a41aff5863c335fd89eb3b0f59af73abcf5f509d93976702461f",
+      "repo_file": "assets/nature/si3d_leila_blainvilliana_leila_/si3d_leila_blainvilliana_leila__web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/nature/si3d_leila_blainvilliana_leila_/si3d_leila_blainvilliana_leila__web.glb"
+    }
+  }
+}
