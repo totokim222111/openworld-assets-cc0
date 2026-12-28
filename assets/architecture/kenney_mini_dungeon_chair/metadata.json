@@ -1,0 +1,155 @@
+{
+  "asset_id": "kenney_mini_dungeon_chair",
+  "name": "Kenney Mini Dungeon — Chair",
+  "name_ko": "던전·지하통로 모듈 — Chair",
+  "description": "Official Kenney.nl CC0 1.0 modular game-ready 3D GLB model from Mini Dungeon (Chair). Zero attribution required.",
+  "description_ko": "Kenney.nl 공식 CC0 1.0 모듈형 게임 레디 3D GLB 에셋 (던전·지하통로 모듈 · Chair).",
+  "category": "architecture",
+  "subcategory": "mini-dungeon",
+  "asset_tier": "A",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Netherlands (Kenney.nl Open Studio)",
+  "provider": "Kenney.nl",
+  "author": "Kenney Vleugels (Kenney.nl)",
+  "source_url": "https://kenney.nl/assets/mini-dungeon",
+  "original_download_url": "https://kenney.nl/assets/mini-dungeon",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Kenney Mini Dungeon — Chair' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/mini-dungeon) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Kenney Mini Dungeon — Chair' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/mini-dungeon) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 364,
+    "triangles": 208,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": false,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.1733,
+        0,
+        -0.1875
+      ],
+      "max": [
+        0.1733,
+        0.4773,
+        0.1875
+      ],
+      "size": [
+        0.3465,
+        0.4773,
+        0.3751
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 79.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 20,464 B (208 tris) -> WEB 9,384 B (208 tris, meshopt) / VR 9,232 B (208 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "caf1bb3daf5287699477a111cce05fad789d6d0228707238df1aff0b98bebce3",
+  "downloaded_at": "2026-12-28T04:15:12Z",
+  "verified_at": "2026-12-28T04:15:12Z",
+  "tags": [
+    "dungeon",
+    "underground",
+    "corridor",
+    "medieval",
+    "던전",
+    "지하공간",
+    "kenney",
+    "cc0",
+    "modular",
+    "game-ready",
+    "webxr",
+    "chair"
+  ],
+  "preview_image": "assets/architecture/kenney_mini_dungeon_chair/preview.png",
+  "turntable_image": "assets/architecture/kenney_mini_dungeon_chair/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 11004,
+      "vertices": 364,
+      "triangles": 208,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "af86647e0d83a72485bd184bc654e9895d0cb6ddb0f1ddf62cf92cdac67c27c8",
+      "repo_file": "assets/architecture/kenney_mini_dungeon_chair/kenney_mini_dungeon_chair_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/architecture/kenney_mini_dungeon_chair/kenney_mini_dungeon_chair_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 16668,
+      "vertices": 364,
+      "triangles": 208,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "4c69ae59ee40a93ae7a3cdb40af7482ad15d75d53e59824cbd4c0a2582bb883f"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 25180,
+      "vertices": 364,
+      "triangles": 208,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "d0717d1ea6736065d52662cefc14bebcdac76dd15908cf4b7a81c5a975ed7168"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 20464,
+      "vertices": 364,
+      "triangles": 208,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "caf1bb3daf5287699477a111cce05fad789d6d0228707238df1aff0b98bebce3"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 9232,
+      "vertices": 364,
+      "triangles": 208,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "73fc75ecc0706e5b45251ad85c1cc2db82a69e3b0ac57bb22047019423b441e8",
+      "repo_file": "assets/architecture/kenney_mini_dungeon_chair/kenney_mini_dungeon_chair_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/architecture/kenney_mini_dungeon_chair/kenney_mini_dungeon_chair_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 9384,
+      "vertices": 364,
+      "triangles": 208,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "035a5d957bfdcece60a5e148871af171ab7ea66d6c97a07c6b00f422fa57aeda",
+      "repo_file": "assets/architecture/kenney_mini_dungeon_chair/kenney_mini_dungeon_chair_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/architecture/kenney_mini_dungeon_chair/kenney_mini_dungeon_chair_web.glb"
+    }
+  }
+}

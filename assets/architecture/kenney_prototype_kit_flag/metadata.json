@@ -1,0 +1,153 @@
+{
+  "asset_id": "kenney_prototype_kit_flag",
+  "name": "Kenney Prototype Kit — Flag",
+  "name_ko": "레벨 프로토타이핑 블록아웃 모듈 — Flag",
+  "description": "Official Kenney.nl CC0 1.0 modular game-ready 3D GLB model from Prototype Kit (Flag). Zero attribution required.",
+  "description_ko": "Kenney.nl 공식 CC0 1.0 모듈형 게임 레디 3D GLB 에셋 (레벨 프로토타이핑 블록아웃 모듈 · Flag).",
+  "category": "architecture",
+  "subcategory": "prototype-kit",
+  "asset_tier": "B",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Netherlands (Kenney.nl Open Studio)",
+  "provider": "Kenney.nl",
+  "author": "Kenney Vleugels (Kenney.nl)",
+  "source_url": "https://kenney.nl/assets/prototype-kit",
+  "original_download_url": "https://kenney.nl/assets/prototype-kit",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Kenney Prototype Kit — Flag' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/prototype-kit) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Kenney Prototype Kit — Flag' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/prototype-kit) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 180,
+    "triangles": 100,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": false,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.05,
+        0,
+        -0.25
+      ],
+      "max": [
+        0.05,
+        0.95,
+        0.25
+      ],
+      "size": [
+        0.1,
+        0.95,
+        0.5
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 79.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 10,664 B (100 tris) -> WEB 6,868 B (100 tris, meshopt) / VR 6,504 B (100 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "381401c6f1fb0d239cc4c2ba14d51494e2271f367d049fb97f3d5190f4014bca",
+  "downloaded_at": "2026-12-28T04:27:34Z",
+  "verified_at": "2026-12-28T04:27:34Z",
+  "tags": [
+    "prototype",
+    "greybox",
+    "level-design",
+    "modular",
+    "블록아웃",
+    "kenney",
+    "cc0",
+    "game-ready",
+    "webxr",
+    "flag"
+  ],
+  "preview_image": "assets/architecture/kenney_prototype_kit_flag/preview.png",
+  "turntable_image": "assets/architecture/kenney_prototype_kit_flag/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 5976,
+      "vertices": 180,
+      "triangles": 100,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "140846cff49f5795794e1f0cf5d10c8fd5669adc265433d53aaf8ca4421acdd1",
+      "repo_file": "assets/architecture/kenney_prototype_kit_flag/kenney_prototype_kit_flag_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/architecture/kenney_prototype_kit_flag/kenney_prototype_kit_flag_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 9864,
+      "vertices": 180,
+      "triangles": 100,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "5b45aaa28adbe36346b417bafa4b916bc0a4c93b437b329ea6dabe8b6d471f33"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 16264,
+      "vertices": 180,
+      "triangles": 100,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "9c5894d0251bce4fb659d4d47ac41a83ef12f45f40977217a64548cd16da3a4b"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 10664,
+      "vertices": 180,
+      "triangles": 100,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "381401c6f1fb0d239cc4c2ba14d51494e2271f367d049fb97f3d5190f4014bca"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 6504,
+      "vertices": 180,
+      "triangles": 100,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "1d8543bf3eee2f7a2678e2c8e47bf970828468ed4cedd1fb12ebe812ea3bbd92",
+      "repo_file": "assets/architecture/kenney_prototype_kit_flag/kenney_prototype_kit_flag_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/architecture/kenney_prototype_kit_flag/kenney_prototype_kit_flag_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 6868,
+      "vertices": 180,
+      "triangles": 100,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "8711516e94e0cf38bd2a4c3b1ee51fe807f3b9e6150d01f6e041a01a5f49dc91",
+      "repo_file": "assets/architecture/kenney_prototype_kit_flag/kenney_prototype_kit_flag_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/architecture/kenney_prototype_kit_flag/kenney_prototype_kit_flag_web.glb"
+    }
+  }
+}

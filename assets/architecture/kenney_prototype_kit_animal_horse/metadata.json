@@ -1,0 +1,153 @@
+{
+  "asset_id": "kenney_prototype_kit_animal_horse",
+  "name": "Kenney Prototype Kit — Animal Horse",
+  "name_ko": "레벨 프로토타이핑 블록아웃 모듈 — Animal Horse",
+  "description": "Official Kenney.nl CC0 1.0 modular game-ready 3D GLB model from Prototype Kit (Animal Horse). Zero attribution required.",
+  "description_ko": "Kenney.nl 공식 CC0 1.0 모듈형 게임 레디 3D GLB 에셋 (레벨 프로토타이핑 블록아웃 모듈 · Animal Horse).",
+  "category": "architecture",
+  "subcategory": "prototype-kit",
+  "asset_tier": "B",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Netherlands (Kenney.nl Open Studio)",
+  "provider": "Kenney.nl",
+  "author": "Kenney Vleugels (Kenney.nl)",
+  "source_url": "https://kenney.nl/assets/prototype-kit",
+  "original_download_url": "https://kenney.nl/assets/prototype-kit",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Kenney Prototype Kit — Animal Horse' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/prototype-kit) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Kenney Prototype Kit — Animal Horse' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/prototype-kit) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 490,
+    "triangles": 280,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": false,
+    "has_animation": true,
+    "bounding_box": {
+      "min": [
+        -0.5033,
+        0,
+        -0.1563
+      ],
+      "max": [
+        0.5033,
+        0.8889,
+        0.1563
+      ],
+      "size": [
+        1.0067,
+        0.8889,
+        0.3125
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 79.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 55,868 B (280 tris) -> WEB 29,696 B (280 tris, meshopt) / VR 29,432 B (280 tris, 8 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "9eb8a465ade18e48259315dd9194bd1a69ab8270186797e20edb9b933aead367",
+  "downloaded_at": "2026-12-28T04:27:03Z",
+  "verified_at": "2026-12-28T04:27:03Z",
+  "tags": [
+    "prototype",
+    "greybox",
+    "level-design",
+    "modular",
+    "블록아웃",
+    "kenney",
+    "cc0",
+    "game-ready",
+    "webxr",
+    "animal_horse"
+  ],
+  "preview_image": "assets/architecture/kenney_prototype_kit_animal_horse/preview.png",
+  "turntable_image": "assets/architecture/kenney_prototype_kit_animal_horse/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 27848,
+      "vertices": 490,
+      "triangles": 280,
+      "draw_calls": 8,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "a0a9448f4f6ced3a946deea2d8a97e0be7119140fbf79dda638588518cfbaa7d",
+      "repo_file": "assets/architecture/kenney_prototype_kit_animal_horse/kenney_prototype_kit_animal_horse_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/architecture/kenney_prototype_kit_animal_horse/kenney_prototype_kit_animal_horse_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 35252,
+      "vertices": 490,
+      "triangles": 280,
+      "draw_calls": 8,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "c6b5c4c1669c29f998716d833a086bb0e645cf71d8b45b887406bdd942caff40"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 41648,
+      "vertices": 490,
+      "triangles": 280,
+      "draw_calls": 8,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "e04dfff4a0f204f670f6911cc2283aac9fa18d2416cf7f2b389ff54fb8403198"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 55868,
+      "vertices": 490,
+      "triangles": 280,
+      "draw_calls": 8,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "9eb8a465ade18e48259315dd9194bd1a69ab8270186797e20edb9b933aead367"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 29432,
+      "vertices": 490,
+      "triangles": 280,
+      "draw_calls": 8,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "115e8d141efedf7ebb93f0f79fa0af85330f6b5ce9961493227deda585da52e8",
+      "repo_file": "assets/architecture/kenney_prototype_kit_animal_horse/kenney_prototype_kit_animal_horse_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/architecture/kenney_prototype_kit_animal_horse/kenney_prototype_kit_animal_horse_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 29696,
+      "vertices": 490,
+      "triangles": 280,
+      "draw_calls": 8,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "bc56d09211a1d0d1578ff0939670bc093835f19fcac9443b1a32055532f09e07",
+      "repo_file": "assets/architecture/kenney_prototype_kit_animal_horse/kenney_prototype_kit_animal_horse_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/architecture/kenney_prototype_kit_animal_horse/kenney_prototype_kit_animal_horse_web.glb"
+    }
+  }
+}

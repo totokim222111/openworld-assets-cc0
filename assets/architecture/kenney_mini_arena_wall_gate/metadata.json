@@ -1,0 +1,153 @@
+{
+  "asset_id": "kenney_mini_arena_wall_gate",
+  "name": "Kenney Mini Arena — Wall Gate",
+  "name_ko": "경기장·아레나 모듈 — Wall Gate",
+  "description": "Official Kenney.nl CC0 1.0 modular game-ready 3D GLB model from Mini Arena (Wall Gate). Zero attribution required.",
+  "description_ko": "Kenney.nl 공식 CC0 1.0 모듈형 게임 레디 3D GLB 에셋 (경기장·아레나 모듈 · Wall Gate).",
+  "category": "architecture",
+  "subcategory": "mini-arena",
+  "asset_tier": "A",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Netherlands (Kenney.nl Open Studio)",
+  "provider": "Kenney.nl",
+  "author": "Kenney Vleugels (Kenney.nl)",
+  "source_url": "https://kenney.nl/assets/mini-arena",
+  "original_download_url": "https://kenney.nl/assets/mini-arena",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Kenney Mini Arena — Wall Gate' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/mini-arena) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Kenney Mini Arena — Wall Gate' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/mini-arena) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 550,
+    "triangles": 322,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": false,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.5,
+        0,
+        -0.3
+      ],
+      "max": [
+        0.5,
+        1,
+        0.3
+      ],
+      "size": [
+        1,
+        1,
+        0.6
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 79.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 31,080 B (322 tris) -> WEB 12,168 B (322 tris, meshopt) / VR 10,440 B (322 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "5fedbd34c3f6f83676e9c6e9d6e3f005be1e2e1166d976aaa909ec9c5f3f9602",
+  "downloaded_at": "2026-12-28T04:22:17Z",
+  "verified_at": "2026-12-28T04:22:17Z",
+  "tags": [
+    "arena",
+    "stadium",
+    "sport",
+    "경기장",
+    "kenney",
+    "cc0",
+    "modular",
+    "game-ready",
+    "webxr",
+    "wall_gate"
+  ],
+  "preview_image": "assets/architecture/kenney_mini_arena_wall_gate/preview.png",
+  "turntable_image": "assets/architecture/kenney_mini_arena_wall_gate/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 16120,
+      "vertices": 550,
+      "triangles": 322,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4eb93ef0f1b39aa1da9fc7c98567fcc8f04f461aa011e0e573db6b9e917edd6f",
+      "repo_file": "assets/architecture/kenney_mini_arena_wall_gate/kenney_mini_arena_wall_gate_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/architecture/kenney_mini_arena_wall_gate/kenney_mini_arena_wall_gate_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 23632,
+      "vertices": 550,
+      "triangles": 322,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "fdc13d2833376d273362e6d65bb6e09f72f4d13e423f96cd6311a3b7b979edf1"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 30500,
+      "vertices": 550,
+      "triangles": 322,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "8732e8fb8fc1b206a41e1b45da9aecac50680008ac595a794d1f9b971ec494df"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 31080,
+      "vertices": 550,
+      "triangles": 322,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "5fedbd34c3f6f83676e9c6e9d6e3f005be1e2e1166d976aaa909ec9c5f3f9602"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 10440,
+      "vertices": 550,
+      "triangles": 322,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "7add45b0c9af9aa04ef895a5f4eb8d9e24972168bd4f2f6e2b05f77599559370",
+      "repo_file": "assets/architecture/kenney_mini_arena_wall_gate/kenney_mini_arena_wall_gate_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/architecture/kenney_mini_arena_wall_gate/kenney_mini_arena_wall_gate_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 12168,
+      "vertices": 550,
+      "triangles": 322,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "ce457ea73e0ab6008b3afe1b38ae91edc48940d5c966a646e23344694f26386d",
+      "repo_file": "assets/architecture/kenney_mini_arena_wall_gate/kenney_mini_arena_wall_gate_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/architecture/kenney_mini_arena_wall_gate/kenney_mini_arena_wall_gate_web.glb"
+    }
+  }
+}

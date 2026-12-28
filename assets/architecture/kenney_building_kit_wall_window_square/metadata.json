@@ -1,0 +1,154 @@
+{
+  "asset_id": "kenney_building_kit_wall_window_square",
+  "name": "Kenney Building Kit — Wall Window Square",
+  "name_ko": "모듈형 도심 빌딩 키트 — Wall Window Square",
+  "description": "Official Kenney.nl CC0 1.0 modular game-ready 3D GLB model from Building Kit (Wall Window Square). Zero attribution required.",
+  "description_ko": "Kenney.nl 공식 CC0 1.0 모듈형 게임 레디 3D GLB 에셋 (모듈형 도심 빌딩 키트 · Wall Window Square).",
+  "category": "architecture",
+  "subcategory": "building-kit",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Netherlands (Kenney.nl Open Studio)",
+  "provider": "Kenney.nl",
+  "author": "Kenney Vleugels (Kenney.nl)",
+  "source_url": "https://kenney.nl/assets/building-kit",
+  "original_download_url": "https://kenney.nl/assets/building-kit",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Kenney Building Kit — Wall Window Square' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/building-kit) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Kenney Building Kit — Wall Window Square' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/building-kit) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 116,
+    "triangles": 98,
+    "materials": 2,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.1,
+        0,
+        -1
+      ],
+      "max": [
+        0.1,
+        2.4,
+        1
+      ],
+      "size": [
+        0.2,
+        2.4,
+        2
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 8,964 B (98 tris) -> WEB 7,632 B (98 tris, meshopt) / VR 7,200 B (98 tris, 2 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "099d332de4c632cb03692140f9a4004b5d6508cea6a7e3a80268564976cc8b7e",
+  "downloaded_at": "2026-12-28T04:09:10Z",
+  "verified_at": "2026-12-28T04:09:10Z",
+  "tags": [
+    "building",
+    "modular",
+    "architecture",
+    "facade",
+    "빌딩",
+    "건축",
+    "kenney",
+    "cc0",
+    "game-ready",
+    "webxr",
+    "wall_window_square"
+  ],
+  "preview_image": "assets/architecture/kenney_building_kit_wall_window_square/preview.png",
+  "turntable_image": "assets/architecture/kenney_building_kit_wall_window_square/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 4396,
+      "vertices": 116,
+      "triangles": 98,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "dd34e65b654b5a4fb4e226978d317f5c5e63fe2e697ed1614c6c9ffee41df261",
+      "repo_file": "assets/architecture/kenney_building_kit_wall_window_square/kenney_building_kit_wall_window_square_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/architecture/kenney_building_kit_wall_window_square/kenney_building_kit_wall_window_square_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 8832,
+      "vertices": 116,
+      "triangles": 98,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "38ce4c0835785d9ee0401396c695858cc7adc6c94ff564337c5e252832affbf4"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 16272,
+      "vertices": 116,
+      "triangles": 98,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "cda9a5ea2e35f4b5264e9d3484cc6e18758b55fc407c6d210788ff830a853fc2"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 8964,
+      "vertices": 116,
+      "triangles": 98,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "099d332de4c632cb03692140f9a4004b5d6508cea6a7e3a80268564976cc8b7e"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 7200,
+      "vertices": 116,
+      "triangles": 98,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "26cf5b6ce8a6710eaa7a6accd789d1e2fc26b832ca3f9c2551034278897c0122",
+      "repo_file": "assets/architecture/kenney_building_kit_wall_window_square/kenney_building_kit_wall_window_square_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/architecture/kenney_building_kit_wall_window_square/kenney_building_kit_wall_window_square_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 7632,
+      "vertices": 116,
+      "triangles": 98,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "5850f817a218ca6628488547f8ee7fc96acb9c1a6c373d320f6a4d5d5011c911",
+      "repo_file": "assets/architecture/kenney_building_kit_wall_window_square/kenney_building_kit_wall_window_square_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/architecture/kenney_building_kit_wall_window_square/kenney_building_kit_wall_window_square_web.glb"
+    }
+  }
+}

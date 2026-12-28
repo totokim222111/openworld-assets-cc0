@@ -1,0 +1,153 @@
+{
+  "asset_id": "kenney_prototype_kit_door_sliding",
+  "name": "Kenney Prototype Kit — Door Sliding",
+  "name_ko": "레벨 프로토타이핑 블록아웃 모듈 — Door Sliding",
+  "description": "Official Kenney.nl CC0 1.0 modular game-ready 3D GLB model from Prototype Kit (Door Sliding). Zero attribution required.",
+  "description_ko": "Kenney.nl 공식 CC0 1.0 모듈형 게임 레디 3D GLB 에셋 (레벨 프로토타이핑 블록아웃 모듈 · Door Sliding).",
+  "category": "architecture",
+  "subcategory": "prototype-kit",
+  "asset_tier": "B",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Netherlands (Kenney.nl Open Studio)",
+  "provider": "Kenney.nl",
+  "author": "Kenney Vleugels (Kenney.nl)",
+  "source_url": "https://kenney.nl/assets/prototype-kit",
+  "original_download_url": "https://kenney.nl/assets/prototype-kit",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Kenney Prototype Kit — Door Sliding' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/prototype-kit) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Kenney Prototype Kit — Door Sliding' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/prototype-kit) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 144,
+    "triangles": 88,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": false,
+    "has_animation": true,
+    "bounding_box": {
+      "min": [
+        -0.175,
+        0,
+        -0.35
+      ],
+      "max": [
+        0.175,
+        0.8,
+        0.35
+      ],
+      "size": [
+        0.35,
+        0.8,
+        0.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 79.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 12,296 B (88 tris) -> WEB 8,476 B (88 tris, meshopt) / VR 8,212 B (88 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "e33e3e7177382a04818197e366091ad99bc89f9a4aada4d5db984a5580f2ebab",
+  "downloaded_at": "2026-12-28T04:27:20Z",
+  "verified_at": "2026-12-28T04:27:20Z",
+  "tags": [
+    "prototype",
+    "greybox",
+    "level-design",
+    "modular",
+    "블록아웃",
+    "kenney",
+    "cc0",
+    "game-ready",
+    "webxr",
+    "door_sliding"
+  ],
+  "preview_image": "assets/architecture/kenney_prototype_kit_door_sliding/preview.png",
+  "turntable_image": "assets/architecture/kenney_prototype_kit_door_sliding/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 7636,
+      "vertices": 144,
+      "triangles": 88,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "70b1a086d399c3b29cc8b1f7fcd18a4080aeee3d96d296061cf634558e201a99",
+      "repo_file": "assets/architecture/kenney_prototype_kit_door_sliding/kenney_prototype_kit_door_sliding_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/architecture/kenney_prototype_kit_door_sliding/kenney_prototype_kit_door_sliding_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 11540,
+      "vertices": 144,
+      "triangles": 88,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "cf754225ab0f17ab188f903971084b138fe0f76555fa06eb721de64f0f2d04a7"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 17940,
+      "vertices": 144,
+      "triangles": 88,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "0a0f006f24eca0ca3b2a6320cd59ad714c4b5a6cf6ccca9073dbc2200b9fa4e2"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 12296,
+      "vertices": 144,
+      "triangles": 88,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "e33e3e7177382a04818197e366091ad99bc89f9a4aada4d5db984a5580f2ebab"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 8212,
+      "vertices": 144,
+      "triangles": 88,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "da817b3f8b2095598fac8ba6d4afb045e2d73de1d72d87c5a2e352e787bd5a07",
+      "repo_file": "assets/architecture/kenney_prototype_kit_door_sliding/kenney_prototype_kit_door_sliding_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/architecture/kenney_prototype_kit_door_sliding/kenney_prototype_kit_door_sliding_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 8476,
+      "vertices": 144,
+      "triangles": 88,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "339cdfe34502ba1f4f7a7b74639ea8196eb38aba9d88e6c3fdb32ea3b8f1a08a",
+      "repo_file": "assets/architecture/kenney_prototype_kit_door_sliding/kenney_prototype_kit_door_sliding_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/architecture/kenney_prototype_kit_door_sliding/kenney_prototype_kit_door_sliding_web.glb"
+    }
+  }
+}

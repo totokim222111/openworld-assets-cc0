@@ -1,0 +1,153 @@
+{
+  "asset_id": "kenney_mini_arena_weapon_sword",
+  "name": "Kenney Mini Arena — Weapon Sword",
+  "name_ko": "경기장·아레나 모듈 — Weapon Sword",
+  "description": "Official Kenney.nl CC0 1.0 modular game-ready 3D GLB model from Mini Arena (Weapon Sword). Zero attribution required.",
+  "description_ko": "Kenney.nl 공식 CC0 1.0 모듈형 게임 레디 3D GLB 에셋 (경기장·아레나 모듈 · Weapon Sword).",
+  "category": "architecture",
+  "subcategory": "mini-arena",
+  "asset_tier": "A",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Netherlands (Kenney.nl Open Studio)",
+  "provider": "Kenney.nl",
+  "author": "Kenney Vleugels (Kenney.nl)",
+  "source_url": "https://kenney.nl/assets/mini-arena",
+  "original_download_url": "https://kenney.nl/assets/mini-arena",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Kenney Mini Arena — Weapon Sword' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/mini-arena) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Kenney Mini Arena — Weapon Sword' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/mini-arena) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 150,
+    "triangles": 80,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": false,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.104,
+        0,
+        -0.03
+      ],
+      "max": [
+        0.104,
+        0.501,
+        0.03
+      ],
+      "size": [
+        0.208,
+        0.501,
+        0.06
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 79.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 9,360 B (80 tris) -> WEB 6,696 B (80 tris, meshopt) / VR 6,384 B (80 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "d553970787ebdb41032141e166dc2a2e5874772df6588d53c2a95a246797414f",
+  "downloaded_at": "2026-12-28T04:22:24Z",
+  "verified_at": "2026-12-28T04:22:24Z",
+  "tags": [
+    "arena",
+    "stadium",
+    "sport",
+    "경기장",
+    "kenney",
+    "cc0",
+    "modular",
+    "game-ready",
+    "webxr",
+    "weapon_sword"
+  ],
+  "preview_image": "assets/architecture/kenney_mini_arena_weapon_sword/preview.png",
+  "turntable_image": "assets/architecture/kenney_mini_arena_weapon_sword/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 5180,
+      "vertices": 150,
+      "triangles": 80,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "15430fb6ecea2b47ce9e8a216a95345a2cb8f74e20b2883b98698f78f9032dce",
+      "repo_file": "assets/architecture/kenney_mini_arena_weapon_sword/kenney_mini_arena_weapon_sword_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/architecture/kenney_mini_arena_weapon_sword/kenney_mini_arena_weapon_sword_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 8816,
+      "vertices": 150,
+      "triangles": 80,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "16ef9ffe9405d9a11a79963ddc8c12ffbf00f0f13eb701cdc3e3b2adf620517e"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 15688,
+      "vertices": 150,
+      "triangles": 80,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "a12a97917fa1fc3d1ae0a6597f112c5f41759854dd2c3c3f765602cc8174b987"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 9360,
+      "vertices": 150,
+      "triangles": 80,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "d553970787ebdb41032141e166dc2a2e5874772df6588d53c2a95a246797414f"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 6384,
+      "vertices": 150,
+      "triangles": 80,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "d24ed270fd1271655fe401dfdf75f4c5144dba6e622bebc1697b85fa8e961d96",
+      "repo_file": "assets/architecture/kenney_mini_arena_weapon_sword/kenney_mini_arena_weapon_sword_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/architecture/kenney_mini_arena_weapon_sword/kenney_mini_arena_weapon_sword_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 6696,
+      "vertices": 150,
+      "triangles": 80,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "13ccf6e4c94e6c209f7071e13d0ce3551dcb7ae48b59c78a770a9b9982478387",
+      "repo_file": "assets/architecture/kenney_mini_arena_weapon_sword/kenney_mini_arena_weapon_sword_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/architecture/kenney_mini_arena_weapon_sword/kenney_mini_arena_weapon_sword_web.glb"
+    }
+  }
+}

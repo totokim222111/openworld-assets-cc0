@@ -1,0 +1,154 @@
+{
+  "asset_id": "kenney_building_kit_plating_wide",
+  "name": "Kenney Building Kit — Plating Wide",
+  "name_ko": "모듈형 도심 빌딩 키트 — Plating Wide",
+  "description": "Official Kenney.nl CC0 1.0 modular game-ready 3D GLB model from Building Kit (Plating Wide). Zero attribution required.",
+  "description_ko": "Kenney.nl 공식 CC0 1.0 모듈형 게임 레디 3D GLB 에셋 (모듈형 도심 빌딩 키트 · Plating Wide).",
+  "category": "architecture",
+  "subcategory": "building-kit",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Netherlands (Kenney.nl Open Studio)",
+  "provider": "Kenney.nl",
+  "author": "Kenney Vleugels (Kenney.nl)",
+  "source_url": "https://kenney.nl/assets/building-kit",
+  "original_download_url": "https://kenney.nl/assets/building-kit",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Kenney Building Kit — Plating Wide' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/building-kit) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Kenney Building Kit — Plating Wide' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/building-kit) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 216,
+    "triangles": 140,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": false,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.05,
+        0,
+        -1
+      ],
+      "max": [
+        0.05,
+        1,
+        1
+      ],
+      "size": [
+        0.1,
+        1,
+        2
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 79.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 12,492 B (140 tris) -> WEB 6,880 B (140 tris, meshopt) / VR 6,464 B (140 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "a257871403fa58c079520f3f470347ca36f77a1356248d238f0b22eb6b03c55c",
+  "downloaded_at": "2026-12-28T04:09:06Z",
+  "verified_at": "2026-12-28T04:09:06Z",
+  "tags": [
+    "building",
+    "modular",
+    "architecture",
+    "facade",
+    "빌딩",
+    "건축",
+    "kenney",
+    "cc0",
+    "game-ready",
+    "webxr",
+    "plating_wide"
+  ],
+  "preview_image": "assets/architecture/kenney_building_kit_plating_wide/preview.png",
+  "turntable_image": "assets/architecture/kenney_building_kit_plating_wide/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 7012,
+      "vertices": 216,
+      "triangles": 140,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "a5e8149200d4a32ac25f69032b2ef8a1b32b48aa658166dcec310b95e28b07c7",
+      "repo_file": "assets/architecture/kenney_building_kit_plating_wide/kenney_building_kit_plating_wide_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/architecture/kenney_building_kit_plating_wide/kenney_building_kit_plating_wide_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 11372,
+      "vertices": 216,
+      "triangles": 140,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "b40712806fdee591f79fa558e2852536456203b3f648f39e2f9c02f0fe66f449"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 18812,
+      "vertices": 216,
+      "triangles": 140,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "be05986f326d644392c18468c3d3248dc695ddd5f076386f2783e2ed75a6e4b5"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 12492,
+      "vertices": 216,
+      "triangles": 140,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "a257871403fa58c079520f3f470347ca36f77a1356248d238f0b22eb6b03c55c"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 6464,
+      "vertices": 216,
+      "triangles": 140,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "28d13296a2fa88d555f5b8e896b34b111963b9339aedec0bdac9f9f1fbff74dd",
+      "repo_file": "assets/architecture/kenney_building_kit_plating_wide/kenney_building_kit_plating_wide_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/architecture/kenney_building_kit_plating_wide/kenney_building_kit_plating_wide_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 6880,
+      "vertices": 216,
+      "triangles": 140,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "fb8ba46266632776b393e575426e822158e1849d478dbbd14813e51d4a663a1d",
+      "repo_file": "assets/architecture/kenney_building_kit_plating_wide/kenney_building_kit_plating_wide_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/architecture/kenney_building_kit_plating_wide/kenney_building_kit_plating_wide_web.glb"
+    }
+  }
+}

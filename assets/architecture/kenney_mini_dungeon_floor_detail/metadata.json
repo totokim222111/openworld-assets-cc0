@@ -1,0 +1,155 @@
+{
+  "asset_id": "kenney_mini_dungeon_floor_detail",
+  "name": "Kenney Mini Dungeon — Floor Detail",
+  "name_ko": "던전·지하통로 모듈 — Floor Detail",
+  "description": "Official Kenney.nl CC0 1.0 modular game-ready 3D GLB model from Mini Dungeon (Floor Detail). Zero attribution required.",
+  "description_ko": "Kenney.nl 공식 CC0 1.0 모듈형 게임 레디 3D GLB 에셋 (던전·지하통로 모듈 · Floor Detail).",
+  "category": "architecture",
+  "subcategory": "mini-dungeon",
+  "asset_tier": "A",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Netherlands (Kenney.nl Open Studio)",
+  "provider": "Kenney.nl",
+  "author": "Kenney Vleugels (Kenney.nl)",
+  "source_url": "https://kenney.nl/assets/mini-dungeon",
+  "original_download_url": "https://kenney.nl/assets/mini-dungeon",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Kenney Mini Dungeon — Floor Detail' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/mini-dungeon) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Kenney Mini Dungeon — Floor Detail' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/mini-dungeon) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 204,
+    "triangles": 102,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": false,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.5,
+        0,
+        -0.5
+      ],
+      "max": [
+        0.5,
+        0.05,
+        0.5
+      ],
+      "size": [
+        1,
+        0.05,
+        1
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 79.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 11,924 B (102 tris) -> WEB 7,576 B (102 tris, meshopt) / VR 7,444 B (102 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "409aab1270ed18fe541387fa9a9f0f8ad29dfe1f25ce719a52712116408683b5",
+  "downloaded_at": "2026-12-28T04:15:21Z",
+  "verified_at": "2026-12-28T04:15:21Z",
+  "tags": [
+    "dungeon",
+    "underground",
+    "corridor",
+    "medieval",
+    "던전",
+    "지하공간",
+    "kenney",
+    "cc0",
+    "modular",
+    "game-ready",
+    "webxr",
+    "floor_detail"
+  ],
+  "preview_image": "assets/architecture/kenney_mini_dungeon_floor_detail/preview.png",
+  "turntable_image": "assets/architecture/kenney_mini_dungeon_floor_detail/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 6484,
+      "vertices": 204,
+      "triangles": 102,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "49cba69287fc96b634686debfe68466e42cfc01ec9edc6787e3b540183603451",
+      "repo_file": "assets/architecture/kenney_mini_dungeon_floor_detail/kenney_mini_dungeon_floor_detail_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/architecture/kenney_mini_dungeon_floor_detail/kenney_mini_dungeon_floor_detail_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 10568,
+      "vertices": 204,
+      "triangles": 102,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "5b1cf26127b292a113a0043d807b3414e276c48911d1253e5917a157e0d61719"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 19080,
+      "vertices": 204,
+      "triangles": 102,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "e18551397b1ef0be6aa3fcee839095e563dae5f1b41abe4ef939b3fd87f5ebe9"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 11924,
+      "vertices": 204,
+      "triangles": 102,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "409aab1270ed18fe541387fa9a9f0f8ad29dfe1f25ce719a52712116408683b5"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 7444,
+      "vertices": 204,
+      "triangles": 102,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "dea1c0753783295f49ad14cd814cf975d68cc3ab072a785b7855ed17eb8a3bf9",
+      "repo_file": "assets/architecture/kenney_mini_dungeon_floor_detail/kenney_mini_dungeon_floor_detail_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/architecture/kenney_mini_dungeon_floor_detail/kenney_mini_dungeon_floor_detail_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 7576,
+      "vertices": 204,
+      "triangles": 102,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "66df6493b39ab396f20a251fa2b51cd6c3fce6859b4440c13f2ad1ec09e7a8f7",
+      "repo_file": "assets/architecture/kenney_mini_dungeon_floor_detail/kenney_mini_dungeon_floor_detail_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/architecture/kenney_mini_dungeon_floor_detail/kenney_mini_dungeon_floor_detail_web.glb"
+    }
+  }
+}

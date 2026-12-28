@@ -1,0 +1,155 @@
+{
+  "asset_id": "kenney_mini_dungeon_potion",
+  "name": "Kenney Mini Dungeon — Potion",
+  "name_ko": "던전·지하통로 모듈 — Potion",
+  "description": "Official Kenney.nl CC0 1.0 modular game-ready 3D GLB model from Mini Dungeon (Potion). Zero attribution required.",
+  "description_ko": "Kenney.nl 공식 CC0 1.0 모듈형 게임 레디 3D GLB 에셋 (던전·지하통로 모듈 · Potion).",
+  "category": "architecture",
+  "subcategory": "mini-dungeon",
+  "asset_tier": "A",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Netherlands (Kenney.nl Open Studio)",
+  "provider": "Kenney.nl",
+  "author": "Kenney Vleugels (Kenney.nl)",
+  "source_url": "https://kenney.nl/assets/mini-dungeon",
+  "original_download_url": "https://kenney.nl/assets/mini-dungeon",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Kenney Mini Dungeon — Potion' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/mini-dungeon) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Kenney Mini Dungeon — Potion' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/mini-dungeon) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 224,
+    "triangles": 120,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": false,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.164,
+        0,
+        -0.164
+      ],
+      "max": [
+        0.164,
+        0.4021,
+        0.164
+      ],
+      "size": [
+        0.328,
+        0.4021,
+        0.328
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 79.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 12,860 B (120 tris) -> WEB 7,984 B (120 tris, meshopt) / VR 7,852 B (120 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "7c2718bdf15517da87032cb3dfe26c9f47c9235dbd278e6704d81b89f92ea61f",
+  "downloaded_at": "2026-12-28T04:15:20Z",
+  "verified_at": "2026-12-28T04:15:20Z",
+  "tags": [
+    "dungeon",
+    "underground",
+    "corridor",
+    "medieval",
+    "던전",
+    "지하공간",
+    "kenney",
+    "cc0",
+    "modular",
+    "game-ready",
+    "webxr",
+    "potion"
+  ],
+  "preview_image": "assets/architecture/kenney_mini_dungeon_potion/preview.png",
+  "turntable_image": "assets/architecture/kenney_mini_dungeon_potion/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 7120,
+      "vertices": 224,
+      "triangles": 120,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "40b790682af815e8753068aa292636941f70a51b511211acb4de9e32488f289b",
+      "repo_file": "assets/architecture/kenney_mini_dungeon_potion/kenney_mini_dungeon_potion_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/architecture/kenney_mini_dungeon_potion/kenney_mini_dungeon_potion_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 11300,
+      "vertices": 224,
+      "triangles": 120,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "45e901947039ac119e39eee131a31b491c0cff262c75994514671bf469f19497"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 19812,
+      "vertices": 224,
+      "triangles": 120,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "72c860d0b791dc4e9ce85f133abecfe2c4e9722dfa9621e19f4bca848f929000"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 12860,
+      "vertices": 224,
+      "triangles": 120,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "7c2718bdf15517da87032cb3dfe26c9f47c9235dbd278e6704d81b89f92ea61f"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 7852,
+      "vertices": 224,
+      "triangles": 120,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "9f00eba5a7fdeb5dfc7265744e5f6d07f0493bbf26f59840d335ca6ab4151970",
+      "repo_file": "assets/architecture/kenney_mini_dungeon_potion/kenney_mini_dungeon_potion_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/architecture/kenney_mini_dungeon_potion/kenney_mini_dungeon_potion_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 7984,
+      "vertices": 224,
+      "triangles": 120,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "2d632d9fe439de4d161dc06719208d9adbf6564fb41e044de71decbf17ec9c2a",
+      "repo_file": "assets/architecture/kenney_mini_dungeon_potion/kenney_mini_dungeon_potion_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/architecture/kenney_mini_dungeon_potion/kenney_mini_dungeon_potion_web.glb"
+    }
+  }
+}

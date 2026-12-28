@@ -1,0 +1,149 @@
+{
+  "asset_id": "oga_open_3d_walls_props",
+  "name": "3d walls props (OpenGameArt CC0 1.0)",
+  "name_ko": "3d walls props (OpenGameArt 건축)",
+  "description": "Verified CC0 1.0 3D game asset by DeadKir on OpenGameArt.org.",
+  "description_ko": "OpenGameArt.org 공개 CC0 1.0 3D 에셋 (건축, 제작: DeadKir).",
+  "category": "architecture",
+  "subcategory": "opengameart_open",
+  "asset_tier": "A",
+  "country": "INTL",
+  "region": "Global",
+  "location": "",
+  "provider": "OpenGameArt.org (CC0 / CC BY Contributors)",
+  "author": "DeadKir",
+  "source_url": "https://opengameart.org/content/3d-walls-props",
+  "original_download_url": "https://opengameart.org/sites/default/files/labyrinth.zip",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'3d walls props (OpenGameArt CC0 1.0)' by DeadKir via OpenGameArt.org (CC0 / CC BY Contributors) (https://opengameart.org/content/3d-walls-props) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'3d walls props (OpenGameArt CC0 1.0)' by DeadKir via OpenGameArt.org (CC0 / CC BY Contributors) (https://opengameart.org/content/3d-walls-props) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "ZIP",
+    "vertices": 10044,
+    "triangles": 12189,
+    "materials": 13,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -16.5446,
+        0,
+        -9.1438
+      ],
+      "max": [
+        16.5446,
+        6.1403,
+        9.1438
+      ],
+      "size": [
+        33.0892,
+        6.1403,
+        18.2875
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 3,333,131 B (12,189 tris) -> WEB 784,636 B (12,185 tris, meshopt) / VR 623,612 B (12,189 tris, 10 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "dcebb9e44cb7d42513ac50b32e71464942ce5d34aff2c864ff5b4208fae6c9f1",
+  "downloaded_at": "2026-12-28T04:29:20Z",
+  "verified_at": "2026-12-28T04:29:20Z",
+  "tags": [
+    "opengameart",
+    "cc0-1.0",
+    "game-ready",
+    "architecture",
+    "건축",
+    "3d_walls_props"
+  ],
+  "preview_image": "assets/architecture/oga_open_3d_walls_props/preview.png",
+  "turntable_image": "assets/architecture/oga_open_3d_walls_props/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 128700,
+      "vertices": 4562,
+      "triangles": 3023,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "a68a23b4fd52e9b549fef3f76e71a03fcf72a58c527dcb7e05a429b04c270606",
+      "repo_file": "assets/architecture/oga_open_3d_walls_props/oga_open_3d_walls_props_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/architecture/oga_open_3d_walls_props/oga_open_3d_walls_props_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1006808,
+      "vertices": 10036,
+      "triangles": 12185,
+      "draw_calls": 45,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "e0448617cf276393b0bbcba4a8c6c18a10865c6bdd4ac7de44c799f6dc70aa8e"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1848228,
+      "vertices": 10036,
+      "triangles": 12185,
+      "draw_calls": 45,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "d0253ed78cca1f6ac5596395425d5fa70f84c0b06d3992e5252249247940d466"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 3333131,
+      "vertices": 10044,
+      "triangles": 12189,
+      "draw_calls": 47,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "dcebb9e44cb7d42513ac50b32e71464942ce5d34aff2c864ff5b4208fae6c9f1"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 623612,
+      "vertices": 10044,
+      "triangles": 12189,
+      "draw_calls": 10,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "b45e6c0c218510b7af7cebb09efd1129b9d39ef13a4bfe55d9cd0a6ebbcfe5e6",
+      "repo_file": "assets/architecture/oga_open_3d_walls_props/oga_open_3d_walls_props_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/architecture/oga_open_3d_walls_props/oga_open_3d_walls_props_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 784636,
+      "vertices": 10036,
+      "triangles": 12185,
+      "draw_calls": 45,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "4986f3f1893d7180417746311f13ee25b4700dd25319a49fcd0a5183e7b3d7e5",
+      "repo_file": "assets/architecture/oga_open_3d_walls_props/oga_open_3d_walls_props_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/architecture/oga_open_3d_walls_props/oga_open_3d_walls_props_web.glb"
+    }
+  }
+}

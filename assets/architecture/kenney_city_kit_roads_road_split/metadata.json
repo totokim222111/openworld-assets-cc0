@@ -1,0 +1,156 @@
+{
+  "asset_id": "kenney_city_kit_roads_road_split",
+  "name": "Kenney City Kit Roads — Road Split",
+  "name_ko": "도시 도로·교차로 모듈 — Road Split",
+  "description": "Official Kenney.nl CC0 1.0 modular game-ready 3D GLB model from City Kit Roads (Road Split). Zero attribution required.",
+  "description_ko": "Kenney.nl 공식 CC0 1.0 모듈형 게임 레디 3D GLB 에셋 (도시 도로·교차로 모듈 · Road Split).",
+  "category": "architecture",
+  "subcategory": "city-kit-roads",
+  "asset_tier": "A",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Netherlands (Kenney.nl Open Studio)",
+  "provider": "Kenney.nl",
+  "author": "Kenney Vleugels (Kenney.nl)",
+  "source_url": "https://kenney.nl/assets/city-kit-roads",
+  "original_download_url": "https://kenney.nl/assets/city-kit-roads",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Kenney City Kit Roads — Road Split' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/city-kit-roads) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Kenney City Kit Roads — Road Split' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/city-kit-roads) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 1110,
+    "triangles": 862,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": false,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.5,
+        0,
+        -1
+      ],
+      "max": [
+        0.5,
+        0.02,
+        1
+      ],
+      "size": [
+        1,
+        0.02,
+        2
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 79.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 60,128 B (862 tris) -> WEB 13,364 B (862 tris, meshopt) / VR 13,232 B (862 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "4ef637bb724062d2165f3a288254117ae8e2d88f301a84578a2f21ab57de5542",
+  "downloaded_at": "2026-12-28T04:06:38Z",
+  "verified_at": "2026-12-28T04:06:38Z",
+  "tags": [
+    "road",
+    "street",
+    "bridge",
+    "highway",
+    "urban",
+    "도로",
+    "거리",
+    "kenney",
+    "cc0",
+    "modular",
+    "game-ready",
+    "webxr",
+    "road_split"
+  ],
+  "preview_image": "assets/architecture/kenney_city_kit_roads_road_split/preview.png",
+  "turntable_image": "assets/architecture/kenney_city_kit_roads_road_split/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 32788,
+      "vertices": 1110,
+      "triangles": 862,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "e8d1dafb6607bf100a0492feb08d2616bb22ceb564761e7f21cac25c8a5ea623",
+      "repo_file": "assets/architecture/kenney_city_kit_roads_road_split/kenney_city_kit_roads_road_split_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/architecture/kenney_city_kit_roads_road_split/kenney_city_kit_roads_road_split_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 44592,
+      "vertices": 1110,
+      "triangles": 862,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "39c6e9964ce9fde2f9c8f02fcc38cf61d7ac8675c0a820ade0094a759dcc114a"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 53520,
+      "vertices": 1110,
+      "triangles": 862,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "f7e021abf70c3994cbaa063e936ce8ef2cc151df066e4f06d9636a0f85804576"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 60128,
+      "vertices": 1110,
+      "triangles": 862,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "4ef637bb724062d2165f3a288254117ae8e2d88f301a84578a2f21ab57de5542"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 13232,
+      "vertices": 1110,
+      "triangles": 862,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "fb67ab5db2456ca0577e615e95e5da17b90ebf0f2d7d144ce7044c6741cbcbc5",
+      "repo_file": "assets/architecture/kenney_city_kit_roads_road_split/kenney_city_kit_roads_road_split_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/architecture/kenney_city_kit_roads_road_split/kenney_city_kit_roads_road_split_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 13364,
+      "vertices": 1110,
+      "triangles": 862,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "3706f9a80134aa6dc0f075b6d314f6ccb6eadc6ec7110e05ba21808df7df2635",
+      "repo_file": "assets/architecture/kenney_city_kit_roads_road_split/kenney_city_kit_roads_road_split_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/architecture/kenney_city_kit_roads_road_split/kenney_city_kit_roads_road_split_web.glb"
+    }
+  }
+}

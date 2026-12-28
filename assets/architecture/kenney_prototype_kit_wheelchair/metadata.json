@@ -1,0 +1,153 @@
+{
+  "asset_id": "kenney_prototype_kit_wheelchair",
+  "name": "Kenney Prototype Kit — Wheelchair",
+  "name_ko": "레벨 프로토타이핑 블록아웃 모듈 — Wheelchair",
+  "description": "Official Kenney.nl CC0 1.0 modular game-ready 3D GLB model from Prototype Kit (Wheelchair). Zero attribution required.",
+  "description_ko": "Kenney.nl 공식 CC0 1.0 모듈형 게임 레디 3D GLB 에셋 (레벨 프로토타이핑 블록아웃 모듈 · Wheelchair).",
+  "category": "architecture",
+  "subcategory": "prototype-kit",
+  "asset_tier": "B",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Netherlands (Kenney.nl Open Studio)",
+  "provider": "Kenney.nl",
+  "author": "Kenney Vleugels (Kenney.nl)",
+  "source_url": "https://kenney.nl/assets/prototype-kit",
+  "original_download_url": "https://kenney.nl/assets/prototype-kit",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Kenney Prototype Kit — Wheelchair' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/prototype-kit) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Kenney Prototype Kit — Wheelchair' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/prototype-kit) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 460,
+    "triangles": 296,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": false,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.2458,
+        0,
+        -0.225
+      ],
+      "max": [
+        0.2458,
+        0.5,
+        0.225
+      ],
+      "size": [
+        0.4915,
+        0.5,
+        0.45
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 79.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 27,688 B (296 tris) -> WEB 12,800 B (296 tris, meshopt) / VR 9,548 B (296 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "1636d5e6ecc440f8527feec34a081ff82d26fcc302f0f168cd655df437a1b6b8",
+  "downloaded_at": "2026-12-28T04:27:04Z",
+  "verified_at": "2026-12-28T04:27:04Z",
+  "tags": [
+    "prototype",
+    "greybox",
+    "level-design",
+    "modular",
+    "블록아웃",
+    "kenney",
+    "cc0",
+    "game-ready",
+    "webxr",
+    "wheelchair"
+  ],
+  "preview_image": "assets/architecture/kenney_prototype_kit_wheelchair/preview.png",
+  "turntable_image": "assets/architecture/kenney_prototype_kit_wheelchair/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 13860,
+      "vertices": 460,
+      "triangles": 296,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "0a250510e3a43ac97d9b19490fdb649934f702e87f306df4b635dc4d8ea7beb7",
+      "repo_file": "assets/architecture/kenney_prototype_kit_wheelchair/kenney_prototype_kit_wheelchair_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/architecture/kenney_prototype_kit_wheelchair/kenney_prototype_kit_wheelchair_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 21420,
+      "vertices": 460,
+      "triangles": 296,
+      "draw_calls": 3,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "1ccd879597a87f0733b91caa71ef3bea316344a8f5ab92134a63c58603879687"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 27820,
+      "vertices": 460,
+      "triangles": 296,
+      "draw_calls": 3,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "e3662770b6e3502a2ff1d1df49b82444a99d17518c71ff398de712fd60760e38"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 27688,
+      "vertices": 460,
+      "triangles": 296,
+      "draw_calls": 3,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "1636d5e6ecc440f8527feec34a081ff82d26fcc302f0f168cd655df437a1b6b8"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 9548,
+      "vertices": 460,
+      "triangles": 296,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "e3bc48026e20aada82332bb36f1d13d68b65d69db56ebebd8620f1ce30070055",
+      "repo_file": "assets/architecture/kenney_prototype_kit_wheelchair/kenney_prototype_kit_wheelchair_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/architecture/kenney_prototype_kit_wheelchair/kenney_prototype_kit_wheelchair_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 12800,
+      "vertices": 460,
+      "triangles": 296,
+      "draw_calls": 3,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "26b4a63d9b206bf5bd562fac1071f75c96db1043a095156e2c0edba7bd963e64",
+      "repo_file": "assets/architecture/kenney_prototype_kit_wheelchair/kenney_prototype_kit_wheelchair_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/architecture/kenney_prototype_kit_wheelchair/kenney_prototype_kit_wheelchair_web.glb"
+    }
+  }
+}

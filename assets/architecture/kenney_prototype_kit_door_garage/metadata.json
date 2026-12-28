@@ -1,0 +1,153 @@
+{
+  "asset_id": "kenney_prototype_kit_door_garage",
+  "name": "Kenney Prototype Kit — Door Garage",
+  "name_ko": "레벨 프로토타이핑 블록아웃 모듈 — Door Garage",
+  "description": "Official Kenney.nl CC0 1.0 modular game-ready 3D GLB model from Prototype Kit (Door Garage). Zero attribution required.",
+  "description_ko": "Kenney.nl 공식 CC0 1.0 모듈형 게임 레디 3D GLB 에셋 (레벨 프로토타이핑 블록아웃 모듈 · Door Garage).",
+  "category": "architecture",
+  "subcategory": "prototype-kit",
+  "asset_tier": "B",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Netherlands (Kenney.nl Open Studio)",
+  "provider": "Kenney.nl",
+  "author": "Kenney Vleugels (Kenney.nl)",
+  "source_url": "https://kenney.nl/assets/prototype-kit",
+  "original_download_url": "https://kenney.nl/assets/prototype-kit",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Kenney Prototype Kit — Door Garage' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/prototype-kit) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Kenney Prototype Kit — Door Garage' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/prototype-kit) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 144,
+    "triangles": 88,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": false,
+    "has_animation": true,
+    "bounding_box": {
+      "min": [
+        -0.175,
+        0,
+        -0.55
+      ],
+      "max": [
+        0.175,
+        0.8,
+        0.55
+      ],
+      "size": [
+        0.35,
+        0.8,
+        1.1
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 79.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 16,020 B (88 tris) -> WEB 10,116 B (88 tris, meshopt) / VR 9,852 B (88 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "20aea62c6707897482060629ecbe369c4d403efac631391bf3dd17c2baf22339",
+  "downloaded_at": "2026-12-28T04:27:12Z",
+  "verified_at": "2026-12-28T04:27:12Z",
+  "tags": [
+    "prototype",
+    "greybox",
+    "level-design",
+    "modular",
+    "블록아웃",
+    "kenney",
+    "cc0",
+    "game-ready",
+    "webxr",
+    "door_garage"
+  ],
+  "preview_image": "assets/architecture/kenney_prototype_kit_door_garage/preview.png",
+  "turntable_image": "assets/architecture/kenney_prototype_kit_door_garage/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 9996,
+      "vertices": 144,
+      "triangles": 88,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "3393771420aa3ea051ff4b3692b49ca863785837f9b6f1edc74f769d30487b0f",
+      "repo_file": "assets/architecture/kenney_prototype_kit_door_garage/kenney_prototype_kit_door_garage_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/architecture/kenney_prototype_kit_door_garage/kenney_prototype_kit_door_garage_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 13900,
+      "vertices": 144,
+      "triangles": 88,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "d2001073e0685c76bf2e91d09f977954a538afc5cc3625487e93d67a6ba2d36d"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 20296,
+      "vertices": 144,
+      "triangles": 88,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "5e0cd89c30bd63c62a91d46e143dd82f7917184ce8376f25fa75e3847e3d68fd"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 16020,
+      "vertices": 144,
+      "triangles": 88,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "20aea62c6707897482060629ecbe369c4d403efac631391bf3dd17c2baf22339"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 9852,
+      "vertices": 144,
+      "triangles": 88,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "2b1ae74f2fc0eb6f1dc668042bc2e0045a4e46df2eec6d481e0ee0f8ca78bf83",
+      "repo_file": "assets/architecture/kenney_prototype_kit_door_garage/kenney_prototype_kit_door_garage_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/architecture/kenney_prototype_kit_door_garage/kenney_prototype_kit_door_garage_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 10116,
+      "vertices": 144,
+      "triangles": 88,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "7c7afdca2e0523dc66f5ae8f7f3e250cb278477c82466a08e6d4b943f83198af",
+      "repo_file": "assets/architecture/kenney_prototype_kit_door_garage/kenney_prototype_kit_door_garage_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/architecture/kenney_prototype_kit_door_garage/kenney_prototype_kit_door_garage_web.glb"
+    }
+  }
+}

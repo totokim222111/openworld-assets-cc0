@@ -1,0 +1,153 @@
+{
+  "asset_id": "kenney_prototype_kit_wall_doorway",
+  "name": "Kenney Prototype Kit — Wall Doorway",
+  "name_ko": "레벨 프로토타이핑 블록아웃 모듈 — Wall Doorway",
+  "description": "Official Kenney.nl CC0 1.0 modular game-ready 3D GLB model from Prototype Kit (Wall Doorway). Zero attribution required.",
+  "description_ko": "Kenney.nl 공식 CC0 1.0 모듈형 게임 레디 3D GLB 에셋 (레벨 프로토타이핑 블록아웃 모듈 · Wall Doorway).",
+  "category": "architecture",
+  "subcategory": "prototype-kit",
+  "asset_tier": "B",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Netherlands (Kenney.nl Open Studio)",
+  "provider": "Kenney.nl",
+  "author": "Kenney Vleugels (Kenney.nl)",
+  "source_url": "https://kenney.nl/assets/prototype-kit",
+  "original_download_url": "https://kenney.nl/assets/prototype-kit",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Kenney Prototype Kit — Wall Doorway' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/prototype-kit) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Kenney Prototype Kit — Wall Doorway' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/prototype-kit) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 240,
+    "triangles": 152,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": false,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.15,
+        0,
+        -0.5
+      ],
+      "max": [
+        0.15,
+        1,
+        0.5
+      ],
+      "size": [
+        0.3,
+        1,
+        1
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 79.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 13,676 B (152 tris) -> WEB 7,064 B (152 tris, meshopt) / VR 6,756 B (152 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "cdacdad8f88b71134cec154d44882e9996e129f61bbf2995e88e37db64f20f50",
+  "downloaded_at": "2026-12-28T04:27:18Z",
+  "verified_at": "2026-12-28T04:27:18Z",
+  "tags": [
+    "prototype",
+    "greybox",
+    "level-design",
+    "modular",
+    "블록아웃",
+    "kenney",
+    "cc0",
+    "game-ready",
+    "webxr",
+    "wall_doorway"
+  ],
+  "preview_image": "assets/architecture/kenney_prototype_kit_wall_doorway/preview.png",
+  "turntable_image": "assets/architecture/kenney_prototype_kit_wall_doorway/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 7664,
+      "vertices": 240,
+      "triangles": 152,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4fa0116ddf6a6f383c04944fadcfd99f10a2f0437bff60985ed51f85a341d675",
+      "repo_file": "assets/architecture/kenney_prototype_kit_wall_doorway/kenney_prototype_kit_wall_doorway_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/architecture/kenney_prototype_kit_wall_doorway/kenney_prototype_kit_wall_doorway_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 11880,
+      "vertices": 240,
+      "triangles": 152,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "3dbbcafc079aedc26552cc370a9d118d2a600ab82baac6d7f8b32f3ad7525ad2"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 18276,
+      "vertices": 240,
+      "triangles": 152,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "90d490689082acd66fd31b3eafcd51c39fb31297475aa658e4f714efff4c7c32"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 13676,
+      "vertices": 240,
+      "triangles": 152,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "cdacdad8f88b71134cec154d44882e9996e129f61bbf2995e88e37db64f20f50"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 6756,
+      "vertices": 240,
+      "triangles": 152,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "9fd5ca633fe720663e9052d93b4d38ecb91c23242efd32f1cf8532f9749b3cc1",
+      "repo_file": "assets/architecture/kenney_prototype_kit_wall_doorway/kenney_prototype_kit_wall_doorway_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/architecture/kenney_prototype_kit_wall_doorway/kenney_prototype_kit_wall_doorway_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 7064,
+      "vertices": 240,
+      "triangles": 152,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "c3d073fcd1300e88bf69efdedbecd27ee7b5179a5067981aeaf9c40244f14472",
+      "repo_file": "assets/architecture/kenney_prototype_kit_wall_doorway/kenney_prototype_kit_wall_doorway_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/architecture/kenney_prototype_kit_wall_doorway/kenney_prototype_kit_wall_doorway_web.glb"
+    }
+  }
+}

@@ -1,0 +1,153 @@
+{
+  "asset_id": "kenney_mini_arena_weapon_rack",
+  "name": "Kenney Mini Arena — Weapon Rack",
+  "name_ko": "경기장·아레나 모듈 — Weapon Rack",
+  "description": "Official Kenney.nl CC0 1.0 modular game-ready 3D GLB model from Mini Arena (Weapon Rack). Zero attribution required.",
+  "description_ko": "Kenney.nl 공식 CC0 1.0 모듈형 게임 레디 3D GLB 에셋 (경기장·아레나 모듈 · Weapon Rack).",
+  "category": "architecture",
+  "subcategory": "mini-arena",
+  "asset_tier": "A",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Netherlands (Kenney.nl Open Studio)",
+  "provider": "Kenney.nl",
+  "author": "Kenney Vleugels (Kenney.nl)",
+  "source_url": "https://kenney.nl/assets/mini-arena",
+  "original_download_url": "https://kenney.nl/assets/mini-arena",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Kenney Mini Arena — Weapon Rack' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/mini-arena) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Kenney Mini Arena — Weapon Rack' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/mini-arena) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 344,
+    "triangles": 212,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": false,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.36,
+        0,
+        -0.15
+      ],
+      "max": [
+        0.36,
+        0.4667,
+        0.15
+      ],
+      "size": [
+        0.72,
+        0.4667,
+        0.3
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 79.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 20,072 B (212 tris) -> WEB 9,724 B (212 tris, meshopt) / VR 8,052 B (212 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "315d16126396f720152e7d7878747a8887ca3d80e78ffa5e3364aeb9cf6dba9b",
+  "downloaded_at": "2026-12-28T04:22:19Z",
+  "verified_at": "2026-12-28T04:22:19Z",
+  "tags": [
+    "arena",
+    "stadium",
+    "sport",
+    "경기장",
+    "kenney",
+    "cc0",
+    "modular",
+    "game-ready",
+    "webxr",
+    "weapon_rack"
+  ],
+  "preview_image": "assets/architecture/kenney_mini_arena_weapon_rack/preview.png",
+  "turntable_image": "assets/architecture/kenney_mini_arena_weapon_rack/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10588,
+      "vertices": 344,
+      "triangles": 212,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "0488c1fe34fe54564953354056b8bd85b7f676e86d505b0e69781c332186468c",
+      "repo_file": "assets/architecture/kenney_mini_arena_weapon_rack/kenney_mini_arena_weapon_rack_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/architecture/kenney_mini_arena_weapon_rack/kenney_mini_arena_weapon_rack_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 16068,
+      "vertices": 344,
+      "triangles": 212,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "fc242dbde0d4da3d0a48e6ca8ff06f1f8801a32f1e4c2a1351e1de6b12550fbf"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 22936,
+      "vertices": 344,
+      "triangles": 212,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "6beff566719a78655ce4d2e6d00c246e39df9c19f93ab8ac6cfaaaef7f6b7a67"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 20072,
+      "vertices": 344,
+      "triangles": 212,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "315d16126396f720152e7d7878747a8887ca3d80e78ffa5e3364aeb9cf6dba9b"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 8052,
+      "vertices": 344,
+      "triangles": 212,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "957a4acd17919f516110f9a82131269a2cbdb298bac93fad3545dbc23fddcdd7",
+      "repo_file": "assets/architecture/kenney_mini_arena_weapon_rack/kenney_mini_arena_weapon_rack_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/architecture/kenney_mini_arena_weapon_rack/kenney_mini_arena_weapon_rack_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 9724,
+      "vertices": 344,
+      "triangles": 212,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "a9b74f83bf21958a9ea1b095bbcec2ccdb248266c6aea6c0ac17f649a2b373f5",
+      "repo_file": "assets/architecture/kenney_mini_arena_weapon_rack/kenney_mini_arena_weapon_rack_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/architecture/kenney_mini_arena_weapon_rack/kenney_mini_arena_weapon_rack_web.glb"
+    }
+  }
+}

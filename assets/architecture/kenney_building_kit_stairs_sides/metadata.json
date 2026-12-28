@@ -1,0 +1,154 @@
+{
+  "asset_id": "kenney_building_kit_stairs_sides",
+  "name": "Kenney Building Kit — Stairs Sides",
+  "name_ko": "모듈형 도심 빌딩 키트 — Stairs Sides",
+  "description": "Official Kenney.nl CC0 1.0 modular game-ready 3D GLB model from Building Kit (Stairs Sides). Zero attribution required.",
+  "description_ko": "Kenney.nl 공식 CC0 1.0 모듈형 게임 레디 3D GLB 에셋 (모듈형 도심 빌딩 키트 · Stairs Sides).",
+  "category": "architecture",
+  "subcategory": "building-kit",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Netherlands (Kenney.nl Open Studio)",
+  "provider": "Kenney.nl",
+  "author": "Kenney Vleugels (Kenney.nl)",
+  "source_url": "https://kenney.nl/assets/building-kit",
+  "original_download_url": "https://kenney.nl/assets/building-kit",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Kenney Building Kit — Stairs Sides' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/building-kit) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Kenney Building Kit — Stairs Sides' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/building-kit) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 288,
+    "triangles": 152,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": false,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.75,
+        0,
+        -2
+      ],
+      "max": [
+        0.75,
+        2.55,
+        2
+      ],
+      "size": [
+        1.5,
+        2.55,
+        4
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 79.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 18,268 B (152 tris) -> WEB 8,716 B (124 tris, meshopt) / VR 7,300 B (152 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "dfcc73a19a4e60cf7b5233c49132718c78bf5fe89432a4b75a16dd979a0cf977",
+  "downloaded_at": "2026-12-28T04:08:56Z",
+  "verified_at": "2026-12-28T04:08:56Z",
+  "tags": [
+    "building",
+    "modular",
+    "architecture",
+    "facade",
+    "빌딩",
+    "건축",
+    "kenney",
+    "cc0",
+    "game-ready",
+    "webxr",
+    "stairs_sides"
+  ],
+  "preview_image": "assets/architecture/kenney_building_kit_stairs_sides/preview.png",
+  "turntable_image": "assets/architecture/kenney_building_kit_stairs_sides/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 8820,
+      "vertices": 288,
+      "triangles": 152,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4c8f0cb8021833b09bdca7915edec44c3d137e7aec1290c9ff1a65f71abc2342",
+      "repo_file": "assets/architecture/kenney_building_kit_stairs_sides/kenney_building_kit_stairs_sides_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/architecture/kenney_building_kit_stairs_sides/kenney_building_kit_stairs_sides_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 12844,
+      "vertices": 240,
+      "triangles": 124,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "630bd3c27c847ea517bccbdc289e3d3fa273e5bbbda9c52020483d800cfb1b79"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 20280,
+      "vertices": 240,
+      "triangles": 124,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "cc95f8f97d18a2c2d5117b396b34afcf9b0a904f54a80e2d81071cc347ed1b2a"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 18268,
+      "vertices": 288,
+      "triangles": 152,
+      "draw_calls": 3,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "dfcc73a19a4e60cf7b5233c49132718c78bf5fe89432a4b75a16dd979a0cf977"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 7300,
+      "vertices": 288,
+      "triangles": 152,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "b3b8e2edd78b77617ec76a0951db46df81554991871c46cb0af32488ff3c7098",
+      "repo_file": "assets/architecture/kenney_building_kit_stairs_sides/kenney_building_kit_stairs_sides_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/architecture/kenney_building_kit_stairs_sides/kenney_building_kit_stairs_sides_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 8716,
+      "vertices": 240,
+      "triangles": 124,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "264ddb77d1cb8fadae60b5b8e9eddd2d456f50cf91110f5d37d6e689669c2aa3",
+      "repo_file": "assets/architecture/kenney_building_kit_stairs_sides/kenney_building_kit_stairs_sides_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/architecture/kenney_building_kit_stairs_sides/kenney_building_kit_stairs_sides_web.glb"
+    }
+  }
+}

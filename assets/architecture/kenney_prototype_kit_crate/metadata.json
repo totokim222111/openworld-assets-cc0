@@ -1,0 +1,153 @@
+{
+  "asset_id": "kenney_prototype_kit_crate",
+  "name": "Kenney Prototype Kit — Crate",
+  "name_ko": "레벨 프로토타이핑 블록아웃 모듈 — Crate",
+  "description": "Official Kenney.nl CC0 1.0 modular game-ready 3D GLB model from Prototype Kit (Crate). Zero attribution required.",
+  "description_ko": "Kenney.nl 공식 CC0 1.0 모듈형 게임 레디 3D GLB 에셋 (레벨 프로토타이핑 블록아웃 모듈 · Crate).",
+  "category": "architecture",
+  "subcategory": "prototype-kit",
+  "asset_tier": "B",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Netherlands (Kenney.nl Open Studio)",
+  "provider": "Kenney.nl",
+  "author": "Kenney Vleugels (Kenney.nl)",
+  "source_url": "https://kenney.nl/assets/prototype-kit",
+  "original_download_url": "https://kenney.nl/assets/prototype-kit",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Kenney Prototype Kit — Crate' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/prototype-kit) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Kenney Prototype Kit — Crate' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/prototype-kit) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 312,
+    "triangles": 204,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": false,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.25,
+        0,
+        -0.25
+      ],
+      "max": [
+        0.25,
+        0.5,
+        0.25
+      ],
+      "size": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 79.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 18,064 B (204 tris) -> WEB 8,028 B (204 tris, meshopt) / VR 7,716 B (204 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "7dec224fbdd2297524c56fe3b4fa79fe6c5854f4b699a9e2e2c21ce6f008738c",
+  "downloaded_at": "2026-12-28T04:27:10Z",
+  "verified_at": "2026-12-28T04:27:10Z",
+  "tags": [
+    "prototype",
+    "greybox",
+    "level-design",
+    "modular",
+    "블록아웃",
+    "kenney",
+    "cc0",
+    "game-ready",
+    "webxr",
+    "crate"
+  ],
+  "preview_image": "assets/architecture/kenney_prototype_kit_crate/preview.png",
+  "turntable_image": "assets/architecture/kenney_prototype_kit_crate/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 9716,
+      "vertices": 312,
+      "triangles": 204,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "721574e90157369e540fdef4dace2865eac32055c7fd8fb02bed7b5ea67e10c3",
+      "repo_file": "assets/architecture/kenney_prototype_kit_crate/kenney_prototype_kit_crate_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/architecture/kenney_prototype_kit_crate/kenney_prototype_kit_crate_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 14964,
+      "vertices": 312,
+      "triangles": 204,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "225b7779acde3938b25278d8813108eb068f6a1ef02acf6668debf7a7ef4affc"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 21360,
+      "vertices": 312,
+      "triangles": 204,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "b587af55bbbc7a75a7b2d9e26b3aac11f7f53e44705bbf8fba3d6072e5009f53"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 18064,
+      "vertices": 312,
+      "triangles": 204,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "7dec224fbdd2297524c56fe3b4fa79fe6c5854f4b699a9e2e2c21ce6f008738c"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 7716,
+      "vertices": 312,
+      "triangles": 204,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "ee6e2ab520ddbe4645c0cf048f90e735b8fda2943969e23807d3f4b4a18dd12b",
+      "repo_file": "assets/architecture/kenney_prototype_kit_crate/kenney_prototype_kit_crate_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/architecture/kenney_prototype_kit_crate/kenney_prototype_kit_crate_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 8028,
+      "vertices": 312,
+      "triangles": 204,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "89b630f9c0c8f4a27e849f30405d52b24e0f192d3cf0631d7d23f83dc901ccee",
+      "repo_file": "assets/architecture/kenney_prototype_kit_crate/kenney_prototype_kit_crate_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/architecture/kenney_prototype_kit_crate/kenney_prototype_kit_crate_web.glb"
+    }
+  }
+}

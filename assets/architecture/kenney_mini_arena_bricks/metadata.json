@@ -1,0 +1,153 @@
+{
+  "asset_id": "kenney_mini_arena_bricks",
+  "name": "Kenney Mini Arena — Bricks",
+  "name_ko": "경기장·아레나 모듈 — Bricks",
+  "description": "Official Kenney.nl CC0 1.0 modular game-ready 3D GLB model from Mini Arena (Bricks). Zero attribution required.",
+  "description_ko": "Kenney.nl 공식 CC0 1.0 모듈형 게임 레디 3D GLB 에셋 (경기장·아레나 모듈 · Bricks).",
+  "category": "architecture",
+  "subcategory": "mini-arena",
+  "asset_tier": "A",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Netherlands (Kenney.nl Open Studio)",
+  "provider": "Kenney.nl",
+  "author": "Kenney Vleugels (Kenney.nl)",
+  "source_url": "https://kenney.nl/assets/mini-arena",
+  "original_download_url": "https://kenney.nl/assets/mini-arena",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Kenney Mini Arena — Bricks' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/mini-arena) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Kenney Mini Arena — Bricks' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/mini-arena) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 228,
+    "triangles": 120,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": false,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.386,
+        0,
+        -0.4235
+      ],
+      "max": [
+        0.386,
+        0.4125,
+        0.4235
+      ],
+      "size": [
+        0.772,
+        0.4125,
+        0.8469
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 79.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 13,208 B (120 tris) -> WEB 7,360 B (120 tris, meshopt) / VR 7,088 B (120 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "d867c7f56a195bea7bf42c63cf01425f7104e13971198f5a5fd484e58c9d7665",
+  "downloaded_at": "2026-12-28T04:22:22Z",
+  "verified_at": "2026-12-28T04:22:22Z",
+  "tags": [
+    "arena",
+    "stadium",
+    "sport",
+    "경기장",
+    "kenney",
+    "cc0",
+    "modular",
+    "game-ready",
+    "webxr",
+    "bricks"
+  ],
+  "preview_image": "assets/architecture/kenney_mini_arena_bricks/preview.png",
+  "turntable_image": "assets/architecture/kenney_mini_arena_bricks/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 7212,
+      "vertices": 228,
+      "triangles": 120,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "e1c304496d0e916421ca3e59f78583fbbd3fd5e05b308bd7dd2b78959277dc89",
+      "repo_file": "assets/architecture/kenney_mini_arena_bricks/kenney_mini_arena_bricks_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/architecture/kenney_mini_arena_bricks/kenney_mini_arena_bricks_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 11356,
+      "vertices": 228,
+      "triangles": 120,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "5c63d56eba0a3539dee7d548bd71f75b4b33b5b8769d8a595aacb90fb5e1beb0"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 18228,
+      "vertices": 228,
+      "triangles": 120,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "315788e602340700388a759463483263f4af36a4308e6b65cfa52621bef4ff3f"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 13208,
+      "vertices": 228,
+      "triangles": 120,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "d867c7f56a195bea7bf42c63cf01425f7104e13971198f5a5fd484e58c9d7665"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 7088,
+      "vertices": 228,
+      "triangles": 120,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "11872bc190992bad506c928d166b52ff3dcba53dda532a1d475f24c40f448c48",
+      "repo_file": "assets/architecture/kenney_mini_arena_bricks/kenney_mini_arena_bricks_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/architecture/kenney_mini_arena_bricks/kenney_mini_arena_bricks_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 7360,
+      "vertices": 228,
+      "triangles": 120,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "645f9af20db152de83e1b2c570131662acee02b7aa74932f4c7f0bca6dd902a6",
+      "repo_file": "assets/architecture/kenney_mini_arena_bricks/kenney_mini_arena_bricks_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/architecture/kenney_mini_arena_bricks/kenney_mini_arena_bricks_web.glb"
+    }
+  }
+}

@@ -1,0 +1,153 @@
+{
+  "asset_id": "kenney_prototype_kit_ladder",
+  "name": "Kenney Prototype Kit — Ladder",
+  "name_ko": "레벨 프로토타이핑 블록아웃 모듈 — Ladder",
+  "description": "Official Kenney.nl CC0 1.0 modular game-ready 3D GLB model from Prototype Kit (Ladder). Zero attribution required.",
+  "description_ko": "Kenney.nl 공식 CC0 1.0 모듈형 게임 레디 3D GLB 에셋 (레벨 프로토타이핑 블록아웃 모듈 · Ladder).",
+  "category": "architecture",
+  "subcategory": "prototype-kit",
+  "asset_tier": "B",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Netherlands (Kenney.nl Open Studio)",
+  "provider": "Kenney.nl",
+  "author": "Kenney Vleugels (Kenney.nl)",
+  "source_url": "https://kenney.nl/assets/prototype-kit",
+  "original_download_url": "https://kenney.nl/assets/prototype-kit",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Kenney Prototype Kit — Ladder' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/prototype-kit) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Kenney Prototype Kit — Ladder' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/prototype-kit) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 384,
+    "triangles": 224,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": false,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.075,
+        0,
+        -0.275
+      ],
+      "max": [
+        0.075,
+        1,
+        0.275
+      ],
+      "size": [
+        0.15,
+        1,
+        0.55
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 79.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 21,560 B (224 tris) -> WEB 8,992 B (224 tris, meshopt) / VR 8,660 B (224 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "a8a968d1c82e3f5bab837ad7538d181ec393b635babd2edebd5485ae08cfce03",
+  "downloaded_at": "2026-12-28T04:27:09Z",
+  "verified_at": "2026-12-28T04:27:09Z",
+  "tags": [
+    "prototype",
+    "greybox",
+    "level-design",
+    "modular",
+    "블록아웃",
+    "kenney",
+    "cc0",
+    "game-ready",
+    "webxr",
+    "ladder"
+  ],
+  "preview_image": "assets/architecture/kenney_prototype_kit_ladder/preview.png",
+  "turntable_image": "assets/architecture/kenney_prototype_kit_ladder/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 11568,
+      "vertices": 384,
+      "triangles": 224,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "470c118a81044949c1a1fd264138bcdb91872d485a472acb4aa66a8983f9f8e4",
+      "repo_file": "assets/architecture/kenney_prototype_kit_ladder/kenney_prototype_kit_ladder_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/architecture/kenney_prototype_kit_ladder/kenney_prototype_kit_ladder_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 17392,
+      "vertices": 384,
+      "triangles": 224,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "79435917ee47d138c7129829b39ca68e330c7938431391a90843d9e98b463f4f"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 23788,
+      "vertices": 384,
+      "triangles": 224,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "ee1f49c7a3ecb388d479221656f2ce0861911f53c76a341e009707e81fd3b05f"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 21560,
+      "vertices": 384,
+      "triangles": 224,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "a8a968d1c82e3f5bab837ad7538d181ec393b635babd2edebd5485ae08cfce03"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 8660,
+      "vertices": 384,
+      "triangles": 224,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "45fb029f745ecde587055f9269d7eec43515aa612fb3f758065daf3028b44c67",
+      "repo_file": "assets/architecture/kenney_prototype_kit_ladder/kenney_prototype_kit_ladder_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/architecture/kenney_prototype_kit_ladder/kenney_prototype_kit_ladder_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 8992,
+      "vertices": 384,
+      "triangles": 224,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "e74c8536969d09d62b61d80739c7ab86a5d9d3fed8a47f42b4c5905d6aa6f5f7",
+      "repo_file": "assets/architecture/kenney_prototype_kit_ladder/kenney_prototype_kit_ladder_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/architecture/kenney_prototype_kit_ladder/kenney_prototype_kit_ladder_web.glb"
+    }
+  }
+}

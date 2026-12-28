@@ -1,0 +1,155 @@
+{
+  "asset_id": "kenney_mini_dungeon_stairs",
+  "name": "Kenney Mini Dungeon — Stairs",
+  "name_ko": "던전·지하통로 모듈 — Stairs",
+  "description": "Official Kenney.nl CC0 1.0 modular game-ready 3D GLB model from Mini Dungeon (Stairs). Zero attribution required.",
+  "description_ko": "Kenney.nl 공식 CC0 1.0 모듈형 게임 레디 3D GLB 에셋 (던전·지하통로 모듈 · Stairs).",
+  "category": "architecture",
+  "subcategory": "mini-dungeon",
+  "asset_tier": "A",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Netherlands (Kenney.nl Open Studio)",
+  "provider": "Kenney.nl",
+  "author": "Kenney Vleugels (Kenney.nl)",
+  "source_url": "https://kenney.nl/assets/mini-dungeon",
+  "original_download_url": "https://kenney.nl/assets/mini-dungeon",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Kenney Mini Dungeon — Stairs' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/mini-dungeon) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Kenney Mini Dungeon — Stairs' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/mini-dungeon) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 198,
+    "triangles": 124,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": false,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.5,
+        0,
+        -0.5
+      ],
+      "max": [
+        0.5,
+        0.9,
+        0.5
+      ],
+      "size": [
+        1,
+        0.9,
+        1
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 79.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 11,556 B (124 tris) -> WEB 7,052 B (124 tris, meshopt) / VR 6,920 B (124 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "eb317d8f5368e129ec2bf65fd3f45d4926d342bcabf29b4cb62c6f6570ca319b",
+  "downloaded_at": "2026-12-28T04:15:22Z",
+  "verified_at": "2026-12-28T04:15:22Z",
+  "tags": [
+    "dungeon",
+    "underground",
+    "corridor",
+    "medieval",
+    "던전",
+    "지하공간",
+    "kenney",
+    "cc0",
+    "modular",
+    "game-ready",
+    "webxr",
+    "stairs"
+  ],
+  "preview_image": "assets/architecture/kenney_mini_dungeon_stairs/preview.png",
+  "turntable_image": "assets/architecture/kenney_mini_dungeon_stairs/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 6456,
+      "vertices": 198,
+      "triangles": 124,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d39761e4252f56ef66d6d865251fdb72c08e2c26ec3ecfe3d2ccd99d1c779610",
+      "repo_file": "assets/architecture/kenney_mini_dungeon_stairs/kenney_mini_dungeon_stairs_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/architecture/kenney_mini_dungeon_stairs/kenney_mini_dungeon_stairs_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 10420,
+      "vertices": 198,
+      "triangles": 124,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "6eb0ec2f62abf545851362f88fd8afcd48534436304240f4bb5ecf0cdde54c0a"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 18932,
+      "vertices": 198,
+      "triangles": 124,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "6a49ef5eb2fb3aefdee3832ae68ca6d1df247ce1798cf741d5f35044a6089884"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 11556,
+      "vertices": 198,
+      "triangles": 124,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "eb317d8f5368e129ec2bf65fd3f45d4926d342bcabf29b4cb62c6f6570ca319b"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 6920,
+      "vertices": 198,
+      "triangles": 124,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "d401595e5a78089d722d3c742650859c4f5e343bfbf4b0e28505ba56b7c10639",
+      "repo_file": "assets/architecture/kenney_mini_dungeon_stairs/kenney_mini_dungeon_stairs_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/architecture/kenney_mini_dungeon_stairs/kenney_mini_dungeon_stairs_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 7052,
+      "vertices": 198,
+      "triangles": 124,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "322a9362612ea7592e8dc3985bacf67c9bf1fdd9fbabdf920fe0e531258df744",
+      "repo_file": "assets/architecture/kenney_mini_dungeon_stairs/kenney_mini_dungeon_stairs_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/architecture/kenney_mini_dungeon_stairs/kenney_mini_dungeon_stairs_web.glb"
+    }
+  }
+}

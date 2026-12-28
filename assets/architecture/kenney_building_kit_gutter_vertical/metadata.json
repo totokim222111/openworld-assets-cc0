@@ -1,0 +1,154 @@
+{
+  "asset_id": "kenney_building_kit_gutter_vertical",
+  "name": "Kenney Building Kit — Gutter Vertical",
+  "name_ko": "모듈형 도심 빌딩 키트 — Gutter Vertical",
+  "description": "Official Kenney.nl CC0 1.0 modular game-ready 3D GLB model from Building Kit (Gutter Vertical). Zero attribution required.",
+  "description_ko": "Kenney.nl 공식 CC0 1.0 모듈형 게임 레디 3D GLB 에셋 (모듈형 도심 빌딩 키트 · Gutter Vertical).",
+  "category": "architecture",
+  "subcategory": "building-kit",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Netherlands (Kenney.nl Open Studio)",
+  "provider": "Kenney.nl",
+  "author": "Kenney Vleugels (Kenney.nl)",
+  "source_url": "https://kenney.nl/assets/building-kit",
+  "original_download_url": "https://kenney.nl/assets/building-kit",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Kenney Building Kit — Gutter Vertical' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/building-kit) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Kenney Building Kit — Gutter Vertical' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/building-kit) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 144,
+    "triangles": 84,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": false,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.1541,
+        0,
+        -0.1541
+      ],
+      "max": [
+        0.1541,
+        2,
+        0.1541
+      ],
+      "size": [
+        0.3082,
+        2,
+        0.3082
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 79.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 8,892 B (84 tris) -> WEB 6,600 B (84 tris, meshopt) / VR 6,184 B (84 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "a567911e30388348e5e79f386cedcec45522c3975aa17cccd7c4b61ebc16f6f4",
+  "downloaded_at": "2026-12-28T04:09:12Z",
+  "verified_at": "2026-12-28T04:09:12Z",
+  "tags": [
+    "building",
+    "modular",
+    "architecture",
+    "facade",
+    "빌딩",
+    "건축",
+    "kenney",
+    "cc0",
+    "game-ready",
+    "webxr",
+    "gutter_vertical"
+  ],
+  "preview_image": "assets/architecture/kenney_building_kit_gutter_vertical/preview.png",
+  "turntable_image": "assets/architecture/kenney_building_kit_gutter_vertical/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 4984,
+      "vertices": 144,
+      "triangles": 84,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "5078645bbff1d8ebffb2f42181d00045f998736cd6085bfeb8a48cad871ff6b0",
+      "repo_file": "assets/architecture/kenney_building_kit_gutter_vertical/kenney_building_kit_gutter_vertical_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/architecture/kenney_building_kit_gutter_vertical/kenney_building_kit_gutter_vertical_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 8936,
+      "vertices": 144,
+      "triangles": 84,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "0e256161f797d3c1ee6d8a756f621c9073f68ab4e9927f99b3090ac2983ebd00"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 16376,
+      "vertices": 144,
+      "triangles": 84,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "8f3375b50f4f894bad055234f60518cf3a4aba089c1412fa273e171b01912b22"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 8892,
+      "vertices": 144,
+      "triangles": 84,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "a567911e30388348e5e79f386cedcec45522c3975aa17cccd7c4b61ebc16f6f4"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 6184,
+      "vertices": 144,
+      "triangles": 84,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "ffb1bc1d7424181de28e63e45225526f60614bea78b7e904cc475cb1c0c78cc2",
+      "repo_file": "assets/architecture/kenney_building_kit_gutter_vertical/kenney_building_kit_gutter_vertical_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/architecture/kenney_building_kit_gutter_vertical/kenney_building_kit_gutter_vertical_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 6600,
+      "vertices": 144,
+      "triangles": 84,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "3bf8c3878d1881b6d57e9f0e6ab395977acbe612764d28daf6a7c2436614fd53",
+      "repo_file": "assets/architecture/kenney_building_kit_gutter_vertical/kenney_building_kit_gutter_vertical_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/architecture/kenney_building_kit_gutter_vertical/kenney_building_kit_gutter_vertical_web.glb"
+    }
+  }
+}

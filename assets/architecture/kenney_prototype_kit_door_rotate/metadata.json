@@ -1,0 +1,153 @@
+{
+  "asset_id": "kenney_prototype_kit_door_rotate",
+  "name": "Kenney Prototype Kit — Door Rotate",
+  "name_ko": "레벨 프로토타이핑 블록아웃 모듈 — Door Rotate",
+  "description": "Official Kenney.nl CC0 1.0 modular game-ready 3D GLB model from Prototype Kit (Door Rotate). Zero attribution required.",
+  "description_ko": "Kenney.nl 공식 CC0 1.0 모듈형 게임 레디 3D GLB 에셋 (레벨 프로토타이핑 블록아웃 모듈 · Door Rotate).",
+  "category": "architecture",
+  "subcategory": "prototype-kit",
+  "asset_tier": "B",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Netherlands (Kenney.nl Open Studio)",
+  "provider": "Kenney.nl",
+  "author": "Kenney Vleugels (Kenney.nl)",
+  "source_url": "https://kenney.nl/assets/prototype-kit",
+  "original_download_url": "https://kenney.nl/assets/prototype-kit",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Kenney Prototype Kit — Door Rotate' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/prototype-kit) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Kenney Prototype Kit — Door Rotate' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/prototype-kit) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 120,
+    "triangles": 68,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": false,
+    "has_animation": true,
+    "bounding_box": {
+      "min": [
+        -0.15,
+        0,
+        -0.3
+      ],
+      "max": [
+        0.15,
+        0.8,
+        0.3
+      ],
+      "size": [
+        0.3,
+        0.8,
+        0.6
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 79.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 15,180 B (68 tris) -> WEB 11,012 B (68 tris, meshopt) / VR 10,748 B (68 tris, 2 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "c43c0a059710503dfa824cc8da91131f5553b3d10a5484aaf91c73461b0f4cf5",
+  "downloaded_at": "2026-12-28T04:27:13Z",
+  "verified_at": "2026-12-28T04:27:13Z",
+  "tags": [
+    "prototype",
+    "greybox",
+    "level-design",
+    "modular",
+    "블록아웃",
+    "kenney",
+    "cc0",
+    "game-ready",
+    "webxr",
+    "door_rotate"
+  ],
+  "preview_image": "assets/architecture/kenney_prototype_kit_door_rotate/preview.png",
+  "turntable_image": "assets/architecture/kenney_prototype_kit_door_rotate/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 9068,
+      "vertices": 120,
+      "triangles": 68,
+      "draw_calls": 2,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "be79a4c3a8c0b531faba74fc440ecaffea83d674e3fcb92584c830d483fed3c1",
+      "repo_file": "assets/architecture/kenney_prototype_kit_door_rotate/kenney_prototype_kit_door_rotate_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/architecture/kenney_prototype_kit_door_rotate/kenney_prototype_kit_door_rotate_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 12872,
+      "vertices": 120,
+      "triangles": 68,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "611021ec0d124f005b507292225358c7d20371f9bbc30f5d00889a3bf19f28c2"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 19272,
+      "vertices": 120,
+      "triangles": 68,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "ea8a8e34dc44d25a5b3f2c6d34e329eb97af7d66bf0d839d4abeef3c3d94c654"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 15180,
+      "vertices": 120,
+      "triangles": 68,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "c43c0a059710503dfa824cc8da91131f5553b3d10a5484aaf91c73461b0f4cf5"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 10748,
+      "vertices": 120,
+      "triangles": 68,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "9b0e8ab4a6e38297459df7dfb0ed90ff56288b54044f5a62760e02cec1e7800f",
+      "repo_file": "assets/architecture/kenney_prototype_kit_door_rotate/kenney_prototype_kit_door_rotate_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/architecture/kenney_prototype_kit_door_rotate/kenney_prototype_kit_door_rotate_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 11012,
+      "vertices": 120,
+      "triangles": 68,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "1c270d1885495ac768d20b5c6bfe4becf8ca9cff44dc71e7856fa27644f358c0",
+      "repo_file": "assets/architecture/kenney_prototype_kit_door_rotate/kenney_prototype_kit_door_rotate_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/architecture/kenney_prototype_kit_door_rotate/kenney_prototype_kit_door_rotate_web.glb"
+    }
+  }
+}

@@ -1,0 +1,153 @@
+{
+  "asset_id": "kenney_prototype_kit_lever_double",
+  "name": "Kenney Prototype Kit — Lever Double",
+  "name_ko": "레벨 프로토타이핑 블록아웃 모듈 — Lever Double",
+  "description": "Official Kenney.nl CC0 1.0 modular game-ready 3D GLB model from Prototype Kit (Lever Double). Zero attribution required.",
+  "description_ko": "Kenney.nl 공식 CC0 1.0 모듈형 게임 레디 3D GLB 에셋 (레벨 프로토타이핑 블록아웃 모듈 · Lever Double).",
+  "category": "architecture",
+  "subcategory": "prototype-kit",
+  "asset_tier": "B",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Netherlands (Kenney.nl Open Studio)",
+  "provider": "Kenney.nl",
+  "author": "Kenney Vleugels (Kenney.nl)",
+  "source_url": "https://kenney.nl/assets/prototype-kit",
+  "original_download_url": "https://kenney.nl/assets/prototype-kit",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Kenney Prototype Kit — Lever Double' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/prototype-kit) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Kenney Prototype Kit — Lever Double' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/prototype-kit) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 168,
+    "triangles": 98,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": false,
+    "has_animation": true,
+    "bounding_box": {
+      "min": [
+        -0.25,
+        0,
+        -0.25
+      ],
+      "max": [
+        0.25,
+        0.375,
+        0.25
+      ],
+      "size": [
+        0.5,
+        0.375,
+        0.5
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 79.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 14,076 B (98 tris) -> WEB 10,260 B (98 tris, meshopt) / VR 9,996 B (98 tris, 2 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "40eabc2802b4c93e98213293d5ddbf303039b14ada96ff5a682549dc4ab13730",
+  "downloaded_at": "2026-12-28T04:27:14Z",
+  "verified_at": "2026-12-28T04:27:14Z",
+  "tags": [
+    "prototype",
+    "greybox",
+    "level-design",
+    "modular",
+    "블록아웃",
+    "kenney",
+    "cc0",
+    "game-ready",
+    "webxr",
+    "lever_double"
+  ],
+  "preview_image": "assets/architecture/kenney_prototype_kit_lever_double/preview.png",
+  "turntable_image": "assets/architecture/kenney_prototype_kit_lever_double/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 8004,
+      "vertices": 168,
+      "triangles": 98,
+      "draw_calls": 2,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "0c4350b54a35c77973a63940e8cf7ad5e924fb1e3e1d0c5a6324e0427f59d8aa",
+      "repo_file": "assets/architecture/kenney_prototype_kit_lever_double/kenney_prototype_kit_lever_double_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/architecture/kenney_prototype_kit_lever_double/kenney_prototype_kit_lever_double_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 12192,
+      "vertices": 168,
+      "triangles": 98,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "4b91e9e66727576dda927f279c6d8853a341e3998fb7e0fa411b8d34b17a919a"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 18592,
+      "vertices": 168,
+      "triangles": 98,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "08213d80f0500504b80cef8526c5eb5493ad1c0e41bf609a15ce05e0d96c56c7"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 14076,
+      "vertices": 168,
+      "triangles": 98,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "40eabc2802b4c93e98213293d5ddbf303039b14ada96ff5a682549dc4ab13730"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 9996,
+      "vertices": 168,
+      "triangles": 98,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "b2f20d6942edd0d44c08ee7a156f0d34d5c158c75077d064dc25c8c8fe7adb4d",
+      "repo_file": "assets/architecture/kenney_prototype_kit_lever_double/kenney_prototype_kit_lever_double_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/architecture/kenney_prototype_kit_lever_double/kenney_prototype_kit_lever_double_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 10260,
+      "vertices": 168,
+      "triangles": 98,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "eea0ffe7b810fac45d2aeb179301d0ab441b0db5dac7fe5580678dba5620d52a",
+      "repo_file": "assets/architecture/kenney_prototype_kit_lever_double/kenney_prototype_kit_lever_double_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/architecture/kenney_prototype_kit_lever_double/kenney_prototype_kit_lever_double_web.glb"
+    }
+  }
+}
