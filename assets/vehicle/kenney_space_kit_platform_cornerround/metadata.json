@@ -1,0 +1,156 @@
+{
+  "asset_id": "kenney_space_kit_platform_cornerround",
+  "name": "Kenney Space Kit — Platform Cornerround",
+  "name_ko": "우주선·우주기지·SF 모듈 — Platform Cornerround",
+  "description": "Official Kenney.nl CC0 1.0 modular game-ready 3D GLB model from Space Kit (Platform Cornerround). Zero attribution required.",
+  "description_ko": "Kenney.nl 공식 CC0 1.0 모듈형 게임 레디 3D GLB 에셋 (우주선·우주기지·SF 모듈 · Platform Cornerround).",
+  "category": "vehicle",
+  "subcategory": "space-kit",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Netherlands (Kenney.nl Open Studio)",
+  "provider": "Kenney.nl",
+  "author": "Kenney Vleugels (Kenney.nl)",
+  "source_url": "https://kenney.nl/assets/space-kit",
+  "original_download_url": "https://kenney.nl/assets/space-kit",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Kenney Space Kit — Platform Cornerround' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/space-kit) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Kenney Space Kit — Platform Cornerround' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/space-kit) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 1212,
+    "triangles": 356,
+    "materials": 3,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.5,
+        0,
+        -0.5
+      ],
+      "max": [
+        0.5,
+        0.1,
+        0.5
+      ],
+      "size": [
+        1,
+        0.1,
+        1
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 19,520 B (356 tris) -> WEB 7,500 B (356 tris, meshopt) / VR 7,428 B (356 tris, 3 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "316bd340cc72fc20cbcc9eb23be82cab9ff3fdedea2a6043339634f4a7c181a7",
+  "downloaded_at": "2026-12-28T04:21:11Z",
+  "verified_at": "2026-12-28T04:21:11Z",
+  "tags": [
+    "space",
+    "spaceship",
+    "scifi",
+    "moonbase",
+    "rover",
+    "우주선",
+    "우주",
+    "kenney",
+    "cc0",
+    "modular",
+    "game-ready",
+    "webxr",
+    "platform_cornerround"
+  ],
+  "preview_image": "assets/vehicle/kenney_space_kit_platform_cornerround/preview.png",
+  "turntable_image": "assets/vehicle/kenney_space_kit_platform_cornerround/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 14252,
+      "vertices": 464,
+      "triangles": 356,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "33fdddb6401f5b48812fe976910c79d369afb9a11e067cd3b35505762dd07634",
+      "repo_file": "assets/vehicle/kenney_space_kit_platform_cornerround/kenney_space_kit_platform_cornerround_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/vehicle/kenney_space_kit_platform_cornerround/kenney_space_kit_platform_cornerround_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 15540,
+      "vertices": 1212,
+      "triangles": 356,
+      "draw_calls": 3,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "936807faf9b8b164c9a7ffb1ec7150a925e5075efb47bb8e2fefe2e78459f55d"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 15540,
+      "vertices": 1212,
+      "triangles": 356,
+      "draw_calls": 3,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "936807faf9b8b164c9a7ffb1ec7150a925e5075efb47bb8e2fefe2e78459f55d"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 19520,
+      "vertices": 1212,
+      "triangles": 356,
+      "draw_calls": 3,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "316bd340cc72fc20cbcc9eb23be82cab9ff3fdedea2a6043339634f4a7c181a7"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 7428,
+      "vertices": 464,
+      "triangles": 356,
+      "draw_calls": 3,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "897551c76e2459b9e62a1601479b81e61b22f364a968759205a57ec489b18efe",
+      "repo_file": "assets/vehicle/kenney_space_kit_platform_cornerround/kenney_space_kit_platform_cornerround_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/vehicle/kenney_space_kit_platform_cornerround/kenney_space_kit_platform_cornerround_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 7500,
+      "vertices": 464,
+      "triangles": 356,
+      "draw_calls": 3,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "43a933615dde43ca8e7d7088e1e132212e5a5d78c400bdac7cd007b59cce84b4",
+      "repo_file": "assets/vehicle/kenney_space_kit_platform_cornerround/kenney_space_kit_platform_cornerround_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/vehicle/kenney_space_kit_platform_cornerround/kenney_space_kit_platform_cornerround_web.glb"
+    }
+  }
+}

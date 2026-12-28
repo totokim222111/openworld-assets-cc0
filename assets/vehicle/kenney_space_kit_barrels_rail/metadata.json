@@ -1,0 +1,156 @@
+{
+  "asset_id": "kenney_space_kit_barrels_rail",
+  "name": "Kenney Space Kit — Barrels Rail",
+  "name_ko": "우주선·우주기지·SF 모듈 — Barrels Rail",
+  "description": "Official Kenney.nl CC0 1.0 modular game-ready 3D GLB model from Space Kit (Barrels Rail). Zero attribution required.",
+  "description_ko": "Kenney.nl 공식 CC0 1.0 모듈형 게임 레디 3D GLB 에셋 (우주선·우주기지·SF 모듈 · Barrels Rail).",
+  "category": "vehicle",
+  "subcategory": "space-kit",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Netherlands (Kenney.nl Open Studio)",
+  "provider": "Kenney.nl",
+  "author": "Kenney Vleugels (Kenney.nl)",
+  "source_url": "https://kenney.nl/assets/space-kit",
+  "original_download_url": "https://kenney.nl/assets/space-kit",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Kenney Space Kit — Barrels Rail' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/space-kit) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Kenney Space Kit — Barrels Rail' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/space-kit) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 1422,
+    "triangles": 428,
+    "materials": 3,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.275,
+        0,
+        -0.2482
+      ],
+      "max": [
+        0.275,
+        0.35,
+        0.2482
+      ],
+      "size": [
+        0.55,
+        0.35,
+        0.4964
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 30,276 B (428 tris) -> WEB 9,688 B (260 tris, meshopt) / VR 9,716 B (428 tris, 3 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "7483f36869ee61c67653a16f6d584d9d5340afc123d1539728062088407aa3ec",
+  "downloaded_at": "2026-12-28T04:20:51Z",
+  "verified_at": "2026-12-28T04:20:51Z",
+  "tags": [
+    "space",
+    "spaceship",
+    "scifi",
+    "moonbase",
+    "rover",
+    "우주선",
+    "우주",
+    "kenney",
+    "cc0",
+    "modular",
+    "game-ready",
+    "webxr",
+    "barrels_rail"
+  ],
+  "preview_image": "assets/vehicle/kenney_space_kit_barrels_rail/preview.png",
+  "turntable_image": "assets/vehicle/kenney_space_kit_barrels_rail/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 20512,
+      "vertices": 704,
+      "triangles": 428,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b5a78b0015d536cc6af68cc416bc6b3bb68b0669513cd4a20e2960ffe8f856a7",
+      "repo_file": "assets/vehicle/kenney_space_kit_barrels_rail/kenney_space_kit_barrels_rail_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/vehicle/kenney_space_kit_barrels_rail/kenney_space_kit_barrels_rail_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 14496,
+      "vertices": 1026,
+      "triangles": 260,
+      "draw_calls": 5,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "ec074ef8852a7ed440666b2e344603e8555469c57f8ce510c7e4dbedb1249658"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 14496,
+      "vertices": 1026,
+      "triangles": 260,
+      "draw_calls": 5,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "ec074ef8852a7ed440666b2e344603e8555469c57f8ce510c7e4dbedb1249658"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 30276,
+      "vertices": 1422,
+      "triangles": 428,
+      "draw_calls": 11,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "7483f36869ee61c67653a16f6d584d9d5340afc123d1539728062088407aa3ec"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 9716,
+      "vertices": 704,
+      "triangles": 428,
+      "draw_calls": 3,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "647bbe0061497c9faa119ca244a051f7c9582e8a49a0875eb450bc29817c2672",
+      "repo_file": "assets/vehicle/kenney_space_kit_barrels_rail/kenney_space_kit_barrels_rail_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/vehicle/kenney_space_kit_barrels_rail/kenney_space_kit_barrels_rail_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 9688,
+      "vertices": 416,
+      "triangles": 260,
+      "draw_calls": 5,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "170a6903ee959073fc9d4825d9f3616139e4fcf06b12b7b773e80e3407fbd237",
+      "repo_file": "assets/vehicle/kenney_space_kit_barrels_rail/kenney_space_kit_barrels_rail_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/vehicle/kenney_space_kit_barrels_rail/kenney_space_kit_barrels_rail_web.glb"
+    }
+  }
+}

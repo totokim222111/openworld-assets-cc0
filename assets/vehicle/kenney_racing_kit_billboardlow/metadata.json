@@ -1,0 +1,156 @@
+{
+  "asset_id": "kenney_racing_kit_billboardlow",
+  "name": "Kenney Racing Kit — Billboardlow",
+  "name_ko": "레이싱카·서킷 트랙 모듈 — Billboardlow",
+  "description": "Official Kenney.nl CC0 1.0 modular game-ready 3D GLB model from Racing Kit (Billboardlow). Zero attribution required.",
+  "description_ko": "Kenney.nl 공식 CC0 1.0 모듈형 게임 레디 3D GLB 에셋 (레이싱카·서킷 트랙 모듈 · Billboardlow).",
+  "category": "vehicle",
+  "subcategory": "racing-kit",
+  "asset_tier": "A",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Netherlands (Kenney.nl Open Studio)",
+  "provider": "Kenney.nl",
+  "author": "Kenney Vleugels (Kenney.nl)",
+  "source_url": "https://kenney.nl/assets/racing-kit",
+  "original_download_url": "https://kenney.nl/assets/racing-kit",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Kenney Racing Kit — Billboardlow' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/racing-kit) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Kenney Racing Kit — Billboardlow' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/racing-kit) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 736,
+    "triangles": 136,
+    "materials": 4,
+    "texture_resolution": 256,
+    "has_texture": true,
+    "has_pbr": false,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.5,
+        0,
+        -0.2381
+      ],
+      "max": [
+        0.5,
+        0.69,
+        0.2381
+      ],
+      "size": [
+        1,
+        0.69,
+        0.4762
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 79.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 14,528 B (136 tris) -> WEB 9,356 B (136 tris, meshopt) / VR 9,004 B (136 tris, 4 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "aa72f9a42d033c39509d395f5b44ff22ba63cf45ede96e15a18c26faebc09a9f",
+  "downloaded_at": "2026-12-28T04:20:23Z",
+  "verified_at": "2026-12-28T04:20:23Z",
+  "tags": [
+    "racing",
+    "car",
+    "vehicle",
+    "track",
+    "motorsport",
+    "레이싱",
+    "차량",
+    "kenney",
+    "cc0",
+    "modular",
+    "game-ready",
+    "webxr",
+    "billboardlow"
+  ],
+  "preview_image": "assets/vehicle/kenney_racing_kit_billboardlow/preview.png",
+  "turntable_image": "assets/vehicle/kenney_racing_kit_billboardlow/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 6356,
+      "vertices": 184,
+      "triangles": 136,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "fe1bd986b973f2e0178e2db5314f952ecd7b9a12b56d2083d025ecbb393161a0",
+      "repo_file": "assets/vehicle/kenney_racing_kit_billboardlow/kenney_racing_kit_billboardlow_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/vehicle/kenney_racing_kit_billboardlow/kenney_racing_kit_billboardlow_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 12200,
+      "vertices": 736,
+      "triangles": 136,
+      "draw_calls": 4,
+      "texture_max_res": 256,
+      "compression": "none",
+      "checksum": "430c78ab76298902c35c4009914e6a6e99f5052933ea88d38af33f807e87385c"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 13904,
+      "vertices": 736,
+      "triangles": 136,
+      "draw_calls": 4,
+      "texture_max_res": 256,
+      "compression": "none",
+      "checksum": "69891d728258bc22f2be082a16dccf574d0c89ab0c400e5feff789d13bf809fc"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 14528,
+      "vertices": 736,
+      "triangles": 136,
+      "draw_calls": 4,
+      "texture_max_res": 256,
+      "compression": "original",
+      "checksum": "aa72f9a42d033c39509d395f5b44ff22ba63cf45ede96e15a18c26faebc09a9f"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 9004,
+      "vertices": 184,
+      "triangles": 136,
+      "draw_calls": 4,
+      "texture_max_res": 256,
+      "compression": "meshopt",
+      "checksum": "aca6c8df491919bb8c5dca0768fa64d233f9da755e954d7dd78431303606291e",
+      "repo_file": "assets/vehicle/kenney_racing_kit_billboardlow/kenney_racing_kit_billboardlow_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/vehicle/kenney_racing_kit_billboardlow/kenney_racing_kit_billboardlow_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 9356,
+      "vertices": 184,
+      "triangles": 136,
+      "draw_calls": 4,
+      "texture_max_res": 256,
+      "compression": "meshopt",
+      "checksum": "258951d5fbd84f0ee3b081d3c38da90c8c12e3eade66ac9f731440aa493589da",
+      "repo_file": "assets/vehicle/kenney_racing_kit_billboardlow/kenney_racing_kit_billboardlow_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/vehicle/kenney_racing_kit_billboardlow/kenney_racing_kit_billboardlow_web.glb"
+    }
+  }
+}

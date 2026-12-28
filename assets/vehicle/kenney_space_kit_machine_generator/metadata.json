@@ -1,0 +1,156 @@
+{
+  "asset_id": "kenney_space_kit_machine_generator",
+  "name": "Kenney Space Kit — Machine Generator",
+  "name_ko": "우주선·우주기지·SF 모듈 — Machine Generator",
+  "description": "Official Kenney.nl CC0 1.0 modular game-ready 3D GLB model from Space Kit (Machine Generator). Zero attribution required.",
+  "description_ko": "Kenney.nl 공식 CC0 1.0 모듈형 게임 레디 3D GLB 에셋 (우주선·우주기지·SF 모듈 · Machine Generator).",
+  "category": "vehicle",
+  "subcategory": "space-kit",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Netherlands (Kenney.nl Open Studio)",
+  "provider": "Kenney.nl",
+  "author": "Kenney Vleugels (Kenney.nl)",
+  "source_url": "https://kenney.nl/assets/space-kit",
+  "original_download_url": "https://kenney.nl/assets/space-kit",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Kenney Space Kit — Machine Generator' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/space-kit) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Kenney Space Kit — Machine Generator' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/space-kit) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 1066,
+    "triangles": 406,
+    "materials": 5,
+    "texture_resolution": 0,
+    "has_texture": false,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.35,
+        0,
+        -0.2625
+      ],
+      "max": [
+        0.35,
+        0.4,
+        0.2625
+      ],
+      "size": [
+        0.7,
+        0.4,
+        0.525
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 75.0,
+    "game_ready_score": 90.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 28,044 B (406 tris) -> WEB 11,692 B (406 tris, meshopt) / VR 11,584 B (406 tris, 5 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "98e8ac6aceada3b2483ed1eceb59bff7190ee774edac799350ccc11ad140f7f3",
+  "downloaded_at": "2026-12-28T04:20:53Z",
+  "verified_at": "2026-12-28T04:20:53Z",
+  "tags": [
+    "space",
+    "spaceship",
+    "scifi",
+    "moonbase",
+    "rover",
+    "우주선",
+    "우주",
+    "kenney",
+    "cc0",
+    "modular",
+    "game-ready",
+    "webxr",
+    "machine_generator"
+  ],
+  "preview_image": "assets/vehicle/kenney_space_kit_machine_generator/preview.png",
+  "turntable_image": "assets/vehicle/kenney_space_kit_machine_generator/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 18508,
+      "vertices": 624,
+      "triangles": 406,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "523dcb3b379547489414e958a23bf702258d39e355dcace21579ee75fd03c6e2",
+      "repo_file": "assets/vehicle/kenney_space_kit_machine_generator/kenney_space_kit_machine_generator_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/vehicle/kenney_space_kit_machine_generator/kenney_space_kit_machine_generator_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 21900,
+      "vertices": 1066,
+      "triangles": 406,
+      "draw_calls": 5,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "907b85c748daf9fd37b87fba69b7414d2febd2d7ee007c9d2b9535daaac85063"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 21900,
+      "vertices": 1066,
+      "triangles": 406,
+      "draw_calls": 5,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "907b85c748daf9fd37b87fba69b7414d2febd2d7ee007c9d2b9535daaac85063"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 28044,
+      "vertices": 1066,
+      "triangles": 406,
+      "draw_calls": 5,
+      "texture_max_res": 0,
+      "compression": "original",
+      "checksum": "98e8ac6aceada3b2483ed1eceb59bff7190ee774edac799350ccc11ad140f7f3"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 11584,
+      "vertices": 624,
+      "triangles": 406,
+      "draw_calls": 5,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "ca61c03acac656d101b2c7ef4553939eca98841881cee455b20297107b60fc3a",
+      "repo_file": "assets/vehicle/kenney_space_kit_machine_generator/kenney_space_kit_machine_generator_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/vehicle/kenney_space_kit_machine_generator/kenney_space_kit_machine_generator_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 11692,
+      "vertices": 624,
+      "triangles": 406,
+      "draw_calls": 5,
+      "texture_max_res": 0,
+      "compression": "meshopt",
+      "checksum": "19ccd1548a4c580fdfb4ffa5bd1345e36d5ca34829ab2e030b0e457b4999507e",
+      "repo_file": "assets/vehicle/kenney_space_kit_machine_generator/kenney_space_kit_machine_generator_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/vehicle/kenney_space_kit_machine_generator/kenney_space_kit_machine_generator_web.glb"
+    }
+  }
+}
