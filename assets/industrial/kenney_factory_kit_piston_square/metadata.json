@@ -1,0 +1,155 @@
+{
+  "asset_id": "kenney_factory_kit_piston_square",
+  "name": "Kenney Factory Kit — Piston Square",
+  "name_ko": "자동화 공장·설비 모듈 — Piston Square",
+  "description": "Official Kenney.nl CC0 1.0 modular game-ready 3D GLB model from Factory Kit (Piston Square). Zero attribution required.",
+  "description_ko": "Kenney.nl 공식 CC0 1.0 모듈형 게임 레디 3D GLB 에셋 (자동화 공장·설비 모듈 · Piston Square).",
+  "category": "industrial",
+  "subcategory": "factory-kit",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Netherlands (Kenney.nl Open Studio)",
+  "provider": "Kenney.nl",
+  "author": "Kenney Vleugels (Kenney.nl)",
+  "source_url": "https://kenney.nl/assets/factory-kit",
+  "original_download_url": "https://kenney.nl/assets/factory-kit",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Kenney Factory Kit — Piston Square' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/factory-kit) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Kenney Factory Kit — Piston Square' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/factory-kit) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 328,
+    "triangles": 180,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": false,
+    "has_animation": true,
+    "bounding_box": {
+      "min": [
+        -0.5,
+        0,
+        -0.5
+      ],
+      "max": [
+        0.5,
+        1,
+        0.5
+      ],
+      "size": [
+        1,
+        1,
+        1
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 79.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 29,404 B (180 tris) -> WEB 17,052 B (180 tris, meshopt) / VR 16,844 B (180 tris, 3 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "21b5e5dd9bfe39ddc2e77ff432f89f4dc20cabf31bd37a630ce260dcb93280dc",
+  "downloaded_at": "2026-12-28T04:08:31Z",
+  "verified_at": "2026-12-28T04:08:31Z",
+  "tags": [
+    "factory",
+    "conveyor",
+    "machine",
+    "industrial",
+    "공장",
+    "산업기계",
+    "kenney",
+    "cc0",
+    "modular",
+    "game-ready",
+    "webxr",
+    "piston_square"
+  ],
+  "preview_image": "assets/industrial/kenney_factory_kit_piston_square/preview.png",
+  "turntable_image": "assets/industrial/kenney_factory_kit_piston_square/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 14540,
+      "vertices": 328,
+      "triangles": 180,
+      "draw_calls": 3,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "1f35aa3fef11a481f0b521628f7590ef415564dc730db28c009e5ae592cb0b4e",
+      "repo_file": "assets/industrial/kenney_factory_kit_piston_square/kenney_factory_kit_piston_square_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/industrial/kenney_factory_kit_piston_square/kenney_factory_kit_piston_square_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 20452,
+      "vertices": 328,
+      "triangles": 180,
+      "draw_calls": 3,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "c4ec2000c063af1851236ec1df3cf29f86de9c89b62792ca2c6f288fcf64f789"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 29604,
+      "vertices": 328,
+      "triangles": 180,
+      "draw_calls": 3,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "6073d4568cc3a2291c5d43aca324f748b7219db53045de0a63a6f7afac79cac2"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 29404,
+      "vertices": 328,
+      "triangles": 180,
+      "draw_calls": 3,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "21b5e5dd9bfe39ddc2e77ff432f89f4dc20cabf31bd37a630ce260dcb93280dc"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 16844,
+      "vertices": 328,
+      "triangles": 180,
+      "draw_calls": 3,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "80031d650a61fcb0956f77b23b17da273d43e9af762633b714622f9d09bb99a4",
+      "repo_file": "assets/industrial/kenney_factory_kit_piston_square/kenney_factory_kit_piston_square_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/industrial/kenney_factory_kit_piston_square/kenney_factory_kit_piston_square_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 17052,
+      "vertices": 328,
+      "triangles": 180,
+      "draw_calls": 3,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "5f1135747498c0a3cc656d004d05e3877e0c80448e87446590d5bfdcdcc6dfa7",
+      "repo_file": "assets/industrial/kenney_factory_kit_piston_square/kenney_factory_kit_piston_square_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/industrial/kenney_factory_kit_piston_square/kenney_factory_kit_piston_square_web.glb"
+    }
+  }
+}

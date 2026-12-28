@@ -1,0 +1,150 @@
+{
+  "asset_id": "st3d_ceramic_jar",
+  "name": "Ceramic Jar (ShareTextures 3D Model)",
+  "name_ko": "Ceramic Jar (가구 3D 모델 · CC0)",
+  "description": "Photogrammetry & studio CC0 3D model from ShareTextures (Furniture & Home).",
+  "description_ko": "ShareTextures 공식 CC0 1.0 3D 모델 (Furniture & Home · Ceramic Jar).",
+  "category": "furniture",
+  "subcategory": "furniture",
+  "asset_tier": "A",
+  "country": "TR",
+  "region": "Europe",
+  "location": "ShareTextures Open Studio",
+  "provider": "ShareTextures",
+  "author": "ShareTextures (M. Tolga Arslan & Ozgen Karagol Arslan)",
+  "source_url": "https://www.sharetextures.com/models/furniture/ceramic-jar",
+  "original_download_url": "https://files.sharetextures.com/file/Share-Textures/3D_coveredjar_1.fbx",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Ceramic Jar (ShareTextures 3D Model)' by ShareTextures (M. Tolga Arslan & Ozgen Karagol Arslan) via ShareTextures (https://www.sharetextures.com/models/furniture/ceramic-jar) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Ceramic Jar (ShareTextures 3D Model)' by ShareTextures (M. Tolga Arslan & Ozgen Karagol Arslan) via ShareTextures (https://www.sharetextures.com/models/furniture/ceramic-jar) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "FBX",
+    "vertices": 329208,
+    "triangles": 164604,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0952,
+        0,
+        -0.0945
+      ],
+      "max": [
+        0.0952,
+        0.1954,
+        0.0945
+      ],
+      "size": [
+        0.1904,
+        0.1954,
+        0.189
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 97.0,
+    "game_ready_score": 85.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 7,212,444 B (164,604 tris) -> WEB 4,182,860 B (164,604 tris, meshopt) / VR 4,148,452 B (164,604 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "dafc11929a5328e7b19353fd1cc36a139980745e9b8df4ba526d74331c0a5c76",
+  "downloaded_at": "2026-12-28T04:08:19Z",
+  "verified_at": "2026-12-28T04:08:19Z",
+  "tags": [
+    "sharetextures",
+    "cc0",
+    "pbr",
+    "3d-model",
+    "furniture",
+    "furniture",
+    "ceramic_jar"
+  ],
+  "preview_image": "assets/furniture/st3d_ceramic_jar/preview.png",
+  "turntable_image": "assets/furniture/st3d_ceramic_jar/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 9877480,
+      "vertices": 329208,
+      "triangles": 164604,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "f49724d3e8a2e47989b6ff8346838c2b2c37c872df7c5a30e40d7009990db0e9",
+      "repo_file": "assets/furniture/st3d_ceramic_jar/st3d_ceramic_jar_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/furniture/st3d_ceramic_jar/st3d_ceramic_jar_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 12589500,
+      "vertices": 329208,
+      "triangles": 164604,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "d1d0fb02de4835b3163dbfef3a7820f77a364655ffe06cf6887c5b4f5f3e7935"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 13894884,
+      "vertices": 329208,
+      "triangles": 164604,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "cfb45b690ca4464d8005976b9d4c57da8231b2fc2ec85d5156f63e32dc48eef9"
+    },
+    "SOURCE": {
+      "format": "FBX",
+      "file_size": 7212444,
+      "vertices": 329208,
+      "triangles": 164604,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "dafc11929a5328e7b19353fd1cc36a139980745e9b8df4ba526d74331c0a5c76"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 4148452,
+      "vertices": 329208,
+      "triangles": 164604,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "9c4800def864b5db72034e88f0019d9fa6e756bbf18d36fd6c67774e119ca429",
+      "repo_file": "assets/furniture/st3d_ceramic_jar/st3d_ceramic_jar_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/furniture/st3d_ceramic_jar/st3d_ceramic_jar_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 4182860,
+      "vertices": 329208,
+      "triangles": 164604,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "eef1d5e110e0b8ded44f157356484f74e9f762acdb412071775421ff86c90f1f",
+      "repo_file": "assets/furniture/st3d_ceramic_jar/st3d_ceramic_jar_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/furniture/st3d_ceramic_jar/st3d_ceramic_jar_web.glb"
+    }
+  }
+}

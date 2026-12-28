@@ -1,0 +1,155 @@
+{
+  "asset_id": "kenney_pirate_kit_mast",
+  "name": "Kenney Pirate Kit — Mast",
+  "name_ko": "해적선·항구·대포 모듈 — Mast",
+  "description": "Official Kenney.nl CC0 1.0 modular game-ready 3D GLB model from Pirate Kit (Mast). Zero attribution required.",
+  "description_ko": "Kenney.nl 공식 CC0 1.0 모듈형 게임 레디 3D GLB 에셋 (해적선·항구·대포 모듈 · Mast).",
+  "category": "heritage",
+  "subcategory": "pirate-kit",
+  "asset_tier": "A",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Netherlands (Kenney.nl Open Studio)",
+  "provider": "Kenney.nl",
+  "author": "Kenney Vleugels (Kenney.nl)",
+  "source_url": "https://kenney.nl/assets/pirate-kit",
+  "original_download_url": "https://kenney.nl/assets/pirate-kit",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Kenney Pirate Kit — Mast' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/pirate-kit) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Kenney Pirate Kit — Mast' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/pirate-kit) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 530,
+    "triangles": 302,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": false,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -2.1928,
+        0,
+        -0.8699
+      ],
+      "max": [
+        2.1928,
+        7.8635,
+        0.8699
+      ],
+      "size": [
+        4.3857,
+        7.8635,
+        1.7399
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 79.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 30,816 B (302 tris) -> WEB 13,716 B (302 tris, meshopt) / VR 10,368 B (302 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "22b04158e300d9a1c99c27d884214be5241d599dc93cba7394e9164043f99db8",
+  "downloaded_at": "2026-12-28T04:34:04Z",
+  "verified_at": "2026-12-28T04:34:04Z",
+  "tags": [
+    "pirate",
+    "ship",
+    "harbor",
+    "cannon",
+    "해적",
+    "선박",
+    "kenney",
+    "cc0",
+    "modular",
+    "game-ready",
+    "webxr",
+    "mast"
+  ],
+  "preview_image": "assets/heritage/kenney_pirate_kit_mast/preview.png",
+  "turntable_image": "assets/heritage/kenney_pirate_kit_mast/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 15604,
+      "vertices": 530,
+      "triangles": 302,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "856d071c8f492120df98c28d0ba1413debdc2e4a0934fb569c5a839949f18601",
+      "repo_file": "assets/heritage/kenney_pirate_kit_mast/kenney_pirate_kit_mast_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/kenney_pirate_kit_mast/kenney_pirate_kit_mast_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 22920,
+      "vertices": 530,
+      "triangles": 302,
+      "draw_calls": 3,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "30a7ff09f675b6949f272b33d6401721c8134e8329e831a5fb40ad0f2c9a5577"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 30896,
+      "vertices": 530,
+      "triangles": 302,
+      "draw_calls": 3,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "2f1ab4ebec92bdb6444b1b7f4ae84e07df890b84edc85c2f551a49cb9ad70da6"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 30816,
+      "vertices": 530,
+      "triangles": 302,
+      "draw_calls": 3,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "22b04158e300d9a1c99c27d884214be5241d599dc93cba7394e9164043f99db8"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 10368,
+      "vertices": 530,
+      "triangles": 302,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "028b1abc11922171f68f9a7c224b18f1c7d987e99e64b168e5640c60d4f3d521",
+      "repo_file": "assets/heritage/kenney_pirate_kit_mast/kenney_pirate_kit_mast_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/kenney_pirate_kit_mast/kenney_pirate_kit_mast_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 13716,
+      "vertices": 530,
+      "triangles": 302,
+      "draw_calls": 3,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "f64c90b488d521d3f6bb17eb5bd2ce1ed2d9e450c9542138ae1f16109e677536",
+      "repo_file": "assets/heritage/kenney_pirate_kit_mast/kenney_pirate_kit_mast_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/heritage/kenney_pirate_kit_mast/kenney_pirate_kit_mast_web.glb"
+    }
+  }
+}

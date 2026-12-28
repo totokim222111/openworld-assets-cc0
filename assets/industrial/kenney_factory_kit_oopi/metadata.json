@@ -1,0 +1,155 @@
+{
+  "asset_id": "kenney_factory_kit_oopi",
+  "name": "Kenney Factory Kit — Oopi",
+  "name_ko": "자동화 공장·설비 모듈 — Oopi",
+  "description": "Official Kenney.nl CC0 1.0 modular game-ready 3D GLB model from Factory Kit (Oopi). Zero attribution required.",
+  "description_ko": "Kenney.nl 공식 CC0 1.0 모듈형 게임 레디 3D GLB 에셋 (자동화 공장·설비 모듈 · Oopi).",
+  "category": "industrial",
+  "subcategory": "factory-kit",
+  "asset_tier": "S",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Netherlands (Kenney.nl Open Studio)",
+  "provider": "Kenney.nl",
+  "author": "Kenney Vleugels (Kenney.nl)",
+  "source_url": "https://kenney.nl/assets/factory-kit",
+  "original_download_url": "https://kenney.nl/assets/factory-kit",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Kenney Factory Kit — Oopi' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/factory-kit) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Kenney Factory Kit — Oopi' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/factory-kit) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 1497,
+    "triangles": 938,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": false,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.2109,
+        0,
+        -0.2662
+      ],
+      "max": [
+        0.2109,
+        0.5618,
+        0.2662
+      ],
+      "size": [
+        0.4218,
+        0.5618,
+        0.5324
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 79.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 79,380 B (938 tris) -> WEB 27,140 B (938 tris, meshopt) / VR 26,772 B (938 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "2d2ea42d02f0852cd21f566816d3b05b6dec2a0a8694c19777439ff97b9589c9",
+  "downloaded_at": "2026-12-28T04:08:07Z",
+  "verified_at": "2026-12-28T04:08:07Z",
+  "tags": [
+    "factory",
+    "conveyor",
+    "machine",
+    "industrial",
+    "공장",
+    "산업기계",
+    "kenney",
+    "cc0",
+    "modular",
+    "game-ready",
+    "webxr",
+    "oopi"
+  ],
+  "preview_image": "assets/industrial/kenney_factory_kit_oopi/preview.png",
+  "turntable_image": "assets/industrial/kenney_factory_kit_oopi/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 42672,
+      "vertices": 1497,
+      "triangles": 938,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "6e52f832ecaab4878eaed8a369991dc21f85e62eda6c1b5812df749a4f2445b4",
+      "repo_file": "assets/industrial/kenney_factory_kit_oopi/kenney_factory_kit_oopi_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/industrial/kenney_factory_kit_oopi/kenney_factory_kit_oopi_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 57740,
+      "vertices": 1497,
+      "triangles": 938,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "2304fcf2c4a5c1ab992ebc08c00e28a75949d5bbf15bf6751f87b5b0d16991a5"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 66888,
+      "vertices": 1497,
+      "triangles": 938,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "f932d4426371657e3d9c9cfdd4a6daa325f3acfffd2b8349c35e396780c8f853"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 79380,
+      "vertices": 1497,
+      "triangles": 938,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "2d2ea42d02f0852cd21f566816d3b05b6dec2a0a8694c19777439ff97b9589c9"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 26772,
+      "vertices": 1497,
+      "triangles": 938,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "079d6f6f726788bc46d66d91bb654a9dba2858a38fa23736c87409018155e403",
+      "repo_file": "assets/industrial/kenney_factory_kit_oopi/kenney_factory_kit_oopi_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/industrial/kenney_factory_kit_oopi/kenney_factory_kit_oopi_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 27140,
+      "vertices": 1497,
+      "triangles": 938,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "873f89cf346ba7ba0d120c92e6628c30f7cb80d99a059b378e5693878194922d",
+      "repo_file": "assets/industrial/kenney_factory_kit_oopi/kenney_factory_kit_oopi_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/industrial/kenney_factory_kit_oopi/kenney_factory_kit_oopi_web.glb"
+    }
+  }
+}

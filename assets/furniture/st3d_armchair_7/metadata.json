@@ -1,0 +1,150 @@
+{
+  "asset_id": "st3d_armchair_7",
+  "name": "Armchair 7 (ShareTextures 3D Model)",
+  "name_ko": "Armchair 7 (가구 3D 모델 · CC0)",
+  "description": "Photogrammetry & studio CC0 3D model from ShareTextures (Furniture & Home).",
+  "description_ko": "ShareTextures 공식 CC0 1.0 3D 모델 (Furniture & Home · Armchair 7).",
+  "category": "furniture",
+  "subcategory": "furniture",
+  "asset_tier": "A",
+  "country": "TR",
+  "region": "Europe",
+  "location": "ShareTextures Open Studio",
+  "provider": "ShareTextures",
+  "author": "ShareTextures (M. Tolga Arslan & Ozgen Karagol Arslan)",
+  "source_url": "https://www.sharetextures.com/models/furniture/armchair-7",
+  "original_download_url": "https://files.sharetextures.com/file/Share-Textures/3D_armchair_7.fbx",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Armchair 7 (ShareTextures 3D Model)' by ShareTextures (M. Tolga Arslan & Ozgen Karagol Arslan) via ShareTextures (https://www.sharetextures.com/models/furniture/armchair-7) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Armchair 7 (ShareTextures 3D Model)' by ShareTextures (M. Tolga Arslan & Ozgen Karagol Arslan) via ShareTextures (https://www.sharetextures.com/models/furniture/armchair-7) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "FBX",
+    "vertices": 81476,
+    "triangles": 138440,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.5889,
+        0,
+        -0.4636
+      ],
+      "max": [
+        0.5889,
+        0.7819,
+        0.4636
+      ],
+      "size": [
+        1.1777,
+        0.7819,
+        0.9272
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 97.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 3,655,372 B (138,440 tris) -> WEB 232,876 B (20,000 tris, meshopt) / VR 91,968 B (5,994 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "fa5702c8b915a7a3e865bb022b611667aebbb7509b959de1aecaa18693d9d524",
+  "downloaded_at": "2026-12-28T04:28:31Z",
+  "verified_at": "2026-12-28T04:28:31Z",
+  "tags": [
+    "sharetextures",
+    "cc0",
+    "pbr",
+    "3d-model",
+    "furniture",
+    "furniture",
+    "armchair_7"
+  ],
+  "preview_image": "assets/furniture/st3d_armchair_7/preview.png",
+  "turntable_image": "assets/furniture/st3d_armchair_7/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 52884,
+      "vertices": 1462,
+      "triangles": 2767,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "49c62ff4289b234baaa290dafa6aac954858444887e9d8813a224bcc9fdfe51b",
+      "repo_file": "assets/furniture/st3d_armchair_7/st3d_armchair_7_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/furniture/st3d_armchair_7/st3d_armchair_7_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 2213108,
+      "vertices": 38221,
+      "triangles": 59999,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "74a8207bd2b1f10d290f3ca8e70b6a047a565ff7a71ae1356f87fbae81de3a38"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5980700,
+      "vertices": 81476,
+      "triangles": 138440,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "4f7af630cb74bcf4a6512c3523720283e295a3951a9f47c1f25ac4da16c25874"
+    },
+    "SOURCE": {
+      "format": "FBX",
+      "file_size": 3655372,
+      "vertices": 81476,
+      "triangles": 138440,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "fa5702c8b915a7a3e865bb022b611667aebbb7509b959de1aecaa18693d9d524"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 91968,
+      "vertices": 5624,
+      "triangles": 5994,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "c38431fa39ad07843558233677d26618e39437a65903d1791d4b6ec9f6cb9e99",
+      "repo_file": "assets/furniture/st3d_armchair_7/st3d_armchair_7_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/furniture/st3d_armchair_7/st3d_armchair_7_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 232876,
+      "vertices": 14612,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "0661dc8bd9e8e7247f2c250011b6a793005637632f37ceccaaa5414a91cc07f5",
+      "repo_file": "assets/furniture/st3d_armchair_7/st3d_armchair_7_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/furniture/st3d_armchair_7/st3d_armchair_7_web.glb"
+    }
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "asset_id": "st3d_bench_27",
+  "name": "Bench 27 (ShareTextures 3D Model)",
+  "name_ko": "Bench 27 (가구 3D 모델 · CC0)",
+  "description": "Photogrammetry & studio CC0 3D model from ShareTextures (Furniture & Home).",
+  "description_ko": "ShareTextures 공식 CC0 1.0 3D 모델 (Furniture & Home · Bench 27).",
+  "category": "furniture",
+  "subcategory": "furniture",
+  "asset_tier": "A",
+  "country": "TR",
+  "region": "Europe",
+  "location": "ShareTextures Open Studio",
+  "provider": "ShareTextures",
+  "author": "ShareTextures (M. Tolga Arslan & Ozgen Karagol Arslan)",
+  "source_url": "https://www.sharetextures.com/models/furniture/bench-27",
+  "original_download_url": "https://files.sharetextures.com/file/Share-Textures/3D_bench_27.fbx",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Bench 27 (ShareTextures 3D Model)' by ShareTextures (M. Tolga Arslan & Ozgen Karagol Arslan) via ShareTextures (https://www.sharetextures.com/models/furniture/bench-27) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Bench 27 (ShareTextures 3D Model)' by ShareTextures (M. Tolga Arslan & Ozgen Karagol Arslan) via ShareTextures (https://www.sharetextures.com/models/furniture/bench-27) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "FBX",
+    "vertices": 1285,
+    "triangles": 616,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.0098,
+        0,
+        -0.2423
+      ],
+      "max": [
+        1.0098,
+        0.4492,
+        0.2423
+      ],
+      "size": [
+        2.0197,
+        0.4492,
+        0.4847
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 97.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 46,204 B (616 tris) -> WEB 45,992 B (616 tris, meshopt) / VR 25,616 B (616 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "674e3951315cc2af1947b1d8552158ea05505c454b417e775af65ce3dacd6cf7",
+  "downloaded_at": "2026-12-28T04:25:51Z",
+  "verified_at": "2026-12-28T04:25:51Z",
+  "tags": [
+    "sharetextures",
+    "cc0",
+    "pbr",
+    "3d-model",
+    "furniture",
+    "furniture",
+    "bench_27"
+  ],
+  "preview_image": "assets/furniture/st3d_bench_27/preview.png",
+  "turntable_image": "assets/furniture/st3d_bench_27/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 31192,
+      "vertices": 1112,
+      "triangles": 552,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "3feb90d16e6275bf032ea05e48a7362a532a5a9571e3270e03477dd744360308",
+      "repo_file": "assets/furniture/st3d_bench_27/st3d_bench_27_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/furniture/st3d_bench_27/st3d_bench_27_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 81300,
+      "vertices": 1285,
+      "triangles": 616,
+      "draw_calls": 3,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "59085f4dacb2637528ba28ce998c10c1697ae80b28b7e78f01979634b9710d90"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 614752,
+      "vertices": 1285,
+      "triangles": 616,
+      "draw_calls": 3,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "3773a0e4ae7e93f311e7dab86feb8c2fedf9db1bd2ca1d8ac3b73e481a63965f"
+    },
+    "SOURCE": {
+      "format": "FBX",
+      "file_size": 46204,
+      "vertices": 1285,
+      "triangles": 616,
+      "draw_calls": 3,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "674e3951315cc2af1947b1d8552158ea05505c454b417e775af65ce3dacd6cf7"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 25616,
+      "vertices": 1285,
+      "triangles": 616,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "b5b48762dc8ebaa20b5c0a9e16a8989493a837b63a2534c6a495fb7b8411ebd7",
+      "repo_file": "assets/furniture/st3d_bench_27/st3d_bench_27_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/furniture/st3d_bench_27/st3d_bench_27_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 45992,
+      "vertices": 1285,
+      "triangles": 616,
+      "draw_calls": 3,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "84adafe6e3b3a22da5c6407116d5bbf07baad3b5c5d893ef6064140429140d14",
+      "repo_file": "assets/furniture/st3d_bench_27/st3d_bench_27_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/furniture/st3d_bench_27/st3d_bench_27_web.glb"
+    }
+  }
+}

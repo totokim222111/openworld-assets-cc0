@@ -1,0 +1,150 @@
+{
+  "asset_id": "st3d_chair_12",
+  "name": "Chair 12 (ShareTextures 3D Model)",
+  "name_ko": "Chair 12 (가구 3D 모델 · CC0)",
+  "description": "Photogrammetry & studio CC0 3D model from ShareTextures (Furniture & Home).",
+  "description_ko": "ShareTextures 공식 CC0 1.0 3D 모델 (Furniture & Home · Chair 12).",
+  "category": "furniture",
+  "subcategory": "furniture",
+  "asset_tier": "A",
+  "country": "TR",
+  "region": "Europe",
+  "location": "ShareTextures Open Studio",
+  "provider": "ShareTextures",
+  "author": "ShareTextures (M. Tolga Arslan & Ozgen Karagol Arslan)",
+  "source_url": "https://www.sharetextures.com/models/furniture/chair_12",
+  "original_download_url": "https://files.sharetextures.com/file/Share-Textures/3D_chair_12-fva.fbx",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Chair 12 (ShareTextures 3D Model)' by ShareTextures (M. Tolga Arslan & Ozgen Karagol Arslan) via ShareTextures (https://www.sharetextures.com/models/furniture/chair_12) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Chair 12 (ShareTextures 3D Model)' by ShareTextures (M. Tolga Arslan & Ozgen Karagol Arslan) via ShareTextures (https://www.sharetextures.com/models/furniture/chair_12) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "FBX",
+    "vertices": 12973,
+    "triangles": 24268,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.3024,
+        0,
+        -0.3191
+      ],
+      "max": [
+        0.3024,
+        0.8931,
+        0.3191
+      ],
+      "size": [
+        0.6047,
+        0.8931,
+        0.6383
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 97.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 858,972 B (24,268 tris) -> WEB 315,712 B (20,000 tris, meshopt) / VR 81,864 B (6,000 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "a24eb7fe5362663c8eb8bdd15bddc8a24b6d38e66d98c3835222de00d980266f",
+  "downloaded_at": "2026-12-28T04:46:32Z",
+  "verified_at": "2026-12-28T04:46:32Z",
+  "tags": [
+    "sharetextures",
+    "cc0",
+    "pbr",
+    "3d-model",
+    "furniture",
+    "furniture",
+    "chair_12"
+  ],
+  "preview_image": "assets/furniture/st3d_chair_12/preview.png",
+  "turntable_image": "assets/furniture/st3d_chair_12/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 11896,
+      "vertices": 321,
+      "triangles": 499,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b69678d1647b313f98692e547a65341add1beea5e0ff728bfc2a0fd92187210e",
+      "repo_file": "assets/furniture/st3d_chair_12/st3d_chair_12_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/furniture/st3d_chair_12/st3d_chair_12_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 754244,
+      "vertices": 12973,
+      "triangles": 24268,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "ac936c3dbee5cc5c4d20f79ea0e86510ffa8f3a229a1537690b803028cf5f6ac"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2315860,
+      "vertices": 12973,
+      "triangles": 24268,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "ebfa069c92eba837ab6e7b8f92709450cd869eeef4011d4f9fea997f529fe53f"
+    },
+    "SOURCE": {
+      "format": "FBX",
+      "file_size": 858972,
+      "vertices": 12973,
+      "triangles": 24268,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "a24eb7fe5362663c8eb8bdd15bddc8a24b6d38e66d98c3835222de00d980266f"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 81864,
+      "vertices": 3450,
+      "triangles": 6000,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "e320e4fed8f07b06c8418ee74a29941d7fdfbfb353993557f5d996154227f755",
+      "repo_file": "assets/furniture/st3d_chair_12/st3d_chair_12_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/furniture/st3d_chair_12/st3d_chair_12_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 315712,
+      "vertices": 10773,
+      "triangles": 20000,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "bfe766093f477d012eefd44d2c75fc1de5e119f5751345fcd9ac5acc93281b1a",
+      "repo_file": "assets/furniture/st3d_chair_12/st3d_chair_12_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/furniture/st3d_chair_12/st3d_chair_12_web.glb"
+    }
+  }
+}

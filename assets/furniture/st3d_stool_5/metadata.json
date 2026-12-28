@@ -1,0 +1,150 @@
+{
+  "asset_id": "st3d_stool_5",
+  "name": "Stool 5 (ShareTextures 3D Model)",
+  "name_ko": "Stool 5 (가구 3D 모델 · CC0)",
+  "description": "Photogrammetry & studio CC0 3D model from ShareTextures (Furniture & Home).",
+  "description_ko": "ShareTextures 공식 CC0 1.0 3D 모델 (Furniture & Home · Stool 5).",
+  "category": "furniture",
+  "subcategory": "furniture",
+  "asset_tier": "A",
+  "country": "TR",
+  "region": "Europe",
+  "location": "ShareTextures Open Studio",
+  "provider": "ShareTextures",
+  "author": "ShareTextures (M. Tolga Arslan & Ozgen Karagol Arslan)",
+  "source_url": "https://www.sharetextures.com/models/furniture/stool-5",
+  "original_download_url": "https://files.sharetextures.com/file/Share-Textures/3D_stool_5.fbx",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Stool 5 (ShareTextures 3D Model)' by ShareTextures (M. Tolga Arslan & Ozgen Karagol Arslan) via ShareTextures (https://www.sharetextures.com/models/furniture/stool-5) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Stool 5 (ShareTextures 3D Model)' by ShareTextures (M. Tolga Arslan & Ozgen Karagol Arslan) via ShareTextures (https://www.sharetextures.com/models/furniture/stool-5) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "FBX",
+    "vertices": 2096,
+    "triangles": 1636,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.1997,
+        0,
+        -0.21
+      ],
+      "max": [
+        0.1997,
+        0.4598,
+        0.21
+      ],
+      "size": [
+        0.3995,
+        0.4598,
+        0.42
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 97.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 70,940 B (1,636 tris) -> WEB 33,612 B (1,636 tris, meshopt) / VR 28,484 B (1,636 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "882470aee86c5aaa22ea4d2303c4ac437bfce59340e3c4742008bd950360b0ee",
+  "downloaded_at": "2026-12-28T04:14:19Z",
+  "verified_at": "2026-12-28T04:14:19Z",
+  "tags": [
+    "sharetextures",
+    "cc0",
+    "pbr",
+    "3d-model",
+    "furniture",
+    "furniture",
+    "stool_5"
+  ],
+  "preview_image": "assets/furniture/st3d_stool_5/preview.png",
+  "turntable_image": "assets/furniture/st3d_stool_5/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 22268,
+      "vertices": 728,
+      "triangles": 620,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "9c0ec7ba885aca3ffc996ff0184204d8cb58616701d046f4e44b8b8e90f91421",
+      "repo_file": "assets/furniture/st3d_stool_5/st3d_stool_5_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/furniture/st3d_stool_5/st3d_stool_5_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 82788,
+      "vertices": 2096,
+      "triangles": 1636,
+      "draw_calls": 3,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "4fed3d5b354c9b6cfbc7cf3b2acdd5c92da6c83e1a0de1f6e27587badb0cd810"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 110544,
+      "vertices": 2096,
+      "triangles": 1636,
+      "draw_calls": 3,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "3088216e2db04ae93a1fa181e6277a8a844e6b404a5b2847a5893e6c5e86224a"
+    },
+    "SOURCE": {
+      "format": "FBX",
+      "file_size": 70940,
+      "vertices": 2096,
+      "triangles": 1636,
+      "draw_calls": 3,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "882470aee86c5aaa22ea4d2303c4ac437bfce59340e3c4742008bd950360b0ee"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 28484,
+      "vertices": 2096,
+      "triangles": 1636,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "7fb1041ab6f99df1a999060c9d7a4723881746a7ec132ebdb14ea4d980817ea0",
+      "repo_file": "assets/furniture/st3d_stool_5/st3d_stool_5_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/furniture/st3d_stool_5/st3d_stool_5_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 33612,
+      "vertices": 2096,
+      "triangles": 1636,
+      "draw_calls": 3,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "5026dfbb4c80514da6525882083c46a166ef2bb60ab27aa81af3bb48c34309ca",
+      "repo_file": "assets/furniture/st3d_stool_5/st3d_stool_5_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/furniture/st3d_stool_5/st3d_stool_5_web.glb"
+    }
+  }
+}

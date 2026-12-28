@@ -1,0 +1,150 @@
+{
+  "asset_id": "st3d_locker_3",
+  "name": "Locker 3 (ShareTextures 3D Model)",
+  "name_ko": "Locker 3 (가구 3D 모델 · CC0)",
+  "description": "Photogrammetry & studio CC0 3D model from ShareTextures (Furniture & Home).",
+  "description_ko": "ShareTextures 공식 CC0 1.0 3D 모델 (Furniture & Home · Locker 3).",
+  "category": "furniture",
+  "subcategory": "furniture",
+  "asset_tier": "A",
+  "country": "TR",
+  "region": "Europe",
+  "location": "ShareTextures Open Studio",
+  "provider": "ShareTextures",
+  "author": "ShareTextures (M. Tolga Arslan & Ozgen Karagol Arslan)",
+  "source_url": "https://www.sharetextures.com/models/furniture/locker-3",
+  "original_download_url": "https://files.sharetextures.com/file/Share-Textures/3D_locker_3.fbx",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Locker 3 (ShareTextures 3D Model)' by ShareTextures (M. Tolga Arslan & Ozgen Karagol Arslan) via ShareTextures (https://www.sharetextures.com/models/furniture/locker-3) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Locker 3 (ShareTextures 3D Model)' by ShareTextures (M. Tolga Arslan & Ozgen Karagol Arslan) via ShareTextures (https://www.sharetextures.com/models/furniture/locker-3) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "FBX",
+    "vertices": 24747,
+    "triangles": 27716,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.0998,
+        0,
+        -0.103
+      ],
+      "max": [
+        0.0998,
+        1.269,
+        0.103
+      ],
+      "size": [
+        0.1996,
+        1.269,
+        0.2059
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 97.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 862,492 B (27,716 tris) -> WEB 289,248 B (20,113 tris, meshopt) / VR 143,296 B (9,772 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "9279bdc651ff0c1e2793e6ca865eaf8b11be154acff87452aec2aa0e8aa2c49d",
+  "downloaded_at": "2026-12-28T04:12:40Z",
+  "verified_at": "2026-12-28T04:12:40Z",
+  "tags": [
+    "sharetextures",
+    "cc0",
+    "pbr",
+    "3d-model",
+    "furniture",
+    "furniture",
+    "locker_3"
+  ],
+  "preview_image": "assets/furniture/st3d_locker_3/preview.png",
+  "turntable_image": "assets/furniture/st3d_locker_3/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 111740,
+      "vertices": 3837,
+      "triangles": 3070,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d18337640a420269c1399c148b1da8c3d068f7a35ecbffece2ed46032dbd42d2",
+      "repo_file": "assets/furniture/st3d_locker_3/st3d_locker_3_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/furniture/st3d_locker_3/st3d_locker_3_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 978852,
+      "vertices": 24747,
+      "triangles": 27716,
+      "draw_calls": 19,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "31b2fe0ae8932edaec40b6afa8c5d4a3259cb15d39bdc10009287829466f68d9"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1007596,
+      "vertices": 24747,
+      "triangles": 27716,
+      "draw_calls": 19,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "12074ac92f8662a39c42ff79c765cd5aa62e5a0a35d38609eb79828d8f5bd222"
+    },
+    "SOURCE": {
+      "format": "FBX",
+      "file_size": 862492,
+      "vertices": 24747,
+      "triangles": 27716,
+      "draw_calls": 19,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "9279bdc651ff0c1e2793e6ca865eaf8b11be154acff87452aec2aa0e8aa2c49d"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 143296,
+      "vertices": 12171,
+      "triangles": 9772,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "10ef660cd8177b36ed787b5005ec812d0e186f6b1927d0413c48db27bf01031c",
+      "repo_file": "assets/furniture/st3d_locker_3/st3d_locker_3_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/furniture/st3d_locker_3/st3d_locker_3_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 289248,
+      "vertices": 20158,
+      "triangles": 20113,
+      "draw_calls": 19,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "b379fc27068bb8b93bacf310587821aa986b76b67ebb5bd1ac50972377f0fdf7",
+      "repo_file": "assets/furniture/st3d_locker_3/st3d_locker_3_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/furniture/st3d_locker_3/st3d_locker_3_web.glb"
+    }
+  }
+}

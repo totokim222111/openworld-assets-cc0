@@ -1,0 +1,150 @@
+{
+  "asset_id": "st3d_sofa_12",
+  "name": "Sofa 12 (ShareTextures 3D Model)",
+  "name_ko": "Sofa 12 (가구 3D 모델 · CC0)",
+  "description": "Photogrammetry & studio CC0 3D model from ShareTextures (Furniture & Home).",
+  "description_ko": "ShareTextures 공식 CC0 1.0 3D 모델 (Furniture & Home · Sofa 12).",
+  "category": "furniture",
+  "subcategory": "furniture",
+  "asset_tier": "A",
+  "country": "TR",
+  "region": "Europe",
+  "location": "ShareTextures Open Studio",
+  "provider": "ShareTextures",
+  "author": "ShareTextures (M. Tolga Arslan & Ozgen Karagol Arslan)",
+  "source_url": "https://www.sharetextures.com/models/furniture/sofa-12",
+  "original_download_url": "https://files.sharetextures.com/file/Share-Textures/3D_sofa_12.fbx",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Sofa 12 (ShareTextures 3D Model)' by ShareTextures (M. Tolga Arslan & Ozgen Karagol Arslan) via ShareTextures (https://www.sharetextures.com/models/furniture/sofa-12) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Sofa 12 (ShareTextures 3D Model)' by ShareTextures (M. Tolga Arslan & Ozgen Karagol Arslan) via ShareTextures (https://www.sharetextures.com/models/furniture/sofa-12) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "FBX",
+    "vertices": 10749,
+    "triangles": 15836,
+    "materials": 2,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -1.2546,
+        0,
+        -0.4198
+      ],
+      "max": [
+        1.2546,
+        0.7029,
+        0.4198
+      ],
+      "size": [
+        2.5092,
+        0.7029,
+        0.8395
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 97.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 477,116 B (15,836 tris) -> WEB 216,960 B (15,836 tris, meshopt) / VR 80,428 B (5,998 tris, 2 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "44926db01c18b11133e6b35bca529a9360c84ebb2bfb4ec8f2478332b898381e",
+  "downloaded_at": "2026-12-28T04:23:43Z",
+  "verified_at": "2026-12-28T04:23:43Z",
+  "tags": [
+    "sharetextures",
+    "cc0",
+    "pbr",
+    "3d-model",
+    "furniture",
+    "furniture",
+    "sofa_12"
+  ],
+  "preview_image": "assets/furniture/st3d_sofa_12/preview.png",
+  "turntable_image": "assets/furniture/st3d_sofa_12/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 21972,
+      "vertices": 726,
+      "triangles": 555,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "5943f3e8978fc60e6c19fad16e2a307971f304b337fabddd52e40bf1a97feba0",
+      "repo_file": "assets/furniture/st3d_sofa_12/st3d_sofa_12_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/furniture/st3d_sofa_12/st3d_sofa_12_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 561832,
+      "vertices": 10749,
+      "triangles": 15836,
+      "draw_calls": 3,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "6d163c95df0ac7562b4a18aefd303af651db07ff669adc29e5c577998377a6a0"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1864000,
+      "vertices": 10749,
+      "triangles": 15836,
+      "draw_calls": 3,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "7ae071de4ab18dfa86f1d33d80af18836458362bc3b3b5131f74f0fc1e8bcf16"
+    },
+    "SOURCE": {
+      "format": "FBX",
+      "file_size": 477116,
+      "vertices": 10749,
+      "triangles": 15836,
+      "draw_calls": 3,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "44926db01c18b11133e6b35bca529a9360c84ebb2bfb4ec8f2478332b898381e"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 80428,
+      "vertices": 4934,
+      "triangles": 5998,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "96b849dc6fcec88bc0b1e46f9ebc3394d7bee9c04ced7b60f1e1844e6df77e54",
+      "repo_file": "assets/furniture/st3d_sofa_12/st3d_sofa_12_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/furniture/st3d_sofa_12/st3d_sofa_12_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 216960,
+      "vertices": 10749,
+      "triangles": 15836,
+      "draw_calls": 3,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "70a95a7da076fab46a4416bd070b97e08d841abac7bd347849945e9f7592547d",
+      "repo_file": "assets/furniture/st3d_sofa_12/st3d_sofa_12_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/furniture/st3d_sofa_12/st3d_sofa_12_web.glb"
+    }
+  }
+}
