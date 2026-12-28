@@ -1,0 +1,154 @@
+{
+  "asset_id": "kenney_mini_skate_steps_rail",
+  "name": "Kenney Mini Skate — Steps Rail",
+  "name_ko": "스케이트파크 램프·소품 — Steps Rail",
+  "description": "Official Kenney.nl CC0 1.0 modular game-ready 3D GLB model from Mini Skate (Steps Rail). Zero attribution required.",
+  "description_ko": "Kenney.nl 공식 CC0 1.0 모듈형 게임 레디 3D GLB 에셋 (스케이트파크 램프·소품 · Steps Rail).",
+  "category": "prop",
+  "subcategory": "mini-skate",
+  "asset_tier": "A",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Netherlands (Kenney.nl Open Studio)",
+  "provider": "Kenney.nl",
+  "author": "Kenney Vleugels (Kenney.nl)",
+  "source_url": "https://kenney.nl/assets/mini-skate",
+  "original_download_url": "https://kenney.nl/assets/mini-skate",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Kenney Mini Skate — Steps Rail' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/mini-skate) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Kenney Mini Skate — Steps Rail' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/mini-skate) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 416,
+    "triangles": 224,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": false,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.5,
+        0,
+        -0.5
+      ],
+      "max": [
+        0.5,
+        0.55,
+        0.5
+      ],
+      "size": [
+        1,
+        0.55,
+        1
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 79.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 23,040 B (224 tris) -> WEB 9,816 B (224 tris, meshopt) / VR 9,752 B (224 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "a3075da8ceef2587d6e36b02cc54010e653dfa6c7a925bd114c0b6d8bf8e9cbf",
+  "downloaded_at": "2026-12-28T04:22:51Z",
+  "verified_at": "2026-12-28T04:22:51Z",
+  "tags": [
+    "skatepark",
+    "ramp",
+    "urban",
+    "street",
+    "스케이트",
+    "kenney",
+    "cc0",
+    "modular",
+    "game-ready",
+    "webxr",
+    "steps_rail"
+  ],
+  "preview_image": "assets/prop/kenney_mini_skate_steps_rail/preview.png",
+  "turntable_image": "assets/prop/kenney_mini_skate_steps_rail/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 12344,
+      "vertices": 416,
+      "triangles": 224,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "0da5113b4ebb6c8e523158aa606efb481d4432d09551f590d8bf0a684087723c",
+      "repo_file": "assets/prop/kenney_mini_skate_steps_rail/kenney_mini_skate_steps_rail_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/kenney_mini_skate_steps_rail/kenney_mini_skate_steps_rail_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 18464,
+      "vertices": 416,
+      "triangles": 224,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "abb19a69afde458d21b4697dbb7130fdf9fac13db82862ee2c5635b6b487924b"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 26960,
+      "vertices": 416,
+      "triangles": 224,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "90c6b2054e5b86bc4df413dc2d4b4c1bcd52424d6c9d7e4361bd3289363d7c56"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 23040,
+      "vertices": 416,
+      "triangles": 224,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "a3075da8ceef2587d6e36b02cc54010e653dfa6c7a925bd114c0b6d8bf8e9cbf"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 9752,
+      "vertices": 416,
+      "triangles": 224,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "9807e587dc523b468f919ebb4a58c4b6e37dd09df49cb516041c4cba6f2f9e5b",
+      "repo_file": "assets/prop/kenney_mini_skate_steps_rail/kenney_mini_skate_steps_rail_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/kenney_mini_skate_steps_rail/kenney_mini_skate_steps_rail_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 9816,
+      "vertices": 416,
+      "triangles": 224,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "ee89b52d5fd406a81dcc0391587b5b56e09dd06eb095502e2b6f065456e02b8e",
+      "repo_file": "assets/prop/kenney_mini_skate_steps_rail/kenney_mini_skate_steps_rail_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/kenney_mini_skate_steps_rail/kenney_mini_skate_steps_rail_web.glb"
+    }
+  }
+}

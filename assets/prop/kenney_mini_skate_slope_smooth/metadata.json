@@ -1,0 +1,154 @@
+{
+  "asset_id": "kenney_mini_skate_slope_smooth",
+  "name": "Kenney Mini Skate — Slope Smooth",
+  "name_ko": "스케이트파크 램프·소품 — Slope Smooth",
+  "description": "Official Kenney.nl CC0 1.0 modular game-ready 3D GLB model from Mini Skate (Slope Smooth). Zero attribution required.",
+  "description_ko": "Kenney.nl 공식 CC0 1.0 모듈형 게임 레디 3D GLB 에셋 (스케이트파크 램프·소품 · Slope Smooth).",
+  "category": "prop",
+  "subcategory": "mini-skate",
+  "asset_tier": "A",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Netherlands (Kenney.nl Open Studio)",
+  "provider": "Kenney.nl",
+  "author": "Kenney Vleugels (Kenney.nl)",
+  "source_url": "https://kenney.nl/assets/mini-skate",
+  "original_download_url": "https://kenney.nl/assets/mini-skate",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Kenney Mini Skate — Slope Smooth' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/mini-skate) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Kenney Mini Skate — Slope Smooth' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/mini-skate) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 354,
+    "triangles": 228,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": false,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.5,
+        0,
+        -1
+      ],
+      "max": [
+        0.5,
+        0.8,
+        1
+      ],
+      "size": [
+        1,
+        0.8,
+        2
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 79.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 20,092 B (228 tris) -> WEB 8,508 B (228 tris, meshopt) / VR 8,460 B (228 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "fc843bdad098b1c74286da08adf3993a1c76a4d16d12b3d7d273d0ec122b7d2a",
+  "downloaded_at": "2026-12-28T04:22:54Z",
+  "verified_at": "2026-12-28T04:22:54Z",
+  "tags": [
+    "skatepark",
+    "ramp",
+    "urban",
+    "street",
+    "스케이트",
+    "kenney",
+    "cc0",
+    "modular",
+    "game-ready",
+    "webxr",
+    "slope_smooth"
+  ],
+  "preview_image": "assets/prop/kenney_mini_skate_slope_smooth/preview.png",
+  "turntable_image": "assets/prop/kenney_mini_skate_slope_smooth/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10868,
+      "vertices": 354,
+      "triangles": 228,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b04a42a23727533d93317a2addf913b33beaf7315b17c372e71e01f214efbd1c",
+      "repo_file": "assets/prop/kenney_mini_skate_slope_smooth/kenney_mini_skate_slope_smooth_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/kenney_mini_skate_slope_smooth/kenney_mini_skate_slope_smooth_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 16492,
+      "vertices": 354,
+      "triangles": 228,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "d414104b8a2ce5725de2d9703276e967692180efc82569c385b3f1cca33f254e"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 24988,
+      "vertices": 354,
+      "triangles": 228,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "1da73bc36ad448de73d19b846129666654a0b82033e548409e8dd85bc56f98fe"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 20092,
+      "vertices": 354,
+      "triangles": 228,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "fc843bdad098b1c74286da08adf3993a1c76a4d16d12b3d7d273d0ec122b7d2a"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 8460,
+      "vertices": 354,
+      "triangles": 228,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "699551250a9808d76862467fcf40bcae31d1f9892b09d87aab67d582c91b4f47",
+      "repo_file": "assets/prop/kenney_mini_skate_slope_smooth/kenney_mini_skate_slope_smooth_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/kenney_mini_skate_slope_smooth/kenney_mini_skate_slope_smooth_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 8508,
+      "vertices": 354,
+      "triangles": 228,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "e62a7e6f5a8c39a18cdafe0ac1d0a2fdd6f4211e419dcd1846eafaa4e5517769",
+      "repo_file": "assets/prop/kenney_mini_skate_slope_smooth/kenney_mini_skate_slope_smooth_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/kenney_mini_skate_slope_smooth/kenney_mini_skate_slope_smooth_web.glb"
+    }
+  }
+}

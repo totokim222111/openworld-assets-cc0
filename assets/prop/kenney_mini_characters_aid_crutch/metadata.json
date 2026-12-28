@@ -1,0 +1,152 @@
+{
+  "asset_id": "kenney_mini_characters_aid_crutch",
+  "name": "Kenney Mini Characters — Aid Crutch",
+  "name_ko": "미니멀 캐릭터 모듈 — Aid Crutch",
+  "description": "Official Kenney.nl CC0 1.0 modular game-ready 3D GLB model from Mini Characters (Aid Crutch). Zero attribution required.",
+  "description_ko": "Kenney.nl 공식 CC0 1.0 모듈형 게임 레디 3D GLB 에셋 (미니멀 캐릭터 모듈 · Aid Crutch).",
+  "category": "prop",
+  "subcategory": "mini-characters",
+  "asset_tier": "A",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Netherlands (Kenney.nl Open Studio)",
+  "provider": "Kenney.nl",
+  "author": "Kenney Vleugels (Kenney.nl)",
+  "source_url": "https://kenney.nl/assets/mini-characters",
+  "original_download_url": "https://kenney.nl/assets/mini-characters",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Kenney Mini Characters — Aid Crutch' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/mini-characters) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Kenney Mini Characters — Aid Crutch' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/mini-characters) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 256,
+    "triangles": 144,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": false,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.098,
+        0,
+        -0.0935
+      ],
+      "max": [
+        0.098,
+        0.31,
+        0.0935
+      ],
+      "size": [
+        0.196,
+        0.31,
+        0.187
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 79.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 16,004 B (144 tris) -> WEB 9,524 B (144 tris, meshopt) / VR 7,856 B (144 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "eed99a91760cd2d050ee37618155425c58354953cedf0fc28def2ed72e8561b6",
+  "downloaded_at": "2026-12-28T04:31:22Z",
+  "verified_at": "2026-12-28T04:31:22Z",
+  "tags": [
+    "character",
+    "stylized",
+    "캐릭터",
+    "kenney",
+    "cc0",
+    "modular",
+    "game-ready",
+    "webxr",
+    "aid_crutch"
+  ],
+  "preview_image": "assets/prop/kenney_mini_characters_aid_crutch/preview.png",
+  "turntable_image": "assets/prop/kenney_mini_characters_aid_crutch/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 8084,
+      "vertices": 256,
+      "triangles": 144,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4dd22910e8161e13d104a6070bf0c19030a800bb4305c3e5b77e958375184c81",
+      "repo_file": "assets/prop/kenney_mini_characters_aid_crutch/kenney_mini_characters_aid_crutch_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/kenney_mini_characters_aid_crutch/kenney_mini_characters_aid_crutch_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 13228,
+      "vertices": 256,
+      "triangles": 144,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "f0c831044d13c8704ad8e1eb7b04c4f3bef66516cc728f5e06e335637e8de90c"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 21684,
+      "vertices": 256,
+      "triangles": 144,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "74e1db6a6351c770ebdff02e13daa99b9288d7e7648eacf3fb177130ca52a8d8"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 16004,
+      "vertices": 256,
+      "triangles": 144,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "eed99a91760cd2d050ee37618155425c58354953cedf0fc28def2ed72e8561b6"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 7856,
+      "vertices": 256,
+      "triangles": 144,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "70d1e8ac7b7fa43b838a82a7e964a6e4ecbad69b5e9c194f0aacd22dbe2ca524",
+      "repo_file": "assets/prop/kenney_mini_characters_aid_crutch/kenney_mini_characters_aid_crutch_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/kenney_mini_characters_aid_crutch/kenney_mini_characters_aid_crutch_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 9524,
+      "vertices": 256,
+      "triangles": 144,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "2ab7110508e450652a50592aca9f0dd44b2fe58c57f7d4088aad4c45a1d11f72",
+      "repo_file": "assets/prop/kenney_mini_characters_aid_crutch/kenney_mini_characters_aid_crutch_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/kenney_mini_characters_aid_crutch/kenney_mini_characters_aid_crutch_web.glb"
+    }
+  }
+}

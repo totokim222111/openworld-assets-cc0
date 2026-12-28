@@ -1,0 +1,151 @@
+{
+  "asset_id": "kenney_space_station_kit_structure_barrier",
+  "name": "Kenney Space Station Kit — Structure Barrier",
+  "name_ko": "Kenney 3D 모듈 (space-station-kit) — Structure Barrier",
+  "description": "Official Kenney.nl CC0 1.0 modular game-ready 3D GLB model from Space Station Kit (Structure Barrier). Zero attribution required.",
+  "description_ko": "Kenney.nl 공식 CC0 1.0 모듈형 게임 레디 3D GLB 에셋 (Kenney 3D 모듈 (space-station-kit) · Structure Barrier).",
+  "category": "prop",
+  "subcategory": "space-station-kit",
+  "asset_tier": "A",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Netherlands (Kenney.nl Open Studio)",
+  "provider": "Kenney.nl",
+  "author": "Kenney Vleugels (Kenney.nl)",
+  "source_url": "https://kenney.nl/assets/space-station-kit",
+  "original_download_url": "https://kenney.nl/assets/space-station-kit",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Kenney Space Station Kit — Structure Barrier' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/space-station-kit) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Kenney Space Station Kit — Structure Barrier' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/space-station-kit) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 480,
+    "triangles": 256,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": false,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.55,
+        0,
+        -0.55
+      ],
+      "max": [
+        0.55,
+        1,
+        0.55
+      ],
+      "size": [
+        1.1,
+        1,
+        1.1
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 79.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 44,356 B (256 tris) -> WEB 29,756 B (248 tris, meshopt) / VR 9,332 B (256 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "5b5998fe395032812d58fb8936b10d76f57ef2880d83d54a14a83e7f9643d923",
+  "downloaded_at": "2026-12-28T04:45:31Z",
+  "verified_at": "2026-12-28T04:45:31Z",
+  "tags": [
+    "kenney",
+    "modular",
+    "3d",
+    "space-station-kit",
+    "cc0",
+    "game-ready",
+    "webxr",
+    "structure_barrier"
+  ],
+  "preview_image": "assets/prop/kenney_space_station_kit_structure_barrier/preview.png",
+  "turntable_image": "assets/prop/kenney_space_station_kit_structure_barrier/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 14168,
+      "vertices": 480,
+      "triangles": 256,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "8484c7a98024b9667d6fe5a9f7d6302f5080e78b6f7deb604c6ebce83f0a6407",
+      "repo_file": "assets/prop/kenney_space_station_kit_structure_barrier/kenney_space_station_kit_structure_barrier_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/kenney_space_station_kit_structure_barrier/kenney_space_station_kit_structure_barrier_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 27840,
+      "vertices": 462,
+      "triangles": 248,
+      "draw_calls": 16,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "2caab6e46d7007a2816813ea7402aa367586444dcdd1522590753372b8713945"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 33216,
+      "vertices": 462,
+      "triangles": 248,
+      "draw_calls": 16,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "5df43ff2c5d43547c7a100ac51cbfc0df8be7ba7e97612c34a1139561cbcd8b3"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 44356,
+      "vertices": 480,
+      "triangles": 256,
+      "draw_calls": 17,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "5b5998fe395032812d58fb8936b10d76f57ef2880d83d54a14a83e7f9643d923"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 9332,
+      "vertices": 480,
+      "triangles": 256,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "24368eae9c9fc75e7e2f3cb68929ecd4bcbb40e37739059e98346846b9903b45",
+      "repo_file": "assets/prop/kenney_space_station_kit_structure_barrier/kenney_space_station_kit_structure_barrier_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/kenney_space_station_kit_structure_barrier/kenney_space_station_kit_structure_barrier_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 29756,
+      "vertices": 462,
+      "triangles": 248,
+      "draw_calls": 16,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "3ed28a43f70a6b708fd53a436dc4f4bc4684ef98c9e5da2d4960043ea89ef11c",
+      "repo_file": "assets/prop/kenney_space_station_kit_structure_barrier/kenney_space_station_kit_structure_barrier_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/kenney_space_station_kit_structure_barrier/kenney_space_station_kit_structure_barrier_web.glb"
+    }
+  }
+}

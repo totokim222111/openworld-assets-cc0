@@ -1,0 +1,154 @@
+{
+  "asset_id": "kenney_mini_skate_benches",
+  "name": "Kenney Mini Skate — Benches",
+  "name_ko": "스케이트파크 램프·소품 — Benches",
+  "description": "Official Kenney.nl CC0 1.0 modular game-ready 3D GLB model from Mini Skate (Benches). Zero attribution required.",
+  "description_ko": "Kenney.nl 공식 CC0 1.0 모듈형 게임 레디 3D GLB 에셋 (스케이트파크 램프·소품 · Benches).",
+  "category": "prop",
+  "subcategory": "mini-skate",
+  "asset_tier": "A",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Netherlands (Kenney.nl Open Studio)",
+  "provider": "Kenney.nl",
+  "author": "Kenney Vleugels (Kenney.nl)",
+  "source_url": "https://kenney.nl/assets/mini-skate",
+  "original_download_url": "https://kenney.nl/assets/mini-skate",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Kenney Mini Skate — Benches' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/mini-skate) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Kenney Mini Skate — Benches' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/mini-skate) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 648,
+    "triangles": 348,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": false,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.5,
+        0,
+        -0.5442
+      ],
+      "max": [
+        0.5,
+        0.6452,
+        0.5442
+      ],
+      "size": [
+        1,
+        0.6452,
+        1.0884
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 79.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 34,912 B (348 tris) -> WEB 12,516 B (348 tris, meshopt) / VR 12,472 B (348 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "e16710a67619e5dcaebfe2b7ae670f85e090aae4fd52f83d384fa861782e5967",
+  "downloaded_at": "2026-12-28T04:22:47Z",
+  "verified_at": "2026-12-28T04:22:47Z",
+  "tags": [
+    "skatepark",
+    "ramp",
+    "urban",
+    "street",
+    "스케이트",
+    "kenney",
+    "cc0",
+    "modular",
+    "game-ready",
+    "webxr",
+    "benches"
+  ],
+  "preview_image": "assets/prop/kenney_mini_skate_benches/preview.png",
+  "turntable_image": "assets/prop/kenney_mini_skate_benches/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 18668,
+      "vertices": 648,
+      "triangles": 348,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "31adac83323e503ea2f264f9193f94a379e6971be0f21c15e800173f5428b61e",
+      "repo_file": "assets/prop/kenney_mini_skate_benches/kenney_mini_skate_benches_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/kenney_mini_skate_benches/kenney_mini_skate_benches_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 26640,
+      "vertices": 648,
+      "triangles": 348,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "f14a0d0efc496e296ec03ebaaa8480b1067a8b8adcb1e2fdc238e57179730ba0"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 35136,
+      "vertices": 648,
+      "triangles": 348,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "a1c3eb5673cddfcacbe9eb0a96e98ac569f3edbb1b7c7384c80de6a943a21114"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 34912,
+      "vertices": 648,
+      "triangles": 348,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "e16710a67619e5dcaebfe2b7ae670f85e090aae4fd52f83d384fa861782e5967"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 12472,
+      "vertices": 648,
+      "triangles": 348,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "2b93ce58af3d89042443a253868fea122c77005dbd36875fe969dd6a362682ce",
+      "repo_file": "assets/prop/kenney_mini_skate_benches/kenney_mini_skate_benches_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/kenney_mini_skate_benches/kenney_mini_skate_benches_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 12516,
+      "vertices": 648,
+      "triangles": 348,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "1ab3d8815e06410c96f94c8a95dbd5ea5d17252449098dcf808024e297119550",
+      "repo_file": "assets/prop/kenney_mini_skate_benches/kenney_mini_skate_benches_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/kenney_mini_skate_benches/kenney_mini_skate_benches_web.glb"
+    }
+  }
+}

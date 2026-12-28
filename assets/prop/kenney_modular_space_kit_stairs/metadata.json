@@ -1,0 +1,151 @@
+{
+  "asset_id": "kenney_modular_space_kit_stairs",
+  "name": "Kenney Modular Space Kit — Stairs",
+  "name_ko": "Kenney 3D 모듈 (modular-space-kit) — Stairs",
+  "description": "Official Kenney.nl CC0 1.0 modular game-ready 3D GLB model from Modular Space Kit (Stairs). Zero attribution required.",
+  "description_ko": "Kenney.nl 공식 CC0 1.0 모듈형 게임 레디 3D GLB 에셋 (Kenney 3D 모듈 (modular-space-kit) · Stairs).",
+  "category": "prop",
+  "subcategory": "modular-space-kit",
+  "asset_tier": "A",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Netherlands (Kenney.nl Open Studio)",
+  "provider": "Kenney.nl",
+  "author": "Kenney Vleugels (Kenney.nl)",
+  "source_url": "https://kenney.nl/assets/modular-space-kit",
+  "original_download_url": "https://kenney.nl/assets/modular-space-kit",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Kenney Modular Space Kit — Stairs' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/modular-space-kit) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Kenney Modular Space Kit — Stairs' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/modular-space-kit) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 5112,
+    "triangles": 3108,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": false,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -2,
+        0,
+        -4.1
+      ],
+      "max": [
+        2,
+        8.75,
+        4.1
+      ],
+      "size": [
+        4,
+        8.75,
+        8.2
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 79.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 265,880 B (3,108 tris) -> WEB 53,324 B (3,108 tris, meshopt) / VR 53,200 B (3,108 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "e35fe0dfaa73fce99aab56235f85a29840124fa8bbe21057d86145bad51f72b4",
+  "downloaded_at": "2026-12-28T04:33:06Z",
+  "verified_at": "2026-12-28T04:33:06Z",
+  "tags": [
+    "kenney",
+    "modular",
+    "3d",
+    "modular-space-kit",
+    "cc0",
+    "game-ready",
+    "webxr",
+    "stairs"
+  ],
+  "preview_image": "assets/prop/kenney_modular_space_kit_stairs/preview.png",
+  "turntable_image": "assets/prop/kenney_modular_space_kit_stairs/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 102340,
+      "vertices": 3572,
+      "triangles": 2592,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "5df775fafa3378ff617f3f7271285588a892d5fdc72491628eb4bb30636c913f",
+      "repo_file": "assets/prop/kenney_modular_space_kit_stairs/kenney_modular_space_kit_stairs_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/kenney_modular_space_kit_stairs/kenney_modular_space_kit_stairs_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 187104,
+      "vertices": 5112,
+      "triangles": 3108,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "26a08b1fd95330d7e1f4ac74c0a1a81c3cd4de857f040e6c322f2eada8d4425d"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 217272,
+      "vertices": 5112,
+      "triangles": 3108,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "ed4992a5f3c8e51aa302bd57969cefa0dd1385124142a7ab99f088584e2d63e7"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 265880,
+      "vertices": 5112,
+      "triangles": 3108,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "e35fe0dfaa73fce99aab56235f85a29840124fa8bbe21057d86145bad51f72b4"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 53200,
+      "vertices": 5112,
+      "triangles": 3108,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "4575f13c0c04812ed9fbe8307f17d2251f7a5b06c86ba69d1208119a11d72877",
+      "repo_file": "assets/prop/kenney_modular_space_kit_stairs/kenney_modular_space_kit_stairs_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/kenney_modular_space_kit_stairs/kenney_modular_space_kit_stairs_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 53324,
+      "vertices": 5112,
+      "triangles": 3108,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "fc095b98393558e7c688b1253e1089656e6629b55f9746e6134e128dc0f994f0",
+      "repo_file": "assets/prop/kenney_modular_space_kit_stairs/kenney_modular_space_kit_stairs_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/kenney_modular_space_kit_stairs/kenney_modular_space_kit_stairs_web.glb"
+    }
+  }
+}

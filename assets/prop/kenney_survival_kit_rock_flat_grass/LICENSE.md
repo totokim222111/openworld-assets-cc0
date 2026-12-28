@@ -1,0 +1,38 @@
+# License & Provenance Record
+
+- **Asset ID**: `kenney_survival_kit_rock_flat_grass`
+- **Asset Name**: Kenney Survival Kit — Rock Flat Grass (생존·캠핑·야외 장비 소품 — Rock Flat Grass)
+- **Original Author / Creator**: Kenney Vleugels (Kenney.nl)
+- **Provider / Institution**: Kenney.nl
+- **Original Source URL**: https://kenney.nl/assets/survival-kit
+- **Original Download URL**: https://kenney.nl/assets/survival-kit
+- **License**: CC0 1.0 Universal (`GREEN` / `cc0`)
+- **License URL**: https://creativecommons.org/publicdomain/zero/1.0/
+- **Copyright Notice**: 'Kenney Survival Kit — Rock Flat Grass' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/survival-kit) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.
+- **Verified Date**: 2026-12-28T04:18:18Z
+- **Downloaded Date**: 2026-12-28T04:18:18Z
+- **Original SHA-256 Checksum**: `1e14dbd2603467f607f7a099aa40a7b8abfdb6fcbd63b7c06bb746bdd085ecac`
+
+## Usage Rights Matrix
+
+| Right / Obligation | Status |
+| :--- | :--- |
+| Free Download | `allowed` |
+| Commercial Use | `allowed` |
+| Modification & Optimization | `allowed` |
+| YouTube Monetized Video | `allowed` |
+| Commercial Game | `allowed` |
+| Web / WebXR Client Distribution | `allowed` |
+| Original Asset Redistribution | `allowed` |
+| Derived / Optimized Redistribution | `allowed` |
+| AI Training | `allowed` |
+| Attribution Required | `denied` |
+| ShareAlike Required | `denied` |
+
+## Required Attribution / Credits
+
+> 'Kenney Survival Kit — Rock Flat Grass' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/survival-kit) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.
+
+## Modifications & Optimization History
+
+Normalized (meter-scale preserved); SOURCE 65,376 B (758 tris) -> WEB 18,836 B (758 tris, meshopt) / VR 18,688 B (758 tris, 1 drawcalls) + COLLISION mesh.

@@ -1,0 +1,151 @@
+{
+  "asset_id": "kenney_platformer_kit_door_rotate",
+  "name": "Kenney Platformer Kit — Door Rotate",
+  "name_ko": "Kenney 3D 모듈 (platformer-kit) — Door Rotate",
+  "description": "Official Kenney.nl CC0 1.0 modular game-ready 3D GLB model from Platformer Kit (Door Rotate). Zero attribution required.",
+  "description_ko": "Kenney.nl 공식 CC0 1.0 모듈형 게임 레디 3D GLB 에셋 (Kenney 3D 모듈 (platformer-kit) · Door Rotate).",
+  "category": "prop",
+  "subcategory": "platformer-kit",
+  "asset_tier": "A",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Netherlands (Kenney.nl Open Studio)",
+  "provider": "Kenney.nl",
+  "author": "Kenney Vleugels (Kenney.nl)",
+  "source_url": "https://kenney.nl/assets/platformer-kit",
+  "original_download_url": "https://kenney.nl/assets/platformer-kit",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Kenney Platformer Kit — Door Rotate' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/platformer-kit) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Kenney Platformer Kit — Door Rotate' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/platformer-kit) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 615,
+    "triangles": 401,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": false,
+    "has_animation": true,
+    "bounding_box": {
+      "min": [
+        -0.3,
+        0,
+        -0.1
+      ],
+      "max": [
+        0.3,
+        1,
+        0.1
+      ],
+      "size": [
+        0.6,
+        1,
+        0.2
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 79.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 41,200 B (401 tris) -> WEB 16,492 B (401 tris, meshopt) / VR 16,492 B (401 tris, 2 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "85ad35b9c6af9b4b60069430878c8098c060d5426af0f67a1cf231cfe26d1b85",
+  "downloaded_at": "2026-12-28T04:34:37Z",
+  "verified_at": "2026-12-28T04:34:37Z",
+  "tags": [
+    "kenney",
+    "modular",
+    "3d",
+    "platformer-kit",
+    "cc0",
+    "game-ready",
+    "webxr",
+    "door_rotate"
+  ],
+  "preview_image": "assets/prop/kenney_platformer_kit_door_rotate/preview.png",
+  "turntable_image": "assets/prop/kenney_platformer_kit_door_rotate/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 18656,
+      "vertices": 433,
+      "triangles": 387,
+      "draw_calls": 2,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "24abcafc4947119a59a69cf58e616fc5cd0f71053836d763e599f7fae93b73be",
+      "repo_file": "assets/prop/kenney_platformer_kit_door_rotate/kenney_platformer_kit_door_rotate_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/kenney_platformer_kit_door_rotate/kenney_platformer_kit_door_rotate_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 30648,
+      "vertices": 615,
+      "triangles": 401,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "db89bf74cf1e913216fd14fa4879f2aed9b0bbf0fa14c74b639c00247adcc667"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 39288,
+      "vertices": 615,
+      "triangles": 401,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "2026f76bcd267d6588c608b4de0e4c874798b51699e24bd144b6e113c19ad4aa"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 41200,
+      "vertices": 615,
+      "triangles": 401,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "85ad35b9c6af9b4b60069430878c8098c060d5426af0f67a1cf231cfe26d1b85"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 16492,
+      "vertices": 615,
+      "triangles": 401,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "e621fde4a7a231e7e8a68f7cc7d89783901cdd6cb784221f50a2fbfbadb6abd2",
+      "repo_file": "assets/prop/kenney_platformer_kit_door_rotate/kenney_platformer_kit_door_rotate_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/kenney_platformer_kit_door_rotate/kenney_platformer_kit_door_rotate_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 16492,
+      "vertices": 615,
+      "triangles": 401,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "e621fde4a7a231e7e8a68f7cc7d89783901cdd6cb784221f50a2fbfbadb6abd2",
+      "repo_file": "assets/prop/kenney_platformer_kit_door_rotate/kenney_platformer_kit_door_rotate_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/kenney_platformer_kit_door_rotate/kenney_platformer_kit_door_rotate_web.glb"
+    }
+  }
+}

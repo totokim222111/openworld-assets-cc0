@@ -1,0 +1,152 @@
+{
+  "asset_id": "kenney_mini_characters_character_worker",
+  "name": "Kenney Mini Characters — Character Worker",
+  "name_ko": "미니멀 캐릭터 모듈 — Character Worker",
+  "description": "Official Kenney.nl CC0 1.0 modular game-ready 3D GLB model from Mini Characters (Character Worker). Zero attribution required.",
+  "description_ko": "Kenney.nl 공식 CC0 1.0 모듈형 게임 레디 3D GLB 에셋 (미니멀 캐릭터 모듈 · Character Worker).",
+  "category": "prop",
+  "subcategory": "mini-characters",
+  "asset_tier": "A",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Netherlands (Kenney.nl Open Studio)",
+  "provider": "Kenney.nl",
+  "author": "Kenney Vleugels (Kenney.nl)",
+  "source_url": "https://kenney.nl/assets/mini-characters",
+  "original_download_url": "https://kenney.nl/assets/mini-characters",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Kenney Mini Characters — Character Worker' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/mini-characters) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Kenney Mini Characters — Character Worker' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/mini-characters) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 1551,
+    "triangles": 893,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": false,
+    "has_animation": true,
+    "bounding_box": {
+      "min": [
+        -0.3836,
+        0,
+        -0.232
+      ],
+      "max": [
+        0.3836,
+        0.8241,
+        0.232
+      ],
+      "size": [
+        0.7672,
+        0.8241,
+        0.464
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 79.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 260,236 B (893 tris) -> WEB 80,904 B (893 tris, meshopt) / VR 80,904 B (893 tris, 2 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "c8e0cd7a98737f33f0a6a6c9f2575054baff3b443925b57f0451ba3268128319",
+  "downloaded_at": "2026-12-28T04:31:04Z",
+  "verified_at": "2026-12-28T04:31:04Z",
+  "tags": [
+    "character",
+    "stylized",
+    "캐릭터",
+    "kenney",
+    "cc0",
+    "modular",
+    "game-ready",
+    "webxr",
+    "character_worker"
+  ],
+  "preview_image": "assets/prop/kenney_mini_characters_character_worker/preview.png",
+  "turntable_image": "assets/prop/kenney_mini_characters_character_worker/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 74252,
+      "vertices": 484,
+      "triangles": 399,
+      "draw_calls": 2,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "6464b9274efe1f2100e1452e225806c684375be9dc0622f4145c37e971976b32",
+      "repo_file": "assets/prop/kenney_mini_characters_character_worker/kenney_mini_characters_character_worker_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/kenney_mini_characters_character_worker/kenney_mini_characters_character_worker_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 155692,
+      "vertices": 1551,
+      "triangles": 893,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "11d4ae4d5ae0021fed343aee17eaf744deedf58340be9a7e595a44515a8bcd63"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 164148,
+      "vertices": 1551,
+      "triangles": 893,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "bb49e1d04376ee975c6f41c1f9aee132495457c2066d6b56fefb25a1b1b7bfc1"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 260236,
+      "vertices": 1551,
+      "triangles": 893,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "c8e0cd7a98737f33f0a6a6c9f2575054baff3b443925b57f0451ba3268128319"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 80904,
+      "vertices": 1551,
+      "triangles": 893,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "3506d9661f9756155ba7d981e2bccc4916ffe6de4056ad18e5205f6e12277df0",
+      "repo_file": "assets/prop/kenney_mini_characters_character_worker/kenney_mini_characters_character_worker_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/kenney_mini_characters_character_worker/kenney_mini_characters_character_worker_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 80904,
+      "vertices": 1551,
+      "triangles": 893,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "3506d9661f9756155ba7d981e2bccc4916ffe6de4056ad18e5205f6e12277df0",
+      "repo_file": "assets/prop/kenney_mini_characters_character_worker/kenney_mini_characters_character_worker_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/kenney_mini_characters_character_worker/kenney_mini_characters_character_worker_web.glb"
+    }
+  }
+}

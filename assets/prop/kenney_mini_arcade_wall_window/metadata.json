@@ -1,0 +1,156 @@
+{
+  "asset_id": "kenney_mini_arcade_wall_window",
+  "name": "Kenney Mini Arcade — Wall Window",
+  "name_ko": "아케이드 게임기·오락실 소품 — Wall Window",
+  "description": "Official Kenney.nl CC0 1.0 modular game-ready 3D GLB model from Mini Arcade (Wall Window). Zero attribution required.",
+  "description_ko": "Kenney.nl 공식 CC0 1.0 모듈형 게임 레디 3D GLB 에셋 (아케이드 게임기·오락실 소품 · Wall Window).",
+  "category": "prop",
+  "subcategory": "mini-arcade",
+  "asset_tier": "A",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Netherlands (Kenney.nl Open Studio)",
+  "provider": "Kenney.nl",
+  "author": "Kenney Vleugels (Kenney.nl)",
+  "source_url": "https://kenney.nl/assets/mini-arcade",
+  "original_download_url": "https://kenney.nl/assets/mini-arcade",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Kenney Mini Arcade — Wall Window' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/mini-arcade) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Kenney Mini Arcade — Wall Window' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/mini-arcade) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 240,
+    "triangles": 138,
+    "materials": 2,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.5,
+        0,
+        -0.3
+      ],
+      "max": [
+        0.5,
+        1,
+        0.3
+      ],
+      "size": [
+        1,
+        1,
+        0.6
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 93.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 15,092 B (138 tris) -> WEB 8,356 B (138 tris, meshopt) / VR 8,292 B (138 tris, 2 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "f4fa49994e3057c6275d50f9c5926e5c4d6d90583e6996282cfe6e8e66496100",
+  "downloaded_at": "2026-12-28T04:16:56Z",
+  "verified_at": "2026-12-28T04:16:56Z",
+  "tags": [
+    "arcade",
+    "retro",
+    "cabinet",
+    "gaming",
+    "1990s",
+    "오락실",
+    "레트로",
+    "kenney",
+    "cc0",
+    "modular",
+    "game-ready",
+    "webxr",
+    "wall_window"
+  ],
+  "preview_image": "assets/prop/kenney_mini_arcade_wall_window/preview.png",
+  "turntable_image": "assets/prop/kenney_mini_arcade_wall_window/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 7576,
+      "vertices": 240,
+      "triangles": 138,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "0d6c92ec616a49b0781aa74f213d5b1937fbf2eacc28a7e461d31bce0f3ababf",
+      "repo_file": "assets/prop/kenney_mini_arcade_wall_window/kenney_mini_arcade_wall_window_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/kenney_mini_arcade_wall_window/kenney_mini_arcade_wall_window_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 12636,
+      "vertices": 240,
+      "triangles": 138,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "7fc260e72259b59168b5910971e246594c02fe2bd60f2bde52add9f50e0b172b"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 19036,
+      "vertices": 240,
+      "triangles": 138,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "5d4f26c1293aaeaef9e644424dd38db095d218f641b44617cb5b3ada6ff846db"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 15092,
+      "vertices": 240,
+      "triangles": 138,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "f4fa49994e3057c6275d50f9c5926e5c4d6d90583e6996282cfe6e8e66496100"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 8292,
+      "vertices": 240,
+      "triangles": 138,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "8be9108177f5437af08915cc3d3350cfc321ff4a1c731b93c92e0c1006d7603a",
+      "repo_file": "assets/prop/kenney_mini_arcade_wall_window/kenney_mini_arcade_wall_window_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/kenney_mini_arcade_wall_window/kenney_mini_arcade_wall_window_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 8356,
+      "vertices": 240,
+      "triangles": 138,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "fe2f7fbfbffcf4c807c1213ee7a88e002ffb5a74635ab8a7c274e5583e5c3517",
+      "repo_file": "assets/prop/kenney_mini_arcade_wall_window/kenney_mini_arcade_wall_window_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/kenney_mini_arcade_wall_window/kenney_mini_arcade_wall_window_web.glb"
+    }
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "asset_id": "kenney_mini_skate_vehicle",
+  "name": "Kenney Mini Skate — Vehicle",
+  "name_ko": "스케이트파크 램프·소품 — Vehicle",
+  "description": "Official Kenney.nl CC0 1.0 modular game-ready 3D GLB model from Mini Skate (Vehicle). Zero attribution required.",
+  "description_ko": "Kenney.nl 공식 CC0 1.0 모듈형 게임 레디 3D GLB 에셋 (스케이트파크 램프·소품 · Vehicle).",
+  "category": "prop",
+  "subcategory": "mini-skate",
+  "asset_tier": "A",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Netherlands (Kenney.nl Open Studio)",
+  "provider": "Kenney.nl",
+  "author": "Kenney Vleugels (Kenney.nl)",
+  "source_url": "https://kenney.nl/assets/mini-skate",
+  "original_download_url": "https://kenney.nl/assets/mini-skate",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Kenney Mini Skate — Vehicle' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/mini-skate) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Kenney Mini Skate — Vehicle' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/mini-skate) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 1546,
+    "triangles": 908,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": false,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.711,
+        0,
+        -0.495
+      ],
+      "max": [
+        0.711,
+        0.877,
+        0.495
+      ],
+      "size": [
+        1.422,
+        0.877,
+        0.99
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 79.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 85,468 B (908 tris) -> WEB 29,620 B (908 tris, meshopt) / VR 23,252 B (908 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "487c1de7580430563b6d4146446ac2d63c1e33e2825929ede8aa9cfaab83f461",
+  "downloaded_at": "2026-12-28T04:22:45Z",
+  "verified_at": "2026-12-28T04:22:45Z",
+  "tags": [
+    "skatepark",
+    "ramp",
+    "urban",
+    "street",
+    "스케이트",
+    "kenney",
+    "cc0",
+    "modular",
+    "game-ready",
+    "webxr",
+    "vehicle"
+  ],
+  "preview_image": "assets/prop/kenney_mini_skate_vehicle/preview.png",
+  "turntable_image": "assets/prop/kenney_mini_skate_vehicle/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 24920,
+      "vertices": 824,
+      "triangles": 671,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b483491a70604b29bf67b843ec4a6c861ad462a870ef0dff337484e447d1099e",
+      "repo_file": "assets/prop/kenney_mini_skate_vehicle/kenney_mini_skate_vehicle_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/kenney_mini_skate_vehicle/kenney_mini_skate_vehicle_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 60704,
+      "vertices": 1546,
+      "triangles": 908,
+      "draw_calls": 5,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "87babdb17e2c585dd2754ad7c5773391212155e64b3027c86f5ad7b7098d6943"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 69200,
+      "vertices": 1546,
+      "triangles": 908,
+      "draw_calls": 5,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "a133fca0aa51be9301a26351008adbf741383f288c5697939f5a399647b1ad41"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 85468,
+      "vertices": 1546,
+      "triangles": 908,
+      "draw_calls": 5,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "487c1de7580430563b6d4146446ac2d63c1e33e2825929ede8aa9cfaab83f461"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 23252,
+      "vertices": 1546,
+      "triangles": 908,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "1e4fbae66004d8006f40aaef8d993b1ec562f5ded1056a2f00cb6f208d6a49c9",
+      "repo_file": "assets/prop/kenney_mini_skate_vehicle/kenney_mini_skate_vehicle_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/kenney_mini_skate_vehicle/kenney_mini_skate_vehicle_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 29620,
+      "vertices": 1546,
+      "triangles": 908,
+      "draw_calls": 5,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "6af2a714343ab6380b274da7ac1e3a9f7dc8a9e2c881cd2af73c0686766b56d7",
+      "repo_file": "assets/prop/kenney_mini_skate_vehicle/kenney_mini_skate_vehicle_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/kenney_mini_skate_vehicle/kenney_mini_skate_vehicle_web.glb"
+    }
+  }
+}

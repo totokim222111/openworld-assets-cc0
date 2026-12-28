@@ -1,0 +1,151 @@
+{
+  "asset_id": "kenney_platformer_kit_character_ooli",
+  "name": "Kenney Platformer Kit — Character Ooli",
+  "name_ko": "Kenney 3D 모듈 (platformer-kit) — Character Ooli",
+  "description": "Official Kenney.nl CC0 1.0 modular game-ready 3D GLB model from Platformer Kit (Character Ooli). Zero attribution required.",
+  "description_ko": "Kenney.nl 공식 CC0 1.0 모듈형 게임 레디 3D GLB 에셋 (Kenney 3D 모듈 (platformer-kit) · Character Ooli).",
+  "category": "prop",
+  "subcategory": "platformer-kit",
+  "asset_tier": "A",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Netherlands (Kenney.nl Open Studio)",
+  "provider": "Kenney.nl",
+  "author": "Kenney Vleugels (Kenney.nl)",
+  "source_url": "https://kenney.nl/assets/platformer-kit",
+  "original_download_url": "https://kenney.nl/assets/platformer-kit",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Kenney Platformer Kit — Character Ooli' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/platformer-kit) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Kenney Platformer Kit — Character Ooli' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/platformer-kit) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 1441,
+    "triangles": 918,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": false,
+    "has_animation": true,
+    "bounding_box": {
+      "min": [
+        -0.4341,
+        0,
+        -0.3013
+      ],
+      "max": [
+        0.4341,
+        0.9074,
+        0.3013
+      ],
+      "size": [
+        0.8682,
+        0.9074,
+        0.6025
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 79.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 206,704 B (918 tris) -> WEB 62,536 B (918 tris, meshopt) / VR 62,536 B (918 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "fa500369104ed72b784f7acecb3cece397cb9198d3530606e8833ae84a639ba5",
+  "downloaded_at": "2026-12-28T04:34:32Z",
+  "verified_at": "2026-12-28T04:34:32Z",
+  "tags": [
+    "kenney",
+    "modular",
+    "3d",
+    "platformer-kit",
+    "cc0",
+    "game-ready",
+    "webxr",
+    "character_ooli"
+  ],
+  "preview_image": "assets/prop/kenney_platformer_kit_character_ooli/preview.png",
+  "turntable_image": "assets/prop/kenney_platformer_kit_character_ooli/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 49080,
+      "vertices": 242,
+      "triangles": 400,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "03bd2278a09b87d28de74b8909a9bd612830b87ab20627cf572e90d19100904a",
+      "repo_file": "assets/prop/kenney_platformer_kit_character_ooli/kenney_platformer_kit_character_ooli_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/kenney_platformer_kit_character_ooli/kenney_platformer_kit_character_ooli_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 130124,
+      "vertices": 1441,
+      "triangles": 918,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "8e4567f8514cd2d72c6bcff58d20cb88addb6fb281325cce05698a72b8375be6"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 138764,
+      "vertices": 1441,
+      "triangles": 918,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "aa1dabd187e1d9bc2650b8f361da0ec7d7961838f29eb1f00dfd19512e3c2ef8"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 206704,
+      "vertices": 1441,
+      "triangles": 918,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "fa500369104ed72b784f7acecb3cece397cb9198d3530606e8833ae84a639ba5"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 62536,
+      "vertices": 1441,
+      "triangles": 918,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "8e117cd2c4db5907f2b836a46a9d60c2343643be852e4719a20c6731d6b4c13a",
+      "repo_file": "assets/prop/kenney_platformer_kit_character_ooli/kenney_platformer_kit_character_ooli_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/kenney_platformer_kit_character_ooli/kenney_platformer_kit_character_ooli_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 62536,
+      "vertices": 1441,
+      "triangles": 918,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "8e117cd2c4db5907f2b836a46a9d60c2343643be852e4719a20c6731d6b4c13a",
+      "repo_file": "assets/prop/kenney_platformer_kit_character_ooli/kenney_platformer_kit_character_ooli_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/kenney_platformer_kit_character_ooli/kenney_platformer_kit_character_ooli_web.glb"
+    }
+  }
+}

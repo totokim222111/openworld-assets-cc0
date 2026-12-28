@@ -1,0 +1,156 @@
+{
+  "asset_id": "kenney_survival_kit_structure_floor",
+  "name": "Kenney Survival Kit — Structure Floor",
+  "name_ko": "생존·캠핑·야외 장비 소품 — Structure Floor",
+  "description": "Official Kenney.nl CC0 1.0 modular game-ready 3D GLB model from Survival Kit (Structure Floor). Zero attribution required.",
+  "description_ko": "Kenney.nl 공식 CC0 1.0 모듈형 게임 레디 3D GLB 에셋 (생존·캠핑·야외 장비 소품 · Structure Floor).",
+  "category": "prop",
+  "subcategory": "survival-kit",
+  "asset_tier": "A",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Netherlands (Kenney.nl Open Studio)",
+  "provider": "Kenney.nl",
+  "author": "Kenney Vleugels (Kenney.nl)",
+  "source_url": "https://kenney.nl/assets/survival-kit",
+  "original_download_url": "https://kenney.nl/assets/survival-kit",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Kenney Survival Kit — Structure Floor' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/survival-kit) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Kenney Survival Kit — Structure Floor' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/survival-kit) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 328,
+    "triangles": 164,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": false,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.25,
+        0,
+        -0.25
+      ],
+      "max": [
+        0.25,
+        0.5487,
+        0.25
+      ],
+      "size": [
+        0.5,
+        0.5487,
+        0.5
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 79.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 19,236 B (164 tris) -> WEB 8,836 B (164 tris, meshopt) / VR 7,516 B (164 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "43271d5b1f55c0c832408293454e49c04d8d5d2ed41acdfb9de7fc9d26a5a275",
+  "downloaded_at": "2026-12-28T04:18:31Z",
+  "verified_at": "2026-12-28T04:18:31Z",
+  "tags": [
+    "survival",
+    "camping",
+    "tent",
+    "campfire",
+    "tool",
+    "캠핑",
+    "생존",
+    "kenney",
+    "cc0",
+    "modular",
+    "game-ready",
+    "webxr",
+    "structure_floor"
+  ],
+  "preview_image": "assets/prop/kenney_survival_kit_structure_floor/preview.png",
+  "turntable_image": "assets/prop/kenney_survival_kit_structure_floor/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 9904,
+      "vertices": 328,
+      "triangles": 164,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "add4f879b102b1823fa7fa059bcb197e9738eb22abbc2f303689af3d3c2d0156",
+      "repo_file": "assets/prop/kenney_survival_kit_structure_floor/kenney_survival_kit_structure_floor_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/kenney_survival_kit_structure_floor/kenney_survival_kit_structure_floor_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 15256,
+      "vertices": 328,
+      "triangles": 164,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "1af5a10c4e025b1ffa1f6c9807849b0add53cadb19e136f1bbc816da9efc4a3c"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 20628,
+      "vertices": 328,
+      "triangles": 164,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "d0d65698b70327e9aef7c92c70d716d5248d983989e06249b5d9031009919453"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 19236,
+      "vertices": 328,
+      "triangles": 164,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "43271d5b1f55c0c832408293454e49c04d8d5d2ed41acdfb9de7fc9d26a5a275"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 7516,
+      "vertices": 328,
+      "triangles": 164,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "16f9e8e72a0faae4d90a8c27817117befeb2ad0b432ced1658ed460a419b2e88",
+      "repo_file": "assets/prop/kenney_survival_kit_structure_floor/kenney_survival_kit_structure_floor_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/kenney_survival_kit_structure_floor/kenney_survival_kit_structure_floor_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 8836,
+      "vertices": 328,
+      "triangles": 164,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "ba3cc5eca2bbd1fcace4f98008e682f65582f9c052e17048ef0f699d1c72077b",
+      "repo_file": "assets/prop/kenney_survival_kit_structure_floor/kenney_survival_kit_structure_floor_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/kenney_survival_kit_structure_floor/kenney_survival_kit_structure_floor_web.glb"
+    }
+  }
+}

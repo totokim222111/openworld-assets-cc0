@@ -1,0 +1,151 @@
+{
+  "asset_id": "kenney_space_station_kit_wall_detail",
+  "name": "Kenney Space Station Kit — Wall Detail",
+  "name_ko": "Kenney 3D 모듈 (space-station-kit) — Wall Detail",
+  "description": "Official Kenney.nl CC0 1.0 modular game-ready 3D GLB model from Space Station Kit (Wall Detail). Zero attribution required.",
+  "description_ko": "Kenney.nl 공식 CC0 1.0 모듈형 게임 레디 3D GLB 에셋 (Kenney 3D 모듈 (space-station-kit) · Wall Detail).",
+  "category": "prop",
+  "subcategory": "space-station-kit",
+  "asset_tier": "A",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Netherlands (Kenney.nl Open Studio)",
+  "provider": "Kenney.nl",
+  "author": "Kenney Vleugels (Kenney.nl)",
+  "source_url": "https://kenney.nl/assets/space-station-kit",
+  "original_download_url": "https://kenney.nl/assets/space-station-kit",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Kenney Space Station Kit — Wall Detail' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/space-station-kit) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Kenney Space Station Kit — Wall Detail' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/space-station-kit) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 216,
+    "triangles": 120,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": false,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.2,
+        0,
+        -0.0866
+      ],
+      "max": [
+        0.2,
+        0.7,
+        0.0866
+      ],
+      "size": [
+        0.4,
+        0.7,
+        0.1732
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 79.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 15,096 B (120 tris) -> WEB 8,156 B (100 tris, meshopt) / VR 6,892 B (120 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "7cee7abe1ea412acdf182da770bd3920bf023ecd165d5c9b3db3a60a0d7ae7d8",
+  "downloaded_at": "2026-12-28T04:45:41Z",
+  "verified_at": "2026-12-28T04:45:41Z",
+  "tags": [
+    "kenney",
+    "modular",
+    "3d",
+    "space-station-kit",
+    "cc0",
+    "game-ready",
+    "webxr",
+    "wall_detail"
+  ],
+  "preview_image": "assets/prop/kenney_space_station_kit_wall_detail/preview.png",
+  "turntable_image": "assets/prop/kenney_space_station_kit_wall_detail/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 6940,
+      "vertices": 216,
+      "triangles": 120,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "210b7df292f48ac01f19b972bd40591d70dca68a8f8faee5ffbb6dfd209573f0",
+      "repo_file": "assets/prop/kenney_space_station_kit_wall_detail/kenney_space_station_kit_wall_detail_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/kenney_space_station_kit_wall_detail/kenney_space_station_kit_wall_detail_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 10404,
+      "vertices": 180,
+      "triangles": 100,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "2552b248cdbacb83283744e5d3344d0c222e6592b1187f4bd2e3d784fd4705ef"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 15780,
+      "vertices": 180,
+      "triangles": 100,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "0d761d3660c49d15a1d6a36ada1d0b5f9cc5bd18e7e621fed9e796d3a81386a0"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 15096,
+      "vertices": 216,
+      "triangles": 120,
+      "draw_calls": 3,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "7cee7abe1ea412acdf182da770bd3920bf023ecd165d5c9b3db3a60a0d7ae7d8"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 6892,
+      "vertices": 216,
+      "triangles": 120,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "b45c1b0814b1fda8103911859348681af02696dd505e10eaed85ec7a9fd1a8ac",
+      "repo_file": "assets/prop/kenney_space_station_kit_wall_detail/kenney_space_station_kit_wall_detail_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/kenney_space_station_kit_wall_detail/kenney_space_station_kit_wall_detail_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 8156,
+      "vertices": 180,
+      "triangles": 100,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "0ac52f247acfb9a3cf696950ce34ac346a35b91715f92cce3d4ff5d1fee97ffe",
+      "repo_file": "assets/prop/kenney_space_station_kit_wall_detail/kenney_space_station_kit_wall_detail_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/kenney_space_station_kit_wall_detail/kenney_space_station_kit_wall_detail_web.glb"
+    }
+  }
+}

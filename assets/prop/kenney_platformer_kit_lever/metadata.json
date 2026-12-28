@@ -1,0 +1,151 @@
+{
+  "asset_id": "kenney_platformer_kit_lever",
+  "name": "Kenney Platformer Kit — Lever",
+  "name_ko": "Kenney 3D 모듈 (platformer-kit) — Lever",
+  "description": "Official Kenney.nl CC0 1.0 modular game-ready 3D GLB model from Platformer Kit (Lever). Zero attribution required.",
+  "description_ko": "Kenney.nl 공식 CC0 1.0 모듈형 게임 레디 3D GLB 에셋 (Kenney 3D 모듈 (platformer-kit) · Lever).",
+  "category": "prop",
+  "subcategory": "platformer-kit",
+  "asset_tier": "A",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Netherlands (Kenney.nl Open Studio)",
+  "provider": "Kenney.nl",
+  "author": "Kenney Vleugels (Kenney.nl)",
+  "source_url": "https://kenney.nl/assets/platformer-kit",
+  "original_download_url": "https://kenney.nl/assets/platformer-kit",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Kenney Platformer Kit — Lever' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/platformer-kit) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Kenney Platformer Kit — Lever' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/platformer-kit) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 230,
+    "triangles": 134,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": false,
+    "has_animation": true,
+    "bounding_box": {
+      "min": [
+        -0.3,
+        0,
+        -0.225
+      ],
+      "max": [
+        0.3,
+        0.6418,
+        0.225
+      ],
+      "size": [
+        0.6,
+        0.6418,
+        0.45
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 79.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 20,080 B (134 tris) -> WEB 12,620 B (134 tris, meshopt) / VR 12,620 B (134 tris, 2 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "a742f4d8f0d1fdd70fe1e1cb3510d61ec53879766d3fb4da249b6d83b0ae8578",
+  "downloaded_at": "2026-12-28T04:34:56Z",
+  "verified_at": "2026-12-28T04:34:56Z",
+  "tags": [
+    "kenney",
+    "modular",
+    "3d",
+    "platformer-kit",
+    "cc0",
+    "game-ready",
+    "webxr",
+    "lever"
+  ],
+  "preview_image": "assets/prop/kenney_platformer_kit_lever/preview.png",
+  "turntable_image": "assets/prop/kenney_platformer_kit_lever/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10696,
+      "vertices": 230,
+      "triangles": 134,
+      "draw_calls": 2,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "8ab25f06829c44d070011dfbb43f95cf1b62791077c90fbfc91bbf4d4b291c68",
+      "repo_file": "assets/prop/kenney_platformer_kit_lever/kenney_platformer_kit_lever_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/kenney_platformer_kit_lever/kenney_platformer_kit_lever_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 15560,
+      "vertices": 230,
+      "triangles": 134,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "e0106f88aca489d97d79cd715089acef8de73ad9970267eb092e693726e98e7e"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 24200,
+      "vertices": 230,
+      "triangles": 134,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "4007953ecf49e6df7fb734b49be4bdeb0eeab08d7c2644e34c324d0ce8242444"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 20080,
+      "vertices": 230,
+      "triangles": 134,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "a742f4d8f0d1fdd70fe1e1cb3510d61ec53879766d3fb4da249b6d83b0ae8578"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 12620,
+      "vertices": 230,
+      "triangles": 134,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "ef23ccc4a3b31f974d7a1397a8ed69e88fa1846a2be11e150504711a6a3b3976",
+      "repo_file": "assets/prop/kenney_platformer_kit_lever/kenney_platformer_kit_lever_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/kenney_platformer_kit_lever/kenney_platformer_kit_lever_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 12620,
+      "vertices": 230,
+      "triangles": 134,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "ef23ccc4a3b31f974d7a1397a8ed69e88fa1846a2be11e150504711a6a3b3976",
+      "repo_file": "assets/prop/kenney_platformer_kit_lever/kenney_platformer_kit_lever_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/kenney_platformer_kit_lever/kenney_platformer_kit_lever_web.glb"
+    }
+  }
+}

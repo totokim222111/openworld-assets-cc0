@@ -1,0 +1,154 @@
+{
+  "asset_id": "kenney_mini_skate_fence",
+  "name": "Kenney Mini Skate — Fence",
+  "name_ko": "스케이트파크 램프·소품 — Fence",
+  "description": "Official Kenney.nl CC0 1.0 modular game-ready 3D GLB model from Mini Skate (Fence). Zero attribution required.",
+  "description_ko": "Kenney.nl 공식 CC0 1.0 모듈형 게임 레디 3D GLB 에셋 (스케이트파크 램프·소품 · Fence).",
+  "category": "prop",
+  "subcategory": "mini-skate",
+  "asset_tier": "A",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Netherlands (Kenney.nl Open Studio)",
+  "provider": "Kenney.nl",
+  "author": "Kenney Vleugels (Kenney.nl)",
+  "source_url": "https://kenney.nl/assets/mini-skate",
+  "original_download_url": "https://kenney.nl/assets/mini-skate",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Kenney Mini Skate — Fence' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/mini-skate) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Kenney Mini Skate — Fence' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/mini-skate) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 320,
+    "triangles": 184,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": false,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.5,
+        0,
+        -0.055
+      ],
+      "max": [
+        0.5,
+        0.35,
+        0.055
+      ],
+      "size": [
+        1,
+        0.35,
+        0.11
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 79.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 18,368 B (184 tris) -> WEB 8,712 B (184 tris, meshopt) / VR 8,668 B (184 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "9cfae870e392ae1d6fb01fc3d6a621cf645ffa26c62ff8a6c25a3bf5626f5ba5",
+  "downloaded_at": "2026-12-28T04:22:55Z",
+  "verified_at": "2026-12-28T04:22:55Z",
+  "tags": [
+    "skatepark",
+    "ramp",
+    "urban",
+    "street",
+    "스케이트",
+    "kenney",
+    "cc0",
+    "modular",
+    "game-ready",
+    "webxr",
+    "fence"
+  ],
+  "preview_image": "assets/prop/kenney_mini_skate_fence/preview.png",
+  "turntable_image": "assets/prop/kenney_mini_skate_fence/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 9824,
+      "vertices": 320,
+      "triangles": 184,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "9fc34cdbd6226eaeb6ae1ba65bc6d8d68685eb7b38840938bda1c17fb20a7326",
+      "repo_file": "assets/prop/kenney_mini_skate_fence/kenney_mini_skate_fence_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/kenney_mini_skate_fence/kenney_mini_skate_fence_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 15180,
+      "vertices": 320,
+      "triangles": 184,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "8f1ed22d29450a362ebcb731c3fa728f2457874722a4662e7571bb1692ad3ea9"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 23672,
+      "vertices": 320,
+      "triangles": 184,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "d236e7953e7e3407545e3c09883946cc6c50bda48851351c9c461ea9464e2f29"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 18368,
+      "vertices": 320,
+      "triangles": 184,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "9cfae870e392ae1d6fb01fc3d6a621cf645ffa26c62ff8a6c25a3bf5626f5ba5"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 8668,
+      "vertices": 320,
+      "triangles": 184,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "338f5a15c14185b1cfcf86654b5c33b8e8f3d58865f41cf651fd34165097ad20",
+      "repo_file": "assets/prop/kenney_mini_skate_fence/kenney_mini_skate_fence_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/kenney_mini_skate_fence/kenney_mini_skate_fence_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 8712,
+      "vertices": 320,
+      "triangles": 184,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "5179d1499ee4fefa4eb910232bb3a4ff0d4e00a884f75dd3ebc3be9f22554237",
+      "repo_file": "assets/prop/kenney_mini_skate_fence/kenney_mini_skate_fence_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/kenney_mini_skate_fence/kenney_mini_skate_fence_web.glb"
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "asset_id": "kenney_platformer_kit_conveyor_belt",
+  "name": "Kenney Platformer Kit — Conveyor Belt",
+  "name_ko": "Kenney 3D 모듈 (platformer-kit) — Conveyor Belt",
+  "description": "Official Kenney.nl CC0 1.0 modular game-ready 3D GLB model from Platformer Kit (Conveyor Belt). Zero attribution required.",
+  "description_ko": "Kenney.nl 공식 CC0 1.0 모듈형 게임 레디 3D GLB 에셋 (Kenney 3D 모듈 (platformer-kit) · Conveyor Belt).",
+  "category": "prop",
+  "subcategory": "platformer-kit",
+  "asset_tier": "A",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Netherlands (Kenney.nl Open Studio)",
+  "provider": "Kenney.nl",
+  "author": "Kenney Vleugels (Kenney.nl)",
+  "source_url": "https://kenney.nl/assets/platformer-kit",
+  "original_download_url": "https://kenney.nl/assets/platformer-kit",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Kenney Platformer Kit — Conveyor Belt' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/platformer-kit) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Kenney Platformer Kit — Conveyor Belt' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/platformer-kit) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 598,
+    "triangles": 364,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": false,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.5,
+        0,
+        -0.5
+      ],
+      "max": [
+        0.5,
+        0.35,
+        0.5
+      ],
+      "size": [
+        1,
+        0.35,
+        1
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 79.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 33,796 B (364 tris) -> WEB 13,444 B (364 tris, meshopt) / VR 11,880 B (364 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "f689bd8d4cbcf483a5ea8bcfc9b6008a00779aca5f642c14e6b7f9f4953af069",
+  "downloaded_at": "2026-12-28T04:34:42Z",
+  "verified_at": "2026-12-28T04:34:42Z",
+  "tags": [
+    "kenney",
+    "modular",
+    "3d",
+    "platformer-kit",
+    "cc0",
+    "game-ready",
+    "webxr",
+    "conveyor_belt"
+  ],
+  "preview_image": "assets/prop/kenney_platformer_kit_conveyor_belt/preview.png",
+  "turntable_image": "assets/prop/kenney_platformer_kit_conveyor_belt/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 17520,
+      "vertices": 598,
+      "triangles": 364,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "d087decd05b3c8e7701ce5d1b6c10bd2ec642e5149126a4ef755470ffacccbf7",
+      "repo_file": "assets/prop/kenney_platformer_kit_conveyor_belt/kenney_platformer_kit_conveyor_belt_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/kenney_platformer_kit_conveyor_belt/kenney_platformer_kit_conveyor_belt_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 25840,
+      "vertices": 598,
+      "triangles": 364,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "dc5caa7eec868617b012e027973319a735934d5df7beaa16608da84c3e6aab62"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 34476,
+      "vertices": 598,
+      "triangles": 364,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "cb7daa26c3937db2ad7f947171bdd67bb4b7ef3cb38ca0c6af4052a0db49dcf8"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 33796,
+      "vertices": 598,
+      "triangles": 364,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "f689bd8d4cbcf483a5ea8bcfc9b6008a00779aca5f642c14e6b7f9f4953af069"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 11880,
+      "vertices": 598,
+      "triangles": 364,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "71dec08bcf55b41e626f7a574355d6ac032313267769d7d9d0e050ce0da2516d",
+      "repo_file": "assets/prop/kenney_platformer_kit_conveyor_belt/kenney_platformer_kit_conveyor_belt_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/kenney_platformer_kit_conveyor_belt/kenney_platformer_kit_conveyor_belt_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 13444,
+      "vertices": 598,
+      "triangles": 364,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "5afc90b030c918bbc734e1f61355127ddffb6ec808ab8607c66e062ad682b339",
+      "repo_file": "assets/prop/kenney_platformer_kit_conveyor_belt/kenney_platformer_kit_conveyor_belt_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/kenney_platformer_kit_conveyor_belt/kenney_platformer_kit_conveyor_belt_web.glb"
+    }
+  }
+}

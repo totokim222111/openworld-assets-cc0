@@ -1,0 +1,154 @@
+{
+  "asset_id": "kenney_mini_skate_obstacle_box",
+  "name": "Kenney Mini Skate — Obstacle Box",
+  "name_ko": "스케이트파크 램프·소품 — Obstacle Box",
+  "description": "Official Kenney.nl CC0 1.0 modular game-ready 3D GLB model from Mini Skate (Obstacle Box). Zero attribution required.",
+  "description_ko": "Kenney.nl 공식 CC0 1.0 모듈형 게임 레디 3D GLB 에셋 (스케이트파크 램프·소품 · Obstacle Box).",
+  "category": "prop",
+  "subcategory": "mini-skate",
+  "asset_tier": "A",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Netherlands (Kenney.nl Open Studio)",
+  "provider": "Kenney.nl",
+  "author": "Kenney Vleugels (Kenney.nl)",
+  "source_url": "https://kenney.nl/assets/mini-skate",
+  "original_download_url": "https://kenney.nl/assets/mini-skate",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Kenney Mini Skate — Obstacle Box' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/mini-skate) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Kenney Mini Skate — Obstacle Box' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/mini-skate) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 216,
+    "triangles": 124,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": false,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.5,
+        0,
+        -0.5
+      ],
+      "max": [
+        0.5,
+        0.2148,
+        0.5
+      ],
+      "size": [
+        1,
+        0.2148,
+        1
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 79.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 12,504 B (124 tris) -> WEB 7,492 B (124 tris, meshopt) / VR 7,448 B (124 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "56854967d8c6a21b2b3892aaa95d8b751600f79e77152e9a78ded3bc072942f1",
+  "downloaded_at": "2026-12-28T04:23:01Z",
+  "verified_at": "2026-12-28T04:23:01Z",
+  "tags": [
+    "skatepark",
+    "ramp",
+    "urban",
+    "street",
+    "스케이트",
+    "kenney",
+    "cc0",
+    "modular",
+    "game-ready",
+    "webxr",
+    "obstacle_box"
+  ],
+  "preview_image": "assets/prop/kenney_mini_skate_obstacle_box/preview.png",
+  "turntable_image": "assets/prop/kenney_mini_skate_obstacle_box/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 6924,
+      "vertices": 216,
+      "triangles": 124,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "3011875bdd79150065edc8760fe3ae05fbc448674da50423c4653f98734b6850",
+      "repo_file": "assets/prop/kenney_mini_skate_obstacle_box/kenney_mini_skate_obstacle_box_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/kenney_mini_skate_obstacle_box/kenney_mini_skate_obstacle_box_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 11076,
+      "vertices": 216,
+      "triangles": 124,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "18d8a828343692496ec6f0f590c0f197ed5bb839909ed849a9b0d0407cd2241d"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 19564,
+      "vertices": 216,
+      "triangles": 124,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "8cf2c9585f84f503602347a7c34e1b854d07068db5ad958c496263a2eb7622d3"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 12504,
+      "vertices": 216,
+      "triangles": 124,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "56854967d8c6a21b2b3892aaa95d8b751600f79e77152e9a78ded3bc072942f1"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 7448,
+      "vertices": 216,
+      "triangles": 124,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "27946f2a1e8e8c15b090c5ea95e5f291f59bf1ce18ef3e2637f50c87f92117c3",
+      "repo_file": "assets/prop/kenney_mini_skate_obstacle_box/kenney_mini_skate_obstacle_box_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/kenney_mini_skate_obstacle_box/kenney_mini_skate_obstacle_box_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 7492,
+      "vertices": 216,
+      "triangles": 124,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "54dd3b197370375376d522daa9655d655a71fdd877546339bdab28fed2fbca78",
+      "repo_file": "assets/prop/kenney_mini_skate_obstacle_box/kenney_mini_skate_obstacle_box_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/kenney_mini_skate_obstacle_box/kenney_mini_skate_obstacle_box_web.glb"
+    }
+  }
+}

@@ -1,0 +1,152 @@
+{
+  "asset_id": "kenney_mini_characters_aid_hearing",
+  "name": "Kenney Mini Characters — Aid Hearing",
+  "name_ko": "미니멀 캐릭터 모듈 — Aid Hearing",
+  "description": "Official Kenney.nl CC0 1.0 modular game-ready 3D GLB model from Mini Characters (Aid Hearing). Zero attribution required.",
+  "description_ko": "Kenney.nl 공식 CC0 1.0 모듈형 게임 레디 3D GLB 에셋 (미니멀 캐릭터 모듈 · Aid Hearing).",
+  "category": "prop",
+  "subcategory": "mini-characters",
+  "asset_tier": "A",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Netherlands (Kenney.nl Open Studio)",
+  "provider": "Kenney.nl",
+  "author": "Kenney Vleugels (Kenney.nl)",
+  "source_url": "https://kenney.nl/assets/mini-characters",
+  "original_download_url": "https://kenney.nl/assets/mini-characters",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Kenney Mini Characters — Aid Hearing' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/mini-characters) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Kenney Mini Characters — Aid Hearing' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/mini-characters) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 88,
+    "triangles": 48,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": false,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.025,
+        0,
+        -0.0784
+      ],
+      "max": [
+        0.025,
+        0.1235,
+        0.0784
+      ],
+      "size": [
+        0.05,
+        0.1235,
+        0.1568
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 79.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 6,300 B (48 tris) -> WEB 5,796 B (48 tris, meshopt) / VR 5,708 B (48 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "c0f92120c9d1c782177e7fa25a82ac6b5454716033cbe4c5f575edf05ed75d31",
+  "downloaded_at": "2026-12-28T04:31:35Z",
+  "verified_at": "2026-12-28T04:31:35Z",
+  "tags": [
+    "character",
+    "stylized",
+    "캐릭터",
+    "kenney",
+    "cc0",
+    "modular",
+    "game-ready",
+    "webxr",
+    "aid_hearing"
+  ],
+  "preview_image": "assets/prop/kenney_mini_characters_aid_hearing/preview.png",
+  "turntable_image": "assets/prop/kenney_mini_characters_aid_hearing/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 3456,
+      "vertices": 88,
+      "triangles": 48,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "7023786b3ee111d92ecf66c320a61b1d852b3edaa78e0ded394084a7a3638c70",
+      "repo_file": "assets/prop/kenney_mini_characters_aid_hearing/kenney_mini_characters_aid_hearing_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/kenney_mini_characters_aid_hearing/kenney_mini_characters_aid_hearing_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 6836,
+      "vertices": 88,
+      "triangles": 48,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "0c81d4c308c6499a61ed92105ab938f2695ec76e27a830ab19a993c7bcf49d90"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 15292,
+      "vertices": 88,
+      "triangles": 48,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "947804ebd6ef810d7135d6b5eb184ff9fd7067eac0e52b48c0827cd21ba906d0"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 6300,
+      "vertices": 88,
+      "triangles": 48,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "c0f92120c9d1c782177e7fa25a82ac6b5454716033cbe4c5f575edf05ed75d31"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 5708,
+      "vertices": 88,
+      "triangles": 48,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "d3a930d1db4a79e64d4b1dbc2ec5a5a17b1b4c94c4d253683379ee56fb418364",
+      "repo_file": "assets/prop/kenney_mini_characters_aid_hearing/kenney_mini_characters_aid_hearing_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/kenney_mini_characters_aid_hearing/kenney_mini_characters_aid_hearing_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 5796,
+      "vertices": 88,
+      "triangles": 48,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "26b2f59c60a6fad980e0b5807abc4484ca2b6a6f9e63872ebb9d1bcb856a475a",
+      "repo_file": "assets/prop/kenney_mini_characters_aid_hearing/kenney_mini_characters_aid_hearing_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/kenney_mini_characters_aid_hearing/kenney_mini_characters_aid_hearing_web.glb"
+    }
+  }
+}

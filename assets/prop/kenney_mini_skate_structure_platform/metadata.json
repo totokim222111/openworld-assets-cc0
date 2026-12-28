@@ -1,0 +1,154 @@
+{
+  "asset_id": "kenney_mini_skate_structure_platform",
+  "name": "Kenney Mini Skate — Structure Platform",
+  "name_ko": "스케이트파크 램프·소품 — Structure Platform",
+  "description": "Official Kenney.nl CC0 1.0 modular game-ready 3D GLB model from Mini Skate (Structure Platform). Zero attribution required.",
+  "description_ko": "Kenney.nl 공식 CC0 1.0 모듈형 게임 레디 3D GLB 에셋 (스케이트파크 램프·소품 · Structure Platform).",
+  "category": "prop",
+  "subcategory": "mini-skate",
+  "asset_tier": "A",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Netherlands (Kenney.nl Open Studio)",
+  "provider": "Kenney.nl",
+  "author": "Kenney Vleugels (Kenney.nl)",
+  "source_url": "https://kenney.nl/assets/mini-skate",
+  "original_download_url": "https://kenney.nl/assets/mini-skate",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Kenney Mini Skate — Structure Platform' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/mini-skate) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Kenney Mini Skate — Structure Platform' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/mini-skate) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 296,
+    "triangles": 156,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": false,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.5,
+        0,
+        -0.25
+      ],
+      "max": [
+        0.5,
+        0.8,
+        0.25
+      ],
+      "size": [
+        1,
+        0.8,
+        0.5
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 79.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 16,884 B (156 tris) -> WEB 7,732 B (156 tris, meshopt) / VR 7,564 B (156 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "4327385c12831100fda8f4d7f63f74cb6cb6604df4ed362381267423b74a56cc",
+  "downloaded_at": "2026-12-28T04:22:55Z",
+  "verified_at": "2026-12-28T04:22:55Z",
+  "tags": [
+    "skatepark",
+    "ramp",
+    "urban",
+    "street",
+    "스케이트",
+    "kenney",
+    "cc0",
+    "modular",
+    "game-ready",
+    "webxr",
+    "structure_platform"
+  ],
+  "preview_image": "assets/prop/kenney_mini_skate_structure_platform/preview.png",
+  "turntable_image": "assets/prop/kenney_mini_skate_structure_platform/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 9168,
+      "vertices": 296,
+      "triangles": 156,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "53a267141246dd68c1923106246779380d43a3c61af54cabe01fcae6b9938b5b",
+      "repo_file": "assets/prop/kenney_mini_skate_structure_platform/kenney_mini_skate_structure_platform_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/kenney_mini_skate_structure_platform/kenney_mini_skate_structure_platform_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 14328,
+      "vertices": 296,
+      "triangles": 156,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "5754c989919f37a5abcefa626ed21642a37f82aefaf253d5cbd0c18ba0f290c2"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 22824,
+      "vertices": 296,
+      "triangles": 156,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "6f52b84b329a38a1aee70203356966578d688f4fcc1b63168c28922c4db9567d"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 16884,
+      "vertices": 296,
+      "triangles": 156,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "4327385c12831100fda8f4d7f63f74cb6cb6604df4ed362381267423b74a56cc"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 7564,
+      "vertices": 296,
+      "triangles": 156,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "af1a1bac2a48a62cb4295fe2b0f8f7b55793d2549c5e668a6eac82aae95f7624",
+      "repo_file": "assets/prop/kenney_mini_skate_structure_platform/kenney_mini_skate_structure_platform_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/kenney_mini_skate_structure_platform/kenney_mini_skate_structure_platform_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 7732,
+      "vertices": 296,
+      "triangles": 156,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "ff4889a1f8d561f444d9b462c2955ef4cb58a7be9d5cb6bea585deea0a89ba0c",
+      "repo_file": "assets/prop/kenney_mini_skate_structure_platform/kenney_mini_skate_structure_platform_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/kenney_mini_skate_structure_platform/kenney_mini_skate_structure_platform_web.glb"
+    }
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "asset_id": "kenney_mini_arcade_air_hockey",
+  "name": "Kenney Mini Arcade — Air Hockey",
+  "name_ko": "아케이드 게임기·오락실 소품 — Air Hockey",
+  "description": "Official Kenney.nl CC0 1.0 modular game-ready 3D GLB model from Mini Arcade (Air Hockey). Zero attribution required.",
+  "description_ko": "Kenney.nl 공식 CC0 1.0 모듈형 게임 레디 3D GLB 에셋 (아케이드 게임기·오락실 소품 · Air Hockey).",
+  "category": "prop",
+  "subcategory": "mini-arcade",
+  "asset_tier": "A",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Netherlands (Kenney.nl Open Studio)",
+  "provider": "Kenney.nl",
+  "author": "Kenney Vleugels (Kenney.nl)",
+  "source_url": "https://kenney.nl/assets/mini-arcade",
+  "original_download_url": "https://kenney.nl/assets/mini-arcade",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Kenney Mini Arcade — Air Hockey' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/mini-arcade) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Kenney Mini Arcade — Air Hockey' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/mini-arcade) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 716,
+    "triangles": 438,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": false,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.5,
+        0,
+        -0.35
+      ],
+      "max": [
+        0.5,
+        0.5,
+        0.35
+      ],
+      "size": [
+        1,
+        0.5,
+        0.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 79.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 42,052 B (438 tris) -> WEB 14,344 B (378 tris, meshopt) / VR 12,220 B (438 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "b69b39ff7ebdd1da885b704252f4fc185689d97d1c601576bb94b0a00ba7215e",
+  "downloaded_at": "2026-12-28T04:16:51Z",
+  "verified_at": "2026-12-28T04:16:51Z",
+  "tags": [
+    "arcade",
+    "retro",
+    "cabinet",
+    "gaming",
+    "1990s",
+    "오락실",
+    "레트로",
+    "kenney",
+    "cc0",
+    "modular",
+    "game-ready",
+    "webxr",
+    "air_hockey"
+  ],
+  "preview_image": "assets/prop/kenney_mini_arcade_air_hockey/preview.png",
+  "turntable_image": "assets/prop/kenney_mini_arcade_air_hockey/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 20804,
+      "vertices": 716,
+      "triangles": 438,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "eeff0516fba59f141ec18262949002577af2772322df106ea70317a17a4724f9",
+      "repo_file": "assets/prop/kenney_mini_arcade_air_hockey/kenney_mini_arcade_air_hockey_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/kenney_mini_arcade_air_hockey/kenney_mini_arcade_air_hockey_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 27108,
+      "vertices": 620,
+      "triangles": 378,
+      "draw_calls": 3,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "c3bdcb69bd14d9401cb21123a2ac0fc15062ca36aa8e9cba66021a4b619d3641"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 33508,
+      "vertices": 620,
+      "triangles": 378,
+      "draw_calls": 3,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "2ad4a23f366775aee537d3c822186a60de089f2744eaebb74e67cd291c016560"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 42052,
+      "vertices": 716,
+      "triangles": 438,
+      "draw_calls": 4,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "b69b39ff7ebdd1da885b704252f4fc185689d97d1c601576bb94b0a00ba7215e"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 12220,
+      "vertices": 716,
+      "triangles": 438,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "68a54d535909e781e926f1b6318cf6cf65b5e1cafb04338a64508d7f91b4c2a6",
+      "repo_file": "assets/prop/kenney_mini_arcade_air_hockey/kenney_mini_arcade_air_hockey_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/kenney_mini_arcade_air_hockey/kenney_mini_arcade_air_hockey_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 14344,
+      "vertices": 620,
+      "triangles": 378,
+      "draw_calls": 3,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "d9d3b2abfc419a3d076b5702385433743c027e5073c87c019f3c280756693ef6",
+      "repo_file": "assets/prop/kenney_mini_arcade_air_hockey/kenney_mini_arcade_air_hockey_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/kenney_mini_arcade_air_hockey/kenney_mini_arcade_air_hockey_web.glb"
+    }
+  }
+}

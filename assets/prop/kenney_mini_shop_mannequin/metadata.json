@@ -1,0 +1,156 @@
+{
+  "asset_id": "kenney_mini_shop_mannequin",
+  "name": "Kenney Mini Shop — Mannequin",
+  "name_ko": "상점·진열대·리테일 소품 — Mannequin",
+  "description": "Official Kenney.nl CC0 1.0 modular game-ready 3D GLB model from Mini Shop (Mannequin). Zero attribution required.",
+  "description_ko": "Kenney.nl 공식 CC0 1.0 모듈형 게임 레디 3D GLB 에셋 (상점·진열대·리테일 소품 · Mannequin).",
+  "category": "prop",
+  "subcategory": "mini-shop",
+  "asset_tier": "A",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Netherlands (Kenney.nl Open Studio)",
+  "provider": "Kenney.nl",
+  "author": "Kenney Vleugels (Kenney.nl)",
+  "source_url": "https://kenney.nl/assets/mini-shop",
+  "original_download_url": "https://kenney.nl/assets/mini-shop",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Kenney Mini Shop — Mannequin' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/mini-shop) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Kenney Mini Shop — Mannequin' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/mini-shop) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 636,
+    "triangles": 374,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": false,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.2893,
+        0,
+        -0.1767
+      ],
+      "max": [
+        0.2893,
+        0.7187,
+        0.1767
+      ],
+      "size": [
+        0.5786,
+        0.7187,
+        0.3534
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 79.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 34,560 B (374 tris) -> WEB 13,960 B (374 tris, meshopt) / VR 13,856 B (374 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "441d2c67e7ef81ef06f6429b371478d5667b702a3a7d40c705fd21951cf8b881",
+  "downloaded_at": "2026-12-28T04:16:26Z",
+  "verified_at": "2026-12-28T04:16:26Z",
+  "tags": [
+    "shop",
+    "store",
+    "market",
+    "shelf",
+    "retail",
+    "상점",
+    "진열대",
+    "kenney",
+    "cc0",
+    "modular",
+    "game-ready",
+    "webxr",
+    "mannequin"
+  ],
+  "preview_image": "assets/prop/kenney_mini_shop_mannequin/preview.png",
+  "turntable_image": "assets/prop/kenney_mini_shop_mannequin/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 18584,
+      "vertices": 636,
+      "triangles": 374,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "4798bca7c0926f8d437acd927be710c3cb943e1556e5fd03ecc2126db3e90d96",
+      "repo_file": "assets/prop/kenney_mini_shop_mannequin/kenney_mini_shop_mannequin_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/kenney_mini_shop_mannequin/kenney_mini_shop_mannequin_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 27712,
+      "vertices": 636,
+      "triangles": 374,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "fa52b16e907b106b599ff0a03f63ab2e0fddd36e23447c93cd34670b2055d4de"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 61352,
+      "vertices": 636,
+      "triangles": 374,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "44131a6a7f162f1c038a74f9ec81809d3b4987144a6c7323890148583d1d4f92"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 34560,
+      "vertices": 636,
+      "triangles": 374,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "441d2c67e7ef81ef06f6429b371478d5667b702a3a7d40c705fd21951cf8b881"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 13856,
+      "vertices": 636,
+      "triangles": 374,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "8ba07b4d880dead4617335848e30066b515e479621e34ffdcd9ec7aa682a78a3",
+      "repo_file": "assets/prop/kenney_mini_shop_mannequin/kenney_mini_shop_mannequin_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/kenney_mini_shop_mannequin/kenney_mini_shop_mannequin_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 13960,
+      "vertices": 636,
+      "triangles": 374,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "ebce1557854077fae6445730b4395ec01c1baa6f8cc1e8d4a18fb478c411e363",
+      "repo_file": "assets/prop/kenney_mini_shop_mannequin/kenney_mini_shop_mannequin_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/kenney_mini_shop_mannequin/kenney_mini_shop_mannequin_web.glb"
+    }
+  }
+}

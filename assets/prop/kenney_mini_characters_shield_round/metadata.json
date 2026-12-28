@@ -1,0 +1,152 @@
+{
+  "asset_id": "kenney_mini_characters_shield_round",
+  "name": "Kenney Mini Characters — Shield Round",
+  "name_ko": "미니멀 캐릭터 모듈 — Shield Round",
+  "description": "Official Kenney.nl CC0 1.0 modular game-ready 3D GLB model from Mini Characters (Shield Round). Zero attribution required.",
+  "description_ko": "Kenney.nl 공식 CC0 1.0 모듈형 게임 레디 3D GLB 에셋 (미니멀 캐릭터 모듈 · Shield Round).",
+  "category": "prop",
+  "subcategory": "mini-characters",
+  "asset_tier": "A",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Netherlands (Kenney.nl Open Studio)",
+  "provider": "Kenney.nl",
+  "author": "Kenney Vleugels (Kenney.nl)",
+  "source_url": "https://kenney.nl/assets/mini-characters",
+  "original_download_url": "https://kenney.nl/assets/mini-characters",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Kenney Mini Characters — Shield Round' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/mini-characters) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Kenney Mini Characters — Shield Round' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/mini-characters) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 264,
+    "triangles": 160,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": false,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.1898,
+        0,
+        -0.0533
+      ],
+      "max": [
+        0.1898,
+        0.3797,
+        0.0533
+      ],
+      "size": [
+        0.3797,
+        0.3797,
+        0.1065
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 79.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 15,576 B (160 tris) -> WEB 8,452 B (160 tris, meshopt) / VR 8,404 B (160 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "dda06a4c532a12521a3cc22b7e3a07982f4c981fdd3db7de64c61a6bd4ac583e",
+  "downloaded_at": "2026-12-28T04:31:24Z",
+  "verified_at": "2026-12-28T04:31:24Z",
+  "tags": [
+    "character",
+    "stylized",
+    "캐릭터",
+    "kenney",
+    "cc0",
+    "modular",
+    "game-ready",
+    "webxr",
+    "shield_round"
+  ],
+  "preview_image": "assets/prop/kenney_mini_characters_shield_round/preview.png",
+  "turntable_image": "assets/prop/kenney_mini_characters_shield_round/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 8396,
+      "vertices": 264,
+      "triangles": 160,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "214dea75c7ad53eca2240d5c27dfd709feab39de60b5944d1c4b0380dfbe8f41",
+      "repo_file": "assets/prop/kenney_mini_characters_shield_round/kenney_mini_characters_shield_round_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/kenney_mini_characters_shield_round/kenney_mini_characters_shield_round_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 13332,
+      "vertices": 264,
+      "triangles": 160,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "6b2d4a8c7e0d21d3dac0b7281873200e14c123d20feb47e6b57c5b59c0117322"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 21788,
+      "vertices": 264,
+      "triangles": 160,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "ba06ea038fe498ae514deb53c85ba3942bedf0795ff5d8fe36404ca55c136bc8"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 15576,
+      "vertices": 264,
+      "triangles": 160,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "dda06a4c532a12521a3cc22b7e3a07982f4c981fdd3db7de64c61a6bd4ac583e"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 8404,
+      "vertices": 264,
+      "triangles": 160,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "bb1dd524db7162f818b5f48dd6e4a873dc89ffb26722bded72ba1e2f89277f00",
+      "repo_file": "assets/prop/kenney_mini_characters_shield_round/kenney_mini_characters_shield_round_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/kenney_mini_characters_shield_round/kenney_mini_characters_shield_round_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 8452,
+      "vertices": 264,
+      "triangles": 160,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "58add232d06ae4441433cdb63cee49e0424ab4d0101c7f3364c3eae4f615d610",
+      "repo_file": "assets/prop/kenney_mini_characters_shield_round/kenney_mini_characters_shield_round_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/kenney_mini_characters_shield_round/kenney_mini_characters_shield_round_web.glb"
+    }
+  }
+}
