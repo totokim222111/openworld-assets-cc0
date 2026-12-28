@@ -1,0 +1,151 @@
+{
+  "asset_id": "sttex_red_ground",
+  "name": "Red Ground PBR Material (ShareTextures)",
+  "name_ko": "Red Ground PBR 재질 (Concrete · CC0)",
+  "description": "Seamless CC0 PBR material set from ShareTextures (Concrete).",
+  "description_ko": "ShareTextures 공개 CC0 1.0 PBR 텍스처 세트 (Concrete · Red Ground).",
+  "category": "pbr_material",
+  "subcategory": "concrete",
+  "asset_tier": "B",
+  "country": "TR",
+  "region": "Europe",
+  "location": "ShareTextures Open Studio",
+  "provider": "ShareTextures",
+  "author": "ShareTextures (M. Tolga Arslan & Ozgen Karagol Arslan)",
+  "source_url": "https://www.sharetextures.com/textures/concrete/red-ground",
+  "original_download_url": "https://files.sharetextures.com/file/Share-Textures/red_ground-1K.zip",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Red Ground PBR Material (ShareTextures)' by ShareTextures (M. Tolga Arslan & Ozgen Karagol Arslan) via ShareTextures (https://www.sharetextures.com/textures/concrete/red-ground) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Red Ground PBR Material (ShareTextures)' by ShareTextures (M. Tolga Arslan & Ozgen Karagol Arslan) via ShareTextures (https://www.sharetextures.com/textures/concrete/red-ground) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "PNG/JPG",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 4,854,280 B (8,832 tris) -> WEB 1,258,688 B (8,832 tris, meshopt) / VR 1,156,668 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "95ed96ffc8ebdf335884d1e6a5f9851cd70ddbf4588529eab560cb8585cb3344",
+  "downloaded_at": "2026-12-28T04:27:01Z",
+  "verified_at": "2026-12-28T04:27:01Z",
+  "tags": [
+    "sharetextures",
+    "cc0",
+    "pbr",
+    "texture",
+    "material",
+    "concrete",
+    "재질",
+    "텍스처"
+  ],
+  "preview_image": "assets/pbr_material/sttex_red_ground/preview.png",
+  "turntable_image": "assets/pbr_material/sttex_red_ground/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/sttex_red_ground/sttex_red_ground_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/sttex_red_ground/sttex_red_ground_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1762048,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "097dbd3ea909e767de8eca7ad8211285d00c972bcb0968254a533d6448bb89f2"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5561760,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "3da1c15263bd66153969b79f91ab1ff5848c3a6d9abbf9f5e68f699f1c243ef2"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 4854280,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "95ed96ffc8ebdf335884d1e6a5f9851cd70ddbf4588529eab560cb8585cb3344"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 1156668,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "67a2aa21b196f64efdeaa605a5de503ca9092086fd15a698e87eba314acb6257",
+      "repo_file": "assets/pbr_material/sttex_red_ground/sttex_red_ground_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/sttex_red_ground/sttex_red_ground_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 1258688,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "6d9db0b8a16be525ff986b79e4b927b3b9729ecd50a4de2c47dcc712cb878b68",
+      "repo_file": "assets/pbr_material/sttex_red_ground/sttex_red_ground_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/sttex_red_ground/sttex_red_ground_web.glb"
+    }
+  }
+}

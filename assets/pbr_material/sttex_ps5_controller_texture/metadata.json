@@ -1,0 +1,151 @@
+{
+  "asset_id": "sttex_ps5_controller_texture",
+  "name": "PS5 Controller Texture PBR Material (ShareTextures)",
+  "name_ko": "PS5 Controller Texture PBR 재질 (Abstract · CC0)",
+  "description": "Seamless CC0 PBR material set from ShareTextures (Abstract).",
+  "description_ko": "ShareTextures 공개 CC0 1.0 PBR 텍스처 세트 (Abstract · PS5 Controller Texture).",
+  "category": "pbr_material",
+  "subcategory": "abstract",
+  "asset_tier": "B",
+  "country": "TR",
+  "region": "Europe",
+  "location": "ShareTextures Open Studio",
+  "provider": "ShareTextures",
+  "author": "ShareTextures (M. Tolga Arslan & Ozgen Karagol Arslan)",
+  "source_url": "https://www.sharetextures.com/textures/abstract/ps5_controller_texture",
+  "original_download_url": "https://files.sharetextures.com/file/Share-Textures/ps5_controller_texture-1K.zip",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'PS5 Controller Texture PBR Material (ShareTextures)' by ShareTextures (M. Tolga Arslan & Ozgen Karagol Arslan) via ShareTextures (https://www.sharetextures.com/textures/abstract/ps5_controller_texture) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'PS5 Controller Texture PBR Material (ShareTextures)' by ShareTextures (M. Tolga Arslan & Ozgen Karagol Arslan) via ShareTextures (https://www.sharetextures.com/textures/abstract/ps5_controller_texture) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "PNG/JPG",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,779,166 B (8,832 tris) -> WEB 604,356 B (8,832 tris, meshopt) / VR 568,812 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "8abf40f14432d6be885084bf8e52754ec770e43a3bb913d544ede0528588cb10",
+  "downloaded_at": "2026-12-28T05:44:25Z",
+  "verified_at": "2026-12-28T05:44:25Z",
+  "tags": [
+    "sharetextures",
+    "cc0",
+    "pbr",
+    "texture",
+    "material",
+    "abstract",
+    "재질",
+    "텍스처"
+  ],
+  "preview_image": "assets/pbr_material/sttex_ps5_controller_texture/preview.png",
+  "turntable_image": "assets/pbr_material/sttex_ps5_controller_texture/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/sttex_ps5_controller_texture/sttex_ps5_controller_texture_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/sttex_ps5_controller_texture/sttex_ps5_controller_texture_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1107720,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "d7834c0ac194981b10b7e1f8cd14fc2ecd7aa0e71ea10f5039fe911d88afee16"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 2472440,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "6cf3cac4987b1972a317783a186e38bf2282195ef0331311108cd3c6768ec594"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 2779166,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "8abf40f14432d6be885084bf8e52754ec770e43a3bb913d544ede0528588cb10"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 568812,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "e82cce981a914a7d55925d34ff4cf46fe302a9e82ba5c16cd3ffb6128e954a45",
+      "repo_file": "assets/pbr_material/sttex_ps5_controller_texture/sttex_ps5_controller_texture_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/sttex_ps5_controller_texture/sttex_ps5_controller_texture_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 604356,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "16b630e73da8bae018648fc14a1838bafb4a5ea4cabbce0ef6956bb2a4401fe8",
+      "repo_file": "assets/pbr_material/sttex_ps5_controller_texture/sttex_ps5_controller_texture_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/sttex_ps5_controller_texture/sttex_ps5_controller_texture_web.glb"
+    }
+  }
+}

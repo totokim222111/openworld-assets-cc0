@@ -1,0 +1,151 @@
+{
+  "asset_id": "sttex_road_9",
+  "name": "Road 9 PBR Material (ShareTextures)",
+  "name_ko": "Road 9 PBR 재질 (Road · CC0)",
+  "description": "Seamless CC0 PBR material set from ShareTextures (Road).",
+  "description_ko": "ShareTextures 공개 CC0 1.0 PBR 텍스처 세트 (Road · Road 9).",
+  "category": "pbr_material",
+  "subcategory": "road",
+  "asset_tier": "B",
+  "country": "TR",
+  "region": "Europe",
+  "location": "ShareTextures Open Studio",
+  "provider": "ShareTextures",
+  "author": "ShareTextures (M. Tolga Arslan & Ozgen Karagol Arslan)",
+  "source_url": "https://www.sharetextures.com/textures/road/road-9",
+  "original_download_url": "https://files.sharetextures.com/file/Share-Textures/road_9-1K.zip",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Road 9 PBR Material (ShareTextures)' by ShareTextures (M. Tolga Arslan & Ozgen Karagol Arslan) via ShareTextures (https://www.sharetextures.com/textures/road/road-9) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Road 9 PBR Material (ShareTextures)' by ShareTextures (M. Tolga Arslan & Ozgen Karagol Arslan) via ShareTextures (https://www.sharetextures.com/textures/road/road-9) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "PNG/JPG",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 2,306,534 B (8,832 tris) -> WEB 669,052 B (8,832 tris, meshopt) / VR 615,628 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "6a662e37f597cd91677706bcc615c27d8126f7eca72d90f77e639ab325a331b1",
+  "downloaded_at": "2026-12-28T04:35:56Z",
+  "verified_at": "2026-12-28T04:35:56Z",
+  "tags": [
+    "sharetextures",
+    "cc0",
+    "pbr",
+    "texture",
+    "material",
+    "road",
+    "재질",
+    "텍스처"
+  ],
+  "preview_image": "assets/pbr_material/sttex_road_9/preview.png",
+  "turntable_image": "assets/pbr_material/sttex_road_9/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/sttex_road_9/sttex_road_9_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/sttex_road_9/sttex_road_9_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1172416,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "ec1c2094198394f4ae95b77df1ace5b9731da0f62499ba0be6e188d6cee7db45"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 3732400,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "392b962f5eef99374865c321fbebf58260feb95c7177793e6cd418a8fa4376ce"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 2306534,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "6a662e37f597cd91677706bcc615c27d8126f7eca72d90f77e639ab325a331b1"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 615628,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "e7d920824a7c4f06d0e3eff5873f2e4f2e40ad21abda4e60077243162dc068df",
+      "repo_file": "assets/pbr_material/sttex_road_9/sttex_road_9_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/sttex_road_9/sttex_road_9_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 669052,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "7ef9ed2d2f56c3c8372b132e71dcc97e1048d302217de2d39185c0bea3c4d43f",
+      "repo_file": "assets/pbr_material/sttex_road_9/sttex_road_9_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/sttex_road_9/sttex_road_9_web.glb"
+    }
+  }
+}

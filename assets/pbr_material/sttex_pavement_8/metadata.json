@@ -1,0 +1,151 @@
+{
+  "asset_id": "sttex_pavement_8",
+  "name": "Pavement 8 PBR Material (ShareTextures)",
+  "name_ko": "Pavement 8 PBR 재질 (Road · CC0)",
+  "description": "Seamless CC0 PBR material set from ShareTextures (Road).",
+  "description_ko": "ShareTextures 공개 CC0 1.0 PBR 텍스처 세트 (Road · Pavement 8).",
+  "category": "pbr_material",
+  "subcategory": "road",
+  "asset_tier": "B",
+  "country": "TR",
+  "region": "Europe",
+  "location": "ShareTextures Open Studio",
+  "provider": "ShareTextures",
+  "author": "ShareTextures (M. Tolga Arslan & Ozgen Karagol Arslan)",
+  "source_url": "https://www.sharetextures.com/textures/road/pavement_8",
+  "original_download_url": "https://files.sharetextures.com/file/Share-Textures/pavement_8-1K.zip",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Pavement 8 PBR Material (ShareTextures)' by ShareTextures (M. Tolga Arslan & Ozgen Karagol Arslan) via ShareTextures (https://www.sharetextures.com/textures/road/pavement_8) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Pavement 8 PBR Material (ShareTextures)' by ShareTextures (M. Tolga Arslan & Ozgen Karagol Arslan) via ShareTextures (https://www.sharetextures.com/textures/road/pavement_8) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "PNG/JPG",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 5,856,125 B (8,832 tris) -> WEB 847,384 B (8,832 tris, meshopt) / VR 726,924 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "d0f7a63a91ffab9eeeb622b8a8e641ea2e96d22274b9f81f4717eec6699530e2",
+  "downloaded_at": "2026-12-28T05:23:55Z",
+  "verified_at": "2026-12-28T05:23:55Z",
+  "tags": [
+    "sharetextures",
+    "cc0",
+    "pbr",
+    "texture",
+    "material",
+    "road",
+    "재질",
+    "텍스처"
+  ],
+  "preview_image": "assets/pbr_material/sttex_pavement_8/preview.png",
+  "turntable_image": "assets/pbr_material/sttex_pavement_8/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/sttex_pavement_8/sttex_pavement_8_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/sttex_pavement_8/sttex_pavement_8_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1350748,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "e932e985fd62df007b8cf47794c8e7fc94a69a31dac0cc72d2b2c4d47e12f770"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5260240,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "a60a051a3062e59435604b2aa47c74809d7084f86efc0064ac5822fc70ed6036"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 5856125,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "d0f7a63a91ffab9eeeb622b8a8e641ea2e96d22274b9f81f4717eec6699530e2"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 726924,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "22efec4333dfac75ccfe0f30993b4ab008a0364a22c23e1dafc706c97973649e",
+      "repo_file": "assets/pbr_material/sttex_pavement_8/sttex_pavement_8_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/sttex_pavement_8/sttex_pavement_8_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 847384,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "2578d0998805493bbc53e9f696d4d8d2a8129bc3c9b5f892a4ffd2374abadaf6",
+      "repo_file": "assets/pbr_material/sttex_pavement_8/sttex_pavement_8_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/sttex_pavement_8/sttex_pavement_8_web.glb"
+    }
+  }
+}

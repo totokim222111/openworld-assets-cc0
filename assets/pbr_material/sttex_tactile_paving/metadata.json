@@ -1,0 +1,151 @@
+{
+  "asset_id": "sttex_tactile_paving",
+  "name": "Tactile Paving PBR Material (ShareTextures)",
+  "name_ko": "Tactile Paving PBR 재질 (Road · CC0)",
+  "description": "Seamless CC0 PBR material set from ShareTextures (Road).",
+  "description_ko": "ShareTextures 공개 CC0 1.0 PBR 텍스처 세트 (Road · Tactile Paving).",
+  "category": "pbr_material",
+  "subcategory": "road",
+  "asset_tier": "B",
+  "country": "TR",
+  "region": "Europe",
+  "location": "ShareTextures Open Studio",
+  "provider": "ShareTextures",
+  "author": "ShareTextures (M. Tolga Arslan & Ozgen Karagol Arslan)",
+  "source_url": "https://www.sharetextures.com/textures/road/tactile-paving",
+  "original_download_url": "https://files.sharetextures.com/file/Share-Textures/tactile_paving-1K.zip",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Tactile Paving PBR Material (ShareTextures)' by ShareTextures (M. Tolga Arslan & Ozgen Karagol Arslan) via ShareTextures (https://www.sharetextures.com/textures/road/tactile-paving) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Tactile Paving PBR Material (ShareTextures)' by ShareTextures (M. Tolga Arslan & Ozgen Karagol Arslan) via ShareTextures (https://www.sharetextures.com/textures/road/tactile-paving) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "PNG/JPG",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,789,520 B (8,832 tris) -> WEB 515,396 B (8,832 tris, meshopt) / VR 489,552 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "e8abc1c3e0ef094fc8aac94364faedb8d8694d518e0919482697f8eb67cea9ad",
+  "downloaded_at": "2026-12-28T04:29:34Z",
+  "verified_at": "2026-12-28T04:29:34Z",
+  "tags": [
+    "sharetextures",
+    "cc0",
+    "pbr",
+    "texture",
+    "material",
+    "road",
+    "재질",
+    "텍스처"
+  ],
+  "preview_image": "assets/pbr_material/sttex_tactile_paving/preview.png",
+  "turntable_image": "assets/pbr_material/sttex_tactile_paving/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/sttex_tactile_paving/sttex_tactile_paving_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/sttex_tactile_paving/sttex_tactile_paving_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1018760,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "e188d1325ee23ba04dbb1216a8a46dce94b688adc575f62cafc153eb87192bdf"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 3152592,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "d07c7e3606c7c401abc66c68b28d405dddcbb973b2392bece6e6d2e9d13ca980"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 1789520,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "e8abc1c3e0ef094fc8aac94364faedb8d8694d518e0919482697f8eb67cea9ad"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 489552,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "ca9feaa86187e3531e6805c74427538ec060e62ac7a274c432cd4911de87b49b",
+      "repo_file": "assets/pbr_material/sttex_tactile_paving/sttex_tactile_paving_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/sttex_tactile_paving/sttex_tactile_paving_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 515396,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "cdeabd327ce130e2062a6feccf24941f22cad6985c1b84dee533f03392ed3644",
+      "repo_file": "assets/pbr_material/sttex_tactile_paving/sttex_tactile_paving_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/sttex_tactile_paving/sttex_tactile_paving_web.glb"
+    }
+  }
+}

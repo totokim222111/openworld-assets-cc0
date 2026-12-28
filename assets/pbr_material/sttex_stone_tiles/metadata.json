@@ -1,0 +1,151 @@
+{
+  "asset_id": "sttex_stone_tiles",
+  "name": "Stone Tiles PBR Material (ShareTextures)",
+  "name_ko": "Stone Tiles PBR 재질 (Floor · CC0)",
+  "description": "Seamless CC0 PBR material set from ShareTextures (Floor).",
+  "description_ko": "ShareTextures 공개 CC0 1.0 PBR 텍스처 세트 (Floor · Stone Tiles).",
+  "category": "pbr_material",
+  "subcategory": "floor",
+  "asset_tier": "B",
+  "country": "TR",
+  "region": "Europe",
+  "location": "ShareTextures Open Studio",
+  "provider": "ShareTextures",
+  "author": "ShareTextures (M. Tolga Arslan & Ozgen Karagol Arslan)",
+  "source_url": "https://www.sharetextures.com/textures/floor/stone-tiles",
+  "original_download_url": "https://files.sharetextures.com/file/Share-Textures/stone_tiles-1K.zip",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Stone Tiles PBR Material (ShareTextures)' by ShareTextures (M. Tolga Arslan & Ozgen Karagol Arslan) via ShareTextures (https://www.sharetextures.com/textures/floor/stone-tiles) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Stone Tiles PBR Material (ShareTextures)' by ShareTextures (M. Tolga Arslan & Ozgen Karagol Arslan) via ShareTextures (https://www.sharetextures.com/textures/floor/stone-tiles) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "PNG/JPG",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,966,744 B (8,832 tris) -> WEB 573,604 B (8,832 tris, meshopt) / VR 501,476 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "71dbf0950bd7e1af7ac7cad3c2e6eb28593fde76d46ddbd5e83c4d86b0bb4171",
+  "downloaded_at": "2026-12-28T04:24:53Z",
+  "verified_at": "2026-12-28T04:24:53Z",
+  "tags": [
+    "sharetextures",
+    "cc0",
+    "pbr",
+    "texture",
+    "material",
+    "floor",
+    "재질",
+    "텍스처"
+  ],
+  "preview_image": "assets/pbr_material/sttex_stone_tiles/preview.png",
+  "turntable_image": "assets/pbr_material/sttex_stone_tiles/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/sttex_stone_tiles/sttex_stone_tiles_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/sttex_stone_tiles/sttex_stone_tiles_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1076968,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "af624c3fb135ae6b2602cdf5779b01df3919cfe5172b3ac32aafbd3808c9bd23"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 3120552,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "0a430d72b365443bbf4a4ce3a49d366a15f9e2d4e8819fbe85deb59626590f09"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 1966744,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "71dbf0950bd7e1af7ac7cad3c2e6eb28593fde76d46ddbd5e83c4d86b0bb4171"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 501476,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "57324d33d2fc87587877b291a9ab0763874bc273cb1c7952af06803f899a2c2f",
+      "repo_file": "assets/pbr_material/sttex_stone_tiles/sttex_stone_tiles_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/sttex_stone_tiles/sttex_stone_tiles_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 573604,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "060f63851702b5b03a4297f4f7ff4294c259c3a74604ede4062da93beb253b4a",
+      "repo_file": "assets/pbr_material/sttex_stone_tiles/sttex_stone_tiles_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/sttex_stone_tiles/sttex_stone_tiles_web.glb"
+    }
+  }
+}
