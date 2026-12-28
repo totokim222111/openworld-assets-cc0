@@ -1,0 +1,156 @@
+{
+  "asset_id": "kenney_food_kit_steamer",
+  "name": "Kenney Food Kit — Steamer",
+  "name_ko": "음식·식기·카페 소품 — Steamer",
+  "description": "Official Kenney.nl CC0 1.0 modular game-ready 3D GLB model from Food Kit (Steamer). Zero attribution required.",
+  "description_ko": "Kenney.nl 공식 CC0 1.0 모듈형 게임 레디 3D GLB 에셋 (음식·식기·카페 소품 · Steamer).",
+  "category": "prop",
+  "subcategory": "food-kit",
+  "asset_tier": "A",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Netherlands (Kenney.nl Open Studio)",
+  "provider": "Kenney.nl",
+  "author": "Kenney Vleugels (Kenney.nl)",
+  "source_url": "https://kenney.nl/assets/food-kit",
+  "original_download_url": "https://kenney.nl/assets/food-kit",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Kenney Food Kit — Steamer' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/food-kit) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Kenney Food Kit — Steamer' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/food-kit) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 808,
+    "triangles": 492,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": false,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.32,
+        0,
+        -0.32
+      ],
+      "max": [
+        0.32,
+        0.6,
+        0.32
+      ],
+      "size": [
+        0.64,
+        0.6,
+        0.64
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 79.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 45,700 B (492 tris) -> WEB 10,376 B (208 tris, meshopt) / VR 14,144 B (492 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "a3611b750830f39a93e4657b3e53052b6b921897b0da27af9b1346e0bb615d9b",
+  "downloaded_at": "2026-12-28T04:17:30Z",
+  "verified_at": "2026-12-28T04:17:30Z",
+  "tags": [
+    "food",
+    "kitchen",
+    "restaurant",
+    "dining",
+    "prop",
+    "음식",
+    "소품",
+    "kenney",
+    "cc0",
+    "modular",
+    "game-ready",
+    "webxr",
+    "steamer"
+  ],
+  "preview_image": "assets/prop/kenney_food_kit_steamer/preview.png",
+  "turntable_image": "assets/prop/kenney_food_kit_steamer/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 23428,
+      "vertices": 808,
+      "triangles": 492,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "3a54dc987d02559dd11dc5e6601a33cd8dcc3d81358fb6a59025c1974093cbd5",
+      "repo_file": "assets/prop/kenney_food_kit_steamer/kenney_food_kit_steamer_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/kenney_food_kit_steamer/kenney_food_kit_steamer_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 16268,
+      "vertices": 336,
+      "triangles": 208,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "6bafdf7644522adb73ac25f88c7a596324ba3e33442b4c89d8059810dbf3227a"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 24396,
+      "vertices": 336,
+      "triangles": 208,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "69b869de6ac0c7d1468ac93109e65242a17705eed60d7493efd37f1e0e6e22f8"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 45700,
+      "vertices": 808,
+      "triangles": 492,
+      "draw_calls": 4,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "a3611b750830f39a93e4657b3e53052b6b921897b0da27af9b1346e0bb615d9b"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 14144,
+      "vertices": 808,
+      "triangles": 492,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "6394931c91af203bc368aed50c5218e250cd1d5bb2b522159ff669011ec7a257",
+      "repo_file": "assets/prop/kenney_food_kit_steamer/kenney_food_kit_steamer_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/kenney_food_kit_steamer/kenney_food_kit_steamer_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 10376,
+      "vertices": 336,
+      "triangles": 208,
+      "draw_calls": 2,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "1fd9a626c06d20137f255541d00994f5ad9db9f7deb35d83fdd6de63d9e78a69",
+      "repo_file": "assets/prop/kenney_food_kit_steamer/kenney_food_kit_steamer_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/kenney_food_kit_steamer/kenney_food_kit_steamer_web.glb"
+    }
+  }
+}

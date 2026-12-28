@@ -1,0 +1,154 @@
+{
+  "asset_id": "kenney_blaster_kit_scope_small",
+  "name": "Kenney Blaster Kit — Scope Small",
+  "name_ko": "SF 블래스터·장비 소품 — Scope Small",
+  "description": "Official Kenney.nl CC0 1.0 modular game-ready 3D GLB model from Blaster Kit (Scope Small). Zero attribution required.",
+  "description_ko": "Kenney.nl 공식 CC0 1.0 모듈형 게임 레디 3D GLB 에셋 (SF 블래스터·장비 소품 · Scope Small).",
+  "category": "prop",
+  "subcategory": "blaster-kit",
+  "asset_tier": "A",
+  "country": "NL",
+  "region": "Europe",
+  "location": "Netherlands (Kenney.nl Open Studio)",
+  "provider": "Kenney.nl",
+  "author": "Kenney Vleugels (Kenney.nl)",
+  "source_url": "https://kenney.nl/assets/blaster-kit",
+  "original_download_url": "https://kenney.nl/assets/blaster-kit",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Kenney Blaster Kit — Scope Small' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/blaster-kit) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Kenney Blaster Kit — Scope Small' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/blaster-kit) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "GLB",
+    "vertices": 344,
+    "triangles": 200,
+    "materials": 1,
+    "texture_resolution": 512,
+    "has_texture": true,
+    "has_pbr": false,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.055,
+        0,
+        -0.14
+      ],
+      "max": [
+        0.055,
+        0.11,
+        0.14
+      ],
+      "size": [
+        0.11,
+        0.11,
+        0.28
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 79.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 19,480 B (200 tris) -> WEB 8,864 B (200 tris, meshopt) / VR 8,720 B (200 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "e7fed68bd5477b214e5af2c29aca55481bffa9b0fd9db5be4cfb1c2bf3a52a65",
+  "downloaded_at": "2026-12-28T04:23:38Z",
+  "verified_at": "2026-12-28T04:23:38Z",
+  "tags": [
+    "scifi",
+    "blaster",
+    "equipment",
+    "prop",
+    "장비",
+    "kenney",
+    "cc0",
+    "modular",
+    "game-ready",
+    "webxr",
+    "scope_small"
+  ],
+  "preview_image": "assets/prop/kenney_blaster_kit_scope_small/preview.png",
+  "turntable_image": "assets/prop/kenney_blaster_kit_scope_small/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10556,
+      "vertices": 344,
+      "triangles": 200,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "2c8cf664b5a32d9773426cddca92c370214f690930fdb0b0e98ff1e00c71aa2f",
+      "repo_file": "assets/prop/kenney_blaster_kit_scope_small/kenney_blaster_kit_scope_small_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/kenney_blaster_kit_scope_small/kenney_blaster_kit_scope_small_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 15876,
+      "vertices": 344,
+      "triangles": 200,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "bfa5f861956f3e2f8eeb03ccbf7762c45ea57459bac0f3bc56fcc683ea9263bd"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 23956,
+      "vertices": 344,
+      "triangles": 200,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "none",
+      "checksum": "18945278cc0566afe708eec81bda529e7be15926c64a6ab509d8ce03e01f29fd"
+    },
+    "SOURCE": {
+      "format": "GLB",
+      "file_size": 19480,
+      "vertices": 344,
+      "triangles": 200,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "original",
+      "checksum": "e7fed68bd5477b214e5af2c29aca55481bffa9b0fd9db5be4cfb1c2bf3a52a65"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 8720,
+      "vertices": 344,
+      "triangles": 200,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "f6ce5db4df689072fcedfed692f5e5796fdd8150f22bb2e871aa0b98f1b63ae1",
+      "repo_file": "assets/prop/kenney_blaster_kit_scope_small/kenney_blaster_kit_scope_small_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/kenney_blaster_kit_scope_small/kenney_blaster_kit_scope_small_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 8864,
+      "vertices": 344,
+      "triangles": 200,
+      "draw_calls": 1,
+      "texture_max_res": 512,
+      "compression": "meshopt",
+      "checksum": "df50745228bb171eb6d3ad7b624eac476a630990c944fc5bc5b88e70281457e8",
+      "repo_file": "assets/prop/kenney_blaster_kit_scope_small/kenney_blaster_kit_scope_small_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/prop/kenney_blaster_kit_scope_small/kenney_blaster_kit_scope_small_web.glb"
+    }
+  }
+}

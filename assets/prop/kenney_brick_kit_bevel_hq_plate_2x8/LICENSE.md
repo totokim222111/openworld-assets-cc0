@@ -1,0 +1,38 @@
+# License & Provenance Record
+
+- **Asset ID**: `kenney_brick_kit_bevel_hq_plate_2x8`
+- **Asset Name**: Kenney Brick Kit — Bevel Hq Plate 2X8 (모듈형 브릭·블록 키트 — Bevel Hq Plate 2X8)
+- **Original Author / Creator**: Kenney Vleugels (Kenney.nl)
+- **Provider / Institution**: Kenney.nl
+- **Original Source URL**: https://kenney.nl/assets/brick-kit
+- **Original Download URL**: https://kenney.nl/assets/brick-kit
+- **License**: CC0 1.0 Universal (`GREEN` / `cc0`)
+- **License URL**: https://creativecommons.org/publicdomain/zero/1.0/
+- **Copyright Notice**: 'Kenney Brick Kit — Bevel Hq Plate 2X8' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/brick-kit) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.
+- **Verified Date**: 2026-12-28T04:29:05Z
+- **Downloaded Date**: 2026-12-28T04:29:05Z
+- **Original SHA-256 Checksum**: `50d085f0230e2f68c0fe3b047b73aa34c45bf45c88bda3aff3e84fd06e9f7e4a`
+
+## Usage Rights Matrix
+
+| Right / Obligation | Status |
+| :--- | :--- |
+| Free Download | `allowed` |
+| Commercial Use | `allowed` |
+| Modification & Optimization | `allowed` |
+| YouTube Monetized Video | `allowed` |
+| Commercial Game | `allowed` |
+| Web / WebXR Client Distribution | `allowed` |
+| Original Asset Redistribution | `allowed` |
+| Derived / Optimized Redistribution | `allowed` |
+| AI Training | `allowed` |
+| Attribution Required | `denied` |
+| ShareAlike Required | `denied` |
+
+## Required Attribution / Credits
+
+> 'Kenney Brick Kit — Bevel Hq Plate 2X8' by Kenney Vleugels (Kenney.nl) via Kenney.nl (https://kenney.nl/assets/brick-kit) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.
+
+## Modifications & Optimization History
+
+Normalized (meter-scale preserved); SOURCE 31,652 B (628 tris) -> WEB 11,536 B (628 tris, meshopt) / VR 11,468 B (628 tris, 1 drawcalls) + COLLISION mesh.
