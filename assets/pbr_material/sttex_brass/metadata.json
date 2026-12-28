@@ -1,0 +1,151 @@
+{
+  "asset_id": "sttex_brass",
+  "name": "Brass PBR Material (ShareTextures)",
+  "name_ko": "Brass PBR 재질 (Metal · CC0)",
+  "description": "Seamless CC0 PBR material set from ShareTextures (Metal).",
+  "description_ko": "ShareTextures 공개 CC0 1.0 PBR 텍스처 세트 (Metal · Brass).",
+  "category": "pbr_material",
+  "subcategory": "metal",
+  "asset_tier": "B",
+  "country": "TR",
+  "region": "Europe",
+  "location": "ShareTextures Open Studio",
+  "provider": "ShareTextures",
+  "author": "ShareTextures (M. Tolga Arslan & Ozgen Karagol Arslan)",
+  "source_url": "https://www.sharetextures.com/textures/metal/brass",
+  "original_download_url": "https://files.sharetextures.com/file/Share-Textures/brass-1K.zip",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Brass PBR Material (ShareTextures)' by ShareTextures (M. Tolga Arslan & Ozgen Karagol Arslan) via ShareTextures (https://www.sharetextures.com/textures/metal/brass) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Brass PBR Material (ShareTextures)' by ShareTextures (M. Tolga Arslan & Ozgen Karagol Arslan) via ShareTextures (https://www.sharetextures.com/textures/metal/brass) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "PNG/JPG",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 390,320 B (8,832 tris) -> WEB 353,640 B (8,832 tris, meshopt) / VR 361,408 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "313cb1d9159d10336eeffdaf1afc81b8c0e282fe8942b738e33c09471224b27e",
+  "downloaded_at": "2026-12-28T05:51:39Z",
+  "verified_at": "2026-12-28T05:51:39Z",
+  "tags": [
+    "sharetextures",
+    "cc0",
+    "pbr",
+    "texture",
+    "material",
+    "metal",
+    "재질",
+    "텍스처"
+  ],
+  "preview_image": "assets/pbr_material/sttex_brass/preview.png",
+  "turntable_image": "assets/pbr_material/sttex_brass/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/sttex_brass/sttex_brass_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/sttex_brass/sttex_brass_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 857008,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "a1cd193f94202879451a46e1e8b71d392b7a622d715a2209ac35795ff7d38c49"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1124800,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "0f02a10753fb742bbd89201fa6ef7fb7ea61a8ba8f6ce8cd2a25afae06264a22"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 390320,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "313cb1d9159d10336eeffdaf1afc81b8c0e282fe8942b738e33c09471224b27e"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 361408,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "0fc95e352fd2affde40941002106678590248d6a1d1f34c980a7d29315a91dfc",
+      "repo_file": "assets/pbr_material/sttex_brass/sttex_brass_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/sttex_brass/sttex_brass_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 353640,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "0169c896fd1f515f806a75b2c3fe7b29b35fd2edbdf71b1f5178a3a7a7d589e2",
+      "repo_file": "assets/pbr_material/sttex_brass/sttex_brass_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/sttex_brass/sttex_brass_web.glb"
+    }
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "asset_id": "sttex_ceramic_5",
+  "name": "Ceramic 5 PBR Material (ShareTextures)",
+  "name_ko": "Ceramic 5 PBR 재질 (Floor · CC0)",
+  "description": "Seamless CC0 PBR material set from ShareTextures (Floor).",
+  "description_ko": "ShareTextures 공개 CC0 1.0 PBR 텍스처 세트 (Floor · Ceramic 5).",
+  "category": "pbr_material",
+  "subcategory": "floor",
+  "asset_tier": "B",
+  "country": "TR",
+  "region": "Europe",
+  "location": "ShareTextures Open Studio",
+  "provider": "ShareTextures",
+  "author": "ShareTextures (M. Tolga Arslan & Ozgen Karagol Arslan)",
+  "source_url": "https://www.sharetextures.com/textures/floor/ceramic_5",
+  "original_download_url": "https://files.sharetextures.com/file/Share-Textures/ceramic_5-1K.zip",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Ceramic 5 PBR Material (ShareTextures)' by ShareTextures (M. Tolga Arslan & Ozgen Karagol Arslan) via ShareTextures (https://www.sharetextures.com/textures/floor/ceramic_5) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Ceramic 5 PBR Material (ShareTextures)' by ShareTextures (M. Tolga Arslan & Ozgen Karagol Arslan) via ShareTextures (https://www.sharetextures.com/textures/floor/ceramic_5) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "PNG/JPG",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 1,896,828 B (8,832 tris) -> WEB 889,192 B (8,832 tris, meshopt) / VR 825,988 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "d040cc0a524bb8a439fb88b62ac61f3f0c41748a222f56050c1d3381b015fe98",
+  "downloaded_at": "2026-12-28T04:57:05Z",
+  "verified_at": "2026-12-28T04:57:05Z",
+  "tags": [
+    "sharetextures",
+    "cc0",
+    "pbr",
+    "texture",
+    "material",
+    "floor",
+    "재질",
+    "텍스처"
+  ],
+  "preview_image": "assets/pbr_material/sttex_ceramic_5/preview.png",
+  "turntable_image": "assets/pbr_material/sttex_ceramic_5/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/sttex_ceramic_5/sttex_ceramic_5_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/sttex_ceramic_5/sttex_ceramic_5_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1392552,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "f45b00e3307b5e29d8a0b9bcb1e45d2eb6b085ebc4324565208bce1860bd11fb"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 1490224,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "216773f80843c85672bb6b25ca68c60bcb7cad35a7f8176728b9ebb212351678"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 1896828,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "d040cc0a524bb8a439fb88b62ac61f3f0c41748a222f56050c1d3381b015fe98"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 825988,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "725b735ac4dcfa0df8f94aca11de0fb528702e77ef3a45c2888424028c0e736a",
+      "repo_file": "assets/pbr_material/sttex_ceramic_5/sttex_ceramic_5_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/sttex_ceramic_5/sttex_ceramic_5_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 889192,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "780f85a17560b843bf882f745dd25ca4238ae8322429a53b8b9974842d9db25a",
+      "repo_file": "assets/pbr_material/sttex_ceramic_5/sttex_ceramic_5_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/sttex_ceramic_5/sttex_ceramic_5_web.glb"
+    }
+  }
+}

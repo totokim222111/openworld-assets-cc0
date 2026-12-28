@@ -1,0 +1,151 @@
+{
+  "asset_id": "sttex_concrete_43",
+  "name": "Concrete 43 PBR Material (ShareTextures)",
+  "name_ko": "Concrete 43 PBR 재질 (Concrete · CC0)",
+  "description": "Seamless CC0 PBR material set from ShareTextures (Concrete).",
+  "description_ko": "ShareTextures 공개 CC0 1.0 PBR 텍스처 세트 (Concrete · Concrete 43).",
+  "category": "pbr_material",
+  "subcategory": "concrete",
+  "asset_tier": "B",
+  "country": "TR",
+  "region": "Europe",
+  "location": "ShareTextures Open Studio",
+  "provider": "ShareTextures",
+  "author": "ShareTextures (M. Tolga Arslan & Ozgen Karagol Arslan)",
+  "source_url": "https://www.sharetextures.com/textures/concrete/concrete-43",
+  "original_download_url": "https://files.sharetextures.com/file/Share-Textures/concrete_43-1K.zip",
+  "license": "CC0 1.0 Universal",
+  "license_bucket": "cc0",
+  "license_grade": "GREEN",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "copyright_notice": "'Concrete 43 PBR Material (ShareTextures)' by ShareTextures (M. Tolga Arslan & Ozgen Karagol Arslan) via ShareTextures (https://www.sharetextures.com/textures/concrete/concrete-43) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "attribution": "'Concrete 43 PBR Material (ShareTextures)' by ShareTextures (M. Tolga Arslan & Ozgen Karagol Arslan) via ShareTextures (https://www.sharetextures.com/textures/concrete/concrete-43) — CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/). No attribution required; credited for provenance.",
+  "rights": {
+    "free_download": "allowed",
+    "commercial_use": "allowed",
+    "modification": "allowed",
+    "youtube_monetization": "allowed",
+    "commercial_game": "allowed",
+    "web_distribution": "allowed",
+    "redistribution": "allowed",
+    "derived_redistribution": "allowed",
+    "ai_training": "allowed",
+    "attribution_required": "denied",
+    "share_alike_required": "denied"
+  },
+  "geometry": {
+    "format": "PNG/JPG",
+    "vertices": 4418,
+    "triangles": 8832,
+    "materials": 1,
+    "texture_resolution": 1024,
+    "has_texture": true,
+    "has_pbr": true,
+    "has_animation": false,
+    "bounding_box": {
+      "min": [
+        -0.8495,
+        0,
+        -0.85
+      ],
+      "max": [
+        0.8495,
+        1.6991,
+        0.85
+      ],
+      "size": [
+        1.6991,
+        1.6991,
+        1.7
+      ],
+      "unit": "m"
+    },
+    "real_world_scale": true,
+    "quality_score": 92.0,
+    "game_ready_score": 100.0
+  },
+  "optimization_notes": "Normalized (meter-scale preserved); SOURCE 4,233,528 B (8,832 tris) -> WEB 938,076 B (8,832 tris, meshopt) / VR 822,492 B (8,832 tris, 1 drawcalls) + COLLISION mesh.",
+  "original_checksum_sha256": "637a910c4db09ce7a696cb0b4310433bb5b7c9c98875efb1e4a6259ce22cd104",
+  "downloaded_at": "2026-12-28T05:06:43Z",
+  "verified_at": "2026-12-28T05:06:43Z",
+  "tags": [
+    "sharetextures",
+    "cc0",
+    "pbr",
+    "texture",
+    "material",
+    "concrete",
+    "재질",
+    "텍스처"
+  ],
+  "preview_image": "assets/pbr_material/sttex_concrete_43/preview.png",
+  "turntable_image": "assets/pbr_material/sttex_concrete_43/turntable.png",
+  "variants": {
+    "COLLISION": {
+      "format": "GLB",
+      "file_size": 10620,
+      "vertices": 402,
+      "triangles": 800,
+      "draw_calls": 1,
+      "texture_max_res": 0,
+      "compression": "none",
+      "checksum": "b1e4aa52ee4dc31cf697a01fe830da6582b5104e5440db4dde078c631a8ebfed",
+      "repo_file": "assets/pbr_material/sttex_concrete_43/sttex_concrete_43_collision.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/sttex_concrete_43/sttex_concrete_43_collision.glb"
+    },
+    "DESKTOP": {
+      "format": "GLB",
+      "file_size": 1441440,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "779166f62a1f87562b837418f7508010fb499a53585bc3adcbbd5faae5214ece"
+    },
+    "MASTER": {
+      "format": "GLB",
+      "file_size": 5131392,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "none",
+      "checksum": "4d00ee212b442fa76ed54bc237cde40fb29bc37c84a5c58d38f27bd79761caf4"
+    },
+    "SOURCE": {
+      "format": "ZIP",
+      "file_size": 4233528,
+      "vertices": 4418,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "original",
+      "checksum": "637a910c4db09ce7a696cb0b4310433bb5b7c9c98875efb1e4a6259ce22cd104"
+    },
+    "VR": {
+      "format": "GLB",
+      "file_size": 822492,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "ebaf1119bc33f2993a8602e7585fdd8ac12d15ec8af201eddd537039d32aaf5d",
+      "repo_file": "assets/pbr_material/sttex_concrete_43/sttex_concrete_43_vr.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/sttex_concrete_43/sttex_concrete_43_vr.glb"
+    },
+    "WEB": {
+      "format": "GLB",
+      "file_size": 938076,
+      "vertices": 26496,
+      "triangles": 8832,
+      "draw_calls": 1,
+      "texture_max_res": 1024,
+      "compression": "meshopt",
+      "checksum": "5c8a01eda6c995c9de1e723650ad2e2a0f74316a8d34f95344dae9ca4b68cdc1",
+      "repo_file": "assets/pbr_material/sttex_concrete_43/sttex_concrete_43_web.glb",
+      "download_url": "https://raw.githubusercontent.com/totokim222111/openworld-assets-cc0/main/assets/pbr_material/sttex_concrete_43/sttex_concrete_43_web.glb"
+    }
+  }
+}
